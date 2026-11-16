@@ -1,0 +1,41 @@
+# Who speaks with which voice. Main characters keep one voice for the whole course.
+# gender: f / m. voice: optional exact Google voice name to pin (see: audio.py voices);
+# without it, audio.py picks a free German voice of that gender, the same one on every run.
+narrator:     {gender: f}   # reading texts, "Lektion 1, Text 1"
+announcer:    {gender: m}   # station / supermarket announcements
+
+main:
+  Malika:       {gender: f}
+  Aziz:         {gender: m}
+  Tom:          {gender: m}
+  Anna:         {gender: f}
+  Sardor:       {gender: m}
+  Herr Braun:   {gender: m}
+  Frau Weber:   {gender: f}
+  Lena:         {gender: f}
+
+# Minor roles share a pool; a text never gives two speakers the same voice.
+minor:
+  Frau Lang: f
+  Frau: f
+  Dilnoza: f
+  Verkäuferin: f
+  Verkäufer: m
+  Mitarbeiterin: f
+  Ärztin: f
+  Paul: m
+  Olga: f
+  Kellner: m
+  Kellnerin: f
+  Frau Karimova: f
+  Herr Karimov: m
+  Familie Karimov: m
+  Praxis: f
+  Mama: f
+  Jasur: m
+  Frau Schulz: f
+  Fahrerin: f
+  Peter: m
+  Ayşe: f
+  Laylo: f
+  Anrufbeantworter: f
