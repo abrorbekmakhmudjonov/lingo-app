@@ -1,0 +1,224 @@
+unit: 1
+
+intro:
+  uz: >-
+    Bu darsda nemischa salomlashish, xayrlashish va oʻzingizni tanishtirishni oʻrganasiz.
+    Nemis tilida rasmiy (Sie) va norasmiy (du) murojaat bor: notanish va katta yoshdagi
+    odamlarga Sie, doʻstlar va oilaga du deyiladi. Grammatika: kishilik olmoshlari,
+    sein (boʻlmoq) va heißen (nomlanmoq) feʼllari.
+
+texts:
+  - id: u01-t1
+    section: texts
+    type: dialog
+    title_de: Im Deutschkurs
+    title_uz: Nemis tili kursida
+    situation_uz: Ertalab. Oʻqituvchi kursning birinchi kunida talabalar bilan tanishmoqda.
+    lines:
+      - {speaker: Frau Weber, de: "Guten Morgen! Herzlich willkommen im Deutschkurs!", uz: "Xayrli tong! Nemis tili kursiga xush kelibsiz!"}
+      - {speaker: Frau Weber, de: "Ich bin Frau Weber. Wie heißen Sie?", uz: "Men Veber xonimman. Ismingiz nima?"}
+      - {speaker: Aziz, de: "Guten Morgen! Mein Name ist Aziz Karimov.", uz: "Xayrli tong! Mening ismim Aziz Karimov."}
+      - {speaker: Frau Weber, de: "Wie bitte?", uz: "Nima dedingiz?"}
+      - {speaker: Aziz, de: "Aziz Karimov. Mein Vorname ist Aziz, mein Familienname ist Karimov.", uz: "Aziz Karimov. Ismim Aziz, familiyam Karimov."}
+      - {speaker: Frau Weber, de: "Danke! Und wer sind Sie?", uz: "Rahmat! Siz kimsiz?"}
+      - {speaker: Malika, de: "Ich heiße Malika. Malika Yusupova.", uz: "Mening ismim Malika. Malika Yusupova."}
+      - {speaker: Frau Weber, de: "Freut mich, Malika!", uz: "Tanishganimdan xursandman, Malika!"}
+      - {speaker: Aziz, de: "Hallo, Malika! Ich bin Aziz.", uz: "Salom, Malika! Men Azizman."}
+      - {speaker: Malika, de: "Hallo, Aziz! Freut mich!", uz: "Salom, Aziz! Tanishganimdan xursandman!"}
+    glossary: []
+
+  - id: u01-t2
+    section: texts
+    type: dialog
+    title_de: Im Büro
+    title_uz: Ofisda
+    situation_uz: Kunduzi. Veber xonim kurs ofisida janob Braunni Aziz bilan tanishtiradi.
+    lines:
+      - {speaker: Herr Braun, de: "Guten Tag, Frau Weber! Wie geht es Ihnen?", uz: "Xayrli kun, Veber xonim! Ahvolingiz qanday?"}
+      - {speaker: Frau Weber, de: "Danke, gut. Und Ihnen, Herr Braun?", uz: "Rahmat, yaxshi. Oʻzingiz-chi, janob Braun?"}
+      - {speaker: Herr Braun, de: "Gut, danke.", uz: "Yaxshi, rahmat."}
+      - {speaker: Frau Weber, de: "Herr Braun, das ist Herr Karimov.", uz: "Janob Braun, bu janob Karimov."}
+      - {speaker: Herr Braun, de: "Guten Tag! Entschuldigung, sind Sie Herr Rahimov?", uz: "Xayrli kun! Kechirasiz, siz janob Rahimovmisiz?"}
+      - {speaker: Aziz, de: "Nein, mein Name ist Karimov.", uz: "Yoʻq, mening familiyam Karimov."}
+      - {speaker: Herr Braun, de: "Können Sie das bitte buchstabieren?", uz: "Iltimos, buni harflab ayta olasizmi?"}
+      - {speaker: Aziz, de: "Ja. K – A – R – I – M – O – V.", uz: "Ha. K – A – R – I – M – O – V."}
+      - {speaker: Herr Braun, de: "Danke! Freut mich, Herr Karimov.", uz: "Rahmat! Tanishganimdan xursandman, janob Karimov."}
+      - {speaker: Aziz, de: "Freut mich! Auf Wiedersehen!", uz: "Men ham xursandman! Xayr, koʻrishguncha!"}
+      - {speaker: Herr Braun, de: "Auf Wiedersehen!", uz: "Xayr, koʻrishguncha!"}
+    glossary: []
+
+  - id: u01-t3
+    section: texts
+    type: dialog
+    title_de: Am Abend
+    title_uz: Kechqurun
+    situation_uz: Kechqurun Malika va Aziz kafeda uchrashadi. Malikaning yonida ikki doʻsti bor.
+    lines:
+      - {speaker: Malika, de: "Guten Abend, Aziz! Wie geht's?", uz: "Xayrli kech, Aziz! Ishlar qalay?"}
+      - {speaker: Aziz, de: "Hallo, Malika! Es geht mir nicht so gut. Und dir?", uz: "Salom, Malika! Ahvolim unchalik yaxshi emas. Oʻzing-chi?"}
+      - {speaker: Malika, de: "Danke, gut.", uz: "Rahmat, yaxshi."}
+      - {speaker: Aziz, de: "Wer ist das?", uz: "Bular kim?"}
+      - {speaker: Malika, de: "Das ist Tom und das ist Anna. Er ist aus Berlin. Sie ist auch im Kurs.", uz: "Bu Tom, bu esa Anna. U Berlindan. Anna ham kursda."}
+      - {speaker: Tom, de: "Hallo! Wie heißt du?", uz: "Salom! Isming nima?"}
+      - {speaker: Aziz, de: "Ich heiße Aziz. Ihr seid Tom und Anna, ja?", uz: "Mening ismim Aziz. Sizlar Tom va Annasizlar, toʻgʻrimi?"}
+      - {speaker: Anna, de: "Ja! Wir sind Tom und Anna. Freut mich!", uz: "Ha! Biz Tom va Annamiz. Tanishganimdan xursandman!"}
+      - {speaker: Malika, de: "So, Tschüs! Bis morgen!", uz: "Xoʻp, xayr! Ertagacha!"}
+      - {speaker: Aziz, de: "Tschüs! Gute Nacht!", uz: "Xayr! Xayrli tun!"}
+    glossary:
+      - {de: "aus Berlin", uz: "Berlindan (2-darsda)"}
+      - {de: auch, uz: "ham (2-darsda)"}
+      - {de: im Kurs, uz: kursda}
+      - {de: so, uz: "xoʻp, xullas"}
+
+  - id: u01-t4
+    section: extra
+    type: reading
+    title_de: Hallo, Moin, Grüß Gott!
+    title_uz: Turli joylarda salomlashish
+    situation_uz: Qoʻshimcha matn. Nemis tilida gaplashiladigan mamlakatlarda turli salomlar bor.
+    body:
+      - {de: "In Deutschland sagt man „Hallo“ und „Guten Tag“.", uz: "Germaniyada „Hallo“ va „Guten Tag“ deyishadi."}
+      - {de: "Im Norden sagt man oft „Moin!“ – am Morgen und am Abend.", uz: "Shimolda koʻpincha „Moin!“ deyishadi – ertalab ham, kechqurun ham."}
+      - {de: "Im Süden und in Österreich sagt man „Grüß Gott!“ oder „Servus!“.", uz: "Janubda va Avstriyada „Grüß Gott!“ yoki „Servus!“ deyishadi."}
+      - {de: "Im Kurs sagt man „Hallo zusammen!“.", uz: "Kursda „Hallo zusammen!“ deyishadi."}
+      - {de: "Und am Ende? „Tschüs!“, „Bis später!“ oder „Bis bald!“ – und „Schönen Tag noch!“", uz: "Oxirida-chi? „Tschüs!“, „Bis später!“ yoki „Bis bald!“ – va „Schönen Tag noch!“"}
+    glossary:
+      - {de: man sagt, uz: deyishadi}
+      - {de: der Norden, uz: shimol}
+      - {de: der Süden, uz: janub}
+      - {de: oft, uz: koʻpincha}
+      - {de: oder, uz: yoki}
+      - {de: am Ende, uz: oxirida}
+
+  - id: u01-t5
+    section: extra
+    type: dialog
+    title_de: Neu im Kurs
+    title_uz: Kursda yangi talaba
+    situation_uz: Qoʻshimcha dialog. Sardor kursga birinchi marta keldi.
+    lines:
+      - {speaker: Sardor, de: "Hallo zusammen! Ich bin Sardor. Ich bin neu hier.", uz: "Hammaga salom! Men Sardorman. Men bu yerda yangiman."}
+      - {speaker: Frau Weber, de: "Herzlich willkommen, Sardor! Ich bin Frau Weber, die Lehrerin.", uz: "Xush kelibsiz, Sardor! Men Veber xonimman, oʻqituvchingiz."}
+      - {speaker: Sardor, de: "Freut mich! Weber – wie schreibt man das?", uz: "Tanishganimdan xursandman! Veber – bu qanday yoziladi?"}
+      - {speaker: Frau Weber, de: "W – E – B – E – R. Das Alphabet ist nicht so schwer.", uz: "V – E – B – E – R. Alifbo unchalik qiyin emas."}
+      - {speaker: Sardor, de: "Und Ä? Ist das ein Buchstabe?", uz: "Ä-chi? Bu harfmi?"}
+      - {speaker: Frau Weber, de: "Ja, Ä ist ein Buchstabe. Super, Sardor!", uz: "Ha, Ä – harf. Zoʻr, Sardor!"}
+      - {speaker: Tom, de: "Hallo, Sardor! Ich bin Tom. Ich bin auch Teilnehmer im Kurs.", uz: "Salom, Sardor! Men Tomman. Men ham kurs ishtirokchisiman."}
+      - {speaker: Sardor, de: "Freut mich, Tom! Schönen Tag noch!", uz: "Tanishganimdan xursandman, Tom! Kuningiz yaxshi oʻtsin!"}
+      - {speaker: Tom, de: "Danke, gleichfalls! Bis später!", uz: "Rahmat, senga ham! Keyinroq koʻrishamiz!"}
+    glossary:
+      - {de: schwer, uz: qiyin}
+      - {de: ein Buchstabe, uz: bitta harf}
+
+grammar:
+  - title_uz: "sein (boʻlmoq) va heißen (nomlanmoq)"
+    explanation_uz: >-
+      Nemis tilida feʼl shaxsga qarab oʻzgaradi. sein notoʻgʻri feʼl – shakllarini yodlash kerak.
+      Oʻzbek tilida "Men Azizman" deymiz, nemis tilida esa feʼl kerak: Ich bin Aziz.
+    table:
+      header: [olmosh, sein, heißen]
+      rows:
+        - [ich, bin, heiße]
+        - [du, bist, heißt]
+        - [er / sie / es, ist, heißt]
+        - [wir, sind, heißen]
+        - [ihr, seid, heißt]
+        - [sie / Sie, sind, heißen]
+  - title_uz: "Soʻroq soʻzlari: wie, wer, was"
+    explanation_uz: >-
+      Soʻroq soʻzi gap boshida, feʼl ikkinchi oʻrinda turadi: Wie heißen Sie? Wer ist das?
+      wie – qanday / qalay, wer – kim, was – nima.
+    table:
+      header: ["1", "2 (feʼl)", "…"]
+      rows:
+        - [Wie, heißen, "Sie?"]
+        - [Wer, ist, "das?"]
+        - [Wie, geht, "es Ihnen?"]
+
+exercises:
+  - id: u01-x1
+    text: u01-t1
+    type: true_false
+    instruction_uz: "Matnni oʻqing/tinglang. Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Die Lehrerin heißt Frau Weber.", answer: true}
+      - {de: "Karimov ist der Vorname.", answer: false}
+      - {de: "Malika ist im Deutschkurs.", answer: true}
+      - {de: "Malika heißt Malika Weber.", answer: false}
+
+  - id: u01-x2
+    text: u01-t1
+    type: match
+    instruction_uz: Salomni vaqtga moslang.
+    pairs:
+      - {left: "Guten Morgen!", right: "08:00"}
+      - {left: "Guten Tag!", right: "13:00"}
+      - {left: "Guten Abend!", right: "19:00"}
+      - {left: "Gute Nacht!", right: "23:00"}
+
+  - id: u01-x3
+    text: u01-t2
+    type: sort
+    instruction_uz: "Rasmiy (Sie) yoki norasmiy (du)? Ikki guruhga ajrating."
+    groups:
+      Sie: ["Wie geht es Ihnen?", "Wie heißen Sie?", "Auf Wiedersehen!", "Und Ihnen?"]
+      du: ["Wie geht's?", "Wie heißt du?", "Tschüs!", "Und dir?"]
+
+  - id: u01-x4
+    text: u01-t2
+    type: gap
+    instruction_uz: Dialogni toʻldiring.
+    items:
+      - {de: "Guten Tag! Wie ___ Sie?", answer: heißen}
+      - {de: "Mein ___ ist Rahimova.", answer: Name}
+      - {de: "___ bitte?", answer: Wie}
+      - {de: "Können Sie das bitte ___?", answer: buchstabieren}
+      - {de: "Danke! ___ mich!", answer: Freut}
+
+  - id: u01-x5
+    type: gap
+    instruction_uz: sein feʼlining toʻgʻri shaklini yozing.
+    items:
+      - {de: "Ich ___ Aziz.", answer: bin}
+      - {de: "Du ___ Tom, ja?", answer: bist}
+      - {de: "Das ___ Herr Braun.", answer: ist}
+      - {de: "Wir ___ Malika und Aziz.", answer: sind}
+      - {de: "Ihr ___ Tom und Anna.", answer: seid}
+      - {de: "___ Sie Frau Weber?", answer: Sind}
+
+  - id: u01-x6
+    type: choice
+    instruction_uz: Toʻgʻri olmoshni tanlang.
+    items:
+      - {de: "Das ist Tom. ___ ist aus Berlin.", options: [Er, Sie, Es], answer: Er}
+      - {de: "Das ist Frau Weber. ___ ist im Kurs.", options: [Er, Sie, Wir], answer: Sie}
+      - {de: "Malika und ich – ___ sind im Kurs.", options: [ihr, wir, sie], answer: wir}
+      - {de: "Tom und Anna, ___ seid im Kurs, ja?", options: [ihr, wir, du], answer: ihr}
+
+  - id: u01-x7
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [heißen, Wie, Sie], answer: "Wie heißen Sie?"}
+      - {words: [das, ist, Wer], answer: "Wer ist das?"}
+      - {words: [geht, Ihnen, Wie, es], answer: "Wie geht es Ihnen?"}
+      - {words: [Name, ist, Mein, Malika], answer: "Mein Name ist Malika."}
+
+  - id: u01-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 1-qism. Oʻzingizni tanishtiring va ismingiz hamda familiyangizni
+      harflab ayting.
+    cues: ["Name?", "Vorname?", "Familienname?", buchstabieren]
+    model_de: "Guten Tag! Mein Name ist Dilnoza Rahimova. Mein Vorname ist Dilnoza, mein Familienname ist Rahimova. Ich buchstabiere: R – A – H – I – M – O – V – A."
+    model_uz: "Xayrli kun! Mening ismim Dilnoza Rahimova. Ismim Dilnoza, familiyam Rahimova. Harflab aytaman: R – A – H – I – M – O – V – A."
+
+  - id: u01-x9
+    text: u01-t4
+    type: match
+    instruction_uz: "Qoʻshimcha mashq: qayerda nima deyishadi?"
+    pairs:
+      - {left: "Moin!", right: "im Norden"}
+      - {left: "Grüß Gott!", right: "im Süden und in Österreich"}
+      - {left: "Hallo zusammen!", right: "im Kurs"}

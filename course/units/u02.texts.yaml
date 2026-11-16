@@ -1,0 +1,260 @@
+unit: 2
+
+intro:
+  uz: >-
+    Bu darsda qayerdan ekaningiz, qayerda yashashingiz va qaysi tillarda gapirishingiz
+    haqida gapirishni oʻrganasiz. Shuningdek, anketaga manzilingizni yozasiz – bu telc
+    imtihonining yozish qismida kerak. Grammatika: feʼllarning hozirgi zamoni, gapda
+    feʼlning 2-oʻrni va „ha/yoʻq“ savollari.
+
+texts:
+  - id: u02-t1
+    section: texts
+    type: dialog
+    title_de: Woher kommst du?
+    title_uz: Qayerdansan?
+    situation_uz: Tanaffus. Kursdagi talabalar bir-biri bilan tanishmoqda.
+    lines:
+      - {speaker: Paul, de: "Hallo! Ich bin Paul. Woher kommst du?", uz: "Salom! Men Paulman. Qayerdansan?"}
+      - {speaker: Aziz, de: "Ich komme aus Usbekistan. Und du?", uz: "Men Oʻzbekistondanman. Sen-chi?"}
+      - {speaker: Paul, de: "Ich komme aus der Schweiz, aus Zürich. Wo wohnst du?", uz: "Men Shveytsariyadanman, Syurixdan. Qayerda yashaysan?"}
+      - {speaker: Aziz, de: "Ich wohne in Berlin. Aber meine Familie lebt in Taschkent.", uz: "Men Berlinda yashayman. Lekin oilam Toshkentda yashaydi."}
+      - {speaker: Paul, de: "Taschkent – ist das die Hauptstadt?", uz: "Toshkent – poytaxtmi?"}
+      - {speaker: Aziz, de: "Ja, Taschkent ist die Hauptstadt. Samarkand und Buchara sind auch Städte in Usbekistan.", uz: "Ha, Toshkent – poytaxt. Samarqand va Buxoro ham Oʻzbekistondagi shaharlar."}
+      - {speaker: Ayşe, de: "Hallo! Ich bin Ayşe. Ich komme aus der Türkei, aber ich lebe in Deutschland.", uz: "Salom! Men Oyshaman. Men Turkiyadanman, lekin Germaniyada yashayman."}
+      - {speaker: Olga, de: "Und ich bin Olga. Ich komme aus Russland. Das ist Aigerim. Sie kommt aus Kasachstan.", uz: "Men esa Olgaman. Men Rossiyadanman. Bu Aygerim. U Qozogʻistondan."}
+      - {speaker: Paul, de: "Und Frau Weber? Woher kommt sie?", uz: "Veber xonim-chi? U qayerdan?"}
+      - {speaker: Ayşe, de: "Sie kommt aus Österreich, aus Wien.", uz: "U Avstriyadan, Venadan."}
+    glossary:
+      - {de: meine Familie, uz: "mening oilam (4-darsda)"}
+
+  - id: u02-t2
+    section: texts
+    type: dialog
+    title_de: Welche Sprachen sprechen Sie?
+    title_uz: Qaysi tillarda gapirasiz?
+    situation_uz: Til maktabi. Kotiba Lang xonim yangi talaba Dilnoza bilan gaplashmoqda.
+    lines:
+      - {speaker: Frau Lang, de: "Guten Tag! Wie heißen Sie, bitte?", uz: "Xayrli kun! Ismingiz nima?"}
+      - {speaker: Dilnoza, de: "Dilnoza Rahimova.", uz: "Dilnoza Rahimova."}
+      - {speaker: Frau Lang, de: "Woher kommen Sie, Frau Rahimova?", uz: "Qayerdansiz, Rahimova xonim?"}
+      - {speaker: Dilnoza, de: "Ich komme aus Usbekistan, aus Namangan.", uz: "Men Oʻzbekistondanman, Namangandan."}
+      - {speaker: Frau Lang, de: "Welche Sprachen sprechen Sie?", uz: "Qaysi tillarda gapirasiz?"}
+      - {speaker: Dilnoza, de: "Meine Muttersprache ist Usbekisch. Ich spreche auch sehr gut Russisch und ein bisschen Englisch.", uz: "Ona tilim – oʻzbek tili. Ruschani ham juda yaxshi bilaman, inglizchani esa biroz."}
+      - {speaker: Frau Lang, de: "Und Deutsch?", uz: "Nemischa-chi?"}
+      - {speaker: Dilnoza, de: "Ich lerne Deutsch. Ich spreche ein bisschen, aber nicht so gut.", uz: "Nemis tilini oʻrganyapman. Biroz gapiraman, lekin unchalik yaxshi emas."}
+      - {speaker: Frau Lang, de: "Deutsch ist eine schwere Sprache, oder?", uz: "Nemis tili qiyin til, shunday emasmi?"}
+      - {speaker: Dilnoza, de: "Ja, aber Deutsch ist super!", uz: "Ha, lekin nemis tili zoʻr!"}
+      - {speaker: Frau Lang, de: "Sprechen Sie auch Türkisch?", uz: "Turkcha ham gapirasizmi?"}
+      - {speaker: Dilnoza, de: "Nein, leider nicht.", uz: "Yoʻq, afsuski."}
+    glossary:
+      - {de: Meine Muttersprache, uz: mening ona tilim}
+      - {de: schwer, uz: qiyin}
+      - {de: "…, oder?", uz: "…, shunday emasmi?"}
+      - {de: leider, uz: afsuski}
+
+  - id: u02-t3
+    section: texts
+    type: dialog
+    title_de: Die Anmeldung
+    title_uz: Roʻyxatdan oʻtish
+    situation_uz: Lang xonim Dilnozaning maʼlumotlarini anketaga yozmoqda.
+    lines:
+      - {speaker: Frau Lang, de: "Wo wohnen Sie, Frau Rahimova?", uz: "Qayerda yashaysiz, Rahimova xonim?"}
+      - {speaker: Dilnoza, de: "Ich wohne in Leipzig.", uz: "Leyptsigda yashayman."}
+      - {speaker: Frau Lang, de: "Und wie ist Ihre Adresse?", uz: "Manzilingiz qanday?"}
+      - {speaker: Dilnoza, de: "Hier, bitte. Das ist meine Adresse.", uz: "Mana, marhamat. Bu mening manzilim."}
+      - {speaker: Frau Lang, de: "Danke. Goethestraße – ist das die Straße? Und das ist die Hausnummer?", uz: "Rahmat. Goethestraße – bu koʻchami? Bu esa uy raqamimi?"}
+      - {speaker: Dilnoza, de: "Ja. Und das ist die Postleitzahl.", uz: "Ha. Bu esa pochta indeksi."}
+      - {speaker: Frau Lang, de: "Danke, Frau Rahimova. Herzlich willkommen!", uz: "Rahmat, Rahimova xonim. Xush kelibsiz!"}
+    form:
+      title: Anmeldung – Deutschkurs A1
+      fields:
+        - {label: Familienname, value: Rahimova}
+        - {label: Vorname, value: Dilnoza}
+        - {label: Land, value: Usbekistan}
+        - {label: Wohnort, value: Leipzig}
+        - {label: "Straße, Hausnummer", value: Goethestraße 12}
+        - {label: Postleitzahl, value: "04109"}
+        - {label: Muttersprache, value: Usbekisch}
+        - {label: Sprachen, value: "Russisch, Englisch"}
+    glossary:
+      - {de: hier, uz: "mana, bu yerda"}
+      - {de: Ihre / meine, uz: "sizning / mening (4-darsda)"}
+      - {de: die Anmeldung, uz: roʻyxatdan oʻtish}
+
+  - id: u02-t4
+    section: extra
+    type: reading
+    title_de: Sprachen in Usbekistan
+    title_uz: Oʻzbekistondagi tillar
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Usbekistan ist ein Land in Asien. Die Hauptstadt ist Taschkent.", uz: "Oʻzbekiston – Osiyodagi mamlakat. Poytaxti – Toshkent."}
+      - {de: "In Usbekistan spricht man Usbekisch. Viele Menschen sprechen auch Russisch.", uz: "Oʻzbekistonda oʻzbek tilida gaplashishadi. Koʻp odamlar rus tilida ham gaplashadi."}
+      - {de: "Tadschikistan, Kirgisistan und Kasachstan sind Nachbarländer.", uz: "Tojikiston, Qirgʻiziston va Qozogʻiston – qoʻshni mamlakatlar."}
+      - {de: "Viele Usbeken lernen eine Fremdsprache: Englisch, Deutsch oder Türkisch.", uz: "Koʻp oʻzbeklar chet tilini oʻrganadi: ingliz, nemis yoki turk tilini."}
+      - {de: "Sie arbeiten oder studieren im Ausland, zum Beispiel in Europa.", uz: "Ular chet elda, masalan, Yevropada ishlaydi yoki oʻqiydi."}
+    glossary:
+      - {de: man spricht, uz: gaplashishadi}
+      - {de: viele Menschen, uz: koʻp odamlar}
+      - {de: das Nachbarland, uz: qoʻshni mamlakat}
+      - {de: arbeiten, uz: ishlamoq}
+      - {de: studieren, uz: "oʻqimoq (oliygohda)"}
+      - {de: zum Beispiel, uz: masalan}
+      - {de: oder, uz: yoki}
+
+  - id: u02-t5
+    section: extra
+    type: dialog
+    title_de: Im Sprachcafé
+    title_uz: Til kafesida
+    situation_uz: Qoʻshimcha dialog. Til kafesida turli mamlakatlardan kelgan odamlar tanishadi.
+    lines:
+      - {speaker: Olga, de: "Hallo! Ich bin Olga. Woher kommst du?", uz: "Salom! Men Olgaman. Sen qayerdansan?"}
+      - {speaker: Jasur, de: "Ich bin Usbeke. Ich komme aus Usbekistan.", uz: "Men oʻzbekman. Oʻzbekistondan kelganman."}
+      - {speaker: Olga, de: "Wie bitte? Noch einmal, bitte – und langsam!", uz: "Nima dedingiz? Yana bir marta, iltimos – sekinroq!"}
+      - {speaker: Jasur, de: "Ich – komme – aus – Usbekistan.", uz: "Men – Oʻzbekiston – danman."}
+      - {speaker: Olga, de: "Ah, Usbekistan! Wie sagt man „Danke“ auf Usbekisch?", uz: "A, Oʻzbekiston! Oʻzbekcha „Danke“ qanday aytiladi?"}
+      - {speaker: Jasur, de: "„Rahmat.“", uz: "„Rahmat.“"}
+      - {speaker: Olga, de: "Rahmat? Ich verstehe das nicht. Ich übersetze: Rahmat ist „Danke“, ja?", uz: "Rahmat? Tushunmadim. Tarjima qilaman: Rahmat – bu „Danke“, shundaymi?"}
+      - {speaker: Jasur, de: "Ja, super! Ich verstehe auch ein bisschen Russisch.", uz: "Ha, zoʻr! Men ham biroz ruscha tushunaman."}
+      - {speaker: Olga, de: "Hier im Café sind Menschen aus der ganzen Welt!", uz: "Bu kafeda butun dunyodan odamlar bor!"}
+    form:
+      title: Sprachcafé – Teilnehmerliste
+      fields:
+        - {label: Name, value: Jasur Aliyev}
+        - {label: Geburtsort, value: Samarkand}
+        - {label: Staatsangehörigkeit, value: usbekisch}
+        - {label: Sprachen, value: "Usbekisch, Russisch, Deutsch (ein bisschen)"}
+    glossary:
+      - {de: die Menschen, uz: odamlar}
+      - {de: aus der ganzen Welt, uz: butun dunyodan}
+      - {de: die Teilnehmerliste, uz: ishtirokchilar roʻyxati}
+
+grammar:
+  - title_uz: Feʼllarning hozirgi zamoni (Präsens)
+    explanation_uz: >-
+      Feʼlning oʻzagiga shaxs qoʻshimchasi qoʻshiladi: wohn- + -e = ich wohne.
+      Koʻp feʼllar shu jadval boʻyicha oʻzgaradi. sprechen da du va er/sie/es shaklida
+      unli oʻzgaradi: du sprichst, er spricht (9-darsda batafsil).
+    table:
+      header: [olmosh, wohnen, kommen, sprechen]
+      rows:
+        - [ich, wohne, komme, spreche]
+        - [du, wohnst, kommst, sprichst]
+        - [er / sie / es, wohnt, kommt, spricht]
+        - [wir, wohnen, kommen, sprechen]
+        - [ihr, wohnt, kommt, sprecht]
+        - [sie / Sie, wohnen, kommen, sprechen]
+  - title_uz: "Feʼl 2-oʻrinda va „ha/yoʻq“ savollari"
+    explanation_uz: >-
+      Darak gapda feʼl doim 2-oʻrinda turadi: Ich wohne in Berlin. / In Berlin wohne ich.
+      „Ha/yoʻq“ savolida feʼl 1-oʻringa chiqadi: Wohnst du in Berlin? – Ja. / Nein.
+      Oʻzbek tilida feʼl oxirida keladi – nemis tilida bunday emas!
+    table:
+      header: ["1", "2 (feʼl)", "…"]
+      rows:
+        - [Ich, wohne, in Berlin.]
+        - [In Berlin, wohne, ich.]
+        - [Woher, kommst, "du?"]
+        - ["Wohnst (feʼl 1-oʻrinda)", du, "in Berlin?"]
+
+exercises:
+  - id: u02-x1
+    text: u02-t1
+    type: true_false
+    instruction_uz: "Matnni oʻqing/tinglang. Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Paul kommt aus der Schweiz.", answer: true}
+      - {de: "Aziz wohnt in Taschkent.", answer: false}
+      - {de: "Frau Weber kommt aus Österreich.", answer: true}
+      - {de: "Aigerim kommt aus Russland.", answer: false}
+
+  - id: u02-x2
+    text: u02-t1
+    type: match
+    instruction_uz: Kim qayerdan?
+    pairs:
+      - {left: Aziz, right: Usbekistan}
+      - {left: Paul, right: die Schweiz}
+      - {left: Ayşe, right: die Türkei}
+      - {left: Olga, right: Russland}
+      - {left: Aigerim, right: Kasachstan}
+
+  - id: u02-x3
+    text: u02-t2
+    type: choice
+    instruction_uz: Toʻgʻri javobni tanlang.
+    items:
+      - {de: "Dilnoza kommt aus …", options: [Namangan, Taschkent, Leipzig], answer: Namangan}
+      - {de: "Die Muttersprache von Dilnoza ist …", options: [Russisch, Usbekisch, Deutsch], answer: Usbekisch}
+      - {de: "Dilnoza spricht … Englisch.", options: [sehr gut, ein bisschen], answer: ein bisschen}
+      - {de: "Spricht Dilnoza Türkisch?", options: [Ja, Nein], answer: Nein}
+
+  - id: u02-x4
+    type: gap
+    instruction_uz: Feʼlning toʻgʻri shaklini yozing.
+    items:
+      - {de: "Ich ___ in Leipzig. (wohnen)", answer: wohne}
+      - {de: "Du ___ aus Kasachstan. (kommen)", answer: kommst}
+      - {de: "Aziz ___ Deutsch. (lernen)", answer: lernt}
+      - {de: "Wir ___ in Deutschland. (leben)", answer: leben}
+      - {de: "Ihr ___ in Wien. (wohnen)", answer: wohnt}
+      - {de: "Ayşe ___ Türkisch. (sprechen)", answer: spricht}
+
+  - id: u02-x5
+    type: choice
+    instruction_uz: aus yoki in?
+    items:
+      - {de: "Paul kommt ___ der Schweiz.", options: [aus, in], answer: aus}
+      - {de: "Ich wohne ___ Berlin.", options: [aus, in], answer: in}
+      - {de: "Olga kommt ___ Russland.", options: [aus, in], answer: aus}
+      - {de: "Ayşe lebt ___ Deutschland.", options: [aus, in], answer: in}
+
+  - id: u02-x6
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing. Feʼlning oʻrniga eʼtibor bering!
+    items:
+      - {words: [kommst, Woher, du], answer: "Woher kommst du?"}
+      - {words: [du, in, Wohnst, Berlin], answer: "Wohnst du in Berlin?"}
+      - {words: [Deutsch, ich, lerne], answer: "Ich lerne Deutsch."}
+      - {words: [wohne, In Berlin, ich], answer: "In Berlin wohne ich."}
+      - {words: [Sie, Englisch, Sprechen], answer: "Sprechen Sie Englisch?"}
+
+  - id: u02-x7
+    section: telc
+    type: form
+    instruction_uz: >-
+      telc Schreiben, 1-qism. Matnni oʻqing va anketani toʻldiring.
+    source_de: >-
+      Paul Meier kommt aus der Schweiz. Er lebt jetzt in Deutschland, in Berlin.
+      Die Adresse ist Lindenstraße 5, 10969 Berlin. Die Muttersprache von Paul ist Deutsch.
+      Er spricht auch Englisch und ein bisschen Russisch.
+    glossary:
+      - {de: jetzt, uz: hozir}
+    fields:
+      - {label: Familienname, value: Meier, given: true}
+      - {label: Vorname, value: Paul, given: true}
+      - {label: Land, value: die Schweiz}
+      - {label: Wohnort, value: Berlin}
+      - {label: "Straße, Hausnummer", value: Lindenstraße 5}
+      - {label: Postleitzahl, value: "10969"}
+      - {label: Sprachen, value: "Englisch, Russisch"}
+
+  - id: u02-x8
+    section: telc
+    type: speak
+    instruction_uz: telc Sprechen, 1-qism. Oʻzingizni tanishtiring.
+    cues: ["Name?", "Land?", "Wohnort?", "Sprachen?"]
+    model_de: "Mein Name ist Jasur Aliyev. Ich komme aus Usbekistan, aus Samarkand. Ich wohne jetzt in Hamburg. Meine Muttersprache ist Usbekisch. Ich spreche auch Russisch und ein bisschen Deutsch."
+    model_uz: "Mening ismim Jasur Aliyev. Men Oʻzbekistondanman, Samarqanddan. Hozir Gamburgda yashayman. Ona tilim – oʻzbek tili. Ruscha va biroz nemischa ham gapiraman."
+
+  - id: u02-x9
+    text: u02-t4
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Usbekistan ist ein Land in Europa.", answer: false}
+      - {de: "Viele Menschen in Usbekistan sprechen auch Russisch.", answer: true}
+      - {de: "Kirgisistan ist ein Nachbarland von Usbekistan.", answer: true}

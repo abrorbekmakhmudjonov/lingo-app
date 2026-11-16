@@ -1,0 +1,58 @@
+unit: 2
+core:
+  - {id: u02-c01, de: "kommen", pos: verb, forms: "kommt, ist gekommen", uz: "kelmoq", ex_de: "Ich komme aus Usbekistan.", ex_uz: "Men Oʻzbekistondanman.", note: "kommen aus + mamlakat: …dan kelmoq."}
+  - {id: u02-c02, de: "wohnen", pos: verb, forms: "wohnt, hat gewohnt", uz: "yashamoq (biror joyda)", ex_de: "Ich wohne in Taschkent.", ex_uz: "Men Toshkentda yashayman."}
+  - {id: u02-c03, de: "leben", pos: verb, forms: "lebt, hat gelebt", uz: "yashamoq, hayot kechirmoq", ex_de: "Wir leben in Berlin.", ex_uz: "Biz Berlinda yashaymiz."}
+  - {id: u02-c04, de: "sprechen", pos: verb, forms: "spricht, hat gesprochen", uz: "gapirmoq", ex_de: "Ich spreche Usbekisch und Russisch.", ex_uz: "Men oʻzbekcha va ruscha gapiraman.", note: "du sprichst, er spricht – unli oʻzgaradi (9-darsda batafsil)."}
+  - {id: u02-c05, de: "lernen", pos: verb, forms: "lernt, hat gelernt", uz: "oʻrganmoq", ex_de: "Ich lerne Deutsch.", ex_uz: "Men nemis tilini oʻrganyapman."}
+  - {id: u02-c06, de: "woher", pos: adv, uz: "qayerdan", ex_de: "Woher kommst du?", ex_uz: "Sen qayerdansan?"}
+  - {id: u02-c07, de: "wo", pos: adv, uz: "qayerda", ex_de: "Wo wohnen Sie?", ex_uz: "Siz qayerda yashaysiz?"}
+  - {id: u02-c08, de: "aus", pos: prep, uz: "…dan (qayerdan)", ex_de: "Anna kommt aus Österreich.", ex_uz: "Anna Avstriyadan."}
+  - {id: u02-c09, de: "in", pos: prep, uz: "…da (qayerda)", ex_de: "Jasur wohnt in Buchara.", ex_uz: "Jasur Buxoroda yashaydi."}
+  - {id: u02-c10, de: "Land", pos: noun, article: das, plural: Länder, uz: "mamlakat", ex_de: "Usbekistan ist ein Land in Asien.", ex_uz: "Oʻzbekiston – Osiyodagi mamlakat."}
+  - {id: u02-c11, de: "Stadt", pos: noun, article: die, plural: Städte, uz: "shahar", ex_de: "Samarkand ist eine Stadt in Usbekistan.", ex_uz: "Samarqand – Oʻzbekistondagi shahar."}
+  - {id: u02-c12, de: "Hauptstadt", pos: noun, article: die, plural: Hauptstädte, uz: "poytaxt", ex_de: "Taschkent ist die Hauptstadt von Usbekistan.", ex_uz: "Toshkent – Oʻzbekistonning poytaxti."}
+  - {id: u02-c13, de: "Sprache", pos: noun, article: die, plural: Sprachen, uz: "til", ex_de: "Welche Sprache sprichst du?", ex_uz: "Sen qaysi tilda gapirasan?"}
+  - {id: u02-c14, de: "Muttersprache", pos: noun, article: die, plural: Muttersprachen, uz: "ona tili", ex_de: "Meine Muttersprache ist Usbekisch.", ex_uz: "Mening ona tilim – oʻzbek tili."}
+  - {id: u02-c15, de: "Usbekistan", pos: name, uz: "Oʻzbekiston", ex_de: "Ich komme aus Usbekistan.", ex_uz: "Men Oʻzbekistondanman."}
+  - {id: u02-c16, de: "Deutschland", pos: name, uz: "Germaniya", ex_de: "Lena wohnt in Deutschland.", ex_uz: "Lena Germaniyada yashaydi."}
+  - {id: u02-c17, de: "Österreich", pos: name, uz: "Avstriya", ex_de: "Wien ist in Österreich.", ex_uz: "Vena Avstriyada."}
+  - {id: u02-c18, de: "die Schweiz", pos: name, uz: "Shveytsariya", ex_de: "Paul kommt aus der Schweiz.", ex_uz: "Paul Shveytsariyadan.", note: "Artikl bilan: aus der Schweiz, in der Schweiz."}
+  - {id: u02-c19, de: "die Türkei", pos: name, uz: "Turkiya", ex_de: "Ayşe wohnt in der Türkei.", ex_uz: "Oysha Turkiyada yashaydi.", note: "Artikl bilan: aus der Türkei, in der Türkei."}
+  - {id: u02-c20, de: "Russland", pos: name, uz: "Rossiya", ex_de: "Olga kommt aus Russland.", ex_uz: "Olga Rossiyadan."}
+  - {id: u02-c21, de: "Kasachstan", pos: name, uz: "Qozogʻiston", ex_de: "Aigerim lebt in Kasachstan.", ex_uz: "Aygerim Qozogʻistonda yashaydi."}
+  - {id: u02-c22, de: "Usbekisch", pos: name, uz: "oʻzbek tili", ex_de: "Sprichst du Usbekisch?", ex_uz: "Sen oʻzbekcha gapirasanmi?", note: "Tillar bosh harf bilan, artiklsiz yoziladi."}
+  - {id: u02-c23, de: "Deutsch", pos: name, uz: "nemis tili", ex_de: "Ich lerne Deutsch.", ex_uz: "Men nemis tilini oʻrganyapman."}
+  - {id: u02-c24, de: "Englisch", pos: name, uz: "ingliz tili", ex_de: "Sprechen Sie Englisch?", ex_uz: "Siz inglizcha gapirasizmi?"}
+  - {id: u02-c25, de: "Russisch", pos: name, uz: "rus tili", ex_de: "Ich spreche gut Russisch.", ex_uz: "Men ruschani yaxshi gapiraman."}
+  - {id: u02-c26, de: "Türkisch", pos: name, uz: "turk tili", ex_de: "Ayşe spricht Türkisch und Deutsch.", ex_uz: "Oysha turkcha va nemischa gapiradi."}
+  - {id: u02-c27, de: "Woher kommen Sie?", pos: phrase, uz: "Siz qayerdansiz?", ex_de: "Woher kommen Sie, Herr Karimov?", ex_uz: "Siz qayerdansiz, janob Karimov?"}
+  - {id: u02-c28, de: "Ich komme aus …", pos: phrase, uz: "Men …danman.", ex_de: "Ich komme aus Samarkand.", ex_uz: "Men Samarqanddanman."}
+  - {id: u02-c29, de: "Welche Sprachen sprechen Sie?", pos: phrase, uz: "Qaysi tillarda gapirasiz?", ex_de: "Welche Sprachen sprechen Sie? – Usbekisch, Russisch und ein bisschen Deutsch.", ex_uz: "Qaysi tillarda gapirasiz? – Oʻzbekcha, ruscha va biroz nemischa."}
+  - {id: u02-c30, de: "ein bisschen", pos: adv, uz: "biroz, ozgina", ex_de: "Ich spreche ein bisschen Deutsch.", ex_uz: "Men biroz nemischa gapiraman."}
+  - {id: u02-c31, de: "sehr gut", pos: phrase, uz: "juda yaxshi", ex_de: "Sie spricht sehr gut Englisch.", ex_uz: "U inglizchani juda yaxshi gapiradi."}
+  - {id: u02-c32, de: "auch", pos: adv, uz: "ham", ex_de: "Ich lerne auch Englisch.", ex_uz: "Men ingliz tilini ham oʻrganyapman."}
+  - {id: u02-c33, de: "aber", pos: conj, uz: "lekin", ex_de: "Ich komme aus Usbekistan, aber ich wohne in Berlin.", ex_uz: "Men Oʻzbekistondanman, lekin Berlinda yashayman."}
+  - {id: u02-c34, de: "Adresse", pos: noun, article: die, plural: Adressen, uz: "manzil", ex_de: "Wie ist Ihre Adresse?", ex_uz: "Manzilingiz qanday?"}
+  - {id: u02-c35, de: "Straße", pos: noun, article: die, plural: Straßen, uz: "koʻcha", ex_de: "Die Straße heißt Goethestraße.", ex_uz: "Koʻchaning nomi – Gyote koʻchasi."}
+  - {id: u02-c36, de: "Hausnummer", pos: noun, article: die, plural: Hausnummern, uz: "uy raqami", ex_de: "Die Hausnummer ist zwölf.", ex_uz: "Uy raqami – oʻn ikki."}
+  - {id: u02-c37, de: "Postleitzahl", pos: noun, article: die, plural: Postleitzahlen, uz: "pochta indeksi", ex_de: "Die Postleitzahl ist 10115.", ex_uz: "Pochta indeksi – 10115."}
+  - {id: u02-c38, de: "Wohnort", pos: noun, article: der, plural: Wohnorte, uz: "yashash joyi", ex_de: "Wohnort – Taschkent", ex_uz: "Yashash joyi – Toshkent", note: "Anketalarda (Formular) uchraydi."}
+
+extra:
+  - {id: u02-e01, de: "Staatsangehörigkeit", pos: noun, article: die, plural: Staatsangehörigkeiten, uz: "fuqarolik", ex_de: "Staatsangehörigkeit – usbekisch", ex_uz: "Fuqarolik – oʻzbekistonlik", note: "Anketalarda uchraydi."}
+  - {id: u02-e02, de: "Geburtsort", pos: noun, article: der, plural: Geburtsorte, uz: "tugʻilgan joy", ex_de: "Geburtsort – Namangan", ex_uz: "Tugʻilgan joy – Namangan"}
+  - {id: u02-e03, de: "Europa", pos: name, uz: "Yevropa", ex_de: "Deutschland ist in Europa.", ex_uz: "Germaniya Yevropada."}
+  - {id: u02-e04, de: "Asien", pos: name, uz: "Osiyo", ex_de: "Usbekistan ist in Asien.", ex_uz: "Oʻzbekiston Osiyoda."}
+  - {id: u02-e05, de: "Welt", pos: noun, article: die, plural: Welten, uz: "dunyo", ex_de: "Die Welt ist groß.", ex_uz: "Dunyo katta."}
+  - {id: u02-e06, de: "Ausland", pos: noun, article: das, plural: null, uz: "chet el", ex_de: "Mein Bruder lebt im Ausland.", ex_uz: "Akam chet elda yashaydi."}
+  - {id: u02-e07, de: "Fremdsprache", pos: noun, article: die, plural: Fremdsprachen, uz: "chet tili", ex_de: "Deutsch ist eine Fremdsprache für mich.", ex_uz: "Nemis tili men uchun chet tili."}
+  - {id: u02-e08, de: "Usbeke", pos: noun, article: der, plural: Usbeken, female: Usbekin, female_plural: Usbekinnen, uz: "oʻzbek (millat)", ex_de: "Ich bin Usbeke. / Ich bin Usbekin.", ex_uz: "Men oʻzbekman.", note: "n-Deklination: den Usbeken."}
+  - {id: u02-e09, de: "verstehen", pos: verb, forms: "versteht, hat verstanden", uz: "tushunmoq", ex_de: "Ich verstehe Deutsch, aber ich spreche nicht so gut.", ex_uz: "Men nemischani tushunaman, lekin unchalik yaxshi gapirmayman."}
+  - {id: u02-e10, de: "Ich verstehe das nicht.", pos: phrase, uz: "Buni tushunmayapman.", ex_de: "Entschuldigung, ich verstehe das nicht.", ex_uz: "Kechirasiz, buni tushunmayapman."}
+  - {id: u02-e11, de: "Wie sagt man das auf Deutsch?", pos: phrase, uz: "Bu nemischa qanday aytiladi?", ex_de: "„Kitob“ – wie sagt man das auf Deutsch?", ex_uz: "„Kitob“ – nemischa qanday aytiladi?"}
+  - {id: u02-e12, de: "langsam", pos: adj, uz: "sekin", ex_de: "Sprechen Sie bitte langsam.", ex_uz: "Iltimos, sekinroq gapiring."}
+  - {id: u02-e13, de: "noch einmal", pos: adv, uz: "yana bir marta", ex_de: "Bitte noch einmal!", ex_uz: "Iltimos, yana bir marta!"}
+  - {id: u02-e14, de: "übersetzen", pos: verb, forms: "übersetzt, hat übersetzt", uz: "tarjima qilmoq", ex_de: "Ich übersetze das Wort.", ex_uz: "Men bu soʻzni tarjima qilyapman."}
+  - {id: u02-e15, de: "Tadschikistan", pos: name, uz: "Tojikiston", ex_de: "Dilshod kommt aus Tadschikistan.", ex_uz: "Dilshod Tojikistondan."}
+  - {id: u02-e16, de: "Kirgisistan", pos: name, uz: "Qirgʻiziston", ex_de: "Aibek wohnt in Kirgisistan.", ex_uz: "Aybek Qirgʻizistonda yashaydi."}

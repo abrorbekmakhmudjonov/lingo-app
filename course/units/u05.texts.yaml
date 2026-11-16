@@ -1,0 +1,228 @@
+unit: 5
+
+intro:
+  uz: >-
+    Bu darsda uyingiz yoki kvartirangizni tasvirlashni, jihozlar haqida fikr bildirishni va
+    kvartira eʼlonlarini oʻqishni oʻrganasiz. Grammatika: otning jinsi (der, die, das),
+    aniq va noaniq artikl (der – ein) va sein dan keyingi sifat (Der Tisch ist modern).
+
+texts:
+  - id: u05-t1
+    section: texts
+    type: dialog
+    title_de: Meine neue Wohnung
+    title_uz: Yangi kvartiram
+    situation_uz: Malika video qoʻngʻiroqda Annaga yangi kvartirasini koʻrsatmoqda.
+    lines:
+      - {speaker: Malika, de: "Hallo, Anna! Hier ist meine Wohnung!", uz: "Salom, Anna! Mana mening kvartiram!"}
+      - {speaker: Anna, de: "Hallo! Wie ist die Wohnung?", uz: "Salom! Kvartira qanday?"}
+      - {speaker: Malika, de: "Sie ist klein, aber gemütlich. Hier ist der Flur, und da ist die Küche.", uz: "Kichik, lekin shinam. Mana bu dahliz, u yerda esa oshxona."}
+      - {speaker: Anna, de: "Die Küche ist schön! Ist sie hell?", uz: "Oshxona chiroyli ekan! Yorugʻmi?"}
+      - {speaker: Malika, de: "Ja, es gibt ein Fenster. Die Wohnung hat zwei Zimmer: Hier ist das Wohnzimmer und da ist mein Schlafzimmer.", uz: "Ha, derazasi bor. Kvartira ikki xonali: mana bu mehmonxona, u yerda esa yotoqxonam."}
+      - {speaker: Anna, de: "Das Schlafzimmer ist ein bisschen dunkel, oder?", uz: "Yotoqxona biroz qorongʻi, shunday emasmi?"}
+      - {speaker: Malika, de: "Ja, ein bisschen. Und hier ist die Tür – das ist das Bad.", uz: "Ha, biroz. Mana bu eshik – bu vannaxona."}
+      - {speaker: Anna, de: "Ist da auch ein Balkon?", uz: "Balkon ham bormi?"}
+      - {speaker: Malika, de: "Ja! Der Balkon ist klein, aber schön.", uz: "Ha! Balkon kichik, lekin chiroyli."}
+      - {speaker: Anna, de: "Wie groß ist die Wohnung?", uz: "Kvartira qanchalik katta?"}
+      - {speaker: Malika, de: "Vierzig Quadratmeter. Sie ist im dritten Stock.", uz: "Qirq kvadrat metr. U toʻrtinchi qavatda."}
+      - {speaker: Anna, de: "Und die Miete?", uz: "Ijara haqi-chi?"}
+      - {speaker: Malika, de: "Fünfhundert Euro. Das ist nicht so teuer.", uz: "Besh yuz yevro. Unchalik qimmat emas."}
+    glossary:
+      - {de: "im dritten Stock", uz: "3-qavatda (Germaniyada; oʻzbekcha 4-qavat)"}
+      - {de: "oder?", uz: "shunday emasmi?"}
+
+  - id: u05-t2
+    section: texts
+    type: dialog
+    title_de: Im Möbelhaus
+    title_uz: Mebel doʻkonida
+    situation_uz: Azizning yangi xonasi boʻsh. U Tom bilan mebel doʻkoniga keldi.
+    lines:
+      - {speaker: Tom, de: "Aziz, wie ist dein Zimmer?", uz: "Aziz, xonang qanday?"}
+      - {speaker: Aziz, de: "Mein Zimmer ist groß, aber leer. Nur mein Kühlschrank ist da. Er ist alt, aber gut.", uz: "Xonam katta, lekin boʻm-boʻsh. Faqat muzlatgichim bor. U eski, lekin yaxshi."}
+      - {speaker: Aziz, de: "Das Bett hier ist schön. Wie viel kostet es?", uz: "Mana bu karavot chiroyli. U qancha turadi?"}
+      - {speaker: Tom, de: "Dreihundert Euro. Das ist teuer.", uz: "Uch yuz yevro. Bu qimmat."}
+      - {speaker: Aziz, de: "Und das Bett da?", uz: "Anavi karavot-chi?"}
+      - {speaker: Tom, de: "Hundertfünfzig. Es ist billig – und bequem!", uz: "Bir yuz ellik. U arzon – va qulay!"}
+      - {speaker: Aziz, de: "Der Tisch hier ist modern. Und die Stühle?", uz: "Mana bu stol zamonaviy. Stullar-chi?"}
+      - {speaker: Tom, de: "Der Tisch kostet achtzig Euro, ein Stuhl kostet zwanzig.", uz: "Stol sakson yevro, bitta stul yigirma yevro turadi."}
+      - {speaker: Aziz, de: "Und der Schrank?", uz: "Shkaf-chi?"}
+      - {speaker: Tom, de: "Der Schrank ist zu groß. Aber das Regal ist gut. Und die Lampe ist schön.", uz: "Shkaf juda katta. Lekin javon yaxshi. Chiroq ham chiroyli."}
+      - {speaker: Aziz, de: "Und der Teppich? Ist er teuer?", uz: "Gilam-chi? U qimmatmi?"}
+      - {speaker: Tom, de: "Ja, sehr teuer. Aber das Sofa ist billig!", uz: "Ha, juda qimmat. Lekin divan arzon!"}
+    glossary:
+      - {de: "das Möbelhaus", uz: "mebel doʻkoni"}
+      - {de: "leer", uz: "boʻsh"}
+      - {de: "nur", uz: "faqat"}
+      - {de: "zu groß", uz: "haddan tashqari katta"}
+
+  - id: u05-t3
+    section: texts
+    type: reading
+    title_de: Wohnungsanzeigen
+    title_uz: Kvartira eʼlonlari
+    situation_uz: Gazetadagi uchta eʼlon.
+    body:
+      - {de: "A: Wohnung, 2 Zimmer, Küche, Bad, Balkon, 55 Quadratmeter, 2. Stock, hell. Miete: 650 Euro.", uz: "A: Kvartira, 2 xona, oshxona, vannaxona, balkon, 55 kv. m, 3-qavat, yorugʻ. Ijara: 650 yevro."}
+      - {de: "B: Haus mit Garten, 4 Zimmer, Küche, 2 Bäder, 120 Quadratmeter. Miete: 1400 Euro.", uz: "B: Hovlili uy, 4 xona, oshxona, 2 ta vannaxona, 120 kv. m. Ijara: 1400 yevro."}
+      - {de: "C: Zimmer für Studenten, 18 Quadratmeter, mit Bett, Tisch und Schrank. Miete: 350 Euro.", uz: "C: Talabalar uchun xona, 18 kv. m, karavot, stol va shkaf bilan. Ijara: 350 yevro."}
+    glossary:
+      - {de: "die Anzeige", uz: "eʼlon"}
+      - {de: "mit", uz: "… bilan (12-darsda)"}
+      - {de: "für", uz: "… uchun"}
+
+  - id: u05-t4
+    section: extra
+    type: reading
+    title_de: Wohnen in Deutschland
+    title_uz: Germaniyada yashash
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Viele Menschen in Deutschland wohnen in einer Wohnung. Das Haus ist oft ein Hochhaus.", uz: "Germaniyada koʻp odamlar kvartirada yashaydi. Uy koʻpincha koʻp qavatli boʻladi."}
+      - {de: "Unten ist das Erdgeschoss, dann kommt der erste Stock. Ganz unten ist der Keller.", uz: "Eng pastki qavat – „Erdgeschoss“, undan keyin „erster Stock“ keladi. Eng pastda esa yertoʻla."}
+      - {de: "Ist da ein Aufzug? Nicht immer!", uz: "Lift bormi? Har doim ham emas!"}
+      - {de: "Die Miete ist oft teuer. Und die Nebenkosten – Wasser, Strom, Heizung – sind extra.", uz: "Ijara haqi koʻpincha qimmat. Kommunal xarajatlar – suv, elektr, isitish – alohida toʻlanadi."}
+      - {de: "Der Vermieter oder die Vermieterin sagt: Die Wohnung ist ruhig. Aber ist das richtig? Die Straße ist vielleicht laut!", uz: "Uy egasi aytadi: kvartira tinch. Lekin bu toʻgʻrimi? Koʻcha balki shovqinlidir!"}
+      - {de: "Für Studenten ist ein Zimmer oft möbliert.", uz: "Talabalar uchun xona koʻpincha jihozlangan boʻladi."}
+    glossary:
+      - {de: "in einer Wohnung", uz: "kvartirada"}
+      - {de: "oft / immer", uz: "koʻpincha / har doim"}
+      - {de: "unten / ganz unten", uz: "pastda / eng pastda"}
+      - {de: "das Wasser, der Strom, die Heizung", uz: "suv, elektr, isitish"}
+      - {de: "sagt", uz: "aytadi"}
+
+  - id: u05-t5
+    section: extra
+    type: dialog
+    title_de: Das Bad und die Küche
+    title_uz: Vannaxona va oshxona
+    situation_uz: Qoʻshimcha dialog. Sardor ijaraga xona koʻrmoqda, uy egasi Shuls xonim.
+    lines:
+      - {speaker: Frau Schulz, de: "Hier ist das Bad. Es gibt eine Dusche und eine Badewanne.", uz: "Mana vannaxona. Dush ham, vanna ham bor."}
+      - {speaker: Sardor, de: "Das Waschbecken ist klein, aber der Spiegel ist groß. Gut!", uz: "Qoʻl yuvgich kichik, lekin koʻzgu katta. Yaxshi!"}
+      - {speaker: Frau Schulz, de: "Und hier ist die Küche. Der Herd ist neu.", uz: "Bu esa oshxona. Plita yangi."}
+      - {speaker: Sardor, de: "Ist hier auch eine Waschmaschine?", uz: "Bu yerda kir yuvish mashinasi ham bormi?"}
+      - {speaker: Frau Schulz, de: "Ja, die Waschmaschine ist im Keller.", uz: "Ha, kir yuvish mashinasi yertoʻlada."}
+      - {speaker: Sardor, de: "Und im Zimmer? Ist da ein Sessel?", uz: "Xonada-chi? Kreslo bormi?"}
+      - {speaker: Frau Schulz, de: "Ja, ein Sessel und ein Bett. Das Zimmer ist möbliert.", uz: "Ha, kreslo va karavot bor. Xona jihozlangan."}
+    glossary:
+      - {de: "im Keller / im Zimmer", uz: "yertoʻlada / xonada"}
+
+grammar:
+  - title_uz: "Otning jinsi va artikllar"
+    explanation_uz: >-
+      Nemis tilida har bir otning jinsi bor: der (erkak), die (ayol), das (oʻrta). Jinsni
+      mantiq bilan topib boʻlmaydi – otni doim artikl bilan yodlang: der Tisch, die Lampe,
+      das Bett. Noaniq artikl: ein (der, das), eine (die). Ot oʻrnida olmosh: der → er,
+      die → sie, das → es, koʻplik → sie. Yordamchi qoidalar: -ung, -e → koʻpincha die;
+      -chen → doim das.
+    table:
+      header: [jins, aniq artikl, noaniq artikl, olmosh]
+      rows:
+        - [der, der Tisch, ein Tisch, er]
+        - [die, die Lampe, eine Lampe, sie]
+        - [das, das Bett, ein Bett, es]
+        - [koʻplik, die Stühle, "– Stühle", sie]
+  - title_uz: "sein + sifat"
+    explanation_uz: >-
+      sein feʼlidan keyin sifat oʻzgarmaydi: Der Tisch ist modern. Die Lampe ist modern.
+      Das Bett ist modern. Die Stühle sind modern.
+    table:
+      header: [ot, sein, sifat]
+      rows:
+        - [Der Tisch, ist, modern.]
+        - [Die Küche, ist, hell.]
+        - [Die Stühle, sind, bequem.]
+
+exercises:
+  - id: u05-x1
+    text: u05-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Die Wohnung ist groß.", answer: false}
+      - {de: "Die Küche hat ein Fenster.", answer: true}
+      - {de: "Die Miete ist fünfhundert Euro.", answer: true}
+      - {de: "Das Schlafzimmer ist hell.", answer: false}
+
+  - id: u05-x2
+    text: u05-t2
+    type: match
+    instruction_uz: Narxlarni moslang.
+    pairs:
+      - {left: das Bett hier, right: "300 €"}
+      - {left: das Bett da, right: "150 €"}
+      - {left: der Tisch, right: "80 €"}
+      - {left: ein Stuhl, right: "20 €"}
+
+  - id: u05-x3
+    type: choice
+    instruction_uz: der, die yoki das?
+    items:
+      - {de: "___ Tisch", options: [der, die, das], answer: der}
+      - {de: "___ Lampe", options: [der, die, das], answer: die}
+      - {de: "___ Bett", options: [der, die, das], answer: das}
+      - {de: "___ Wohnung", options: [der, die, das], answer: die}
+      - {de: "___ Sofa", options: [der, die, das], answer: das}
+      - {de: "___ Schrank", options: [der, die, das], answer: der}
+      - {de: "___ Küche", options: [der, die, das], answer: die}
+      - {de: "___ Fenster", options: [der, die, das], answer: das}
+
+  - id: u05-x4
+    type: gap
+    instruction_uz: "er, sie yoki es?"
+    items:
+      - {de: "Der Tisch ist neu. ___ ist modern.", answer: Er}
+      - {de: "Die Lampe kostet zehn Euro. ___ ist billig.", answer: Sie}
+      - {de: "Das Sofa ist schön. ___ ist bequem.", answer: Es}
+      - {de: "Die Stühle sind alt. Aber ___ sind bequem.", answer: sie}
+
+  - id: u05-x5
+    type: match
+    instruction_uz: Qarama-qarshi maʼnoli soʻzlarni moslang.
+    pairs:
+      - {left: groß, right: klein}
+      - {left: hell, right: dunkel}
+      - {left: teuer, right: billig}
+      - {left: alt, right: neu}
+
+  - id: u05-x6
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [ist, Wie, Wohnung, die], answer: "Wie ist die Wohnung?"}
+      - {words: [Küche, ist, Die, hell], answer: "Die Küche ist hell."}
+      - {words: [ein, gibt, Fenster, Es], answer: "Es gibt ein Fenster."}
+      - {words: [Bett, kostet, das, "Wie viel"], answer: "Wie viel kostet das Bett?"}
+
+  - id: u05-x7
+    section: telc
+    type: match
+    text: u05-t3
+    instruction_uz: >-
+      telc Lesen, 1-qism. Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A, B, C) toʻgʻri keladi?
+    pairs:
+      - {left: "Familie Braun: zwei Kinder und ein Hund – der Garten ist wichtig.", right: B}
+      - {left: "Sardor ist Student. Er hat nicht viel Geld.", right: C}
+      - {left: "Anna und Tom: zwei Zimmer, der Balkon ist wichtig.", right: A}
+    glossary:
+      - {de: "wichtig", uz: "muhim"}
+      - {de: "nicht viel Geld", uz: "pul koʻp emas"}
+
+  - id: u05-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism. Mavzu: Wohnen. Kartadagi soʻz bilan savol bering va javob bering.
+    cues: ["Wohnung?", "Zimmer?", "Balkon?", "Miete?"]
+    model_de: "Wie ist deine Wohnung? – Sie ist klein, aber hell. Wie viele Zimmer hat die Wohnung? – Drei. Ist da ein Balkon? – Ja. Wie viel ist die Miete? – Sechshundert Euro."
+    model_uz: "Kvartirang qanday? – Kichik, lekin yorugʻ. Kvartira necha xonali? – Uch xonali. Balkon bormi? – Ha. Ijara qancha? – Olti yuz yevro."
+
+  - id: u05-x9
+    text: u05-t4
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Das Erdgeschoss ist unten.", answer: true}
+      - {de: "Ein Aufzug ist immer da.", answer: false}
+      - {de: "Für Studenten ist ein Zimmer oft möbliert.", answer: true}

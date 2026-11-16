@@ -1,0 +1,231 @@
+unit: 4
+
+intro:
+  uz: >-
+    Bu darsda oilangizni tanishtirishni va boshqalardan oilasi haqida soʻrashni oʻrganasiz.
+    Nemis tilida aka va uka (Bruder), opa va singil (Schwester) bitta soʻz bilan aytiladi.
+    Grammatika: egalik soʻzlari (mein, dein, sein, ihr …) va otlarning koʻplik shakli.
+
+texts:
+  - id: u04-t1
+    section: texts
+    type: dialog
+    title_de: Das ist meine Familie
+    title_uz: Bu mening oilam
+    situation_uz: Malika telefonida Tomga oilasining suratini koʻrsatmoqda.
+    lines:
+      - {speaker: Tom, de: "Ein Foto! Ist das deine Familie?", uz: "Surat! Bu sening oilangmi?"}
+      - {speaker: Malika, de: "Ja, das ist meine Familie. Das ist mein Vater und das ist meine Mutter.", uz: "Ha, bu mening oilam. Bu otam, bu esa onam."}
+      - {speaker: Malika, de: "Meine Eltern wohnen in Samarkand.", uz: "Ota-onam Samarqandda yashaydi."}
+      - {speaker: Tom, de: "Hast du Geschwister?", uz: "Aka-uka, opa-singillaring bormi?"}
+      - {speaker: Malika, de: "Ja, zwei. Das ist mein Bruder Jasur. Er ist zwanzig. Und das ist meine Schwester Nigora. Sie ist zwölf.", uz: "Ha, ikkita. Bu akam Jasur. U yigirma yoshda. Bu esa singlim Nigora. U oʻn ikki yoshda."}
+      - {speaker: Tom, de: "Und der Hund? Ist das dein Hund?", uz: "It-chi? Bu sening itingmi?"}
+      - {speaker: Malika, de: "Ja, das ist unser Hund. Er heißt Bars. Und unsere Katze heißt Mosh.", uz: "Ha, bu bizning itimiz. Uning ismi Bars. Mushugimizning ismi esa Mosh."}
+      - {speaker: Tom, de: "Super! Ich habe zwei Katzen.", uz: "Zoʻr! Mening ikkita mushugim bor."}
+    glossary: []
+
+  - id: u04-t2
+    section: texts
+    type: reading
+    title_de: Familie Karimov
+    title_uz: Karimovlar oilasi
+    situation_uz: Aziz kurs uchun oilasi haqida matn yozdi.
+    body:
+      - {de: "Ich heiße Aziz Karimov. Meine Familie lebt in Taschkent.", uz: "Mening ismim Aziz Karimov. Oilam Toshkentda yashaydi."}
+      - {de: "Mein Vater heißt Rustam, er ist fünfundfünfzig. Meine Mutter heißt Gulnora. Sie ist Lehrerin.", uz: "Otamning ismi Rustam, u ellik besh yoshda. Onamning ismi Gulnora. U oʻqituvchi."}
+      - {de: "Meine Großeltern und meine Eltern wohnen zusammen. Mein Großvater ist achtzig, meine Großmutter ist dreiundsiebzig. Für mich sind sie Opa und Oma.", uz: "Bobom, buvim va ota-onam birga yashaydi. Bobom sakson yoshda, buvim yetmish uch yoshda. Men uchun ular – bobojonim va buvijonim."}
+      - {de: "Mein Onkel Bahodir und meine Tante Dilfuza haben zwei Kinder. Ihr Sohn heißt Timur, ihre Tochter heißt Laylo.", uz: "Amakim Bahodir va kelinoyim Dilfuzaning ikki farzandi bor. Oʻgʻlining ismi Timur, qizining ismi Laylo."}
+      - {de: "Timur ist ein Junge, er ist zehn. Laylo ist ein Mädchen, sie ist sieben. Timur ist mein Cousin und Laylo ist meine Cousine.", uz: "Timur – oʻgʻil bola, u oʻn yoshda. Laylo – qiz bola, u yetti yoshda. Timur va Laylo – mening amakivachchalarim."}
+      - {de: "Mein Opa hat acht Enkel. Ich liebe meine Familie!", uz: "Bobomning sakkizta nevarasi bor. Men oilamni yaxshi koʻraman!"}
+    glossary:
+      - {de: "für mich", uz: "men uchun"}
+
+  - id: u04-t3
+    section: texts
+    type: dialog
+    title_de: Wie viele Kinder haben Sie?
+    title_uz: Nechta farzandingiz bor?
+    situation_uz: Tanaffusda Veber xonim va janob Braun choy ichib gaplashmoqda.
+    lines:
+      - {speaker: Herr Braun, de: "Frau Weber, sind Sie verheiratet?", uz: "Veber xonim, turmush qurganmisiz?"}
+      - {speaker: Frau Weber, de: "Ja. Mein Mann heißt Peter. Und Sie?", uz: "Ha. Erimning ismi Peter. Siz-chi?"}
+      - {speaker: Herr Braun, de: "Ich bin geschieden.", uz: "Men ajrashganman."}
+      - {speaker: Frau Weber, de: "Wie viele Kinder haben Sie?", uz: "Nechta farzandingiz bor?"}
+      - {speaker: Herr Braun, de: "Zwei. Mein Sohn ist dreizehn und meine Tochter ist neun. Und Sie?", uz: "Ikkita. Oʻgʻlim oʻn uch yoshda, qizim toʻqqiz yoshda. Siz-chi?"}
+      - {speaker: Frau Weber, de: "Wir haben ein Baby. Unser Baby ist ein Mädchen. Es ist ein Jahr alt.", uz: "Bizning chaqalogʻimiz bor. U qiz bola. Bir yoshda."}
+      - {speaker: Herr Braun, de: "Und Frau Lang? Ist sie verheiratet?", uz: "Lang xonim-chi? U turmush qurganmi?"}
+      - {speaker: Frau Weber, de: "Nein, sie ist ledig. Ihr Freund heißt Max.", uz: "Yoʻq, u turmush qurmagan. Uning yigitining ismi Maks."}
+      - {speaker: Herr Braun, de: "Und Ihre Eltern? Wo wohnen sie?", uz: "Ota-onangiz-chi? Ular qayerda yashaydi?"}
+      - {speaker: Frau Weber, de: "Meine Eltern wohnen in Wien.", uz: "Ota-onam Venada yashaydi."}
+    glossary: []
+
+  - id: u04-t4
+    section: extra
+    type: reading
+    title_de: Familien in Usbekistan und Deutschland
+    title_uz: Oʻzbekiston va Germaniyadagi oilalar
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "In Usbekistan wohnen oft drei Generationen zusammen: Großeltern, Eltern und Kinder.", uz: "Oʻzbekistonda koʻpincha uch avlod birga yashaydi: bobo-buvi, ota-ona va bolalar."}
+      - {de: "Ein Familienfest ist oft eine Hochzeit. Da sind alle Verwandten – dreihundert Gäste oder mehr!", uz: "Oilaviy bayram koʻpincha toʻy boʻladi. U yerda hamma qarindoshlar bor – uch yuz mehmon yoki undan koʻp!"}
+      - {de: "In Deutschland sind Familien oft klein. Viele Kinder sind Einzelkinder.", uz: "Germaniyada oilalar koʻpincha kichik. Koʻp bolalar oilada yolgʻiz farzand."}
+      - {de: "Aber die Familie ist auch hier wichtig. Das ist ähnlich.", uz: "Lekin bu yerda ham oila muhim. Bu jihatdan oʻxshash."}
+      - {de: "Meine Cousinen Zuhra und Zarina sind Zwillinge. Sie sind sehr ähnlich!", uz: "Xolavachchalarim Zuhra va Zarina – egizaklar. Ular bir-biriga juda oʻxshash!"}
+    glossary:
+      - {de: "oft", uz: "koʻpincha"}
+      - {de: "alle", uz: "hamma"}
+      - {de: "die Gäste", uz: "mehmonlar"}
+      - {de: "mehr", uz: "koʻproq"}
+      - {de: "klein", uz: "kichik (5-darsda)"}
+      - {de: "wichtig", uz: "muhim"}
+
+  - id: u04-t5
+    section: extra
+    type: dialog
+    title_de: Auf der Hochzeit
+    title_uz: Toʻyda
+    situation_uz: Qoʻshimcha dialog. Tom Azizning opasi toʻyida.
+    lines:
+      - {speaker: Tom, de: "Aziz, wer ist das?", uz: "Aziz, bu kim?"}
+      - {speaker: Aziz, de: "Das ist meine Schwester Dilnoza. Heute ist ihre Hochzeit. Ihr Ehemann heißt Sherzod.", uz: "Bu opam Dilnoza. Bugun uning toʻyi. Erining ismi Sherzod."}
+      - {speaker: Tom, de: "Und die Frau da?", uz: "Anavi ayol-chi?"}
+      - {speaker: Aziz, de: "Das ist seine Mutter – jetzt ist sie die Schwiegermutter von Dilnoza. Und Sherzod ist jetzt mein Schwager.", uz: "Bu uning onasi – endi u Dilnozaning qaynonasi. Sherzod esa endi mening pochcham."}
+      - {speaker: Tom, de: "Und die Kinder?", uz: "Bolalar-chi?"}
+      - {speaker: Aziz, de: "Das sind mein Neffe Timur und meine Nichte Sevara.", uz: "Bular jiyanlarim – Timur va Sevara."}
+      - {speaker: Tom, de: "Ist das dein Onkel? Wo ist seine Frau?", uz: "Bu amakingmi? Uning xotini qani?"}
+      - {speaker: Aziz, de: "Mein Onkel und seine Frau leben getrennt. Das ist seine Partnerin Lola.", uz: "Amakim va uning xotini alohida yashaydi. Bu uning hayot sherigi Lola."}
+      - {speaker: Tom, de: "Und Dilnoza ist jetzt Ehefrau!", uz: "Dilnoza esa endi turmush qurgan ayol!"}
+    glossary:
+      - {de: "heute", uz: "bugun"}
+      - {de: "jetzt", uz: "endi, hozir"}
+      - {de: "da", uz: "anavi, u yerda"}
+
+grammar:
+  - title_uz: "Egalik soʻzlari (Possessivartikel)"
+    explanation_uz: >-
+      Oʻzbek tilida egalik qoʻshimcha bilan: otam, otang, otasi. Nemis tilida ot oldidan soʻz
+      keladi: mein Vater, dein Vater, sein Vater. der- va das-soʻzlar oldida – mein, die-soʻzlar
+      va koʻplik oldida – meine. Diqqat: sein = uning (erkakning), ihr = uning (ayolning).
+    table:
+      header: ["kim?", "der / das", "die / koʻplik"]
+      rows:
+        - [ich, mein Vater, meine Mutter]
+        - [du, dein Bruder, deine Schwester]
+        - [er, sein Sohn, seine Tochter]
+        - [sie, ihr Mann, ihre Eltern]
+        - [wir, unser Hund, unsere Katze]
+        - [ihr, euer Foto, eure Kinder]
+        - [sie (koʻplik), ihr Opa, ihre Oma]
+        - [Sie, Ihr Sohn, Ihre Familie]
+  - title_uz: "Otlarning koʻplik shakli"
+    explanation_uz: >-
+      Nemis tilida koʻplikning bitta qoidasi yoʻq – har bir otni koʻplik shakli bilan birga
+      yodlang. Koʻplikda artikl doim die. Eng koʻp uchraydigan turlari:
+    table:
+      header: [qoʻshimcha, birlik, koʻplik]
+      rows:
+        - ["-e / ¨-e", "der Hund / der Sohn", "die Hunde / die Söhne"]
+        - ["-er / ¨-er", das Kind, die Kinder]
+        - ["-n / -en", "die Schwester / die Familie", "die Schwestern / die Familien"]
+        - ["-s", das Foto, die Fotos]
+        - ["– / ¨", "der Onkel / der Vater", "die Onkel / die Väter"]
+
+exercises:
+  - id: u04-x1
+    text: u04-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Malika hat zwei Geschwister.", answer: true}
+      - {de: "Nigora ist zwanzig.", answer: false}
+      - {de: "Der Hund heißt Bars.", answer: true}
+      - {de: "Tom hat zwei Hunde.", answer: false}
+
+  - id: u04-x2
+    text: u04-t2
+    type: match
+    instruction_uz: Kim kim? Aziz uchun kim ekanini moslang.
+    pairs:
+      - {left: Rustam, right: der Vater}
+      - {left: Gulnora, right: die Mutter}
+      - {left: Bahodir, right: der Onkel}
+      - {left: Timur, right: der Cousin}
+      - {left: Laylo, right: die Cousine}
+
+  - id: u04-x3
+    text: u04-t3
+    type: choice
+    instruction_uz: Toʻgʻri javobni tanlang.
+    items:
+      - {de: "Frau Weber ist …", options: [verheiratet, ledig, geschieden], answer: verheiratet}
+      - {de: "Herr Braun ist …", options: [verheiratet, ledig, geschieden], answer: geschieden}
+      - {de: "Frau Lang ist …", options: [verheiratet, ledig, geschieden], answer: ledig}
+      - {de: "Herr Braun hat … Kinder.", options: [zwei, drei, vier], answer: zwei}
+
+  - id: u04-x4
+    type: gap
+    instruction_uz: Egalik soʻzini yozing.
+    items:
+      - {de: "(ich) Das ist ___ Vater.", answer: mein}
+      - {de: "(ich) Das ist ___ Mutter.", answer: meine}
+      - {de: "(du) Ist das ___ Bruder?", answer: dein}
+      - {de: "(Tom) Das ist ___ Schwester.", answer: seine}
+      - {de: "(Malika) Das ist ___ Bruder.", answer: ihr}
+      - {de: "(wir) Das ist ___ Hund.", answer: unser}
+      - {de: "(Sie) Wie heißt ___ Tochter, Herr Braun?", answer: Ihre}
+
+  - id: u04-x5
+    type: gap
+    instruction_uz: Koʻplik shaklini yozing.
+    items:
+      - {de: "der Vater – die ___", answer: Väter}
+      - {de: "die Schwester – die ___", answer: Schwestern}
+      - {de: "das Kind – die ___", answer: Kinder}
+      - {de: "der Sohn – die ___", answer: Söhne}
+      - {de: "das Foto – die ___", answer: Fotos}
+      - {de: "die Katze – die ___", answer: Katzen}
+
+  - id: u04-x6
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [Geschwister, du, Hast], answer: "Hast du Geschwister?"}
+      - {words: [Kinder, Sie, haben, "Wie viele"], answer: "Wie viele Kinder haben Sie?"}
+      - {words: [mein, ist, Das, Bruder], answer: "Das ist mein Bruder."}
+      - {words: [verheiratet, Sie, Sind], answer: "Sind Sie verheiratet?"}
+
+  - id: u04-x7
+    section: telc
+    type: true_false
+    instruction_uz: >-
+      telc Lesen, 1-qism. Xabarni oʻqing. Toʻgʻri (R) yoki notoʻgʻri (F)?
+    source_de: >-
+      Hallo Anna! Ich bin jetzt in Berlin. Meine Schwester Lola wohnt hier. Sie ist verheiratet,
+      ihr Mann heißt Ben. Sie haben zwei Kinder: Mia ist fünf, Leo ist zwei. Mia und Leo sind
+      super! Liebe Grüße, Sara
+    glossary:
+      - {de: "jetzt", uz: "hozir"}
+      - {de: "Liebe Grüße", uz: "Salom bilan (xat oxirida)"}
+    items:
+      - {de: "Sara ist in Berlin.", answer: true}
+      - {de: "Lola ist ledig.", answer: false}
+      - {de: "Lola hat zwei Kinder.", answer: true}
+
+  - id: u04-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism. Mavzu: Familie. Kartadagi soʻz bilan savol bering va javob bering.
+    cues: ["Geschwister?", "Kinder?", "verheiratet?", "Eltern?"]
+    model_de: "Hast du Geschwister? – Ja, ich habe eine Schwester. Hast du Kinder? – Nein. Bist du verheiratet? – Nein, ich bin ledig. Wo wohnen deine Eltern? – Meine Eltern wohnen in Andijan."
+    model_uz: "Aka-uka, opa-singillaring bormi? – Ha, bitta opam bor. Farzandlaring bormi? – Yoʻq. Uylanganmisan? – Yoʻq, uylanmaganman. Ota-onang qayerda yashaydi? – Ota-onam Andijonda yashaydi."
+
+  - id: u04-x9
+    text: u04-t5
+    type: match
+    instruction_uz: "Qoʻshimcha mashq: Aziz uchun kim kim?"
+    pairs:
+      - {left: Sherzod, right: der Schwager}
+      - {left: Timur, right: der Neffe}
+      - {left: Sevara, right: die Nichte}
+      - {left: Lola, right: "die Partnerin (Onkel)"}

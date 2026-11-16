@@ -1,0 +1,259 @@
+# Nemis tili A1–A2 — kurs rejasi (telc Start Deutsch 1 / telc Deutsch A2 ga moslangan)
+# Course plan: German A1–A2 for Uzbek speakers. Source of truth for the book and the app.
+#
+# Each unit: one topic, one new grammar point, can-do goals, the telc skill it trains.
+# Vocabulary lives in units/uNN.yaml (35+ core, 15+ extra per unit).
+# Uzbek uses the Latin alphabet with ʻ (U+02BB) in oʻ/gʻ and ʼ (U+02BC) for tutuq belgisi.
+
+unit_structure:  # every unit in the book follows this order; the app mirrors it
+  - intro: Mavzuga kirish + yangi grammatika (qisqa tushuntirish oʻzbekcha)
+  - texts: 3 ta matn/dialog + audio, har biri mashqlar bilan (asosiy soʻzlar)
+  - grammar: grammatika jadvali va mashqlar
+  - telc: telc formatidagi mashq (Hören / Lesen / Schreiben / Sprechen)
+  - extra: qoʻshimcha matn + audio (qoʻshimcha soʻzlar, mustaqil mashq uchun)
+  - review: soʻzlar roʻyxati + "Men ... qila olaman" tekshiruvi
+
+units:
+  # ---------------------------------------------------------------- A1
+  - id: 1
+    level: A1
+    title_de: Hallo!
+    title_uz: Salomlashish va tanishuv
+    grammar_de: Personalpronomen; sein und heißen; W-Fragen (wie, wer, was)
+    grammar_uz: Kishilik olmoshlari; sein va heißen feʼllari; soʻroq soʻzlari
+    can_do_uz: [Salomlasha va xayrlasha olaman, Oʻzimni tanishtira olaman, Ismimni harflab ayta olaman]
+    telc: "Sprechen 1: sich vorstellen (Name, Land, Wohnort, Sprachen)"
+  - id: 2
+    level: A1
+    title_de: Woher kommen Sie?
+    title_uz: Mamlakatlar va tillar
+    grammar_de: Präsens regelmäßiger Verben; Verb an Position 2; Ja/Nein-Fragen
+    grammar_uz: Toʻgʻri feʼllarning hozirgi zamoni; feʼl 2-oʻrinda; ha/yoʻq savollari
+    can_do_uz: [Qayerdan ekanimni ayta olaman, Qaysi tillarni bilishimni ayta olaman, Anketaga manzilimni yoza olaman]
+    telc: "Schreiben 1: Formular ausfüllen"
+  - id: 3
+    level: A1
+    title_de: Zahlen und Kontakte
+    title_uz: Raqamlar va aloqa maʼlumotlari
+    grammar_de: Zahlen 0–1000; haben; Alter
+    grammar_uz: Sonlar 0–1000; haben feʼli; yoshni aytish
+    can_do_uz: [Telefon raqamimni ayta olaman, Yoshimni ayta olaman, Narxlarni tushuna olaman]
+    telc: "Hören 1: Zahlen in kurzen Ansagen"
+  - id: 4
+    level: A1
+    title_de: Meine Familie
+    title_uz: Oila
+    grammar_de: Possessivartikel (mein, dein, sein, ihr, unser, Ihr) im Nominativ; Plural der Nomen
+    grammar_uz: Egalik artikllari (bosh kelishik); otlarning koʻplik shakli
+    can_do_uz: [Oilamni tanishtira olaman, Qarindoshlar haqida soʻray olaman]
+    telc: "Sprechen 2: Informationen zur Person erfragen"
+  - id: 5
+    level: A1
+    title_de: Wohnen
+    title_uz: Uy va jihozlar
+    grammar_de: Bestimmter und unbestimmter Artikel; Genus; Adjektiv nach sein
+    grammar_uz: Aniq va noaniq artikl; otning jinsi; sein dan keyingi sifat
+    can_do_uz: [Uyimni tasvirlay olaman, Jihozlar haqida fikr bildira olaman]
+    telc: "Lesen 1: kurze Anzeigen (Wohnung)"
+  - id: 6
+    level: A1
+    title_de: Essen und Trinken
+    title_uz: Ovqat va ichimliklar
+    grammar_de: Akkusativ (einen, keinen, den); möchten
+    grammar_uz: Tushum kelishigi; möchten (xohlamoq)
+    can_do_uz: [Kafeda buyurtma bera olaman, Nimani yaxshi koʻrishimni ayta olaman]
+    telc: "Sprechen 3: um etwas bitten"
+  - id: 7
+    level: A1
+    title_de: Einkaufen
+    title_uz: Xarid qilish
+    grammar_de: Negation mit nicht und kein; Mengenangaben; Preise
+    grammar_uz: nicht va kein bilan inkor; miqdor ifodalari; narxlar
+    can_do_uz: [Doʻkonda narx soʻray olaman, Xarid roʻyxatini yoza olaman]
+    telc: "Hören 2: Durchsagen im Geschäft"
+  - id: 8
+    level: A1
+    title_de: Mein Tag
+    title_uz: Kun tartibi
+    grammar_de: Trennbare Verben; Uhrzeit; am, um, von … bis
+    grammar_uz: Ajraladigan feʼllar; soat; vaqt predloglari
+    can_do_uz: [Kun tartibimni aytib bera olaman, Soatni ayta olaman]
+    telc: "Lesen 2: Öffnungszeiten und Schilder"
+  - id: 9
+    level: A1
+    title_de: Freizeit
+    title_uz: Boʻsh vaqt va qiziqishlar
+    grammar_de: Verben mit Vokalwechsel; gern, lieber, am liebsten
+    grammar_uz: Unlisi oʻzgaradigan feʼllar; gern – lieber – am liebsten
+    can_do_uz: [Qiziqishlarim haqida gapira olaman, Taklif qila va javob bera olaman]
+    telc: "Sprechen 2: Fragen zu Alltag und Freizeit"
+  - id: 10
+    level: A1
+    title_de: Termine
+    title_uz: Uchrashuvlar va rejalar
+    grammar_de: Modalverben können, wollen, müssen; Satzklammer
+    grammar_uz: Modal feʼllar; gapdagi feʼl qavsi
+    can_do_uz: [Uchrashuv belgilay olaman, Nima qila olishimni ayta olaman]
+    telc: "Hören 1: Telefonnachrichten mit Terminen"
+  - id: 11
+    level: A1
+    title_de: In der Stadt
+    title_uz: Shaharda
+    grammar_de: Imperativ (du, ihr, Sie); lokale Präpositionen mit Dativ (im, am, neben dem …)
+    grammar_uz: Buyruq mayli; joy predloglari (joʻnalish kelishigi bilan)
+    can_do_uz: [Yoʻl soʻray va tushuntira olaman, Shahardagi joylarni nomlay olaman]
+    telc: "Sprechen 3: Bitten formulieren und reagieren"
+  - id: 12
+    level: A1
+    title_de: Unterwegs
+    title_uz: Transport va yoʻl
+    grammar_de: mit, zu, nach, aus, bei + Dativ
+    grammar_uz: Dativ talab qiladigan predloglar
+    can_do_uz: [Chipta sotib ola olaman, Qanday borishimni ayta olaman]
+    telc: "Hören 3: Durchsagen am Bahnhof"
+  - id: 13
+    level: A1
+    title_de: Arbeit und Beruf
+    title_uz: Ish va kasblar
+    grammar_de: Präteritum von sein und haben; Berufe ohne Artikel; -in
+    grammar_uz: sein/haben oʻtgan zamoni; kasblar artiklsiz; ayol shakli -in
+    can_do_uz: [Kasbim haqida gapira olaman, Avval qayerda ishlaganimni ayta olaman]
+    telc: "Lesen 3: Stellenanzeigen"
+  - id: 14
+    level: A1
+    title_de: Gesundheit
+    title_uz: Tana va salomatlik
+    grammar_de: Modalverben dürfen, sollen; Imperativ mit Sie (Wiederholung)
+    grammar_uz: dürfen, sollen modal feʼllari; Sie bilan buyruq
+    can_do_uz: [Shifokorga qayerim ogʻriyotganini ayta olaman, Maslahatni tushuna olaman]
+    telc: "Sprechen 3: beim Arzt (Termin, Bitte)"
+  - id: 15
+    level: A1
+    title_de: Mein Wochenende
+    title_uz: Hafta oxiri
+    grammar_de: Perfekt mit haben und sein
+    grammar_uz: Perfekt (oʻtgan zamon) haben va sein bilan
+    can_do_uz: [Hafta oxirini qanday oʻtkazganimni aytib bera olaman, Qisqa xabar yoza olaman]
+    telc: "Schreiben 2: kurze Mitteilung (ca. 30 Wörter)"
+
+  # ---------------------------------------------------------------- A2
+  - id: 16
+    level: A2
+    title_de: Kleidung
+    title_uz: Kiyim-kechak
+    grammar_de: Komparativ; welcher? – dieser
+    grammar_uz: Sifatning qiyosiy darajasi; welcher/dieser
+    can_do_uz: [Kiyim tanlay va solishtira olaman, Doʻkonda kiyib koʻrishni soʻray olaman]
+    telc: "Sprechen 2 (A2): über Vorlieben sprechen"
+  - id: 17
+    level: A2
+    title_de: Wetter und Jahreszeiten
+    title_uz: Ob-havo va fasllar
+    grammar_de: Superlativ; unpersönliches es; Ordinalzahlen und Datum
+    grammar_uz: Orttirma daraja; shaxssiz es; tartib sonlar va sana
+    can_do_uz: [Ob-havo haqida gapira olaman, Sanani ayta olaman]
+    telc: "Hören (A2): Wetterbericht"
+  - id: 18
+    level: A2
+    title_de: Feste und Geschenke
+    title_uz: Bayramlar va sovgʻalar
+    grammar_de: Dativ – Artikel und Personalpronomen; Verben mit Dativ und Akkusativ
+    grammar_uz: Dativ – artikllar va olmoshlar; ikki toʻldiruvchili feʼllar
+    can_do_uz: [Tabriklay olaman, Kimga nima sovgʻa qilishni muhokama qila olaman]
+    telc: "Schreiben (A2): Einladung beantworten"
+  - id: 19
+    level: A2
+    title_de: Wohnungssuche
+    title_uz: Uy-joy qidirish
+    grammar_de: Wechselpräpositionen (wo? / wohin?); stellen/stehen, legen/liegen, hängen
+    grammar_uz: Ikki kelishikli predloglar; joylashtirish feʼllari
+    can_do_uz: [Kvartira haqida soʻray olaman, Xonani tasvirlay olaman]
+    telc: "Lesen (A2): Wohnungsanzeigen"
+  - id: 20
+    level: A2
+    title_de: Freunde und Beziehungen
+    title_uz: Doʻstlar va munosabatlar
+    grammar_de: Reflexive Verben
+    grammar_uz: Oʻzlik feʼllari (sich)
+    can_do_uz: [Doʻstim haqida gapira olaman, Uchrashuvni kelisha olaman]
+    telc: "Sprechen 2 (A2): über sich erzählen"
+  - id: 21
+    level: A2
+    title_de: Schule und Lernen
+    title_uz: Maktab va oʻqish
+    grammar_de: Nebensätze mit weil und dass
+    grammar_uz: weil va dass bilan ergash gaplar
+    can_do_uz: [Sababini tushuntira olaman, Oʻqish tajribam haqida gapira olaman]
+    telc: "Lesen (A2): Kursangebote"
+  - id: 22
+    level: A2
+    title_de: Arbeitswelt
+    title_uz: Ish hayoti
+    grammar_de: Nebensatz mit wenn; Konjunktiv II höflich (würde, könnte, hätte gern)
+    grammar_uz: wenn bilan shart ergash gap; xushmuomala soʻrov (Konjunktiv II)
+    can_do_uz: [Ishda xushmuomala soʻrov qila olaman, Ish shartlari haqida soʻray olaman]
+    telc: "Sprechen 3 (A2): gemeinsam einen Termin finden"
+  - id: 23
+    level: A2
+    title_de: Medien und Technik
+    title_uz: Media va texnologiya
+    grammar_de: Adjektivdeklination nach bestimmtem Artikel
+    grammar_uz: Aniq artikldan keyin sifat qoʻshimchalari
+    can_do_uz: [Qurilmalarni tasvirlay olaman, Internetdan foydalanishim haqida gapira olaman]
+    telc: "Schreiben (A2): kurze E-Mail mit Bitte"
+  - id: 24
+    level: A2
+    title_de: Reisen
+    title_uz: Sayohat
+    grammar_de: Adjektivdeklination nach unbestimmtem Artikel, kein, Possessivartikel; vor, nach, seit
+    grammar_uz: Noaniq artikldan keyin sifat qoʻshimchalari; vaqt predloglari
+    can_do_uz: [Sayohatni rejalashtira olaman, Mehmonxona bron qila olaman]
+    telc: "Sprechen 3 (A2): eine Reise planen"
+  - id: 25
+    level: A2
+    title_de: Restaurant und Küche
+    title_uz: Restoran va oshxona
+    grammar_de: Indirekte Fragen (ob, W-Wort); Präteritum der Modalverben
+    grammar_uz: Bilvosita savollar; modal feʼllarning oʻtgan zamoni
+    can_do_uz: [Restoranda buyurtma bera va shikoyat qila olaman, Retseptni tushuna olaman]
+    telc: "Hören (A2): Gespräche im Restaurant"
+  - id: 26
+    level: A2
+    title_de: Sport und Fitness
+    title_uz: Sport va sogʻlom turmush
+    grammar_de: Verben mit Präpositionen; worauf? – darauf
+    grammar_uz: Predlogli feʼllar; worauf/darauf
+    can_do_uz: [Sport mashgʻulotlarim haqida gapira olaman, Nimaga qiziqishimni ayta olaman]
+    telc: "Lesen (A2): Vereinsangebote"
+  - id: 27
+    level: A2
+    title_de: Natur und Umwelt
+    title_uz: Tabiat va atrof-muhit
+    grammar_de: deshalb, trotzdem; Ratschläge mit sollte
+    grammar_uz: deshalb/trotzdem bogʻlovchilari; sollte bilan maslahat
+    can_do_uz: [Atrof-muhit haqida fikr bildira olaman, Maslahat bera olaman]
+    telc: "Schreiben (A2): Meinung in einer kurzen Nachricht"
+  - id: 28
+    level: A2
+    title_de: Ämter und Dienstleistungen
+    title_uz: Idoralar va xizmatlar
+    grammar_de: Relativsätze im Nominativ und Akkusativ
+    grammar_uz: Nisbiy ergash gaplar (bosh va tushum kelishigi)
+    can_do_uz: [Bank, pochta yoki idorada murojaat qila olaman, Anketani toʻldira olaman]
+    telc: "Schreiben 1 (A2): Formular"
+  - id: 29
+    level: A2
+    title_de: Mein Leben
+    title_uz: Hayot yoʻlim
+    grammar_de: Präteritum (häufige Verben); als und wenn
+    grammar_uz: Oʻtgan zamon (Präteritum); als va wenn farqi
+    can_do_uz: [Hayotim haqida hikoya qila olaman, Oʻtmishdagi voqealarni tartib bilan ayta olaman]
+    telc: "Sprechen 2 (A2): Erfahrungen erzählen"
+  - id: 30
+    level: A2
+    title_de: Pläne und Zukunft
+    title_uz: Rejalar va kelajak
+    grammar_de: Futur mit werden; Konnektoren (Wiederholung)
+    grammar_uz: werden bilan kelasi zamon; bogʻlovchilarni takrorlash
+    can_do_uz: [Kelajak rejalarim haqida gapira olaman, telc A2 imtihoniga tayyorman]
+    telc: "Modelltest telc Deutsch A2"

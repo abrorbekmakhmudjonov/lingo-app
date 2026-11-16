@@ -1,0 +1,61 @@
+unit: 3
+core:
+  - {id: u03-c01, de: "null", pos: num, uz: "nol (0)", ex_de: "Die Vorwahl ist null – drei – null.", ex_uz: "Telefon kodi – nol, uch, nol.", note: "Telefon raqamlarida har bir raqam alohida aytiladi."}
+  - {id: u03-c02, de: "eins", pos: num, uz: "bir (1)", ex_de: "Eins, zwei, drei – los!", ex_uz: "Bir, ikki, uch – boshladik!", note: "Raqamni sanashda eins, lekin ein Euro, eine Zahl."}
+  - {id: u03-c03, de: "zwei", pos: num, uz: "ikki (2)", ex_de: "Ich habe zwei Handys.", ex_uz: "Mening ikkita telefonim bor.", note: "Telefonda koʻpincha zwo deyiladi (drei bilan adashmaslik uchun)."}
+  - {id: u03-c04, de: "drei", pos: num, uz: "uch (3)", ex_de: "Das kostet drei Euro.", ex_uz: "Bu uch yevro turadi."}
+  - {id: u03-c05, de: "vier", pos: num, uz: "toʻrt (4)", ex_de: "Wir sind vier.", ex_uz: "Biz toʻrt kishimiz."}
+  - {id: u03-c06, de: "fünf", pos: num, uz: "besh (5)", ex_de: "Das Kind ist fünf Jahre alt.", ex_uz: "Bola besh yoshda."}
+  - {id: u03-c07, de: "sechs", pos: num, uz: "olti (6)", ex_de: "Die Hausnummer ist sechs.", ex_uz: "Uy raqami – olti."}
+  - {id: u03-c08, de: "sieben", pos: num, uz: "yetti (7)", ex_de: "Meine Zahl ist sieben.", ex_uz: "Mening sonim – yetti."}
+  - {id: u03-c09, de: "acht", pos: num, uz: "sakkiz (8)", ex_de: "Acht plus zwei ist zehn.", ex_uz: "Sakkizga ikkini qoʻshsa, oʻn boʻladi."}
+  - {id: u03-c10, de: "neun", pos: num, uz: "toʻqqiz (9)", ex_de: "Das kostet neun Euro.", ex_uz: "Bu toʻqqiz yevro turadi."}
+  - {id: u03-c11, de: "zehn", pos: num, uz: "oʻn (10)", ex_de: "Zehn Euro, bitte.", ex_uz: "Oʻn yevro, iltimos."}
+  - {id: u03-c12, de: "elf", pos: num, uz: "oʻn bir (11)", ex_de: "Ich bin elf Jahre alt.", ex_uz: "Men oʻn bir yoshdaman."}
+  - {id: u03-c13, de: "zwölf", pos: num, uz: "oʻn ikki (12)", ex_de: "Der Kurs hat zwölf Teilnehmer.", ex_uz: "Kursda oʻn ikki ishtirokchi bor."}
+  - {id: u03-c14, de: "dreizehn – neunzehn", pos: num, uz: "oʻn uch – oʻn toʻqqiz (13–19)", ex_de: "Malika ist sechzehn.", ex_uz: "Malika oʻn olti yoshda.", note: "drei + zehn = dreizehn. Diqqat: sechzehn (sechs emas), siebzehn (sieben emas)."}
+  - {id: u03-c15, de: "zwanzig", pos: num, uz: "yigirma (20)", ex_de: "Sardor ist zwanzig Jahre alt.", ex_uz: "Sardor yigirma yoshda."}
+  - {id: u03-c16, de: "einundzwanzig", pos: num, uz: "yigirma bir (21)", ex_de: "Ich bin einundzwanzig.", ex_uz: "Men yigirma bir yoshdaman.", note: "Nemis tilida birlar oldin aytiladi: ein-und-zwanzig = „bir va yigirma“."}
+  - {id: u03-c17, de: "dreißig", pos: num, uz: "oʻttiz (30)", ex_de: "Frau Weber ist dreißig.", ex_uz: "Veber xonim oʻttiz yoshda.", note: "dreißig – ß bilan, boshqalari -zig: zwanzig, vierzig …"}
+  - {id: u03-c18, de: "vierzig – neunzig", pos: num, uz: "qirq – toʻqson (40–90)", ex_de: "vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig", ex_uz: "qirq, ellik, oltmish, yetmish, sakson, toʻqson", note: "sechzig, siebzig – qisqa shakl."}
+  - {id: u03-c19, de: "hundert", pos: num, uz: "yuz (100)", ex_de: "Das Handy kostet hundert Euro.", ex_uz: "Telefon yuz yevro turadi.", note: "zweihundert = 200, dreihundertfünfzig = 350."}
+  - {id: u03-c20, de: "tausend", pos: num, uz: "ming (1000)", ex_de: "Der Kurs kostet tausend Euro.", ex_uz: "Kurs ming yevro turadi."}
+  - {id: u03-c21, de: "haben", pos: verb, forms: "hat, hat gehabt", uz: "ega boʻlmoq (…i bor)", ex_de: "Ich habe ein Handy.", ex_uz: "Mening telefonim bor.", note: "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben"}
+  - {id: u03-c22, de: "Alter", pos: noun, article: das, plural: null, uz: "yosh (necha yoshdaligi)", ex_de: "Name: Aziz, Alter: 24", ex_uz: "Ism: Aziz, yosh: 24", note: "Anketalarda uchraydi."}
+  - {id: u03-c23, de: "Wie alt bist du? / Wie alt sind Sie?", pos: phrase, uz: "Necha yoshdasan? / Necha yoshdasiz?", ex_de: "Wie alt sind Sie, Herr Braun?", ex_uz: "Necha yoshdasiz, janob Braun?"}
+  - {id: u03-c24, de: "Ich bin … Jahre alt.", pos: phrase, uz: "Men … yoshdaman.", ex_de: "Ich bin fünfundzwanzig Jahre alt.", ex_uz: "Men yigirma besh yoshdaman.", note: "Nemis tilida yosh sein bilan aytiladi, haben bilan emas!"}
+  - {id: u03-c25, de: "Jahr", pos: noun, article: das, plural: Jahre, uz: "yil", ex_de: "Er ist neunzehn Jahre alt.", ex_uz: "U oʻn toʻqqiz yoshda."}
+  - {id: u03-c26, de: "alt", pos: adj, uz: "keksa; eski; (yoshi) …da", ex_de: "Wie alt ist Tom?", ex_uz: "Tom necha yoshda?"}
+  - {id: u03-c27, de: "jung", pos: adj, uz: "yosh", ex_de: "Malika ist jung.", ex_uz: "Malika yosh."}
+  - {id: u03-c28, de: "Telefonnummer", pos: noun, article: die, plural: Telefonnummern, uz: "telefon raqami", ex_de: "Meine Telefonnummer ist 030 4567.", ex_uz: "Mening telefon raqamim – 030 4567."}
+  - {id: u03-c29, de: "Handynummer", pos: noun, article: die, plural: Handynummern, uz: "mobil telefon raqami", ex_de: "Hast du eine Handynummer?", ex_uz: "Mobil raqaming bormi?"}
+  - {id: u03-c30, de: "Wie ist Ihre Telefonnummer?", pos: phrase, uz: "Telefon raqamingiz qanday?", ex_de: "Wie ist Ihre Telefonnummer, Frau Rahimova?", ex_uz: "Telefon raqamingiz qanday, Rahimova xonim?", note: "du bilan: Wie ist deine Telefonnummer?"}
+  - {id: u03-c31, de: "Handy", pos: noun, article: das, plural: Handys, uz: "mobil telefon", ex_de: "Das Handy ist neu.", ex_uz: "Telefon yangi."}
+  - {id: u03-c32, de: "E-Mail", pos: noun, article: die, plural: E-Mails, uz: "elektron xat; elektron pochta", ex_de: "Wie ist deine E-Mail-Adresse?", ex_uz: "Elektron pochta manziling qanday?"}
+  - {id: u03-c33, de: "Euro", pos: noun, article: der, plural: Euro, uz: "yevro", ex_de: "Das kostet fünf Euro.", ex_uz: "Bu besh yevro turadi.", note: "Narxda koʻplik shakli oʻzgarmaydi: fünf Euro."}
+  - {id: u03-c34, de: "Cent", pos: noun, article: der, plural: Cent, uz: "sent", ex_de: "Das kostet neunzig Cent.", ex_uz: "Bu toʻqson sent turadi."}
+  - {id: u03-c35, de: "kosten", pos: verb, forms: "kostet, hat gekostet", uz: "turmoq (narxi …)", ex_de: "Der Kaffee kostet zwei Euro.", ex_uz: "Qahva ikki yevro turadi."}
+  - {id: u03-c36, de: "Wie viel kostet das?", pos: phrase, uz: "Bu qancha turadi?", ex_de: "Entschuldigung, wie viel kostet das?", ex_uz: "Kechirasiz, bu qancha turadi?"}
+  - {id: u03-c37, de: "Zahl", pos: noun, article: die, plural: Zahlen, uz: "son", ex_de: "Sieben ist eine Zahl.", ex_uz: "Yetti – bu son."}
+  - {id: u03-c38, de: "Nummer", pos: noun, article: die, plural: Nummern, uz: "raqam (telefon, uy …)", ex_de: "Die Nummer ist richtig.", ex_uz: "Raqam toʻgʻri."}
+  - {id: u03-c39, de: "schreiben", pos: verb, forms: "schreibt, hat geschrieben", uz: "yozmoq", ex_de: "Ich schreibe die Nummer.", ex_uz: "Raqamni yozyapman."}
+  - {id: u03-c40, de: "richtig", pos: adj, uz: "toʻgʻri", ex_de: "Ist das richtig?", ex_uz: "Bu toʻgʻrimi?"}
+  - {id: u03-c41, de: "falsch", pos: adj, uz: "notoʻgʻri", ex_de: "Die Nummer ist falsch.", ex_uz: "Raqam notoʻgʻri."}
+
+extra:
+  - {id: u03-e01, de: "Vorwahl", pos: noun, article: die, plural: Vorwahlen, uz: "telefon kodi", ex_de: "Die Vorwahl von Berlin ist 030.", ex_uz: "Berlinning telefon kodi – 030."}
+  - {id: u03-e02, de: "Anrufbeantworter", pos: noun, article: der, plural: Anrufbeantworter, uz: "avtojavob qurilmasi (ovozli pochta)", ex_de: "Hier ist der Anrufbeantworter von Familie Braun.", ex_uz: "Bu Braunlar oilasining ovozli pochtasi."}
+  - {id: u03-e03, de: "Nachricht", pos: noun, article: die, plural: Nachrichten, uz: "xabar", ex_de: "Ich habe eine Nachricht für Sie.", ex_uz: "Sizga xabarim bor."}
+  - {id: u03-e04, de: "Million", pos: noun, article: die, plural: Millionen, uz: "million", ex_de: "Taschkent hat ungefähr drei Millionen Einwohner.", ex_uz: "Toshkentda taxminan uch million aholi bor."}
+  - {id: u03-e05, de: "erwachsen", pos: adj, uz: "voyaga yetgan, katta", ex_de: "Mit achtzehn ist man erwachsen.", ex_uz: "Oʻn sakkiz yoshda odam voyaga yetadi."}
+  - {id: u03-e06, de: "Baby", pos: noun, article: das, plural: Babys, uz: "chaqaloq", ex_de: "Das Baby ist drei Monate alt.", ex_uz: "Chaqaloq uch oylik."}
+  - {id: u03-e07, de: "Rentner", pos: noun, article: der, plural: Rentner, female: Rentnerin, female_plural: Rentnerinnen, uz: "nafaqaxoʻr", ex_de: "Frau Petrova ist Rentnerin.", ex_uz: "Petrova xonim nafaqaxoʻr."}
+  - {id: u03-e08, de: "Schüler", pos: noun, article: der, plural: Schüler, female: Schülerin, female_plural: Schülerinnen, uz: "maktab oʻquvchisi", ex_de: "Malika ist Schülerin.", ex_uz: "Malika maktab oʻquvchisi."}
+  - {id: u03-e09, de: "Student", pos: noun, article: der, plural: Studenten, female: Studentin, female_plural: Studentinnen, uz: "talaba", ex_de: "Sardor ist Student.", ex_uz: "Sardor talaba.", note: "n-Deklination: den Studenten."}
+  - {id: u03-e10, de: "rechnen", pos: verb, forms: "rechnet, hat gerechnet", uz: "hisoblamoq", ex_de: "Wir rechnen auf Deutsch.", ex_uz: "Biz nemischa hisoblayapmiz."}
+  - {id: u03-e11, de: "plus – minus", pos: phrase, uz: "qoʻshuv – ayiruv", ex_de: "Drei plus vier ist sieben.", ex_uz: "Uchga toʻrtni qoʻshsa, yetti boʻladi."}
+  - {id: u03-e12, de: "zählen", pos: verb, forms: "zählt, hat gezählt", uz: "sanamoq", ex_de: "Ich zähle bis zehn.", ex_uz: "Oʻngacha sanayman."}
+  - {id: u03-e13, de: "Lieblingszahl", pos: noun, article: die, plural: Lieblingszahlen, uz: "sevimli son", ex_de: "Meine Lieblingszahl ist sieben.", ex_uz: "Mening sevimli sonim – yetti."}
+  - {id: u03-e14, de: "Glückszahl", pos: noun, article: die, plural: Glückszahlen, uz: "omadli son", ex_de: "Dreizehn ist meine Glückszahl.", ex_uz: "Oʻn uch – mening omadli sonim."}
+  - {id: u03-e15, de: "ungefähr", pos: adv, uz: "taxminan", ex_de: "Das kostet ungefähr zehn Euro.", ex_uz: "Bu taxminan oʻn yevro turadi."}
+  - {id: u03-e16, de: "genau", pos: adv, uz: "aniq; xuddi shunday", ex_de: "Das kostet genau zehn Euro.", ex_uz: "Bu aniq oʻn yevro turadi."}

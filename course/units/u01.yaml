@@ -1,0 +1,61 @@
+unit: 1
+# Fields: id, de, pos (noun|verb|adj|adv|pron|prep|conj|num|name|phrase|interj),
+# article + plural (nouns), female (+ female_plural) for people, forms (verbs: 3rd sg present,
+# perfect), uz, ex_de, ex_uz, note (optional). plural: null = no plural in use.
+core:
+  - {id: u01-c01, de: "Hallo!", pos: phrase, uz: "Salom!", ex_de: "Hallo, ich bin Lena.", ex_uz: "Salom, men Lenaman."}
+  - {id: u01-c02, de: "Guten Morgen!", pos: phrase, uz: "Xayrli tong!", ex_de: "Guten Morgen, Frau Weber!", ex_uz: "Xayrli tong, Veber xonim!"}
+  - {id: u01-c03, de: "Guten Tag!", pos: phrase, uz: "Xayrli kun!", ex_de: "Guten Tag, Herr Karimov!", ex_uz: "Xayrli kun, janob Karimov!"}
+  - {id: u01-c04, de: "Guten Abend!", pos: phrase, uz: "Xayrli kech!", ex_de: "Guten Abend! Wie geht es Ihnen?", ex_uz: "Xayrli kech! Ahvolingiz qanday?"}
+  - {id: u01-c05, de: "Gute Nacht!", pos: phrase, uz: "Xayrli tun!", ex_de: "Gute Nacht, Mama!", ex_uz: "Xayrli tun, oyijon!"}
+  - {id: u01-c06, de: "Tschüs!", pos: phrase, uz: "Xayr! (norasmiy)", ex_de: "Tschüs, Tom! Bis morgen!", ex_uz: "Xayr, Tom! Ertagacha!"}
+  - {id: u01-c07, de: "Auf Wiedersehen!", pos: phrase, uz: "Xayr, koʻrishguncha! (rasmiy)", ex_de: "Auf Wiedersehen, Herr Braun!", ex_uz: "Xayr, koʻrishguncha, janob Braun!"}
+  - {id: u01-c08, de: "Bis morgen!", pos: phrase, uz: "Ertagacha!", ex_de: "Danke, Anna. Bis morgen!", ex_uz: "Rahmat, Anna. Ertagacha!"}
+  - {id: u01-c09, de: "Herzlich willkommen!", pos: phrase, uz: "Xush kelibsiz!", ex_de: "Herzlich willkommen im Deutschkurs!", ex_uz: "Nemis tili kursiga xush kelibsiz!"}
+  - {id: u01-c10, de: "Wie geht's?", pos: phrase, uz: "Ishlar qalay? (norasmiy)", ex_de: "Hallo, Jasur! Wie geht's?", ex_uz: "Salom, Jasur! Ishlar qalay?"}
+  - {id: u01-c11, de: "Wie geht es Ihnen?", pos: phrase, uz: "Ahvolingiz qanday? (rasmiy)", ex_de: "Guten Tag, Frau Schulz! Wie geht es Ihnen?", ex_uz: "Xayrli kun, Shuls xonim! Ahvolingiz qanday?"}
+  - {id: u01-c12, de: "Danke, gut.", pos: phrase, uz: "Rahmat, yaxshi.", ex_de: "Danke, gut. Und Ihnen?", ex_uz: "Rahmat, yaxshi. Oʻzingiz-chi?"}
+  - {id: u01-c13, de: "Und Ihnen? / Und dir?", pos: phrase, uz: "Oʻzingiz-chi? / Oʻzing-chi?", ex_de: "Mir geht es gut. Und dir?", ex_uz: "Mening ahvolim yaxshi. Oʻzing-chi?", note: "Ihnen – Sie ga (rasmiy), dir – du ga (norasmiy)."}
+  - {id: u01-c14, de: "nicht so gut", pos: phrase, uz: "unchalik yaxshi emas", ex_de: "Es geht mir nicht so gut.", ex_uz: "Ahvolim unchalik yaxshi emas."}
+  - {id: u01-c15, de: "sein", pos: verb, forms: "ist, ist gewesen", uz: "boʻlmoq", ex_de: "Ich bin Aziz. Das ist Malika.", ex_uz: "Men Azizman. Bu Malika.", note: "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind"}
+  - {id: u01-c16, de: "heißen", pos: verb, forms: "heißt, hat geheißen", uz: "nomlanmoq (ismi … boʻlmoq)", ex_de: "Ich heiße Malika.", ex_uz: "Mening ismim Malika."}
+  - {id: u01-c17, de: "Wie heißen Sie?", pos: phrase, uz: "Ismingiz nima?", ex_de: "Guten Tag! Wie heißen Sie?", ex_uz: "Xayrli kun! Ismingiz nima?"}
+  - {id: u01-c18, de: "Wie heißt du?", pos: phrase, uz: "Isming nima?", ex_de: "Hallo! Ich bin Tom. Wie heißt du?", ex_uz: "Salom! Men Tomman. Isming nima?"}
+  - {id: u01-c19, de: "Mein Name ist …", pos: phrase, uz: "Mening ismim …", ex_de: "Mein Name ist Dilnoza Rahimova.", ex_uz: "Mening ismim Dilnoza Rahimova."}
+  - {id: u01-c20, de: "Name", pos: noun, article: der, plural: Namen, uz: "ism", ex_de: "Wie ist Ihr Name?", ex_uz: "Ismingiz nima?", note: "n-Deklination: den Namen, des Namens (keyinroq)."}
+  - {id: u01-c21, de: "Vorname", pos: noun, article: der, plural: Vornamen, uz: "ism (shaxsiy ism)", ex_de: "Mein Vorname ist Dilnoza.", ex_uz: "Mening ismim Dilnoza."}
+  - {id: u01-c22, de: "Familienname", pos: noun, article: der, plural: Familiennamen, uz: "familiya", ex_de: "Mein Familienname ist Rahimova.", ex_uz: "Mening familiyam Rahimova."}
+  - {id: u01-c23, de: "Herr", pos: noun, article: der, plural: Herren, uz: "janob", ex_de: "Das ist Herr Braun.", ex_uz: "Bu janob Braun.", note: "Familiya bilan ishlatiladi: Herr + familiya. n-Deklination: den Herrn."}
+  - {id: u01-c24, de: "Frau", pos: noun, article: die, plural: Frauen, uz: "xonim; ayol", ex_de: "Das ist Frau Schulz.", ex_uz: "Bu Shuls xonim."}
+  - {id: u01-c25, de: "Wer ist das?", pos: phrase, uz: "Bu kim?", ex_de: "Wer ist das? – Das ist Jasur.", ex_uz: "Bu kim? – Bu Jasur."}
+  - {id: u01-c26, de: "Das ist …", pos: phrase, uz: "Bu …", ex_de: "Das ist Frau Weber.", ex_uz: "Bu Veber xonim."}
+  - {id: u01-c27, de: "Freut mich!", pos: phrase, uz: "Tanishganimdan xursandman!", ex_de: "Ich bin Anna. – Freut mich!", ex_uz: "Men Annaman. – Tanishganimdan xursandman!"}
+  - {id: u01-c28, de: "ich – du – er – sie – es", pos: pron, uz: "men – sen – u (erkak) – u (ayol) – u (narsa)", ex_de: "Er ist Max. Sie ist Anna.", ex_uz: "U – Maks. U – Anna.", note: "Oʻzbek tilida u bitta, nemis tilida er (erkak), sie (ayol), es (oʻrta jins)."}
+  - {id: u01-c29, de: "wir – ihr – sie – Sie", pos: pron, uz: "biz – sizlar – ular – Siz (hurmat)", ex_de: "Wir sind Lena und Tom.", ex_uz: "Biz Lena va Tommiz.", note: "Sie (bosh harf bilan) – hurmat shakli, bir yoki koʻp kishiga."}
+  - {id: u01-c30, de: "ja", pos: adv, uz: "ha", ex_de: "Sind Sie Frau Weber? – Ja.", ex_uz: "Siz Veber xonimmisiz? – Ha."}
+  - {id: u01-c31, de: "nein", pos: adv, uz: "yoʻq", ex_de: "Bist du Tom? – Nein, ich bin Max.", ex_uz: "Sen Tommisan? – Yoʻq, men Maksman."}
+  - {id: u01-c32, de: "bitte", pos: adv, uz: "iltimos; marhamat", ex_de: "Ihr Name, bitte?", ex_uz: "Ismingiz, iltimos?"}
+  - {id: u01-c33, de: "danke", pos: adv, uz: "rahmat", ex_de: "Danke schön!", ex_uz: "Katta rahmat!"}
+  - {id: u01-c34, de: "Entschuldigung!", pos: phrase, uz: "Kechirasiz!", ex_de: "Entschuldigung, sind Sie Herr Braun?", ex_uz: "Kechirasiz, siz janob Braunmisiz?"}
+  - {id: u01-c35, de: "Wie bitte?", pos: phrase, uz: "Nima dedingiz? (qayta soʻrash)", ex_de: "Wie bitte? Wie heißen Sie?", ex_uz: "Nima dedingiz? Ismingiz nima?"}
+  - {id: u01-c36, de: "und", pos: conj, uz: "va", ex_de: "Das sind Anna und Tom.", ex_uz: "Bular Anna va Tom."}
+  - {id: u01-c37, de: "buchstabieren", pos: verb, forms: "buchstabiert, hat buchstabiert", uz: "harflab aytmoq", ex_de: "Können Sie das bitte buchstabieren?", ex_uz: "Iltimos, buni harflab ayta olasizmi?", note: "telc imtihonida ism va familiyani harflab aytish soʻraladi."}
+
+extra:
+  - {id: u01-e01, de: "Hallo zusammen!", pos: phrase, uz: "Hammaga salom!", ex_de: "Hallo zusammen! Ich bin neu hier.", ex_uz: "Hammaga salom! Men bu yerda yangiman."}
+  - {id: u01-e02, de: "Servus!", pos: phrase, uz: "Salom! / Xayr!", ex_de: "Servus, Paul!", ex_uz: "Salom, Paul!", note: "Janubiy Germaniya va Avstriyada."}
+  - {id: u01-e03, de: "Grüß Gott!", pos: phrase, uz: "Xayrli kun! / Salom!", ex_de: "Grüß Gott, Frau Huber!", ex_uz: "Xayrli kun, Xuber xonim!", note: "Janubiy Germaniya va Avstriyada."}
+  - {id: u01-e04, de: "Moin!", pos: phrase, uz: "Salom!", ex_de: "Moin, Jan!", ex_uz: "Salom, Yan!", note: "Shimoliy Germaniyada, kunning istalgan vaqtida."}
+  - {id: u01-e05, de: "Bis später!", pos: phrase, uz: "Keyinroq koʻrishamiz!", ex_de: "Tschüs, bis später!", ex_uz: "Xayr, keyinroq koʻrishamiz!"}
+  - {id: u01-e06, de: "Bis bald!", pos: phrase, uz: "Tez orada koʻrishguncha!", ex_de: "Auf Wiedersehen und bis bald!", ex_uz: "Xayr, tez orada koʻrishguncha!"}
+  - {id: u01-e07, de: "Schönen Tag noch!", pos: phrase, uz: "Kuningiz yaxshi oʻtsin!", ex_de: "Danke und schönen Tag noch!", ex_uz: "Rahmat, kuningiz yaxshi oʻtsin!"}
+  - {id: u01-e08, de: "Danke, gleichfalls!", pos: phrase, uz: "Rahmat, sizga ham!", ex_de: "Schönen Abend! – Danke, gleichfalls!", ex_uz: "Kechingiz yaxshi oʻtsin! – Rahmat, sizga ham!"}
+  - {id: u01-e09, de: "Es geht.", pos: phrase, uz: "Yomon emas. / Oʻrtacha.", ex_de: "Wie geht's? – Es geht.", ex_uz: "Ishlar qalay? – Yomon emas."}
+  - {id: u01-e10, de: "Super!", pos: interj, uz: "Zoʻr!", ex_de: "Wie geht's? – Super!", ex_uz: "Ishlar qalay? – Zoʻr!"}
+  - {id: u01-e11, de: "Alphabet", pos: noun, article: das, plural: Alphabete, uz: "alifbo", ex_de: "Das deutsche Alphabet hat 26 Buchstaben.", ex_uz: "Nemis alifbosida 26 ta harf bor.", note: "Yana ä, ö, ü va ß bor."}
+  - {id: u01-e12, de: "Buchstabe", pos: noun, article: der, plural: Buchstaben, uz: "harf", ex_de: "Das ist der Buchstabe B.", ex_uz: "Bu B harfi."}
+  - {id: u01-e13, de: "Wie schreibt man das?", pos: phrase, uz: "Bu qanday yoziladi?", ex_de: "Rahimova? Wie schreibt man das?", ex_uz: "Rahimova? Bu qanday yoziladi?"}
+  - {id: u01-e14, de: "Kurs", pos: noun, article: der, plural: Kurse, uz: "kurs", ex_de: "Der Kurs ist super.", ex_uz: "Kurs zoʻr."}
+  - {id: u01-e15, de: "Lehrer", pos: noun, article: der, plural: Lehrer, female: Lehrerin, female_plural: Lehrerinnen, uz: "oʻqituvchi", ex_de: "Das ist Frau Weber. Sie ist Lehrerin.", ex_uz: "Bu Veber xonim. U oʻqituvchi."}
+  - {id: u01-e16, de: "Teilnehmer", pos: noun, article: der, plural: Teilnehmer, female: Teilnehmerin, female_plural: Teilnehmerinnen, uz: "(kurs) ishtirokchisi", ex_de: "Der Kurs hat zwölf Teilnehmer.", ex_uz: "Kursda oʻn ikki ishtirokchi bor."}
+  - {id: u01-e17, de: "Ich bin neu hier.", pos: phrase, uz: "Men bu yerda yangiman.", ex_de: "Hallo, ich bin Sardor. Ich bin neu hier.", ex_uz: "Salom, men Sardorman. Men bu yerda yangiman."}

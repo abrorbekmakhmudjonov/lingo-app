@@ -1,0 +1,57 @@
+unit: 5
+core:
+  - {id: u05-c01, de: "Haus", pos: noun, article: das, plural: Häuser, uz: "uy (hovli-joy, bino)", ex_de: "Das Haus ist alt.", ex_uz: "Uy eski."}
+  - {id: u05-c02, de: "Wohnung", pos: noun, article: die, plural: Wohnungen, uz: "kvartira", ex_de: "Meine Wohnung ist klein.", ex_uz: "Mening kvartiram kichik.", note: "-ung bilan tugagan soʻzlar doim die."}
+  - {id: u05-c03, de: "Zimmer", pos: noun, article: das, plural: Zimmer, uz: "xona", ex_de: "Die Wohnung hat zwei Zimmer.", ex_uz: "Kvartira ikki xonali."}
+  - {id: u05-c04, de: "Küche", pos: noun, article: die, plural: Küchen, uz: "oshxona", ex_de: "Die Küche ist hell.", ex_uz: "Oshxona yorugʻ."}
+  - {id: u05-c05, de: "Bad", pos: noun, article: das, plural: Bäder, uz: "hammom, vannaxona", ex_de: "Das Bad ist klein.", ex_uz: "Vannaxona kichik."}
+  - {id: u05-c06, de: "Schlafzimmer", pos: noun, article: das, plural: Schlafzimmer, uz: "yotoqxona", ex_de: "Das Schlafzimmer ist dunkel.", ex_uz: "Yotoqxona qorongʻi."}
+  - {id: u05-c07, de: "Wohnzimmer", pos: noun, article: das, plural: Wohnzimmer, uz: "mehmonxona (umumiy xona)", ex_de: "Das Wohnzimmer ist gemütlich.", ex_uz: "Mehmonxona shinam."}
+  - {id: u05-c08, de: "Flur", pos: noun, article: der, plural: Flure, uz: "dahliz", ex_de: "Hier ist der Flur.", ex_uz: "Mana bu dahliz."}
+  - {id: u05-c09, de: "Balkon", pos: noun, article: der, plural: Balkone, uz: "balkon", ex_de: "Der Balkon ist klein, aber schön.", ex_uz: "Balkon kichik, lekin chiroyli."}
+  - {id: u05-c10, de: "Garten", pos: noun, article: der, plural: Gärten, uz: "bogʻ, hovli", ex_de: "Der Garten ist groß.", ex_uz: "Bogʻ katta."}
+  - {id: u05-c11, de: "Tisch", pos: noun, article: der, plural: Tische, uz: "stol", ex_de: "Der Tisch ist modern.", ex_uz: "Stol zamonaviy."}
+  - {id: u05-c12, de: "Stuhl", pos: noun, article: der, plural: Stühle, uz: "stul", ex_de: "Die Stühle sind bequem.", ex_uz: "Stullar qulay."}
+  - {id: u05-c13, de: "Bett", pos: noun, article: das, plural: Betten, uz: "karavot", ex_de: "Das Bett ist neu.", ex_uz: "Karavot yangi."}
+  - {id: u05-c14, de: "Schrank", pos: noun, article: der, plural: Schränke, uz: "shkaf", ex_de: "Der Schrank ist zu groß.", ex_uz: "Shkaf juda katta."}
+  - {id: u05-c15, de: "Sofa", pos: noun, article: das, plural: Sofas, uz: "divan", ex_de: "Das Sofa ist billig.", ex_uz: "Divan arzon."}
+  - {id: u05-c16, de: "Lampe", pos: noun, article: die, plural: Lampen, uz: "chiroq", ex_de: "Die Lampe ist schön.", ex_uz: "Chiroq chiroyli."}
+  - {id: u05-c17, de: "Regal", pos: noun, article: das, plural: Regale, uz: "javon", ex_de: "Das Regal kostet vierzig Euro.", ex_uz: "Javon qirq yevro turadi."}
+  - {id: u05-c18, de: "Teppich", pos: noun, article: der, plural: Teppiche, uz: "gilam", ex_de: "Der Teppich ist aus Usbekistan.", ex_uz: "Gilam Oʻzbekistondan."}
+  - {id: u05-c19, de: "Kühlschrank", pos: noun, article: der, plural: Kühlschränke, uz: "muzlatgich", ex_de: "Der Kühlschrank ist alt.", ex_uz: "Muzlatgich eski."}
+  - {id: u05-c20, de: "Fenster", pos: noun, article: das, plural: Fenster, uz: "deraza", ex_de: "Das Zimmer hat zwei Fenster.", ex_uz: "Xonada ikkita deraza bor."}
+  - {id: u05-c21, de: "Tür", pos: noun, article: die, plural: Türen, uz: "eshik", ex_de: "Die Tür ist hier.", ex_uz: "Eshik mana bu yerda."}
+  - {id: u05-c22, de: "groß", pos: adj, uz: "katta", ex_de: "Das Haus ist groß.", ex_uz: "Uy katta."}
+  - {id: u05-c23, de: "klein", pos: adj, uz: "kichik", ex_de: "Die Küche ist klein.", ex_uz: "Oshxona kichik."}
+  - {id: u05-c24, de: "hell", pos: adj, uz: "yorugʻ", ex_de: "Das Wohnzimmer ist hell.", ex_uz: "Mehmonxona yorugʻ."}
+  - {id: u05-c25, de: "dunkel", pos: adj, uz: "qorongʻi", ex_de: "Der Flur ist dunkel.", ex_uz: "Dahliz qorongʻi."}
+  - {id: u05-c26, de: "modern", pos: adj, uz: "zamonaviy", ex_de: "Die Küche ist modern.", ex_uz: "Oshxona zamonaviy."}
+  - {id: u05-c27, de: "schön", pos: adj, uz: "chiroyli", ex_de: "Die Wohnung ist schön.", ex_uz: "Kvartira chiroyli."}
+  - {id: u05-c28, de: "teuer", pos: adj, uz: "qimmat", ex_de: "Das Sofa ist teuer.", ex_uz: "Divan qimmat."}
+  - {id: u05-c29, de: "billig", pos: adj, uz: "arzon", ex_de: "Der Stuhl ist billig.", ex_uz: "Stul arzon."}
+  - {id: u05-c30, de: "bequem", pos: adj, uz: "qulay", ex_de: "Das Bett ist bequem.", ex_uz: "Karavot qulay."}
+  - {id: u05-c31, de: "gemütlich", pos: adj, uz: "shinam", ex_de: "Mein Zimmer ist klein, aber gemütlich.", ex_uz: "Xonam kichik, lekin shinam."}
+  - {id: u05-c32, de: "Miete", pos: noun, article: die, plural: Mieten, uz: "ijara haqi", ex_de: "Die Miete ist fünfhundert Euro.", ex_uz: "Ijara haqi besh yuz yevro."}
+  - {id: u05-c33, de: "Quadratmeter", pos: noun, article: der, plural: Quadratmeter, uz: "kvadrat metr (m²)", ex_de: "Die Wohnung hat vierzig Quadratmeter.", ex_uz: "Kvartira qirq kvadrat metr."}
+  - {id: u05-c34, de: "Stock", pos: noun, article: der, plural: null, uz: "qavat", ex_de: "Ich wohne im dritten Stock.", ex_uz: "Men toʻrtinchi qavatda yashayman.", note: "Germaniyada birinchi qavat – Erdgeschoss, shuning uchun im dritten Stock = oʻzbekcha 4-qavat. Koʻplik: Stockwerke."}
+  - {id: u05-c35, de: "Es gibt …", pos: phrase, uz: "… bor", ex_de: "Es gibt ein Fenster.", ex_uz: "Bitta deraza bor.", note: "es gibt dan keyin tushum kelishigi (6-darsda): Es gibt einen Balkon."}
+  - {id: u05-c36, de: "hier – da", pos: adv, uz: "bu yerda – u yerda", ex_de: "Hier ist die Küche und da ist das Bad.", ex_uz: "Mana bu yerda oshxona, u yerda esa vannaxona."}
+  - {id: u05-c37, de: "Wie ist die Wohnung?", pos: phrase, uz: "Kvartira qanday?", ex_de: "Wie ist die Wohnung? – Klein, aber schön.", ex_uz: "Kvartira qanday? – Kichik, lekin chiroyli."}
+
+extra:
+  - {id: u05-e01, de: "Erdgeschoss", pos: noun, article: das, plural: Erdgeschosse, uz: "birinchi (yer) qavat", ex_de: "Die Wohnung ist im Erdgeschoss.", ex_uz: "Kvartira birinchi qavatda."}
+  - {id: u05-e02, de: "Keller", pos: noun, article: der, plural: Keller, uz: "yertoʻla", ex_de: "Der Keller ist dunkel.", ex_uz: "Yertoʻla qorongʻi."}
+  - {id: u05-e03, de: "Aufzug", pos: noun, article: der, plural: Aufzüge, uz: "lift", ex_de: "Ist hier ein Aufzug?", ex_uz: "Bu yerda lift bormi?"}
+  - {id: u05-e04, de: "Waschmaschine", pos: noun, article: die, plural: Waschmaschinen, uz: "kir yuvish mashinasi", ex_de: "Die Waschmaschine ist neu.", ex_uz: "Kir yuvish mashinasi yangi."}
+  - {id: u05-e05, de: "Herd", pos: noun, article: der, plural: Herde, uz: "plita", ex_de: "Der Herd ist modern.", ex_uz: "Plita zamonaviy."}
+  - {id: u05-e06, de: "Waschbecken", pos: noun, article: das, plural: Waschbecken, uz: "qoʻl yuvgich", ex_de: "Das Waschbecken ist klein.", ex_uz: "Qoʻl yuvgich kichik."}
+  - {id: u05-e07, de: "Dusche", pos: noun, article: die, plural: Duschen, uz: "dush", ex_de: "Die Dusche ist im Bad.", ex_uz: "Dush vannaxonada."}
+  - {id: u05-e08, de: "Badewanne", pos: noun, article: die, plural: Badewannen, uz: "vanna", ex_de: "Die Badewanne ist groß.", ex_uz: "Vanna katta."}
+  - {id: u05-e09, de: "Spiegel", pos: noun, article: der, plural: Spiegel, uz: "oyna, koʻzgu", ex_de: "Der Spiegel ist groß.", ex_uz: "Koʻzgu katta."}
+  - {id: u05-e10, de: "Nebenkosten", pos: noun, article: die, plural: null, uz: "kommunal xarajatlar", ex_de: "Die Nebenkosten sind hundert Euro.", ex_uz: "Kommunal xarajatlar yuz yevro.", note: "Faqat koʻplikda."}
+  - {id: u05-e11, de: "möbliert", pos: adj, uz: "jihozlangan", ex_de: "Das Zimmer ist möbliert.", ex_uz: "Xona jihozlangan."}
+  - {id: u05-e12, de: "ruhig", pos: adj, uz: "tinch, sokin", ex_de: "Die Wohnung ist ruhig.", ex_uz: "Kvartira tinch."}
+  - {id: u05-e13, de: "laut", pos: adj, uz: "shovqinli", ex_de: "Die Straße ist laut.", ex_uz: "Koʻcha shovqinli."}
+  - {id: u05-e14, de: "Vermieter", pos: noun, article: der, plural: Vermieter, female: Vermieterin, female_plural: Vermieterinnen, uz: "uy egasi (ijaraga beruvchi)", ex_de: "Der Vermieter heißt Herr Schulz.", ex_uz: "Uy egasining ismi janob Shuls."}
+  - {id: u05-e15, de: "Hochhaus", pos: noun, article: das, plural: Hochhäuser, uz: "koʻp qavatli uy", ex_de: "Das Hochhaus ist modern.", ex_uz: "Koʻp qavatli uy zamonaviy."}
+  - {id: u05-e16, de: "Sessel", pos: noun, article: der, plural: Sessel, uz: "kreslo", ex_de: "Der Sessel ist bequem.", ex_uz: "Kreslo qulay."}

@@ -1,0 +1,249 @@
+unit: 3
+
+intro:
+  uz: >-
+    Bu darsda nemischa sonlarni 0 dan 1000 gacha oʻrganasiz: telefon raqamini aytish,
+    yoshni aytish va narxlarni tushunish uchun. telc imtihonining tinglash qismida sonlar
+    koʻp uchraydi. Grammatika: haben feʼli va nemischa sonlarning tuzilishi
+    (einundzwanzig = „bir va yigirma“).
+
+texts:
+  - id: u03-t1
+    section: texts
+    type: dialog
+    title_de: Im Kursbüro
+    title_uz: Kurs ofisida
+    situation_uz: Lang xonim Azizning maʼlumotlarini anketaga yozmoqda.
+    lines:
+      - {speaker: Frau Lang, de: "Guten Tag, Herr Karimov! Wie alt sind Sie?", uz: "Xayrli kun, janob Karimov! Necha yoshdasiz?"}
+      - {speaker: Aziz, de: "Ich bin vierundzwanzig Jahre alt.", uz: "Yigirma toʻrt yoshdaman."}
+      - {speaker: Frau Lang, de: "Danke. Und wie ist Ihre Telefonnummer?", uz: "Rahmat. Telefon raqamingiz qanday?"}
+      - {speaker: Aziz, de: "Meine Handynummer ist null – eins – sieben – sechs, zwei – drei – vier – fünf – acht – neun – null.", uz: "Mobil raqamim: nol – bir – yetti – olti, ikki – uch – toʻrt – besh – sakkiz – toʻqqiz – nol."}
+      - {speaker: Frau Lang, de: "Wie bitte? Noch einmal, bitte.", uz: "Nima dedingiz? Yana bir marta, iltimos."}
+      - {speaker: Aziz, de: "Null – eins – sieben – sechs, zwei – drei – vier – fünf – acht – neun – null.", uz: "Nol – bir – yetti – olti, ikki – uch – toʻrt – besh – sakkiz – toʻqqiz – nol."}
+      - {speaker: Frau Lang, de: "Ich schreibe … Die Zahl hier – ist das eine Eins oder eine Sieben?", uz: "Yozyapman … Mana bu son – bir mi yoki yetti mi?"}
+      - {speaker: Aziz, de: "Das ist eine Sieben.", uz: "Bu yetti."}
+      - {speaker: Frau Lang, de: "Danke. Haben Sie auch eine E-Mail-Adresse?", uz: "Rahmat. Elektron pochtangiz ham bormi?"}
+      - {speaker: Aziz, de: "Ja: aziz Punkt karimov at mail Punkt uz.", uz: "Ha: aziz nuqta karimov et mail nuqta uz."}
+      - {speaker: Frau Lang, de: "So, ist alles richtig?", uz: "Xoʻsh, hammasi toʻgʻrimi?"}
+      - {speaker: Aziz, de: "Ja, die Nummer ist richtig. Danke!", uz: "Ha, raqam toʻgʻri. Rahmat!"}
+    form:
+      title: Anmeldung – Deutschkurs A1
+      fields:
+        - {label: Name, value: Aziz Karimov}
+        - {label: Alter, value: "24"}
+        - {label: Handynummer, value: "0176 2345890"}
+        - {label: E-Mail, value: aziz.karimov@mail.uz}
+    glossary:
+      - {de: "oder", uz: "yoki"}
+      - {de: "Punkt", uz: "nuqta (.)"}
+      - {de: "at", uz: "@ belgisi"}
+      - {de: "alles", uz: "hammasi"}
+
+  - id: u03-t2
+    section: texts
+    type: dialog
+    title_de: Wie alt bist du?
+    title_uz: Necha yoshdasan?
+    situation_uz: Tanaffusda Malika va Tom gaplashmoqda.
+    lines:
+      - {speaker: Tom, de: "Malika, wie alt bist du?", uz: "Malika, necha yoshdasan?"}
+      - {speaker: Malika, de: "Ich bin sechzehn. Und du?", uz: "Oʻn olti yoshdaman. Sen-chi?"}
+      - {speaker: Tom, de: "Ich bin einundzwanzig. Sardor ist zwanzig, und Anna ist dreißig.", uz: "Men yigirma bir yoshdaman. Sardor yigirmada, Anna esa oʻttiz yoshda."}
+      - {speaker: Malika, de: "Dreißig? Das ist falsch! Anna ist jung.", uz: "Oʻttiz? Notoʻgʻri! Anna yosh-ku."}
+      - {speaker: Tom, de: "Nein, das ist richtig. Anna ist dreißig – und jung!", uz: "Yoʻq, toʻgʻri. Anna oʻttiz yoshda – va yosh!"}
+      - {speaker: Malika, de: "Und Frau Weber? Wie alt ist sie?", uz: "Veber xonim-chi? U necha yoshda?"}
+      - {speaker: Tom, de: "Vielleicht vierzig?", uz: "Balki qirqdadir?"}
+      - {speaker: Malika, de: "Hast du ein Handy?", uz: "Telefoning bormi?"}
+      - {speaker: Tom, de: "Ja. Meine Handynummer ist null – eins – fünf – neun, elf – zwölf – neunzehn.", uz: "Ha. Mobil raqamim: nol – bir – besh – toʻqqiz, oʻn bir – oʻn ikki – oʻn toʻqqiz."}
+      - {speaker: Malika, de: "Elf, zwölf, neunzehn – super! Ich schreibe die Nummer.", uz: "Oʻn bir, oʻn ikki, oʻn toʻqqiz – zoʻr! Raqamni yozib olyapman."}
+    glossary:
+      - {de: "vielleicht", uz: "balki"}
+      - {de: "meine", uz: "mening (4-darsda)"}
+
+  - id: u03-t3
+    section: texts
+    type: dialog
+    title_de: Wie viel kostet das?
+    title_uz: Bu qancha turadi?
+    situation_uz: Aziz telefon doʻkonida sotuvchi bilan gaplashmoqda.
+    lines:
+      - {speaker: Aziz, de: "Entschuldigung, wie viel kostet das Handy?", uz: "Kechirasiz, bu telefon qancha turadi?"}
+      - {speaker: Verkäuferin, de: "Das Handy hier? Das kostet tausend Euro. Es ist neu.", uz: "Mana bu telefonmi? U ming yevro turadi. Yangi."}
+      - {speaker: Aziz, de: "Tausend Euro! Das ist zu viel. Und das Handy da?", uz: "Ming yevro! Bu juda qimmat. Anavi telefon-chi?"}
+      - {speaker: Verkäuferin, de: "Das kostet hundert Euro.", uz: "U yuz yevro turadi."}
+      - {speaker: Aziz, de: "Hundert Euro – gut! Und wie viel kostet eine Handykarte?", uz: "Yuz yevro – yaxshi! SIM-karta qancha turadi?"}
+      - {speaker: Verkäuferin, de: "Zehn Euro und fünfzig Cent.", uz: "Oʻn yevro ellik sent."}
+      - {speaker: Aziz, de: "Und ein Kaffee?", uz: "Bitta qahva-chi?"}
+      - {speaker: Verkäuferin, de: "Neunzig Cent.", uz: "Toʻqson sent."}
+      - {speaker: Aziz, de: "Gut. Das Handy, die Handykarte und ein Kaffee, bitte.", uz: "Yaxshi. Telefon, SIM-karta va bitta qahva, iltimos."}
+    glossary:
+      - {de: "die Verkäuferin", uz: "sotuvchi (ayol)"}
+      - {de: "hier / da", uz: "mana bu / anavi (5-darsda)"}
+      - {de: "zu viel", uz: "juda koʻp, juda qimmat"}
+      - {de: "die Handykarte", uz: "SIM-karta"}
+      - {de: "der Kaffee", uz: "qahva (6-darsda)"}
+
+  - id: u03-t4
+    section: extra
+    type: reading
+    title_de: Zahlen im Deutschkurs
+    title_uz: Kursdagi sonlar
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Im Deutschkurs sind zwölf Teilnehmer.", uz: "Nemis tili kursida oʻn ikki ishtirokchi bor."}
+      - {de: "Sardor ist Student. Er ist zwanzig. Malika ist Schülerin, sie ist sechzehn – sie ist noch nicht erwachsen.", uz: "Sardor talaba. U yigirma yoshda. Malika maktab oʻquvchisi, u oʻn olti yoshda – u hali voyaga yetmagan."}
+      - {de: "Frau Petrova ist Rentnerin. Sie ist siebenundsechzig. Ihre Familie lebt in Taschkent. Taschkent hat ungefähr drei Millionen Menschen.", uz: "Petrova xonim nafaqaxoʻr. U oltmish yetti yoshda. Uning oilasi Toshkentda yashaydi. Toshkentda taxminan uch million odam bor."}
+      - {de: "Frau Weber hat ein Baby. Das Baby ist ein Jahr alt.", uz: "Veber xonimning chaqalogʻi bor. Chaqaloq bir yoshda."}
+      - {de: "Die Lieblingszahl von Sardor ist sieben. Das ist auch seine Glückszahl.", uz: "Sardorning sevimli soni – yetti. Bu uning omadli soni ham."}
+      - {de: "Im Kurs zählen wir auf Deutsch: eins, zwei, drei … Wir rechnen auch: Zwölf plus acht ist zwanzig. Zwanzig minus elf ist neun.", uz: "Kursda nemischa sanaymiz: bir, ikki, uch … Hisoblaymiz ham: oʻn ikkiga sakkizni qoʻshsa – yigirma. Yigirmadan oʻn birni ayirsa – toʻqqiz."}
+    glossary:
+      - {de: "noch nicht", uz: "hali … emas"}
+      - {de: "Ihre / seine", uz: "uning (ayol) / uning (erkak) (4-darsda)"}
+      - {de: "die Menschen", uz: "odamlar"}
+
+  - id: u03-t5
+    section: extra
+    type: dialog
+    title_de: Eine Nachricht
+    title_uz: Ovozli xabar
+    situation_uz: Qoʻshimcha matn. Paul Braunlar oilasiga qoʻngʻiroq qiladi, lekin hech kim javob bermaydi.
+    lines:
+      - {speaker: Anrufbeantworter, de: "Hier ist der Anrufbeantworter von Familie Braun. Bitte sprechen Sie nach dem Ton.", uz: "Bu Braunlar oilasining ovozli pochtasi. Iltimos, signaldan keyin gapiring."}
+      - {speaker: Paul, de: "Hallo, hier ist Paul. Ich habe eine Nachricht für Herrn Braun: Der Kurs kostet genau dreihundert Euro.", uz: "Salom, bu Paul. Janob Braun uchun xabarim bor: kurs aniq uch yuz yevro turadi."}
+      - {speaker: Paul, de: "Meine Nummer: Die Vorwahl ist null – drei – null, und dann vier – fünf – sechs – sieben. Tschüs!", uz: "Raqamim: kodi nol – uch – nol, keyin toʻrt – besh – olti – yetti. Xayr!"}
+    glossary:
+      - {de: "nach dem Ton", uz: "signaldan keyin"}
+      - {de: "für Herrn Braun", uz: "janob Braun uchun"}
+      - {de: "und dann", uz: "keyin esa"}
+
+grammar:
+  - title_uz: "haben feʼli"
+    explanation_uz: >-
+      haben – „…i bor“, „ega boʻlmoq“. Oʻzbek tilida „Mening telefonim bor“ deymiz, nemis tilida
+      esa feʼl bilan: Ich habe ein Handy. Diqqat: yosh haben bilan emas, sein bilan aytiladi –
+      Ich bin 20 Jahre alt.
+    table:
+      header: [olmosh, haben]
+      rows:
+        - [ich, habe]
+        - [du, hast]
+        - [er / sie / es, hat]
+        - [wir, haben]
+        - [ihr, habt]
+        - [sie / Sie, haben]
+  - title_uz: "Sonlarning tuzilishi"
+    explanation_uz: >-
+      13–19: birlar + zehn (dreizehn). 20–90: -zig (zwanzig, vierzig), faqat dreißig – ß bilan.
+      21–99: birlar + und + oʻnlar, bitta soʻz qilib yoziladi: einundzwanzig (21),
+      siebenundvierzig (47). 100 dan yuqori: hundert + son: hundertzwanzig (120),
+      dreihundertfünfzig (350).
+    table:
+      header: [son, nemischa, tuzilishi]
+      rows:
+        - ["16", sechzehn, sech(s) + zehn]
+        - ["21", einundzwanzig, ein + und + zwanzig]
+        - ["35", fünfunddreißig, fünf + und + dreißig]
+        - ["120", hundertzwanzig, hundert + zwanzig]
+        - ["350", dreihundertfünfzig, drei + hundert + fünfzig]
+
+exercises:
+  - id: u03-x1
+    text: u03-t1
+    type: choice
+    instruction_uz: Matnni tinglang va toʻgʻri javobni tanlang.
+    items:
+      - {de: "Aziz ist … Jahre alt.", options: ["24", "42", "14"], answer: "24"}
+      - {de: "Die Handynummer von Aziz ist …", options: ["0176 2345890", "0167 2345890", "0176 2354890"], answer: "0176 2345890"}
+      - {de: "Hat Aziz eine E-Mail-Adresse?", options: [Ja, Nein], answer: Ja}
+
+  - id: u03-x2
+    text: u03-t2
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Malika ist sechzehn.", answer: true}
+      - {de: "Tom ist zwanzig.", answer: false}
+      - {de: "Anna ist dreißig.", answer: true}
+      - {de: "Tom hat ein Handy.", answer: true}
+
+  - id: u03-x3
+    text: u03-t3
+    type: match
+    instruction_uz: Narxlarni moslang.
+    pairs:
+      - {left: "das Handy (neu)", right: "1000 €"}
+      - {left: "das Handy da", right: "100 €"}
+      - {left: "die Handykarte", right: "10,50 €"}
+      - {left: "ein Kaffee", right: "0,90 €"}
+
+  - id: u03-x4
+    type: gap
+    instruction_uz: haben feʼlining toʻgʻri shaklini yozing.
+    items:
+      - {de: "Ich ___ ein Handy.", answer: habe}
+      - {de: "Du ___ zwei Handys.", answer: hast}
+      - {de: "Malika ___ eine E-Mail-Adresse.", answer: hat}
+      - {de: "Wir ___ eine Telefonnummer.", answer: haben}
+      - {de: "___ ihr ein Handy?", answer: Habt}
+      - {de: "___ Sie eine E-Mail-Adresse?", answer: Haben}
+
+  - id: u03-x5
+    type: match
+    instruction_uz: Soʻz va raqamni moslang.
+    pairs:
+      - {left: zwölf, right: "12"}
+      - {left: siebzehn, right: "17"}
+      - {left: einundzwanzig, right: "21"}
+      - {left: dreißig, right: "30"}
+      - {left: sechzig, right: "60"}
+      - {left: hundert, right: "100"}
+
+  - id: u03-x6
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [alt, Wie, du, bist], answer: "Wie alt bist du?"}
+      - {words: [Jahre, bin, alt, Ich, zwanzig], answer: "Ich bin zwanzig Jahre alt."}
+      - {words: ["Wie viel", kostet, das], answer: "Wie viel kostet das?"}
+      - {words: [Ihre, ist, Wie, Telefonnummer], answer: "Wie ist Ihre Telefonnummer?"}
+
+  - id: u03-x7
+    section: telc
+    type: choice
+    instruction_uz: >-
+      telc Hören, 1-qism. Ovozli xabarni tinglang va toʻgʻri javobni tanlang.
+    source_de: >-
+      Hallo, hier ist Olga. Ich bin im Deutschkurs. Meine Handynummer ist null – eins – fünf –
+      zwei, drei – acht – sieben – vier – sechs – neun. Der Kurs kostet dreihundertzwanzig Euro.
+      Tschüs!
+    items:
+      - {de: "Die Handynummer von Olga ist …", options: ["0152 387469", "0125 387469", "0152 378469"], answer: "0152 387469"}
+      - {de: "Der Kurs kostet …", options: ["320 €", "230 €", "302 €"], answer: "320 €"}
+
+  - id: u03-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism. Juftlikda kartadagi soʻz bilan savol bering va javob bering.
+    cues: ["Alter?", "Handy?", "Telefonnummer?", "E-Mail?"]
+    model_de: "Wie alt bist du? – Ich bin neunzehn. Hast du ein Handy? – Ja. Wie ist deine Telefonnummer? – Null – eins – sieben – sechs, drei – vier – fünf – zwei – acht – eins."
+    model_uz: "Necha yoshdasan? – Oʻn toʻqqiz yoshdaman. Telefoning bormi? – Ha. Telefon raqaming qanday? – Nol – bir – yetti – olti, uch – toʻrt – besh – ikki – sakkiz – bir."
+
+  - id: u03-x9
+    text: u03-t4
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Sardor ist Schüler.", answer: false}
+      - {de: "Frau Petrova ist Rentnerin.", answer: true}
+      - {de: "Zwanzig minus elf ist neun.", answer: true}
+
+  - id: u03-x10
+    text: u03-t4
+    type: gap
+    instruction_uz: "Qoʻshimcha mashq: hisoblang va sonni soʻz bilan yozing."
+    items:
+      - {de: "drei plus vier = ___", answer: sieben}
+      - {de: "zehn minus zwei = ___", answer: acht}
+      - {de: "zwanzig plus zehn = ___", answer: dreißig}
