@@ -7,7 +7,7 @@
 | 3 | A1 | **Raqamlar va aloqa maʼlumotlari** (Zahlen und Kontakte) | Sonlar 0–1000; haben feʼli; yoshni aytish | Hören 1: Zahlen in kurzen Ansagen |
 | 4 | A1 | **Oila** (Meine Familie) | Egalik artikllari (bosh kelishik); otlarning koʻplik shakli | Sprechen 2: Informationen zur Person erfragen |
 | 5 | A1 | **Uy va jihozlar** (Wohnen) | Aniq va noaniq artikl; otning jinsi; sein dan keyingi sifat | Lesen 1: kurze Anzeigen (Wohnung) |
-| 6 | A1 | **Ovqat va ichimliklar** (Essen und Trinken) | Tushum kelishigi; möchten (xohlamoq) | Sprechen 3: um etwas bitten |
+| 6 | A1 | **Ovqat va ichimliklar** (Essen und Trinken) | Tushum kelishigi (einen, den); möchten va mögen | Sprechen 3: um etwas bitten |
 | 7 | A1 | **Xarid qilish** (Einkaufen) | nicht va kein bilan inkor; miqdor ifodalari; narxlar | Hören 2: Durchsagen im Geschäft |
 | 8 | A1 | **Kun tartibi** (Mein Tag) | Ajraladigan feʼllar; soat; vaqt predloglari | Lesen 2: Öffnungszeiten und Schilder |
 | 9 | A1 | **Boʻsh vaqt va qiziqishlar** (Freizeit) | Unlisi oʻzgaradigan feʼllar; gern – lieber – am liebsten | Sprechen 2: Fragen zu Alltag und Freizeit |

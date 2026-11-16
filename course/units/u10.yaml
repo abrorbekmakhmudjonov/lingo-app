@@ -1,0 +1,56 @@
+unit: 10
+core:
+  - {id: u10-c01, de: "können", pos: verb, forms: "kann, hat gekonnt", uz: "qila olmoq, …-a olmoq", ex_de: "Ich kann am Mittwoch kommen.", ex_uz: "Chorshanba kuni kela olaman.", note: "ich kann, du kannst, er kann – ich va er shakli bir xil. Ikkinchi feʼl gap oxirida, infinitivda."}
+  - {id: u10-c02, de: "wollen", pos: verb, forms: "will, hat gewollt", uz: "istamoq, …moqchi boʻlmoq", ex_de: "Ich will Deutsch lernen.", ex_uz: "Men nemis tilini oʻrganmoqchiman.", note: "ich will, du willst, er will. möchten – xushmuomalaroq."}
+  - {id: u10-c03, de: "müssen", pos: verb, forms: "muss, hat gemusst", uz: "…ishi kerak, majbur boʻlmoq", ex_de: "Ich muss heute arbeiten.", ex_uz: "Bugun ishlashim kerak.", note: "ich muss, du musst, er muss."}
+  - {id: u10-c04, de: "Termin", pos: noun, article: der, plural: Termine, uz: "belgilangan uchrashuv vaqti (shifokor, idora)", ex_de: "Ich habe am Montag einen Termin.", ex_uz: "Dushanba kuni qabulga yozilganman."}
+  - {id: u10-c05, de: "Zeit", pos: noun, article: die, plural: Zeiten, uz: "vaqt", ex_de: "Hast du morgen Zeit?", ex_uz: "Ertaga vaqting bormi?"}
+  - {id: u10-c06, de: "Kalender", pos: noun, article: der, plural: Kalender, uz: "kalendar, taqvim", ex_de: "Mein Kalender ist voll.", ex_uz: "Taqvimim toʻla (vaqtim yoʻq)."}
+  - {id: u10-c07, de: "Monat", pos: noun, article: der, plural: Monate, uz: "oy", ex_de: "Der Kurs dauert drei Monate.", ex_uz: "Kurs uch oy davom etadi."}
+  - {id: u10-c08, de: "Januar – Dezember", pos: phrase, uz: "yanvar – dekabr", ex_de: "Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember", ex_uz: "yanvar, fevral, mart, aprel, may, iyun, iyul, avgust, sentabr, oktabr, noyabr, dekabr", note: "Hamma oylar der: der Mai. Oy bilan: im Mai – mayda."}
+  - {id: u10-c09, de: "absagen", pos: verb, forms: "sagt ab, hat abgesagt", uz: "bekor qilmoq", ex_de: "Ich muss den Termin absagen.", ex_uz: "Uchrashuvni bekor qilishim kerak."}
+  - {id: u10-c10, de: "anrufen", pos: verb, forms: "ruft an, hat angerufen", uz: "qoʻngʻiroq qilmoq", ex_de: "Ich rufe dich morgen an.", ex_uz: "Ertaga senga qoʻngʻiroq qilaman.", note: "Akkusativ bilan: Ich rufe meine Mutter an."}
+  - {id: u10-c11, de: "abholen", pos: verb, forms: "holt ab, hat abgeholt", uz: "kelib olib ketmoq", ex_de: "Kannst du mich abholen?", ex_uz: "Meni kelib olib keta olasanmi?"}
+  - {id: u10-c12, de: "mitkommen", pos: verb, forms: "kommt mit, ist mitgekommen", uz: "birga bormoq/kelmoq", ex_de: "Kommst du mit?", ex_uz: "Biz bilan borasanmi?"}
+  - {id: u10-c13, de: "besuchen", pos: verb, forms: "besucht, hat besucht", uz: "mehmonga bormoq, yoʻqlamoq", ex_de: "Am Samstag besuche ich meine Oma.", ex_uz: "Shanba kuni buvimnikiga boraman.", note: "be- ajralmaydi: ich besuche."}
+  - {id: u10-c14, de: "warten", pos: verb, forms: "wartet, hat gewartet", uz: "kutmoq", ex_de: "Ich warte schon zwanzig Minuten.", ex_uz: "Yigirma daqiqadan beri kutyapman."}
+  - {id: u10-c15, de: "einladen", pos: verb, forms: "lädt ein, hat eingeladen", uz: "taklif qilmoq", ex_de: "Ich lade dich ein.", ex_uz: "Seni taklif qilaman.", note: "a → ä: du lädst ein, er lädt ein."}
+  - {id: u10-c16, de: "Einladung", pos: noun, article: die, plural: Einladungen, uz: "taklif; taklifnoma", ex_de: "Danke für die Einladung!", ex_uz: "Taklifingiz uchun rahmat!"}
+  - {id: u10-c17, de: "Geburtstag", pos: noun, article: der, plural: Geburtstage, uz: "tugʻilgan kun", ex_de: "Heute habe ich Geburtstag.", ex_uz: "Bugun mening tugʻilgan kunim.", note: "Alles Gute zum Geburtstag! – Tugʻilgan kuning bilan!"}
+  - {id: u10-c18, de: "Party", pos: noun, article: die, plural: Partys, uz: "bazm, kecha", ex_de: "Die Party ist am Samstag.", ex_uz: "Bazm shanba kuni."}
+  - {id: u10-c19, de: "passen", pos: verb, forms: "passt, hat gepasst", uz: "toʻgʻri kelmoq, mos kelmoq", ex_de: "Um drei passt gut.", ex_uz: "Soat uch yaxshi toʻgʻri keladi."}
+  - {id: u10-c20, de: "frei", pos: adj, uz: "boʻsh, band emas", ex_de: "Am Sonntag bin ich frei.", ex_uz: "Yakshanba kuni boʻshman."}
+  - {id: u10-c21, de: "wann", pos: adv, uz: "qachon", ex_de: "Wann hast du Zeit?", ex_uz: "Qachon vaqting bor?"}
+  - {id: u10-c22, de: "jetzt", pos: adv, uz: "hozir", ex_de: "Ich habe jetzt keine Zeit.", ex_uz: "Hozir vaqtim yoʻq."}
+  - {id: u10-c23, de: "noch", pos: adv, uz: "hali, yana", ex_de: "Ich muss noch putzen.", ex_uz: "Hali uy tozalashim kerak."}
+  - {id: u10-c24, de: "schon", pos: adv, uz: "allaqachon, …dan beri", ex_de: "Es ist schon acht Uhr!", ex_uz: "Soat allaqachon sakkiz boʻldi!"}
+  - {id: u10-c25, de: "vielleicht", pos: adv, uz: "balki", ex_de: "Vielleicht kann ich am Freitag.", ex_uz: "Balki juma kuni qila olarman."}
+  - {id: u10-c26, de: "Tut mir leid.", pos: phrase, uz: "Kechirasiz. / Afsusdaman.", ex_de: "Tut mir leid, das geht nicht.", ex_uz: "Afsuski, iloji yoʻq."}
+  - {id: u10-c27, de: "Kein Problem!", pos: phrase, uz: "Muammo yoʻq!", ex_de: "Ich komme später. – Kein Problem!", ex_uz: "Kechroq kelaman. – Muammo yoʻq!"}
+  - {id: u10-c28, de: "Das geht. / Das geht nicht.", pos: phrase, uz: "Boʻladi. / Iloji yoʻq.", ex_de: "Am Montag? – Ja, das geht.", ex_uz: "Dushanbadami? – Ha, boʻladi."}
+  - {id: u10-c29, de: "Um wie viel Uhr?", pos: phrase, uz: "Soat nechada?", ex_de: "Um wie viel Uhr fängt der Film an?", ex_uz: "Film soat nechada boshlanadi?"}
+  - {id: u10-c30, de: "nächste Woche", pos: phrase, uz: "kelasi hafta", ex_de: "Nächste Woche habe ich Zeit.", ex_uz: "Kelasi hafta vaqtim bor."}
+  - {id: u10-c31, de: "Treffpunkt", pos: noun, article: der, plural: Treffpunkte, uz: "uchrashuv joyi", ex_de: "Der Treffpunkt ist der Bahnhof.", ex_uz: "Uchrashuv joyi – vokzal."}
+  - {id: u10-c32, de: "Hausaufgabe", pos: noun, article: die, plural: Hausaufgaben, uz: "uy vazifasi", ex_de: "Ich muss noch Hausaufgaben machen.", ex_uz: "Hali uy vazifasini qilishim kerak."}
+  - {id: u10-c33, de: "putzen", pos: verb, forms: "putzt, hat geputzt", uz: "tozalamoq", ex_de: "Am Samstag putze ich die Wohnung.", ex_uz: "Shanba kuni kvartirani tozalayman."}
+  - {id: u10-c34, de: "Plan", pos: noun, article: der, plural: Pläne, uz: "reja", ex_de: "Was ist dein Plan für Samstag?", ex_uz: "Shanbaga rejang qanday?"}
+  - {id: u10-c35, de: "gleich", pos: adv, uz: "hozir, darhol", ex_de: "Der Bus kommt gleich.", ex_uz: "Avtobus hozir keladi."}
+  - {id: u10-c36, de: "Bis dann!", pos: phrase, uz: "Koʻrishguncha!", ex_de: "Also, am Freitag um sieben. Bis dann!", ex_uz: "Demak, juma kuni soat yettida. Koʻrishguncha!"}
+
+extra:
+  - {id: u10-e01, de: "Zahnarzt", pos: noun, article: der, plural: Zahnärzte, female: Zahnärztin, female_plural: Zahnärztinnen, uz: "tish shifokori", ex_de: "Der Zahnarzt hat am Montag Zeit.", ex_uz: "Tish shifokori dushanba kuni boʻsh."}
+  - {id: u10-e02, de: "Praxis", pos: noun, article: die, plural: Praxen, uz: "shifokor qabulxonasi (klinika)", ex_de: "Die Praxis ist am Mittwoch geschlossen.", ex_uz: "Klinika chorshanba kuni yopiq."}
+  - {id: u10-e03, de: "verschieben", pos: verb, forms: "verschiebt, hat verschoben", uz: "boshqa vaqtga koʻchirmoq", ex_de: "Können wir den Termin verschieben?", ex_uz: "Uchrashuvni boshqa vaqtga koʻchira olamizmi?"}
+  - {id: u10-e04, de: "feiern", pos: verb, forms: "feiert, hat gefeiert", uz: "bayram qilmoq, nishonlamoq", ex_de: "Wir feiern am Samstag.", ex_uz: "Shanba kuni nishonlaymiz."}
+  - {id: u10-e05, de: "Feier", pos: noun, article: die, plural: Feiern, uz: "bayram, tantana", ex_de: "Die Feier fängt um acht an.", ex_uz: "Tantana soat sakkizda boshlanadi."}
+  - {id: u10-e06, de: "Geschenk", pos: noun, article: das, plural: Geschenke, uz: "sovgʻa", ex_de: "Das Geschenk ist für Malika.", ex_uz: "Sovgʻa Malika uchun."}
+  - {id: u10-e07, de: "Gast", pos: noun, article: der, plural: Gäste, uz: "mehmon", ex_de: "Wir haben zehn Gäste.", ex_uz: "Bizda oʻnta mehmon bor."}
+  - {id: u10-e08, de: "Überraschung", pos: noun, article: die, plural: Überraschungen, uz: "kutilmagan sovgʻa, syurpriz", ex_de: "Die Party ist eine Überraschung!", ex_uz: "Bazm – syurpriz!"}
+  - {id: u10-e09, de: "Ferien", pos: noun, article: die, plural: null, uz: "taʼtil (maktab, universitet)", ex_de: "Die Ferien sind im Juli.", ex_uz: "Taʼtil iyulda.", note: "Faqat koʻplikda."}
+  - {id: u10-e10, de: "Urlaub", pos: noun, article: der, plural: Urlaube, uz: "taʼtil (ishdan), dam olish", ex_de: "Ich habe zwei Wochen Urlaub.", ex_uz: "Ikki hafta taʼtilim bor."}
+  - {id: u10-e11, de: "Mailbox", pos: noun, article: die, plural: Mailboxen, uz: "ovozli pochta", ex_de: "Hier ist die Mailbox von Anna.", ex_uz: "Bu Annaning ovozli pochtasi."}
+  - {id: u10-e12, de: "zurückrufen", pos: verb, forms: "ruft zurück, hat zurückgerufen", uz: "qayta qoʻngʻiroq qilmoq", ex_de: "Ich rufe gleich zurück.", ex_uz: "Hozir qayta qoʻngʻiroq qilaman."}
+  - {id: u10-e13, de: "Wochentag", pos: noun, article: der, plural: Wochentage, uz: "hafta kuni", ex_de: "Welcher Wochentag ist heute?", ex_uz: "Bugun haftaning qaysi kuni?"}
+  - {id: u10-e14, de: "bestimmt", pos: adv, uz: "albatta, aniq", ex_de: "Ich komme bestimmt!", ex_uz: "Albatta kelaman!"}
+  - {id: u10-e15, de: "dringend", pos: adj, uz: "shoshilinch", ex_de: "Es ist dringend!", ex_uz: "Bu shoshilinch!"}
+  - {id: u10-e16, de: "Datum", pos: noun, article: das, plural: Daten, uz: "sana", ex_de: "Welches Datum ist heute?", ex_uz: "Bugun nechanchi sana?"}

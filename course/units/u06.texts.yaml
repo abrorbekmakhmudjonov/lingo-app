@@ -1,0 +1,275 @@
+unit: 6
+
+intro:
+  uz: >-
+    Bu darsda kafe va restoranda buyurtma berishni, nimani yaxshi koʻrishingizni aytishni va
+    menyuni oʻqishni oʻrganasiz. Grammatika: tushum kelishigi (Akkusativ) – faqat erkak jinsidagi
+    soʻzlar oʻzgaradi: der → den, ein → einen (Ich nehme den Salat. Ich möchte einen Kaffee.).
+    Yana: möchten (xushmuomala „xohlayman“) va mögen (yoqtiraman).
+
+texts:
+  - id: u06-t1
+    section: texts
+    type: dialog
+    title_de: Einen Kaffee, bitte!
+    title_uz: Bitta qahva, iltimos!
+    situation_uz: Anna va Malika kafeda. Ofitsiant buyurtma olmoqda.
+    lines:
+      - {speaker: Anna, de: "Das Café ist schön, oder?", uz: "Kafe chiroyli, shunday emasmi?"}
+      - {speaker: Kellner, de: "Guten Tag! Hier ist die Speisekarte. Was möchten Sie trinken?", uz: "Xayrli kun! Mana menyu. Nima ichasizlar?"}
+      - {speaker: Anna, de: "Ich möchte einen Kaffee mit Milch, bitte.", uz: "Menga sutli qahva, iltimos."}
+      - {speaker: Malika, de: "Ich habe Durst. Ich nehme ein Glas Wasser und einen Tee.", uz: "Chanqadim. Menga bir stakan suv va choy."}
+      - {speaker: Kellner, de: "Eine Tasse Tee oder ein Kännchen?", uz: "Bir finjonmi yoki choynakdami?"}
+      - {speaker: Malika, de: "Ein Kännchen, bitte. Ich trinke sehr gern Tee!", uz: "Choynakda, iltimos. Men choyni juda yaxshi koʻraman!"}
+      - {speaker: Kellner, de: "Möchten Sie auch etwas essen? Der Kuchen ist heute sehr lecker.", uz: "Biror narsa yeysizlarmi? Bugun pirog juda mazali."}
+      - {speaker: Anna, de: "Ja, ich habe Hunger. Ich nehme den Apfelkuchen.", uz: "Ha, qornim och. Olma pirogini olaman."}
+      - {speaker: Malika, de: "Und ich möchte einen Saft. Haben Sie Orangensaft?", uz: "Men sharbat ham xohlayman. Apelsin sharbatingiz bormi?"}
+      - {speaker: Kellner, de: "Ja, natürlich.", uz: "Ha, albatta."}
+      - {speaker: Anna, de: "Entschuldigung! Zahlen, bitte!", uz: "Kechirasiz! Hisobni keltiring, iltimos!"}
+      - {speaker: Kellner, de: "Zusammen oder getrennt?", uz: "Birga toʻlaysizlarmi yoki alohida?"}
+      - {speaker: Anna, de: "Zusammen. Ich bezahle heute.", uz: "Birga. Bugun men toʻlayman."}
+      - {speaker: Kellner, de: "Das macht vierzehn Euro sechzig.", uz: "Hammasi oʻn toʻrt yevro oltmish sent."}
+      - {speaker: Anna, de: "Fünfzehn Euro. Stimmt so!", uz: "Oʻn besh yevro. Qaytimi kerak emas!"}
+    glossary:
+      - {de: "mit Milch", uz: "sutli (mit – bilan, 12-darsda)"}
+      - {de: "das Kännchen", uz: "kichik choynak"}
+      - {de: "etwas", uz: "biror narsa"}
+      - {de: "heute", uz: "bugun"}
+      - {de: "der Apfelkuchen / der Orangensaft", uz: "olma pirogi / apelsin sharbati"}
+      - {de: "natürlich", uz: "albatta"}
+      - {de: "bezahlen", uz: "toʻlamoq"}
+      - {de: "Das macht …", uz: "Hammasi …"}
+      - {de: "Stimmt so!", uz: "Qaytimi kerak emas!"}
+
+  - id: u06-t2
+    section: texts
+    type: dialog
+    title_de: Was isst du gern?
+    title_uz: Nimani yeyishni yoqtirasan?
+    situation_uz: Aziz va Tom tanaffusda ovqat haqida gaplashmoqda.
+    lines:
+      - {speaker: Tom, de: "Aziz, was isst du zum Frühstück?", uz: "Aziz, nonushtaga nima yeysan?"}
+      - {speaker: Aziz, de: "Ich esse Brot, Butter und Käse. Und ich esse ein Ei. Ich trinke Tee – natürlich!", uz: "Non, sariyogʻ va pishloq yeyman. Bitta tuxum ham yeyman. Choy ichaman – albatta!"}
+      - {speaker: Tom, de: "In Deutschland isst man oft Brötchen.", uz: "Germaniyada koʻpincha bulochka yeyishadi."}
+      - {speaker: Aziz, de: "Ja, die Brötchen hier sind lecker! Und was isst du gern?", uz: "Ha, bu yerdagi bulochkalar mazali! Sen nimani yaxshi koʻrasan?"}
+      - {speaker: Tom, de: "Ich mag Fisch und Hähnchen. Ich esse auch gern Kartoffeln und Salat. Aber ich esse nicht so gern Fleisch.", uz: "Men baliq va tovuqni yaxshi koʻraman. Kartoshka va salatni ham yoqtiraman. Lekin goʻshtni unchalik yoqtirmayman."}
+      - {speaker: Aziz, de: "Wirklich? In Usbekistan essen wir sehr viel Fleisch. Plov – das ist Reis, Fleisch, Möhren und Zwiebeln.", uz: "Rostdanmi? Oʻzbekistonda biz juda koʻp goʻsht yeymiz. Palov – bu guruch, goʻsht, sabzi va piyoz."}
+      - {speaker: Tom, de: "Lecker! Und Gemüse? Esst ihr auch Gemüse?", uz: "Mazali! Sabzavot-chi? Sabzavot ham yeysizlarmi?"}
+      - {speaker: Aziz, de: "Ja, sehr gern. Das Mittagessen ist oft Suppe und Salat. Und das Abendessen ist groß – die Familie isst zusammen.", uz: "Ha, juda yaxshi koʻramiz. Tushlikda koʻpincha shoʻrva va salat boʻladi. Kechki ovqat esa mazmunli – butun oila birga ovqatlanadi."}
+      - {speaker: Tom, de: "Und Obst?", uz: "Meva-chi?"}
+      - {speaker: Aziz, de: "Oh, das Obst aus Usbekistan ist super! Die Äpfel, die Melonen … Magst du Melonen?", uz: "Oh, Oʻzbekiston mevalari zoʻr! Olmalar, qovunlar … Qovunni yoqtirasanmi?"}
+      - {speaker: Tom, de: "Ja, sehr!", uz: "Ha, juda!"}
+    glossary:
+      - {de: "zum Frühstück", uz: "nonushtaga"}
+      - {de: "man", uz: "(umumiy shaxs) odamlar; isst man – yeyishadi"}
+      - {de: "oft", uz: "koʻpincha"}
+      - {de: "nicht so gern", uz: "unchalik yoqtirmay"}
+      - {de: "wirklich", uz: "rostdan, haqiqatan"}
+      - {de: "viel", uz: "koʻp"}
+      - {de: "der Plov", uz: "palov"}
+      - {de: "die Melone, die Melonen", uz: "qovun"}
+
+  - id: u06-t3
+    section: texts
+    type: dialog
+    title_de: Im Restaurant Samarkand
+    title_uz: „Samarqand“ restoranida
+    situation_uz: Karimovlar oilasi restoranda. Avval menyuni oʻqing.
+    form:
+      title: Restaurant Samarkand – Speisekarte
+      fields:
+        - {label: Suppe des Tages, value: "4,50 €"}
+        - {label: Salat, value: "5,90 €"}
+        - {label: Fisch mit Reis, value: "13,50 €"}
+        - {label: Hähnchen mit Kartoffeln, value: "11,80 €"}
+        - {label: Plov, value: "12,00 €"}
+        - {label: Eis, value: "3,50 €"}
+        - {label: "Wasser (0,5 l)", value: "2,80 €"}
+        - {label: "Tee (Kanne)", value: "3,00 €"}
+    lines:
+      - {speaker: Kellnerin, de: "Guten Abend! Hier ist die Speisekarte. Möchten Sie etwas trinken?", uz: "Xayrli kech! Mana menyu. Biror narsa ichasizlarmi?"}
+      - {speaker: Herr Karimov, de: "Ja, eine Flasche Wasser und eine Kanne Tee, bitte.", uz: "Ha, bir shisha suv va bir choynak choy, iltimos."}
+      - {speaker: Kellnerin, de: "Gern. Und was möchten Sie essen?", uz: "Mamnuniyat bilan. Nima yeysizlar?"}
+      - {speaker: Frau Karimova, de: "Ich nehme die Suppe und den Salat.", uz: "Men shoʻrva va salat olaman."}
+      - {speaker: Herr Karimov, de: "Ich möchte den Fisch mit Reis.", uz: "Men guruchli baliq xohlayman."}
+      - {speaker: Laylo, de: "Und ich nehme das Hähnchen mit Kartoffeln!", uz: "Men esa kartoshkali tovuq olaman!"}
+      - {speaker: Kellnerin, de: "Und der Plov? Er ist sehr gut hier!", uz: "Palov-chi? Bu yerda palov juda yaxshi!"}
+      - {speaker: Herr Karimov, de: "Nein, danke. Meine Mutter macht Plov – er ist besser!", uz: "Yoʻq, rahmat. Onam palov qiladi – uniki yaxshiroq!"}
+      - {speaker: Kellnerin, de: "Hier, bitte. Guten Appetit!", uz: "Marhamat. Yoqimli ishtaha!"}
+      - {speaker: Familie Karimov, de: "Danke!", uz: "Rahmat!"}
+      - {speaker: Laylo, de: "Mama, das Hähnchen ist sehr lecker! Und ich möchte ein Eis!", uz: "Oyi, tovuq juda mazali! Men muzqaymoq ham xohlayman!"}
+      - {speaker: Frau Karimova, de: "Die Suppe ist auch gut. Das Restaurant ist toll.", uz: "Shoʻrva ham yaxshi. Restoran ajoyib ekan."}
+    glossary:
+      - {de: "Suppe des Tages", uz: "kunning shoʻrvasi"}
+      - {de: "die Flasche / die Kanne", uz: "shisha / choynak"}
+      - {de: "macht", uz: "qiladi, tayyorlaydi (machen – 9-darsda)"}
+      - {de: "besser", uz: "yaxshiroq"}
+      - {de: "toll", uz: "ajoyib, zoʻr"}
+
+  - id: u06-t4
+    section: extra
+    type: reading
+    title_de: Essen in Deutschland und in Usbekistan
+    title_uz: Germaniya va Oʻzbekistonda ovqatlanish
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "In Usbekistan ist Tee sehr wichtig. Man trinkt Tee ohne Zucker. In Deutschland trinken viele Menschen Kaffee.", uz: "Oʻzbekistonda choy juda muhim. Choyni shakarsiz ichishadi. Germaniyada esa koʻp odamlar qahva ichadi."}
+      - {de: "Das Brot in Deutschland ist oft dunkel. In Usbekistan isst man Non – es ist rund und hell.", uz: "Germaniyada non koʻpincha qora boʻladi. Oʻzbekistonda esa non yumaloq va oq boʻladi."}
+      - {de: "Plov ist mit Rindfleisch oder Lammfleisch. Lagman ist eine Suppe mit Nudeln, Tomaten und Fleisch. Sie ist oft ein bisschen scharf.", uz: "Palov mol yoki qoʻy goʻshtidan tayyorlanadi. Lagʻmon – makaron, pomidor va goʻshtli shoʻrva. U koʻpincha biroz achchiq boʻladi."}
+      - {de: "In Deutschland essen viele Menschen Schweinefleisch. Muslime essen kein Schweinefleisch. Sie fragen: „Ist das Fleisch halal?“", uz: "Germaniyada koʻp odamlar choʻchqa goʻshti yeydi. Musulmonlar choʻchqa goʻshti yemaydi. Ular soʻrashadi: „Bu goʻsht halolmi?“"}
+      - {de: "Die Kinder in Deutschland und in Usbekistan mögen Eis und Schokolade. Süß ist super!", uz: "Germaniyada ham, Oʻzbekistonda ham bolalar muzqaymoq va shokoladni yaxshi koʻradi. Shirinlik – zoʻr!"}
+      - {de: "Im Restaurant sagt man zum Kellner oder zur Kellnerin: „Zahlen, bitte!“ Und man gibt oft fünf oder zehn Prozent Trinkgeld.", uz: "Restoranda ofitsiantga „Hisob, iltimos!“ deyishadi. Odatda besh yoki oʻn foiz choychaqa beriladi."}
+    glossary:
+      - {de: "wichtig", uz: "muhim"}
+      - {de: "ohne", uz: "…siz (ohne Zucker – shakarsiz)"}
+      - {de: "rund", uz: "yumaloq"}
+      - {de: "die Muslime", uz: "musulmonlar"}
+      - {de: "kein", uz: "hech qanday … emas (7-darsda)"}
+      - {de: "fragen", uz: "soʻramoq"}
+      - {de: "im Restaurant / zum Kellner", uz: "restoranda / ofitsiantga (Dativ – keyinroq)"}
+      - {de: "das Trinkgeld, das Prozent", uz: "choychaqa, foiz"}
+
+  - id: u06-t5
+    section: extra
+    type: dialog
+    title_de: Das Abendessen ist fertig!
+    title_uz: Kechki ovqat tayyor!
+    situation_uz: Qoʻshimcha dialog. Tom Azizning uyida mehmon. Aziz palov pishirdi.
+    lines:
+      - {speaker: Aziz, de: "Tom, das Abendessen ist fertig! Hier ist ein Teller für dich.", uz: "Tom, kechki ovqat tayyor! Mana senga tarelka."}
+      - {speaker: Tom, de: "Danke! Brauche ich eine Gabel oder einen Löffel?", uz: "Rahmat! Menga sanchqi kerakmi yoki qoshiq?"}
+      - {speaker: Aziz, de: "Für Plov nimmt man einen Löffel. Ein Messer brauchst du nicht.", uz: "Palovni qoshiq bilan yeyishadi. Senga pichoq kerak emas."}
+      - {speaker: Tom, de: "Mmm, der Plov ist sehr lecker! Ist er scharf?", uz: "Mmm, palov juda mazali! Achchiqmi?"}
+      - {speaker: Aziz, de: "Nein, er ist nicht scharf. Möchtest du noch Salat? Das ist Achichuk – Tomaten und Zwiebeln.", uz: "Yoʻq, achchiq emas. Yana salat xohlaysanmi? Bu achchiqchuchuk – pomidor va piyoz."}
+      - {speaker: Tom, de: "Gern! Ist da Salz drin?", uz: "Mamnuniyat bilan! Unda tuz bormi?"}
+      - {speaker: Aziz, de: "Ja, ein bisschen. Und jetzt Tee – mit Zucker?", uz: "Ha, ozgina. Endi choy – shakar bilanmi?"}
+      - {speaker: Tom, de: "Nein, danke. Aber ich möchte ein Stück Kuchen. Er ist so süß!", uz: "Yoʻq, rahmat. Lekin bir boʻlak pirog xohlayman. U juda shirin!"}
+    glossary:
+      - {de: "fertig", uz: "tayyor"}
+      - {de: "für dich", uz: "sen uchun"}
+      - {de: "brauchen", uz: "kerak boʻlmoq (7-darsda)"}
+      - {de: "noch", uz: "yana"}
+      - {de: "drin", uz: "ichida"}
+      - {de: "jetzt", uz: "endi, hozir"}
+      - {de: "ein Stück", uz: "bir boʻlak"}
+
+grammar:
+  - title_uz: "Tushum kelishigi (Akkusativ)"
+    explanation_uz: >-
+      Kimni? Nimani? savoliga javob boʻladigan soʻz Akkusativda turadi: Ich nehme den Salat.
+      Faqat erkak jinsi (der) oʻzgaradi: der → den, ein → einen. die, das va koʻplik
+      oʻzgarmaydi. Akkusativ talab qiladigan feʼllar: haben, nehmen, möchten, essen, trinken,
+      mögen, es gibt.
+    table:
+      header: [jins, "Nominativ (kim? nima?)", "Akkusativ (kimni? nimani?)"]
+      rows:
+        - [der, "der / ein Salat", "den / einen Salat"]
+        - [die, "die / eine Suppe", "die / eine Suppe"]
+        - [das, "das / ein Ei", "das / ein Ei"]
+        - [koʻplik, "die / – Äpfel", "die / – Äpfel"]
+  - title_uz: "möchten va mögen"
+    explanation_uz: >-
+      möchten – xushmuomala „xohlayman“: kafeda, doʻkonda buyurtma uchun. mögen – umuman
+      yoqtirish: Ich mag Fisch. Diqqat: er/sie/es shaklida oxirida -t yoʻq: er möchte, sie mag.
+    table:
+      header: [shaxs, möchten, mögen]
+      rows:
+        - [ich, möchte, mag]
+        - [du, möchtest, magst]
+        - [er/sie/es, möchte, mag]
+        - [wir, möchten, mögen]
+        - [ihr, möchtet, mögt]
+        - [sie/Sie, möchten, mögen]
+
+exercises:
+  - id: u06-x1
+    text: u06-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Anna trinkt Kaffee mit Milch.", answer: true}
+      - {de: "Malika hat Hunger.", answer: false}
+      - {de: "Anna nimmt den Apfelkuchen.", answer: true}
+      - {de: "Malika bezahlt.", answer: false}
+
+  - id: u06-x2
+    text: u06-t2
+    type: sort
+    instruction_uz: "Kim nimani yaxshi koʻradi? Aziz yoki Tom?"
+    groups:
+      Aziz: [Tee, Plov, Fleisch, Melonen]
+      Tom: [Fisch, Hähnchen, Kartoffeln]
+
+  - id: u06-x3
+    type: sort
+    instruction_uz: "Ovqat yoki ichimlik? Soʻzlarni ikki guruhga ajrating."
+    groups:
+      essen: [Brot, Käse, Suppe, Reis, Apfel, Kuchen]
+      trinken: [Wasser, Tee, Kaffee, Saft, Milch]
+
+  - id: u06-x4
+    type: gap
+    instruction_uz: "einen, eine yoki ein?"
+    items:
+      - {de: "Ich möchte ___ Kaffee.", answer: einen}
+      - {de: "Ich nehme ___ Suppe.", answer: eine}
+      - {de: "Möchtest du ___ Ei?", answer: ein}
+      - {de: "Wir nehmen ___ Salat.", answer: einen}
+      - {de: "Ich möchte ___ Glas Wasser.", answer: ein}
+      - {de: "Tom möchte ___ Tasse Tee.", answer: eine}
+
+  - id: u06-x5
+    type: choice
+    instruction_uz: "Toʻgʻri artiklni tanlang."
+    items:
+      - {de: "Ich nehme ___ Fisch.", options: [der, den], answer: den}
+      - {de: "___ Fisch ist lecker.", options: [Der, Den], answer: Der}
+      - {de: "Möchtest du ___ Apfel?", options: [ein, einen], answer: einen}
+      - {de: "Ich mag ___ Suppe hier.", options: [die, den], answer: die}
+
+  - id: u06-x6
+    type: gap
+    instruction_uz: "möchten feʼlini toʻgʻri shaklda yozing."
+    items:
+      - {de: "Was ___ du trinken?", answer: möchtest}
+      - {de: "Anna ___ einen Kaffee.", answer: möchte}
+      - {de: "Wir ___ zahlen.", answer: möchten}
+      - {de: "Ich ___ ein Eis.", answer: möchte}
+
+  - id: u06-x7
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [möchte, einen, Ich, Tee], answer: "Ich möchte einen Tee."}
+      - {words: [Sie, möchten, Was], answer: "Was möchten Sie?"}
+      - {words: [Hunger, habe, Ich], answer: "Ich habe Hunger."}
+      - {words: [gern, Fisch, isst, Tom], answer: "Tom isst gern Fisch."}
+
+  - id: u06-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 3-qism. Kartadagi rasmga qarab iltimos qiling. Sherigingiz javob beradi.
+    cues: ["Wasser", "Speisekarte", "Kaffee", "Brötchen"]
+    model_de: "Ein Glas Wasser, bitte. – Ja, gern. / Die Speisekarte, bitte. – Hier, bitte. / Ich möchte einen Kaffee, bitte. – Gern. Mit Milch? / Haben Sie Brötchen? – Ja, hier, bitte."
+    model_uz: "Bir stakan suv, iltimos. – Mamnuniyat bilan. / Menyuni bering, iltimos. – Marhamat. / Menga qahva, iltimos. – Mamnuniyat bilan. Sutlimi? / Bulochkangiz bormi? – Ha, marhamat."
+
+  - id: u06-x9
+    section: telc
+    type: choice
+    text: u06-t3
+    instruction_uz: "telc Lesen tayyorgarlik. Menyuni oʻqing va toʻgʻri javobni tanlang."
+    items:
+      - {de: "Der Fisch mit Reis kostet …", options: ["13,50 €", "11,80 €", "12,00 €"], answer: "13,50 €"}
+      - {de: "Das ist billig:", options: [Eis, Plov, Salat], answer: Eis}
+      - {de: "Herr Karimov nimmt …", options: [den Plov, den Fisch, die Suppe], answer: den Fisch}
+
+  - id: u06-x10
+    text: u06-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "In Usbekistan trinkt man Tee mit Zucker.", answer: false}
+      - {de: "Lagman ist eine Suppe.", answer: true}
+      - {de: "Das Brot in Deutschland ist oft dunkel.", answer: true}

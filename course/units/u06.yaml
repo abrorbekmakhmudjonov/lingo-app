@@ -1,0 +1,64 @@
+unit: 6
+core:
+  - {id: u06-c01, de: "essen", pos: verb, forms: "isst, hat gegessen", uz: "yemoq", ex_de: "Ich esse gern Reis.", ex_uz: "Men guruchni yaxshi koʻraman.", note: "du isst, er isst – unli oʻzgaradi (9-darsda batafsil)."}
+  - {id: u06-c02, de: "trinken", pos: verb, forms: "trinkt, hat getrunken", uz: "ichmoq", ex_de: "Wir trinken Tee.", ex_uz: "Biz choy ichamiz."}
+  - {id: u06-c03, de: "möchten", pos: verb, forms: "möchte, –", uz: "xohlamoq (xushmuomala shakl)", ex_de: "Ich möchte einen Kaffee, bitte.", ex_uz: "Menga bitta qahva, iltimos.", note: "ich möchte, du möchtest, er/sie möchte – er/sie shaklida -t yoʻq!"}
+  - {id: u06-c04, de: "nehmen", pos: verb, forms: "nimmt, hat genommen", uz: "olmoq (buyurtma qilmoq)", ex_de: "Ich nehme die Suppe.", ex_uz: "Men shoʻrva olaman.", note: "du nimmst, er nimmt – unli oʻzgaradi."}
+  - {id: u06-c05, de: "mögen", pos: verb, forms: "mag, hat gemocht", uz: "yoqtirmoq, yaxshi koʻrmoq", ex_de: "Ich mag Fisch.", ex_uz: "Men baliqni yaxshi koʻraman.", note: "ich mag, du magst, er/sie mag."}
+  - {id: u06-c06, de: "Brot", pos: noun, article: das, plural: Brote, uz: "non", ex_de: "Das Brot ist frisch.", ex_uz: "Non yangi."}
+  - {id: u06-c07, de: "Brötchen", pos: noun, article: das, plural: Brötchen, uz: "bulochka (kichik non)", ex_de: "Ich nehme zwei Brötchen.", ex_uz: "Ikkita bulochka olaman."}
+  - {id: u06-c08, de: "Butter", pos: noun, article: die, plural: null, uz: "sariyogʻ", ex_de: "Ich esse Brot mit Butter.", ex_uz: "Non bilan sariyogʻ yeyman."}
+  - {id: u06-c09, de: "Käse", pos: noun, article: der, plural: null, uz: "pishloq", ex_de: "Der Käse ist lecker.", ex_uz: "Pishloq mazali."}
+  - {id: u06-c10, de: "Ei", pos: noun, article: das, plural: Eier, uz: "tuxum", ex_de: "Ich möchte ein Ei.", ex_uz: "Bitta tuxum xohlayman."}
+  - {id: u06-c11, de: "Fleisch", pos: noun, article: das, plural: null, uz: "goʻsht", ex_de: "Wir essen viel Fleisch.", ex_uz: "Biz koʻp goʻsht yeymiz."}
+  - {id: u06-c12, de: "Fisch", pos: noun, article: der, plural: Fische, uz: "baliq", ex_de: "Der Fisch ist frisch.", ex_uz: "Baliq yangi."}
+  - {id: u06-c13, de: "Hähnchen", pos: noun, article: das, plural: Hähnchen, uz: "tovuq (goʻshti)", ex_de: "Ich nehme das Hähnchen.", ex_uz: "Men tovuq olaman."}
+  - {id: u06-c14, de: "Reis", pos: noun, article: der, plural: null, uz: "guruch", ex_de: "Plov ist Reis und Fleisch.", ex_uz: "Palov – guruch va goʻsht."}
+  - {id: u06-c15, de: "Kartoffel", pos: noun, article: die, plural: Kartoffeln, uz: "kartoshka", ex_de: "Tom isst gern Kartoffeln.", ex_uz: "Tom kartoshkani yaxshi koʻradi."}
+  - {id: u06-c16, de: "Gemüse", pos: noun, article: das, plural: null, uz: "sabzavot", ex_de: "Das Gemüse ist frisch.", ex_uz: "Sabzavotlar yangi.", note: "Nemischa birlikda: das Gemüse."}
+  - {id: u06-c17, de: "Obst", pos: noun, article: das, plural: null, uz: "meva", ex_de: "Obst ist gesund.", ex_uz: "Meva foydali.", note: "Nemischa birlikda: das Obst."}
+  - {id: u06-c18, de: "Apfel", pos: noun, article: der, plural: Äpfel, uz: "olma", ex_de: "Ich möchte einen Apfel.", ex_uz: "Bitta olma xohlayman."}
+  - {id: u06-c19, de: "Salat", pos: noun, article: der, plural: Salate, uz: "salat", ex_de: "Ich nehme einen Salat.", ex_uz: "Men salat olaman."}
+  - {id: u06-c20, de: "Suppe", pos: noun, article: die, plural: Suppen, uz: "shoʻrva", ex_de: "Die Suppe ist heiß.", ex_uz: "Shoʻrva issiq."}
+  - {id: u06-c21, de: "Kuchen", pos: noun, article: der, plural: Kuchen, uz: "pirog, tort", ex_de: "Der Kuchen ist sehr lecker.", ex_uz: "Pirog juda mazali."}
+  - {id: u06-c22, de: "Wasser", pos: noun, article: das, plural: null, uz: "suv", ex_de: "Ein Glas Wasser, bitte.", ex_uz: "Bir stakan suv, iltimos."}
+  - {id: u06-c23, de: "Tee", pos: noun, article: der, plural: Tees, uz: "choy", ex_de: "In Usbekistan trinkt man viel Tee.", ex_uz: "Oʻzbekistonda koʻp choy ichiladi."}
+  - {id: u06-c24, de: "Kaffee", pos: noun, article: der, plural: Kaffees, uz: "qahva", ex_de: "Möchten Sie einen Kaffee?", ex_uz: "Qahva ichasizmi?"}
+  - {id: u06-c25, de: "Milch", pos: noun, article: die, plural: null, uz: "sut", ex_de: "Ich trinke Kaffee mit Milch.", ex_uz: "Men sutli qahva ichaman."}
+  - {id: u06-c26, de: "Saft", pos: noun, article: der, plural: Säfte, uz: "sharbat", ex_de: "Ich möchte einen Saft.", ex_uz: "Menga sharbat bering."}
+  - {id: u06-c27, de: "Frühstück", pos: noun, article: das, plural: Frühstücke, uz: "nonushta", ex_de: "Das Frühstück ist fertig!", ex_uz: "Nonushta tayyor!"}
+  - {id: u06-c28, de: "Mittagessen", pos: noun, article: das, plural: Mittagessen, uz: "tushlik", ex_de: "Das Mittagessen ist oft Suppe.", ex_uz: "Tushlikda koʻpincha shoʻrva boʻladi."}
+  - {id: u06-c29, de: "Abendessen", pos: noun, article: das, plural: Abendessen, uz: "kechki ovqat", ex_de: "Das Abendessen ist groß.", ex_uz: "Kechki ovqat mazmunli boʻladi."}
+  - {id: u06-c30, de: "Hunger", pos: noun, article: der, plural: null, uz: "ochlik", ex_de: "Ich habe Hunger.", ex_uz: "Qornim och."}
+  - {id: u06-c31, de: "Durst", pos: noun, article: der, plural: null, uz: "chanqoq", ex_de: "Hast du Durst?", ex_uz: "Chanqadingmi?"}
+  - {id: u06-c32, de: "lecker", pos: adj, uz: "mazali", ex_de: "Der Plov ist sehr lecker!", ex_uz: "Palov juda mazali!"}
+  - {id: u06-c33, de: "Glas", pos: noun, article: das, plural: Gläser, uz: "stakan", ex_de: "Zwei Gläser Saft, bitte.", ex_uz: "Ikki stakan sharbat, iltimos."}
+  - {id: u06-c34, de: "Tasse", pos: noun, article: die, plural: Tassen, uz: "finjon, chashka", ex_de: "Eine Tasse Kaffee, bitte.", ex_uz: "Bir finjon qahva, iltimos."}
+  - {id: u06-c35, de: "gern", pos: adv, uz: "mamnuniyat bilan; yoqtirib", ex_de: "Ich trinke gern Tee.", ex_uz: "Men choy ichishni yaxshi koʻraman.", note: "feʼl + gern = … ni yoqtiraman. Ja, gern! = Ha, mamnuniyat bilan!"}
+  - {id: u06-c36, de: "Speisekarte", pos: noun, article: die, plural: Speisekarten, uz: "menyu (taomnoma)", ex_de: "Die Speisekarte, bitte.", ex_uz: "Menyuni bering, iltimos."}
+  - {id: u06-c37, de: "Café", pos: noun, article: das, plural: Cafés, uz: "kafe", ex_de: "Das Café ist gemütlich.", ex_uz: "Kafe shinam."}
+  - {id: u06-c38, de: "Restaurant", pos: noun, article: das, plural: Restaurants, uz: "restoran", ex_de: "Das Restaurant ist teuer.", ex_uz: "Restoran qimmat."}
+  - {id: u06-c39, de: "Was möchten Sie?", pos: phrase, uz: "Nima xohlaysiz?", ex_de: "Guten Tag! Was möchten Sie?", ex_uz: "Xayrli kun! Nima xohlaysiz?"}
+  - {id: u06-c40, de: "Zahlen, bitte!", pos: phrase, uz: "Hisob, iltimos!", ex_de: "Entschuldigung! Zahlen, bitte!", ex_uz: "Kechirasiz! Hisobni keltiring, iltimos!"}
+  - {id: u06-c41, de: "Guten Appetit!", pos: phrase, uz: "Yoqimli ishtaha!", ex_de: "Guten Appetit! – Danke, gleichfalls!", ex_uz: "Yoqimli ishtaha! – Rahmat, sizga ham!"}
+
+extra:
+  - {id: u06-e01, de: "Kellner", pos: noun, article: der, plural: Kellner, female: Kellnerin, female_plural: Kellnerinnen, uz: "ofitsiant", ex_de: "Der Kellner bringt die Speisekarte.", ex_uz: "Ofitsiant menyuni olib keladi."}
+  - {id: u06-e02, de: "Zucker", pos: noun, article: der, plural: null, uz: "shakar", ex_de: "Tee mit Zucker, bitte.", ex_uz: "Shakarli choy, iltimos."}
+  - {id: u06-e03, de: "Salz", pos: noun, article: das, plural: null, uz: "tuz", ex_de: "Die Suppe braucht Salz.", ex_uz: "Shoʻrvaga tuz kerak."}
+  - {id: u06-e04, de: "Nudeln", pos: noun, article: die, plural: null, uz: "makaron, lagʻmon", ex_de: "Lagman ist eine Suppe mit Nudeln.", ex_uz: "Lagʻmon – makaronli shoʻrva.", note: "Faqat koʻplikda."}
+  - {id: u06-e05, de: "Tomate", pos: noun, article: die, plural: Tomaten, uz: "pomidor", ex_de: "Die Tomaten sind frisch.", ex_uz: "Pomidorlar yangi."}
+  - {id: u06-e06, de: "Zwiebel", pos: noun, article: die, plural: Zwiebeln, uz: "piyoz", ex_de: "Plov braucht viele Zwiebeln.", ex_uz: "Palovga koʻp piyoz kerak."}
+  - {id: u06-e07, de: "Möhre", pos: noun, article: die, plural: Möhren, uz: "sabzi", ex_de: "Die Möhren sind gelb.", ex_uz: "Sabzilar sariq.", note: "Germaniyada sabzi asosan qizil-toʻq sariq; oʻzbek palovi uchun sariq sabzi (gelbe Möhren) ham sotiladi."}
+  - {id: u06-e08, de: "Schokolade", pos: noun, article: die, plural: Schokoladen, uz: "shokolad", ex_de: "Die Kinder mögen Schokolade.", ex_uz: "Bolalar shokoladni yaxshi koʻradi."}
+  - {id: u06-e09, de: "Eis", pos: noun, article: das, plural: null, uz: "muzqaymoq; muz", ex_de: "Ein Eis, bitte!", ex_uz: "Bitta muzqaymoq, iltimos!"}
+  - {id: u06-e10, de: "Messer", pos: noun, article: das, plural: Messer, uz: "pichoq", ex_de: "Das Messer ist hier.", ex_uz: "Pichoq mana bu yerda."}
+  - {id: u06-e11, de: "Gabel", pos: noun, article: die, plural: Gabeln, uz: "sanchqi", ex_de: "Ich brauche eine Gabel.", ex_uz: "Menga sanchqi kerak."}
+  - {id: u06-e12, de: "Löffel", pos: noun, article: der, plural: Löffel, uz: "qoshiq", ex_de: "Ich brauche einen Löffel.", ex_uz: "Menga qoshiq kerak."}
+  - {id: u06-e13, de: "Teller", pos: noun, article: der, plural: Teller, uz: "likopcha, tarelka", ex_de: "Der Teller ist leer.", ex_uz: "Tarelka boʻsh."}
+  - {id: u06-e14, de: "süß", pos: adj, uz: "shirin", ex_de: "Der Kuchen ist sehr süß.", ex_uz: "Pirog juda shirin."}
+  - {id: u06-e15, de: "scharf", pos: adj, uz: "achchiq (qalampirli)", ex_de: "Die Suppe ist scharf.", ex_uz: "Shoʻrva achchiq."}
+  - {id: u06-e16, de: "Rindfleisch", pos: noun, article: das, plural: null, uz: "mol goʻshti", ex_de: "Das Rindfleisch ist frisch.", ex_uz: "Mol goʻshti yangi."}
+  - {id: u06-e17, de: "Lammfleisch", pos: noun, article: das, plural: null, uz: "qoʻy goʻshti", ex_de: "Lammfleisch ist teuer.", ex_uz: "Qoʻy goʻshti qimmat."}
+  - {id: u06-e18, de: "Schweinefleisch", pos: noun, article: das, plural: null, uz: "choʻchqa goʻshti", ex_de: "Ist das Schweinefleisch?", ex_uz: "Bu choʻchqa goʻshtimi?"}
+  - {id: u06-e19, de: "halal", pos: adj, uz: "halol", ex_de: "Ist das Fleisch halal?", ex_uz: "Bu goʻsht halolmi?"}

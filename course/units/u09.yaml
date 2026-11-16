@@ -1,0 +1,56 @@
+unit: 9
+core:
+  - {id: u09-c01, de: "lesen", pos: verb, forms: "liest, hat gelesen", uz: "oʻqimoq", ex_de: "Malika liest gern.", ex_uz: "Malika kitob oʻqishni yaxshi koʻradi.", note: "e → ie: du liest, er liest."}
+  - {id: u09-c02, de: "fahren", pos: verb, forms: "fährt, ist gefahren", uz: "(transportda) bormoq, haydamoq", ex_de: "Tom fährt Fahrrad.", ex_uz: "Tom velosiped haydaydi.", note: "a → ä: du fährst, er fährt."}
+  - {id: u09-c03, de: "laufen", pos: verb, forms: "läuft, ist gelaufen", uz: "yugurmoq; piyoda yurmoq", ex_de: "Jasur läuft jeden Samstag.", ex_uz: "Jasur har shanba yuguradi.", note: "au → äu: du läufst, er läuft."}
+  - {id: u09-c04, de: "treffen", pos: verb, forms: "trifft, hat getroffen", uz: "uchrashmoq", ex_de: "Ich treffe Tom um acht.", ex_uz: "Tom bilan soat sakkizda uchrashaman.", note: "e → i: du triffst, er trifft. Akkusativ bilan: Ich treffe meinen Freund."}
+  - {id: u09-c05, de: "sehen", pos: verb, forms: "sieht, hat gesehen", uz: "koʻrmoq", ex_de: "Wir sehen einen Film.", ex_uz: "Biz film koʻramiz.", note: "e → ie: du siehst, er sieht."}
+  - {id: u09-c06, de: "schwimmen", pos: verb, forms: "schwimmt, ist geschwommen", uz: "suzmoq", ex_de: "Am Wochenende schwimme ich.", ex_uz: "Dam olish kunlari suzaman."}
+  - {id: u09-c07, de: "spielen", pos: verb, forms: "spielt, hat gespielt", uz: "oʻynamoq; chalmoq", ex_de: "Wir spielen Fußball.", ex_uz: "Biz futbol oʻynaymiz."}
+  - {id: u09-c08, de: "tanzen", pos: verb, forms: "tanzt, hat getanzt", uz: "raqsga tushmoq", ex_de: "Malika tanzt gern.", ex_uz: "Malika raqsga tushishni yaxshi koʻradi."}
+  - {id: u09-c09, de: "singen", pos: verb, forms: "singt, hat gesungen", uz: "kuylamoq", ex_de: "Ich singe nur allein.", ex_uz: "Men faqat yolgʻiz qolganda kuylayman."}
+  - {id: u09-c10, de: "reisen", pos: verb, forms: "reist, ist gereist", uz: "sayohat qilmoq", ex_de: "Ich reise gern.", ex_uz: "Men sayohat qilishni yaxshi koʻraman."}
+  - {id: u09-c11, de: "hören", pos: verb, forms: "hört, hat gehört", uz: "tinglamoq, eshitmoq", ex_de: "Ich höre gern Musik.", ex_uz: "Men musiqa tinglashni yaxshi koʻraman."}
+  - {id: u09-c12, de: "machen", pos: verb, forms: "macht, hat gemacht", uz: "qilmoq", ex_de: "Was machst du am Wochenende?", ex_uz: "Dam olish kunlari nima qilasan?"}
+  - {id: u09-c13, de: "Freizeit", pos: noun, article: die, plural: null, uz: "boʻsh vaqt", ex_de: "Meine Freizeit ist Sport.", ex_uz: "Boʻsh vaqtim – sport."}
+  - {id: u09-c14, de: "Hobby", pos: noun, article: das, plural: Hobbys, uz: "sevimli mashgʻulot, hobbi", ex_de: "Mein Hobby ist Schach.", ex_uz: "Mening hobbim – shaxmat."}
+  - {id: u09-c15, de: "Sport", pos: noun, article: der, plural: null, uz: "sport", ex_de: "Ich mache gern Sport.", ex_uz: "Men sport bilan shugʻullanishni yaxshi koʻraman.", note: "Sport machen – sport bilan shugʻullanmoq."}
+  - {id: u09-c16, de: "Fußball", pos: noun, article: der, plural: null, uz: "futbol", ex_de: "Spielst du Fußball?", ex_uz: "Futbol oʻynaysanmi?"}
+  - {id: u09-c17, de: "Musik", pos: noun, article: die, plural: null, uz: "musiqa", ex_de: "Die Musik ist laut.", ex_uz: "Musiqa baland."}
+  - {id: u09-c18, de: "Buch", pos: noun, article: das, plural: Bücher, uz: "kitob", ex_de: "Das Buch ist interessant.", ex_uz: "Kitob qiziqarli."}
+  - {id: u09-c19, de: "Film", pos: noun, article: der, plural: Filme, uz: "film", ex_de: "Der Film ist langweilig.", ex_uz: "Film zerikarli."}
+  - {id: u09-c20, de: "Kino", pos: noun, article: das, plural: Kinos, uz: "kinoteatr", ex_de: "Das Kino ist groß.", ex_uz: "Kinoteatr katta.", note: "ins Kino gehen – kinoga bormoq."}
+  - {id: u09-c21, de: "Konzert", pos: noun, article: das, plural: Konzerte, uz: "konsert", ex_de: "Das Konzert fängt um acht an.", ex_uz: "Konsert soat sakkizda boshlanadi."}
+  - {id: u09-c22, de: "Park", pos: noun, article: der, plural: Parks, uz: "bogʻ, park", ex_de: "Der Park ist schön.", ex_uz: "Park chiroyli."}
+  - {id: u09-c23, de: "Schach", pos: noun, article: das, plural: null, uz: "shaxmat", ex_de: "Spielst du gern Schach?", ex_uz: "Shaxmat oʻynashni yoqtirasanmi?"}
+  - {id: u09-c24, de: "Fahrrad", pos: noun, article: das, plural: Fahrräder, uz: "velosiped", ex_de: "Ich fahre Fahrrad.", ex_uz: "Men velosiped haydayman."}
+  - {id: u09-c25, de: "Lust", pos: noun, article: die, plural: null, uz: "xohish, ishtiyoq", ex_de: "Hast du Lust?", ex_uz: "Xohlaysanmi? (Ishtiyoqing bormi?)", note: "Hast du Lust? – Ja, gern! / Nein, leider nicht."}
+  - {id: u09-c26, de: "Spaß", pos: noun, article: der, plural: null, uz: "zavq, qiziqarli", ex_de: "Schach macht Spaß!", ex_uz: "Shaxmat – qiziqarli!", note: "Das macht Spaß! – Bu qiziqarli! / Zavq beradi!"}
+  - {id: u09-c27, de: "lieber – am liebsten", pos: adv, uz: "koʻproq yoqtiraman – eng yoqtiraman", ex_de: "Ich lese gern, ich laufe lieber, aber am liebsten schwimme ich.", ex_uz: "Kitob oʻqishni yoqtiraman, yugurishni koʻproq yoqtiraman, lekin eng yoqtirganim – suzish."}
+  - {id: u09-c28, de: "immer – oft – manchmal – nie", pos: adv, uz: "doim – tez-tez – baʼzan – hech qachon", ex_de: "Ich lese oft, aber ich tanze nie.", ex_uz: "Men tez-tez kitob oʻqiyman, lekin hech qachon raqsga tushmayman."}
+  - {id: u09-c29, de: "Was machst du gern?", pos: phrase, uz: "Nima qilishni yoqtirasan?", ex_de: "Was machst du gern? – Ich spiele gern Fußball.", ex_uz: "Nima qilishni yoqtirasan? – Futbol oʻynashni."}
+  - {id: u09-c30, de: "Gute Idee!", pos: phrase, uz: "Yaxshi fikr!", ex_de: "Gehen wir ins Kino? – Gute Idee!", ex_uz: "Kinoga boramizmi? – Yaxshi fikr!"}
+  - {id: u09-c31, de: "leider", pos: adv, uz: "afsuski", ex_de: "Leider habe ich keine Lust.", ex_uz: "Afsuski, xohishim yoʻq."}
+  - {id: u09-c32, de: "toll", pos: adj, uz: "ajoyib, zoʻr", ex_de: "Das Konzert ist toll!", ex_uz: "Konsert ajoyib!"}
+  - {id: u09-c33, de: "langweilig", pos: adj, uz: "zerikarli", ex_de: "Der Film ist langweilig.", ex_uz: "Film zerikarli."}
+  - {id: u09-c34, de: "interessant", pos: adj, uz: "qiziqarli", ex_de: "Das Buch ist sehr interessant.", ex_uz: "Kitob juda qiziqarli."}
+  - {id: u09-c35, de: "Wie oft …?", pos: phrase, uz: "Qanchalik tez-tez …?", ex_de: "Wie oft spielst du Fußball?", ex_uz: "Qanchalik tez-tez futbol oʻynaysan?"}
+  - {id: u09-c36, de: "allein", pos: adj, uz: "yolgʻiz, oʻzi", ex_de: "Ich reise nicht gern allein.", ex_uz: "Yolgʻiz sayohat qilishni yoqtirmayman."}
+
+extra:
+  - {id: u09-e01, de: "Fitnessstudio", pos: noun, article: das, plural: Fitnessstudios, uz: "sport zali", ex_de: "Das Fitnessstudio ist teuer.", ex_uz: "Sport zali qimmat."}
+  - {id: u09-e02, de: "joggen", pos: verb, forms: "joggt, ist gejoggt", uz: "yugurish (sport uchun)", ex_de: "Ich jogge am Morgen.", ex_uz: "Ertalab yuguraman."}
+  - {id: u09-e03, de: "Volleyball", pos: noun, article: der, plural: null, uz: "voleybol", ex_de: "Wir spielen Volleyball.", ex_uz: "Biz voleybol oʻynaymiz."}
+  - {id: u09-e04, de: "Tennis", pos: noun, article: das, plural: null, uz: "tennis", ex_de: "Spielst du Tennis?", ex_uz: "Tennis oʻynaysanmi?"}
+  - {id: u09-e05, de: "Gitarre", pos: noun, article: die, plural: Gitarren, uz: "gitara", ex_de: "Tom spielt Gitarre.", ex_uz: "Tom gitara chaladi."}
+  - {id: u09-e06, de: "Klavier", pos: noun, article: das, plural: Klaviere, uz: "pianino, fortepiano", ex_de: "Laylo spielt Klavier.", ex_uz: "Laylo pianino chaladi."}
+  - {id: u09-e07, de: "fotografieren", pos: verb, forms: "fotografiert, hat fotografiert", uz: "suratga olmoq", ex_de: "Ich fotografiere gern.", ex_uz: "Men suratga olishni yaxshi koʻraman."}
+  - {id: u09-e08, de: "zeichnen", pos: verb, forms: "zeichnet, hat gezeichnet", uz: "rasm chizmoq", ex_de: "Laylo zeichnet sehr gut.", ex_uz: "Laylo juda yaxshi rasm chizadi."}
+  - {id: u09-e09, de: "Verein", pos: noun, article: der, plural: Vereine, uz: "klub, jamiyat", ex_de: "Der Verein hat hundert Mitglieder.", ex_uz: "Klubning yuzta aʼzosi bor."}
+  - {id: u09-e10, de: "Mannschaft", pos: noun, article: die, plural: Mannschaften, uz: "jamoa", ex_de: "Die Mannschaft spielt gut.", ex_uz: "Jamoa yaxshi oʻynayapti."}
+  - {id: u09-e11, de: "Ringen", pos: noun, article: das, plural: null, uz: "kurash", ex_de: "Ringen ist in Usbekistan sehr populär.", ex_uz: "Oʻzbekistonda kurash juda mashhur."}
+  - {id: u09-e12, de: "Serie", pos: noun, article: die, plural: Serien, uz: "serial", ex_de: "Die Serie ist spannend.", ex_uz: "Serial qiziqarli."}
+  - {id: u09-e13, de: "wandern", pos: verb, forms: "wandert, ist gewandert", uz: "piyoda sayr qilmoq (togʻda, tabiatda)", ex_de: "Wir wandern gern.", ex_uz: "Biz tabiatda piyoda sayr qilishni yaxshi koʻramiz."}
+  - {id: u09-e14, de: "Ausflug", pos: noun, article: der, plural: Ausflüge, uz: "sayohat (bir kunlik), ekskursiya", ex_de: "Der Ausflug ist am Sonntag.", ex_uz: "Sayohat yakshanba kuni."}
+  - {id: u09-e15, de: "Picknick", pos: noun, article: das, plural: Picknicks, uz: "piknik", ex_de: "Wir machen ein Picknick.", ex_uz: "Biz piknik qilamiz."}
+  - {id: u09-e16, de: "Natur", pos: noun, article: die, plural: null, uz: "tabiat", ex_de: "Die Natur ist schön.", ex_uz: "Tabiat chiroyli."}

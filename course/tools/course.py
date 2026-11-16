@@ -17,7 +17,8 @@ from pydantic import BaseModel, ConfigDict, ValidationError, model_validator
 COURSE = Path(__file__).resolve().parents[1]
 MIN_CORE, MIN_EXTRA = 35, 15
 BAD_APOSTROPHES = re.compile(r"['`‘’]")  # Uzbek uses ʻ (U+02BB) and ʼ (U+02BC)
-VERB_FORMS = re.compile(r"^\S+, (hat|ist) \S+( \S+)?$")
+# "heißt, hat geheißen" · "steht auf, ist aufgestanden" · "möchte, –" (no Perfekt)
+VERB_FORMS = re.compile(r"^\S+( \S+)?, ((hat|ist) \S+( \S+)?|–)$")
 
 Pos = Literal[
     "noun", "verb", "adj", "adv", "pron", "prep", "conj", "num", "name", "phrase", "interj"
@@ -173,8 +174,16 @@ def patterns(item: Item) -> list[str]:
             return [r"\b(bin|bist|ist|sind|seid|war\w*|gewesen)\b"]
         stem = re.sub(r"e?n$", "", item.de)
         third, perfect = item.forms.split(", ") if item.forms else ("", "")
-        forms = [stem, third, perfect.split(" ", 1)[-1]]
-        return [rf"\b{re.escape(f)}\w*" for f in forms if f]
+        participle = "" if perfect == "–" else perfect.split(" ", 1)[-1]
+        out = [rf"\b{re.escape(f)}\w*" for f in (stem, participle) if f]
+        if " " in third:  # separable: "steht auf" also matches "stehe … auf" in one sentence
+            verb, particle = third.split(" ", 1)
+            base = re.sub(r"e?n$", "", item.de.removeprefix(particle))
+            for f in (base, verb):
+                out.append(rf"\b{re.escape(f)}\w*\b[^.!?\n]*\b{re.escape(particle)}\b")
+        elif third:
+            out.append(rf"\b{re.escape(third)}\w*")
+        return out
     out = []
     for variant in re.split(r" / | – ", item.de):
         variant = variant.split("…")[0].strip(" !?.,")

@@ -1,0 +1,266 @@
+unit: 7
+
+intro:
+  uz: >-
+    Bu darsda xarid roʻyxatini yozishni, doʻkon va bozorda narx soʻrashni hamda supermarketdagi
+    eʼlonlarni tushunishni oʻrganasiz. Grammatika: inkor – nicht va kein; miqdor ifodalari
+    (ein Kilo Äpfel, eine Flasche Öl) va narxlar (1,99 € – ein Euro neunundneunzig).
+
+texts:
+  - id: u07-t1
+    section: texts
+    type: dialog
+    title_de: Was brauchen wir?
+    title_uz: Bizga nima kerak?
+    situation_uz: Malika va Anna birga yashaydi. Ular xarid roʻyxatini yozmoqda.
+    lines:
+      - {speaker: Malika, de: "Anna, ich schreibe einen Einkaufszettel. Was brauchen wir?", uz: "Anna, xarid roʻyxatini yozyapman. Bizga nima kerak?"}
+      - {speaker: Anna, de: "Wir haben keine Milch. Wir brauchen zwei Liter.", uz: "Sutimiz yoʻq. Ikki litr kerak."}
+      - {speaker: Malika, de: "Und Eier? Haben wir keine Eier?", uz: "Tuxum-chi? Tuxumimiz yoʻqmi?"}
+      - {speaker: Anna, de: "Doch, wir haben noch sechs Stück.", uz: "Bor-ku, hali olti dona bor."}
+      - {speaker: Malika, de: "Gut. Ich möchte einen Kuchen backen. Haben wir Mehl?", uz: "Yaxshi. Men pirog pishirmoqchiman. Unimiz bormi?"}
+      - {speaker: Anna, de: "Nein, wir haben kein Mehl. Schreib: eine Packung Mehl. Und eine Flasche Öl.", uz: "Yoʻq, unimiz yoʻq. Yoz: bir paket un. Va bir shisha yogʻ."}
+      - {speaker: Malika, de: "Und Obst? Wir haben nur wenig Obst.", uz: "Meva-chi? Mevamiz oz qoldi."}
+      - {speaker: Anna, de: "Ja, ein Kilo Bananen. Der Supermarkt hat heute ein Angebot – ein Kilo nur ein Euro neunundzwanzig! Und vier Joghurts.", uz: "Ha, bir kilo banan. Bugun supermarketda aksiya bor – bir kilosi atigi bir yevro yigirma toʻqqiz sent! Yana toʻrtta yogurt."}
+      - {speaker: Malika, de: "Orangen kaufe ich morgen. Der Markt ist morgen.", uz: "Apelsinni ertaga olaman. Bozor ertaga."}
+      - {speaker: Malika, de: "Brauchen wir Wurst?", uz: "Kolbasa kerakmi?"}
+      - {speaker: Anna, de: "Nein, keine Wurst. Ich esse nicht viel Fleisch.", uz: "Yoʻq, kolbasa kerak emas. Men goʻshtni koʻp yemayman."}
+      - {speaker: Malika, de: "Und Saft? Haben wir keinen Saft?", uz: "Sharbat-chi? Sharbatimiz yoʻqmi?"}
+      - {speaker: Anna, de: "Doch, viel! Saft brauchen wir nicht.", uz: "Bor, koʻp! Sharbat kerak emas."}
+    glossary:
+      - {de: "noch", uz: "hali, yana"}
+      - {de: "backen", uz: "pishirmoq (non, pirog)"}
+      - {de: "Schreib!", uz: "Yoz! (buyruq – 11-darsda)"}
+      - {de: "nur", uz: "faqat, atigi"}
+
+  - id: u07-t2
+    section: texts
+    type: dialog
+    title_de: Auf dem Markt
+    title_uz: Bozorda
+    situation_uz: Shanba kuni ertalab. Malika bozorda meva sotib olmoqda.
+    lines:
+      - {speaker: Verkäufer, de: "Guten Morgen! Was darf es sein?", uz: "Xayrli tong! Nima beray?"}
+      - {speaker: Malika, de: "Guten Morgen! Ein Kilo Orangen, bitte. Sind die Trauben frisch?", uz: "Xayrli tong! Bir kilo apelsin, iltimos. Uzum yangimi?"}
+      - {speaker: Verkäufer, de: "Ja, sehr frisch! Und süß.", uz: "Ha, juda yangi! Shirin ham."}
+      - {speaker: Malika, de: "Was kostet ein Kilo Trauben?", uz: "Bir kilo uzum qancha turadi?"}
+      - {speaker: Verkäufer, de: "Drei Euro neunzig.", uz: "Uch yevro toʻqson sent."}
+      - {speaker: Malika, de: "Hm, das ist nicht günstig. Ich nehme fünfhundert Gramm.", uz: "Hm, bu arzon emas. Besh yuz gramm olaman."}
+      - {speaker: Verkäufer, de: "Gern. Sonst noch etwas?", uz: "Mamnuniyat bilan. Yana biror narsa?"}
+      - {speaker: Malika, de: "Ja, zweihundert Gramm Käse, bitte.", uz: "Ha, ikki yuz gramm pishloq, iltimos."}
+      - {speaker: Verkäufer, de: "Oh, ich habe keinen Käse. Nur Obst und Gemüse.", uz: "Oh, menda pishloq yoʻq. Faqat meva va sabzavot."}
+      - {speaker: Malika, de: "Ach so. Danke, das ist alles.", uz: "Shunaqami. Rahmat, hammasi shu."}
+      - {speaker: Verkäufer, de: "Das macht vier Euro fünfzig. Brauchen Sie eine Tüte?", uz: "Hammasi toʻrt yevro ellik sent. Sizga paket kerakmi?"}
+      - {speaker: Malika, de: "Nein, danke. Ich habe eine Tasche. Ich bezahle bar – hier sind fünf Euro.", uz: "Yoʻq, rahmat. Sumkam bor. Naqd toʻlayman – mana besh yevro."}
+      - {speaker: Verkäufer, de: "Und hier ist Ihr Geld zurück: fünfzig Cent. Danke! Wir nehmen auch Karte.", uz: "Mana qaytimingiz: ellik sent. Rahmat! Karta ham qabul qilamiz."}
+      - {speaker: Malika, de: "Gut! Die Preise hier sind gut. Auf Wiedersehen!", uz: "Yaxshi! Bu yerda narxlar yaxshi ekan. Xayr!"}
+    glossary:
+      - {de: "Ach so.", uz: "Shunaqami. / Tushunarli."}
+      - {de: "die Tasche", uz: "sumka"}
+      - {de: "zurück", uz: "qaytim; orqaga"}
+      - {de: "Wir nehmen auch Karte.", uz: "Karta ham qabul qilamiz."}
+
+  - id: u07-t3
+    section: texts
+    type: reading
+    title_de: Durchsagen im Supermarkt
+    title_uz: Supermarketdagi eʼlonlar
+    situation_uz: Supermarketda karnaydan beshta eʼlon eshitiladi.
+    body:
+      - {de: "1. Liebe Kundinnen und Kunden! Unser Angebot heute: Bananen, das Kilo nur ein Euro neunundzwanzig!", uz: "1. Hurmatli xaridorlar! Bugungi aksiyamiz: banan, kilosi atigi bir yevro yigirma toʻqqiz sent!"}
+      - {de: "2. Liebe Kunden, Kasse drei ist jetzt offen. Bitte kommen Sie zu Kasse drei.", uz: "2. Hurmatli xaridorlar, uchinchi kassa hozir ochiq. Iltimos, uchinchi kassaga keling."}
+      - {de: "3. Achtung! Die Bäckerei hat jetzt Brötchen. Sie sind frisch und günstig: zehn Stück nur zwei Euro!", uz: "3. Diqqat! Novvoyxonada hozir bulochka bor. Ular yangi va arzon: oʻn donasi atigi ikki yevro!"}
+      - {de: "4. Heute günstig: Öl – die Flasche nur ein Euro neunundneunzig. Tomaten – die Dose nur neunundsechzig Cent. Und die Wurst: hundert Gramm neunundneunzig Cent.", uz: "4. Bugun arzon: yogʻ – bir shishasi atigi bir yevro toʻqson toʻqqiz sent. Pomidor konservasi – bir bankasi atigi oltmish toʻqqiz sent. Kolbasa: yuz grammi toʻqson toʻqqiz sent."}
+      - {de: "5. Liebe Kunden, das Geschäft schließt in zehn Minuten. Bitte kommen Sie jetzt zur Kasse. Vielen Dank!", uz: "5. Hurmatli xaridorlar, doʻkon oʻn daqiqadan keyin yopiladi. Iltimos, hozir kassaga keling. Katta rahmat!"}
+    glossary:
+      - {de: "die Durchsage", uz: "eʼlon (karnay orqali)"}
+      - {de: "Liebe Kundinnen und Kunden!", uz: "Hurmatli xaridorlar!"}
+      - {de: "unser", uz: "bizning"}
+      - {de: "offen", uz: "ochiq"}
+      - {de: "Bitte kommen Sie zu Kasse drei. / zur Kasse", uz: "Iltimos, uchinchi kassaga keling. / kassaga"}
+      - {de: "Achtung!", uz: "Diqqat!"}
+      - {de: "schließt in zehn Minuten", uz: "oʻn daqiqadan keyin yopiladi"}
+      - {de: "Vielen Dank!", uz: "Katta rahmat!"}
+
+  - id: u07-t4
+    section: extra
+    type: reading
+    title_de: Einkaufen in Deutschland
+    title_uz: Germaniyada xarid qilish
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Der Einkaufswagen im Supermarkt kostet oft einen Euro. Das Geld ist nicht weg – es kommt zurück.", uz: "Supermarketda aravacha uchun koʻpincha bir yevro kerak. Pul yoʻqolmaydi – qaytib keladi."}
+      - {de: "Viele Flaschen haben Pfand: fünfzehn oder fünfundzwanzig Cent. Man bringt die Flaschen zurück und bekommt das Geld.", uz: "Koʻp shishalarning garov puli bor: oʻn besh yoki yigirma besh sent. Shishalarni qaytarib olib kelasiz va pulni olasiz."}
+      - {de: "An der Kasse fragt die Verkäuferin: „Brauchen Sie den Kassenbon?“ Und oft: „Haben Sie Kleingeld?“", uz: "Kassada sotuvchi soʻraydi: „Chek kerakmi?“ Koʻpincha: „Mayda pulingiz bormi?“"}
+      - {de: "Tüten sind nicht gratis. Viele Kunden haben eine Tasche.", uz: "Paketlar bepul emas. Koʻp xaridorlarning sumkasi boʻladi."}
+      - {de: "Der Wochenmarkt ist toll: Das Obst und das Gemüse sind frisch, oft auch bio. Aber es ist nicht billig.", uz: "Haftalik bozor ajoyib: meva va sabzavotlar yangi, koʻpincha organik. Lekin arzon emas."}
+      - {de: "Handeln? Nein, im Supermarkt handelt man nicht. Aber es gibt oft Angebote und Rabatt.", uz: "Savdolashish? Yoʻq, supermarketda savdolashilmaydi. Lekin koʻpincha aksiyalar va chegirmalar boʻladi."}
+    glossary:
+      - {de: "weg", uz: "yoʻqolgan, ketgan"}
+      - {de: "bringt … zurück / bekommt", uz: "qaytarib olib keladi / oladi"}
+      - {de: "an der Kasse", uz: "kassada"}
+      - {de: "fragt", uz: "soʻraydi"}
+      - {de: "gratis", uz: "bepul"}
+      - {de: "im Supermarkt", uz: "supermarketda"}
+
+  - id: u07-t5
+    section: extra
+    type: dialog
+    title_de: Auf dem Basar in Taschkent
+    title_uz: Toshkent bozorida
+    situation_uz: Qoʻshimcha dialog. Tom Toshkentda, Chorsu bozorida. Aziz unga yordam bermoqda.
+    lines:
+      - {speaker: Verkäuferin, de: "Kommen Sie, kommen Sie! Gurken, Paprika, Kirschen – alles frisch!", uz: "Keling, keling! Bodring, bulgʻor qalampiri, gilos – hammasi yangi!"}
+      - {speaker: Tom, de: "Was kostet ein Kilo Kirschen?", uz: "Bir kilo gilos qancha turadi?"}
+      - {speaker: Verkäuferin, de: "Für Sie – vierzigtausend Sum.", uz: "Siz uchun – qirq ming soʻm."}
+      - {speaker: Aziz, de: "Tom, das ist zu teuer. Auf dem Basar handelt man! Dreißigtausend?", uz: "Tom, bu juda qimmat. Bozorda savdolashiladi! Oʻttiz ming?"}
+      - {speaker: Verkäuferin, de: "Fünfunddreißig. Die Kirschen sind sehr süß!", uz: "Oʻttiz besh. Gilos juda shirin!"}
+      - {speaker: Tom, de: "Gut, ich nehme ein Kilo. Haben Sie auch Honig?", uz: "Yaxshi, bir kilo olaman. Asalingiz ham bormi?"}
+      - {speaker: Verkäuferin, de: "Nein, Honig habe ich nicht. Aber Marmelade – Aprikose!", uz: "Yoʻq, asalim yoʻq. Lekin murabbo bor – oʻrikdan!"}
+      - {speaker: Tom, de: "Super! Der Basar ist toll. Ich bin ein guter Kunde, oder?", uz: "Zoʻr! Bozor ajoyib ekan. Men yaxshi xaridorman, toʻgʻrimi?"}
+    glossary:
+      - {de: "der Sum", uz: "soʻm"}
+      - {de: "zu teuer", uz: "haddan tashqari qimmat"}
+      - {de: "auf dem Basar", uz: "bozorda"}
+      - {de: "die Aprikose", uz: "oʻrik"}
+      - {de: "ein guter Kunde", uz: "yaxshi xaridor"}
+
+grammar:
+  - title_uz: "kein – noaniq artiklli otning inkori"
+    explanation_uz: >-
+      kein ein/eine oʻrnida va artiklsiz ot oldida keladi. U ein kabi oʻzgaradi:
+      Akkusativda erkak jinsi keinen boʻladi. Koʻplikda – keine.
+    table:
+      header: [jins, ijobiy, Nominativ, Akkusativ]
+      rows:
+        - [der, ein Saft, kein Saft, keinen Saft]
+        - [die, eine Tüte, keine Tüte, keine Tüte]
+        - [das, ein Ei, kein Ei, kein Ei]
+        - [koʻplik, "– Eier", keine Eier, keine Eier]
+        - [artiklsiz, Milch, keine Milch, keine Milch]
+  - title_uz: "nicht yoki kein? va doch"
+    explanation_uz: >-
+      kein – faqat otni (ein/eine bilan yoki artiklsiz) inkor qiladi. nicht – qolgan hamma
+      narsani: feʼlni (Ich esse nicht viel), sifatni (Das ist nicht teuer) va der/die/das
+      bilan kelgan otni (Das ist nicht der Käse). Inkor savolga „ha“ javobi – doch:
+      Haben wir keine Eier? – Doch!
+    table:
+      header: [savol, javob]
+      rows:
+        - ["Haben wir Eier?", "Ja. / Nein, wir haben keine Eier."]
+        - ["Haben wir keine Eier?", "Doch! (= bor) / Nein. (= yoʻq)"]
+        - ["Ist das Öl teuer?", "Nein, es ist nicht teuer."]
+  - title_uz: "Miqdor ifodalari"
+    explanation_uz: >-
+      Miqdordan keyin ot artiklsiz keladi: ein Kilo Äpfel, eine Flasche Öl, zweihundert Gramm
+      Käse. Kilo, Gramm, Liter, Stück koʻplikda oʻzgarmaydi: zwei Kilo, drei Liter.
+    table:
+      header: [miqdor, misol]
+      rows:
+        - [ein Kilo, ein Kilo Orangen]
+        - [ein Liter, zwei Liter Milch]
+        - [eine Flasche, eine Flasche Öl]
+        - [eine Packung, eine Packung Mehl]
+        - [eine Dose, eine Dose Tomaten]
+        - [Stück, zehn Stück Brötchen]
+
+exercises:
+  - id: u07-x1
+    text: u07-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Malika und Anna haben keine Milch.", answer: true}
+      - {de: "Sie haben keine Eier.", answer: false}
+      - {de: "Malika braucht Mehl.", answer: true}
+      - {de: "Anna möchte Wurst.", answer: false}
+
+  - id: u07-x2
+    text: u07-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Ein Kilo Trauben kostet …", options: ["3,90 €", "9,30 €", "3,19 €"], answer: "3,90 €"}
+      - {de: "Malika nimmt …", options: [ein Kilo Trauben, fünfhundert Gramm Trauben, keine Trauben], answer: fünfhundert Gramm Trauben}
+      - {de: "Der Verkäufer hat …", options: [keinen Käse, keine Orangen, kein Obst], answer: keinen Käse}
+      - {de: "Malika bezahlt …", options: [bar, mit Karte], answer: bar}
+
+  - id: u07-x3
+    type: gap
+    instruction_uz: "kein, keine yoki keinen?"
+    items:
+      - {de: "Wir haben ___ Milch.", answer: keine}
+      - {de: "Ich brauche ___ Saft.", answer: keinen}
+      - {de: "Das ist ___ Ei, das ist ein Apfel!", answer: kein}
+      - {de: "Tom isst ___ Wurst.", answer: keine}
+      - {de: "Hast du ___ Kuchen?", answer: keinen}
+      - {de: "Wir haben ___ Eier. Wir brauchen sechs Stück.", answer: keine}
+
+  - id: u07-x4
+    type: choice
+    instruction_uz: "nicht yoki kein-?"
+    items:
+      - {de: "Das Brot ist ___ frisch.", options: [nicht, kein], answer: nicht}
+      - {de: "Ich habe ___ Geld.", options: [nicht, kein], answer: kein}
+      - {de: "Malika isst ___ viel Fleisch.", options: [nicht, keine], answer: nicht}
+      - {de: "Wir brauchen ___ Tüte.", options: [nicht, keine], answer: keine}
+
+  - id: u07-x5
+    type: match
+    instruction_uz: "Miqdorni moslang."
+    pairs:
+      - {left: eine Flasche, right: Öl}
+      - {left: eine Packung, right: Mehl}
+      - {left: eine Dose, right: Tomaten}
+      - {left: zwei Liter, right: Milch}
+      - {left: zweihundert Gramm, right: Käse}
+
+  - id: u07-x6
+    type: choice
+    instruction_uz: "ja, nein yoki doch?"
+    items:
+      - {de: "Hast du kein Geld? – ___, ich habe zehn Euro.", options: [Ja, Doch], answer: Doch}
+      - {de: "Hast du Geld? – ___, ich habe zehn Euro.", options: [Ja, Doch], answer: Ja}
+      - {de: "Ist das nicht teuer? – ___, es ist sehr teuer!", options: [Ja, Doch], answer: Doch}
+
+  - id: u07-x7
+    type: order
+    instruction_uz: Soʻzlarni toʻgʻri tartibda yozing.
+    items:
+      - {words: [kostet, Was, Kilo, ein, Äpfel], answer: "Was kostet ein Kilo Äpfel?"}
+      - {words: [keine, haben, Wir, Milch], answer: "Wir haben keine Milch."}
+      - {words: [das, ist, Danke, alles], answer: "Danke, das ist alles."}
+      - {words: [bar, bezahle, Ich], answer: "Ich bezahle bar."}
+
+  - id: u07-x8
+    section: telc
+    type: choice
+    text: u07-t3
+    instruction_uz: >-
+      telc Hören, 2-qism. Supermarketdagi eʼlonlarni tinglang va toʻgʻri javobni tanlang.
+    items:
+      - {de: "1. Was ist heute günstig?", options: [Bananen, Orangen, Trauben], answer: Bananen}
+      - {de: "2. Welche Kasse ist offen?", options: [Kasse eins, Kasse drei, Kasse zehn], answer: Kasse drei}
+      - {de: "3. Zehn Brötchen kosten …", options: ["1 €", "2 €", "10 €"], answer: "2 €"}
+      - {de: "4. Eine Flasche Öl kostet …", options: ["1,99 €", "0,69 €", "0,99 €"], answer: "1,99 €"}
+      - {de: "5. Das Geschäft schließt in …", options: [fünf Minuten, zehn Minuten, zwanzig Minuten], answer: zehn Minuten}
+
+  - id: u07-x9
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 3-qism (takrorlash). Doʻkonda soʻrang: rasmga qarab narxni yoki
+      mahsulotni soʻrang. Sherigingiz sotuvchi.
+    cues: ["Trauben", "Brot", "Tüte", "Karte"]
+    model_de: "Was kostet ein Kilo Trauben? – Zwei Euro fünfzig. / Haben Sie Brot? – Ja, hier, bitte. / Eine Tüte, bitte. – Gern, zehn Cent. / Nehmen Sie Karte? – Ja, natürlich."
+    model_uz: "Bir kilo uzum qancha? – Ikki yevro ellik sent. / Noningiz bormi? – Ha, marhamat. / Bitta paket, iltimos. – Mamnuniyat bilan, oʻn sent. / Karta qabul qilasizmi? – Ha, albatta."
+
+  - id: u07-x10
+    text: u07-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Viele Flaschen haben Pfand.", answer: true}
+      - {de: "Tüten sind gratis.", answer: false}
+      - {de: "Im Supermarkt handelt man.", answer: false}

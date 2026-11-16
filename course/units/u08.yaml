@@ -1,0 +1,59 @@
+unit: 8
+core:
+  - {id: u08-c01, de: "aufstehen", pos: verb, forms: "steht auf, ist aufgestanden", uz: "turmoq (uyqudan)", ex_de: "Ich stehe um sechs Uhr auf.", ex_uz: "Men soat oltida turaman.", note: "Ajraladigan feʼl: auf gap oxiriga ketadi."}
+  - {id: u08-c02, de: "frühstücken", pos: verb, forms: "frühstückt, hat gefrühstückt", uz: "nonushta qilmoq", ex_de: "Wir frühstücken zusammen.", ex_uz: "Biz birga nonushta qilamiz."}
+  - {id: u08-c03, de: "anfangen", pos: verb, forms: "fängt an, hat angefangen", uz: "boshlanmoq, boshlamoq", ex_de: "Der Kurs fängt um neun Uhr an.", ex_uz: "Kurs soat toʻqqizda boshlanadi.", note: "du fängst an, er fängt an – unli oʻzgaradi."}
+  - {id: u08-c04, de: "einkaufen", pos: verb, forms: "kauft ein, hat eingekauft", uz: "xarid qilmoq", ex_de: "Am Samstag kaufe ich ein.", ex_uz: "Shanba kuni xarid qilaman."}
+  - {id: u08-c05, de: "fernsehen", pos: verb, forms: "sieht fern, hat ferngesehen", uz: "televizor koʻrmoq", ex_de: "Am Abend sehe ich fern.", ex_uz: "Kechqurun televizor koʻraman.", note: "du siehst fern, er sieht fern."}
+  - {id: u08-c06, de: "gehen", pos: verb, forms: "geht, ist gegangen", uz: "bormoq, yurmoq", ex_de: "Ich gehe um acht Uhr.", ex_uz: "Men soat sakkizda ketaman."}
+  - {id: u08-c07, de: "arbeiten", pos: verb, forms: "arbeitet, hat gearbeitet", uz: "ishlamoq", ex_de: "Er arbeitet von neun bis fünf.", ex_uz: "U toʻqqizdan beshgacha ishlaydi.", note: "du arbeitest, er arbeitet – -e- qoʻshiladi."}
+  - {id: u08-c08, de: "duschen", pos: verb, forms: "duscht, hat geduscht", uz: "dush qabul qilmoq", ex_de: "Ich dusche am Morgen.", ex_uz: "Men ertalab dush qabul qilaman."}
+  - {id: u08-c09, de: "kochen", pos: verb, forms: "kocht, hat gekocht", uz: "ovqat pishirmoq", ex_de: "Am Abend koche ich.", ex_uz: "Kechqurun ovqat pishiraman."}
+  - {id: u08-c10, de: "schlafen", pos: verb, forms: "schläft, hat geschlafen", uz: "uxlamoq", ex_de: "Ich schlafe acht Stunden.", ex_uz: "Men sakkiz soat uxlayman.", note: "du schläfst, er schläft – unli oʻzgaradi."}
+  - {id: u08-c11, de: "Uhr", pos: noun, article: die, plural: Uhren, uz: "soat", ex_de: "Es ist acht Uhr.", ex_uz: "Soat sakkiz.", note: "acht Uhr – vaqt; die Uhr – soat (asbob)."}
+  - {id: u08-c12, de: "Wie spät ist es?", pos: phrase, uz: "Soat necha?", ex_de: "Entschuldigung, wie spät ist es?", ex_uz: "Kechirasiz, soat necha boʻldi?", note: "Yana: Wie viel Uhr ist es?"}
+  - {id: u08-c13, de: "halb", pos: adv, uz: "yarim", ex_de: "Es ist halb acht.", ex_uz: "Soat yetti yarim.", note: "Diqqat! halb acht = 7:30 (sakkizga yarim soat qoldi)."}
+  - {id: u08-c14, de: "Viertel", pos: noun, article: das, plural: Viertel, uz: "chorak", ex_de: "Es ist Viertel nach zehn.", ex_uz: "Soat oʻndan chorak oʻtdi (10:15)."}
+  - {id: u08-c15, de: "Minute", pos: noun, article: die, plural: Minuten, uz: "daqiqa", ex_de: "Der Bus kommt in fünf Minuten.", ex_uz: "Avtobus besh daqiqada keladi."}
+  - {id: u08-c16, de: "Stunde", pos: noun, article: die, plural: Stunden, uz: "soat (vaqt davomiyligi)", ex_de: "Der Kurs dauert drei Stunden.", ex_uz: "Kurs uch soat davom etadi."}
+  - {id: u08-c17, de: "Morgen", pos: noun, article: der, plural: Morgen, uz: "ertalab, tong", ex_de: "Am Morgen trinke ich Tee.", ex_uz: "Ertalab choy ichaman."}
+  - {id: u08-c18, de: "Vormittag", pos: noun, article: der, plural: Vormittage, uz: "tushgacha (soat 9–12)", ex_de: "Am Vormittag lerne ich Deutsch.", ex_uz: "Tushgacha nemis tilini oʻrganaman."}
+  - {id: u08-c19, de: "Mittag", pos: noun, article: der, plural: Mittage, uz: "tush (peshin)", ex_de: "Am Mittag esse ich eine Suppe.", ex_uz: "Tushda shoʻrva ichaman."}
+  - {id: u08-c20, de: "Nachmittag", pos: noun, article: der, plural: Nachmittage, uz: "tushdan keyin", ex_de: "Am Nachmittag arbeite ich.", ex_uz: "Tushdan keyin ishlayman."}
+  - {id: u08-c21, de: "Abend", pos: noun, article: der, plural: Abende, uz: "kechqurun, oqshom", ex_de: "Am Abend sehe ich fern.", ex_uz: "Kechqurun televizor koʻraman."}
+  - {id: u08-c22, de: "Nacht", pos: noun, article: die, plural: Nächte, uz: "tun", ex_de: "In der Nacht schlafe ich.", ex_uz: "Tunda uxlayman.", note: "am Morgen, am Abend – lekin: in der Nacht."}
+  - {id: u08-c23, de: "Montag", pos: noun, article: der, plural: Montage, uz: "dushanba", ex_de: "Am Montag arbeite ich.", ex_uz: "Dushanba kuni ishlayman."}
+  - {id: u08-c24, de: "Dienstag", pos: noun, article: der, plural: Dienstage, uz: "seshanba", ex_de: "Am Dienstag habe ich Deutschkurs.", ex_uz: "Seshanba kuni nemis tili kursim bor."}
+  - {id: u08-c25, de: "Mittwoch", pos: noun, article: der, plural: Mittwoche, uz: "chorshanba", ex_de: "Am Mittwoch kaufe ich ein.", ex_uz: "Chorshanba kuni xarid qilaman."}
+  - {id: u08-c26, de: "Donnerstag", pos: noun, article: der, plural: Donnerstage, uz: "payshanba", ex_de: "Am Donnerstag koche ich Plov.", ex_uz: "Payshanba kuni palov pishiraman."}
+  - {id: u08-c27, de: "Freitag", pos: noun, article: der, plural: Freitage, uz: "juma", ex_de: "Am Freitag arbeite ich nur bis zwölf.", ex_uz: "Juma kuni faqat oʻn ikkigacha ishlayman."}
+  - {id: u08-c28, de: "Samstag", pos: noun, article: der, plural: Samstage, uz: "shanba", ex_de: "Am Samstag schlafe ich lange.", ex_uz: "Shanba kuni uzoq uxlayman."}
+  - {id: u08-c29, de: "Sonntag", pos: noun, article: der, plural: Sonntage, uz: "yakshanba", ex_de: "Am Sonntag sind die Geschäfte zu.", ex_uz: "Yakshanba kuni doʻkonlar yopiq."}
+  - {id: u08-c30, de: "Woche", pos: noun, article: die, plural: Wochen, uz: "hafta", ex_de: "Die Woche hat sieben Tage.", ex_uz: "Haftada yetti kun bor."}
+  - {id: u08-c31, de: "Wochenende", pos: noun, article: das, plural: Wochenenden, uz: "dam olish kunlari", ex_de: "Am Wochenende stehe ich spät auf.", ex_uz: "Dam olish kunlari kech turaman."}
+  - {id: u08-c32, de: "Tag", pos: noun, article: der, plural: Tage, uz: "kun", ex_de: "Mein Tag fängt früh an.", ex_uz: "Mening kunim erta boshlanadi."}
+  - {id: u08-c33, de: "heute", pos: adv, uz: "bugun", ex_de: "Heute ist Montag.", ex_uz: "Bugun dushanba."}
+  - {id: u08-c34, de: "morgen", pos: adv, uz: "ertaga", ex_de: "Morgen ist Dienstag.", ex_uz: "Ertaga seshanba.", note: "morgen – ertaga; der Morgen – ertalab. morgen früh – ertaga ertalab."}
+  - {id: u08-c35, de: "früh", pos: adj, uz: "erta", ex_de: "Ich stehe früh auf.", ex_uz: "Men erta turaman."}
+  - {id: u08-c36, de: "spät", pos: adj, uz: "kech", ex_de: "Es ist schon spät.", ex_uz: "Allaqachon kech boʻldi."}
+  - {id: u08-c37, de: "um", pos: prep, uz: "soat …da", ex_de: "Ich frühstücke um sieben.", ex_uz: "Soat yettida nonushta qilaman.", note: "um + soat: um acht Uhr."}
+  - {id: u08-c38, de: "am", pos: prep, uz: "… kuni, …da (kun va kun qismi)", ex_de: "Am Sonntag koche ich.", ex_uz: "Yakshanba kuni ovqat pishiraman.", note: "am + kun / kun qismi: am Montag, am Abend, am Wochenende."}
+  - {id: u08-c39, de: "von … bis", pos: prep, uz: "…dan …gacha", ex_de: "Ich arbeite von acht bis vier.", ex_uz: "Sakkizdan toʻrtgacha ishlayman."}
+  - {id: u08-c40, de: "dann", pos: adv, uz: "keyin, soʻng", ex_de: "Ich dusche, dann frühstücke ich.", ex_uz: "Dush qabul qilaman, keyin nonushta qilaman.", note: "dann gap boshida kelsa, feʼl 2-oʻrinda: Dann frühstücke ich."}
+
+extra:
+  - {id: u08-e01, de: "Wecker", pos: noun, article: der, plural: Wecker, uz: "budilnik", ex_de: "Der Wecker klingelt um sechs.", ex_uz: "Budilnik soat oltida jiringlaydi."}
+  - {id: u08-e02, de: "Feierabend", pos: noun, article: der, plural: Feierabende, uz: "ish kunining oxiri", ex_de: "Um fünf Uhr habe ich Feierabend.", ex_uz: "Soat beshda ishim tugaydi."}
+  - {id: u08-e03, de: "Mittagspause", pos: noun, article: die, plural: Mittagspausen, uz: "tushlik tanaffusi", ex_de: "Die Mittagspause ist von zwölf bis eins.", ex_uz: "Tushlik tanaffusi oʻn ikkidan birgacha."}
+  - {id: u08-e04, de: "Öffnungszeiten", pos: noun, article: die, plural: null, uz: "ish vaqti (doʻkon, idora)", ex_de: "Die Öffnungszeiten sind von acht bis zwanzig Uhr.", ex_uz: "Ish vaqti soat sakkizdan yigirmagacha.", note: "Faqat koʻplikda."}
+  - {id: u08-e05, de: "geöffnet", pos: adj, uz: "ochiq", ex_de: "Die Bäckerei ist am Sonntag geöffnet.", ex_uz: "Novvoyxona yakshanba kuni ochiq."}
+  - {id: u08-e06, de: "geschlossen", pos: adj, uz: "yopiq", ex_de: "Heute geschlossen!", ex_uz: "Bugun yopiq!"}
+  - {id: u08-e07, de: "Feiertag", pos: noun, article: der, plural: Feiertage, uz: "bayram kuni", ex_de: "Am Feiertag sind die Geschäfte geschlossen.", ex_uz: "Bayram kuni doʻkonlar yopiq."}
+  - {id: u08-e08, de: "pünktlich", pos: adj, uz: "oʻz vaqtida, aniq vaqtda", ex_de: "Der Kurs fängt pünktlich an.", ex_uz: "Kurs oʻz vaqtida boshlanadi."}
+  - {id: u08-e09, de: "ausschlafen", pos: verb, forms: "schläft aus, hat ausgeschlafen", uz: "toʻyib uxlamoq", ex_de: "Am Sonntag schlafe ich aus.", ex_uz: "Yakshanba kuni toʻyib uxlayman."}
+  - {id: u08-e10, de: "aufräumen", pos: verb, forms: "räumt auf, hat aufgeräumt", uz: "yigʻishtirmoq", ex_de: "Am Samstag räume ich auf.", ex_uz: "Shanba kuni uyni yigʻishtiraman."}
+  - {id: u08-e11, de: "Werktag", pos: noun, article: der, plural: Werktage, uz: "ish kuni", ex_de: "Montag bis Freitag sind Werktage.", ex_uz: "Dushanbadan jumagacha – ish kunlari."}
+  - {id: u08-e12, de: "täglich", pos: adj, uz: "har kuni, kundalik", ex_de: "Das Café ist täglich geöffnet.", ex_uz: "Kafe har kuni ochiq."}
+  - {id: u08-e13, de: "Ruhetag", pos: noun, article: der, plural: Ruhetage, uz: "dam olish kuni (restoran, doʻkon)", ex_de: "Montag ist Ruhetag.", ex_uz: "Dushanba – dam olish kuni."}
+  - {id: u08-e14, de: "Schicht", pos: noun, article: die, plural: Schichten, uz: "smena", ex_de: "Die Schicht fängt um sechs an.", ex_uz: "Smena soat oltida boshlanadi."}
+  - {id: u08-e15, de: "Pause", pos: noun, article: die, plural: Pausen, uz: "tanaffus", ex_de: "Wir machen eine Pause.", ex_uz: "Tanaffus qilamiz."}

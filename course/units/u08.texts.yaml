@@ -1,0 +1,264 @@
+unit: 8
+
+intro:
+  uz: >-
+    Bu darsda kun tartibingizni aytib berishni, soatni aytishni va soʻrashni hamda ish vaqti
+    yozilgan eʼlonlarni oʻqishni oʻrganasiz. Grammatika: ajraladigan feʼllar (aufstehen →
+    Ich stehe um sechs Uhr auf), soat (halb acht = 7:30!) va vaqt predloglari: um (soat),
+    am (kun, kun qismi), von … bis (…dan …gacha).
+
+texts:
+  - id: u08-t1
+    section: texts
+    type: reading
+    title_de: Ein Tag von Aziz
+    title_uz: Azizning bir kuni
+    situation_uz: Aziz Germaniyada nemis tilini oʻrganadi va ishlaydi. U kun tartibi haqida yozdi.
+    body:
+      - {de: "Mein Tag fängt früh an: Ich stehe um halb sieben auf.", uz: "Kunim erta boshlanadi: soat oltiyu yarimda turaman."}
+      - {de: "Ich dusche, dann frühstücke ich. Am Morgen esse ich Brot und Käse und trinke Tee.", uz: "Dush qabul qilaman, keyin nonushta qilaman. Ertalab non, pishloq yeyman va choy ichaman."}
+      - {de: "Um Viertel nach acht gehe ich. Ich habe Deutschkurs von neun bis zwölf.", uz: "Soat sakkizdan chorak oʻtganda chiqaman. Toʻqqizdan oʻn ikkigacha nemis tili kursim bor."}
+      - {de: "Am Mittag esse ich eine Suppe. Am Nachmittag arbeite ich als Kellner, von zwei bis sechs.", uz: "Tushda shoʻrva ichaman. Tushdan keyin ikkidan oltigacha ofitsiant boʻlib ishlayman."}
+      - {de: "Dann kaufe ich ein. Am Abend koche ich – oft Plov!", uz: "Keyin xarid qilaman. Kechqurun ovqat pishiraman – koʻpincha palov!"}
+      - {de: "Ich lerne Deutsch, dann sehe ich ein bisschen fern.", uz: "Nemis tilini oʻrganaman, keyin biroz televizor koʻraman."}
+      - {de: "Ich schlafe um elf Uhr. Sieben Stunden – das ist nicht viel!", uz: "Soat oʻn birda uxlayman. Yetti soat – bu koʻp emas!"}
+      - {de: "Am Wochenende arbeite ich nicht. Am Samstag schlafe ich lange.", uz: "Dam olish kunlari ishlamayman. Shanba kuni uzoq uxlayman."}
+    glossary:
+      - {de: "als Kellner", uz: "ofitsiant boʻlib"}
+      - {de: "lange", uz: "uzoq (vaqt)"}
+
+  - id: u08-t2
+    section: texts
+    type: dialog
+    title_de: Wie spät ist es?
+    title_uz: Soat necha?
+    situation_uz: Darsdan keyin Malika va Tom avtobus bekatida.
+    lines:
+      - {speaker: Malika, de: "Tom, wie spät ist es?", uz: "Tom, soat necha boʻldi?"}
+      - {speaker: Tom, de: "Es ist Viertel vor elf.", uz: "Oʻn birga chorak qoldi."}
+      - {speaker: Malika, de: "Oh! Mein Bus kommt um elf.", uz: "Oh! Avtobusim soat oʻn birda keladi."}
+      - {speaker: Tom, de: "Kein Problem, du hast noch fünfzehn Minuten.", uz: "Muammo yoʻq, hali oʻn besh daqiqang bor."}
+      - {speaker: Malika, de: "Und in Taschkent? In Taschkent ist es vier Stunden später – Viertel vor drei.", uz: "Toshkentda-chi? Toshkentda vaqt toʻrt soat oldinda – uchga chorak kam."}
+      - {speaker: Tom, de: "Was macht deine Mutter jetzt?", uz: "Onang hozir nima qilyapti?"}
+      - {speaker: Malika, de: "Sie arbeitet. Sie ist Lehrerin. Die Schule geht von acht bis eins, dann kocht sie.", uz: "Ishlayapti. U oʻqituvchi. Maktab sakkizdan birgacha, keyin u ovqat pishiradi."}
+      - {speaker: Tom, de: "Und am Abend?", uz: "Kechqurun-chi?"}
+      - {speaker: Malika, de: "Am Abend sieht sie fern. Sie schläft früh, um zehn. Und sie steht um sechs auf – hier ist es dann zwei Uhr in der Nacht!", uz: "Kechqurun televizor koʻradi. U erta – soat oʻnda uxlaydi. Soat oltida turadi – bu yerda u paytda tungi soat ikki boʻladi!"}
+      - {speaker: Tom, de: "Ha! Ich schlafe dann noch.", uz: "Ha! Men u paytda hali uxlayotgan boʻlaman."}
+      - {speaker: Malika, de: "Oh, es ist schon fünf vor elf. Da ist der Bus! Tschüs!", uz: "Oh, oʻn birga besh daqiqa qolibdi. Mana avtobus! Xayr!"}
+    glossary:
+      - {de: "Viertel vor elf / fünf vor elf", uz: "oʻn birga chorak kam (10:45) / oʻn birga besh daqiqa kam (10:55)"}
+      - {de: "der Bus", uz: "avtobus"}
+      - {de: "noch", uz: "hali"}
+      - {de: "später", uz: "kechroq (bu yerda: vaqt oldinda)"}
+      - {de: "Was macht …?", uz: "… nima qilyapti? (machen – 9-darsda)"}
+      - {de: "jetzt", uz: "hozir"}
+      - {de: "die Schule", uz: "maktab"}
+      - {de: "schon", uz: "allaqachon"}
+
+  - id: u08-t3
+    section: texts
+    type: dialog
+    title_de: Meine Woche
+    title_uz: Mening haftam
+    situation_uz: Anna Malikadan haftalik rejasini soʻramoqda. Avval Malikaning rejasini oʻqing.
+    form:
+      title: Malikas Woche
+      fields:
+        - {label: Montag, value: "Deutschkurs 9.00–12.30"}
+        - {label: Dienstag, value: "Deutschkurs 9.00–12.30, Nachmittag: arbeiten"}
+        - {label: Mittwoch, value: einkaufen}
+        - {label: Donnerstag, value: "19.00: kochen mit Anna"}
+        - {label: Freitag, value: "arbeiten 14.00–18.00"}
+        - {label: Samstag, value: "10.00: Markt"}
+        - {label: Sonntag, value: "frei!"}
+    lines:
+      - {speaker: Anna, de: "Malika, was machst du heute?", uz: "Malika, bugun nima qilasan?"}
+      - {speaker: Malika, de: "Heute ist Montag. Am Vormittag habe ich Deutschkurs, von neun bis halb eins.", uz: "Bugun dushanba. Tushgacha nemis tili kursim bor, toʻqqizdan oʻn ikki yarimgacha."}
+      - {speaker: Anna, de: "Und morgen?", uz: "Ertaga-chi?"}
+      - {speaker: Malika, de: "Morgen, am Dienstag, habe ich auch Kurs. Und am Nachmittag arbeite ich.", uz: "Ertaga, seshanba kuni ham kursim bor. Tushdan keyin esa ishlayman."}
+      - {speaker: Anna, de: "Und am Mittwoch?", uz: "Chorshanba-chi?"}
+      - {speaker: Malika, de: "Am Mittwoch kaufe ich ein. Und am Donnerstag kochen wir zusammen, oder?", uz: "Chorshanba kuni xarid qilaman. Payshanba kuni esa birga ovqat pishiramiz, toʻgʻrimi?"}
+      - {speaker: Anna, de: "Ja! Um sieben am Abend. Ich möchte Plov kochen!", uz: "Ha! Kechqurun soat yettida. Men palov pishirmoqchiman!"}
+      - {speaker: Malika, de: "Super! Am Freitag arbeite ich von zwei bis sechs.", uz: "Zoʻr! Juma kuni ikkidan oltigacha ishlayman."}
+      - {speaker: Anna, de: "Und am Samstag ist der Markt. Gehen wir zusammen? Um zehn?", uz: "Shanba kuni bozor bor. Birga boramizmi? Soat oʻnda?"}
+      - {speaker: Malika, de: "Gern! Und am Sonntag schlafe ich. Die Woche ist voll!", uz: "Mamnuniyat bilan! Yakshanba kuni esa uxlayman. Hafta juda band!"}
+    glossary:
+      - {de: "Was machst du?", uz: "Nima qilasan?"}
+      - {de: "Gehen wir zusammen?", uz: "Birga boramizmi?"}
+      - {de: "voll", uz: "toʻla; band"}
+
+  - id: u08-t4
+    section: extra
+    type: reading
+    title_de: Öffnungszeiten in Deutschland
+    title_uz: Germaniyada ish vaqtlari
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "In Deutschland sind die Geschäfte am Sonntag geschlossen. Nur ein paar Bäckereien sind am Sonntag geöffnet – oft von acht bis elf.", uz: "Germaniyada yakshanba kuni doʻkonlar yopiq. Faqat ayrim novvoyxonalar yakshanba kuni ochiq – koʻpincha sakkizdan oʻn birgacha."}
+      - {de: "Montag bis Samstag sind Werktage. Der Supermarkt ist oft von sieben bis zwanzig oder zweiundzwanzig Uhr geöffnet.", uz: "Dushanbadan shanbagacha – ish kunlari. Supermarket koʻpincha soat yettidan yigirma yoki yigirma ikkigacha ochiq."}
+      - {de: "Am Feiertag ist alles geschlossen – wie am Sonntag.", uz: "Bayram kuni hammasi yopiq – yakshanbadagidek."}
+      - {de: "Viele Ämter haben eine Mittagspause von zwölf bis eins. Restaurants haben oft einen Ruhetag, zum Beispiel am Montag.", uz: "Koʻp idoralarda soat oʻn ikkidan birgacha tushlik tanaffusi bor. Restoranlarning koʻpincha dam olish kuni boʻladi, masalan, dushanba."}
+      - {de: "Ein Tipp: Lesen Sie die Öffnungszeiten! Viele Cafés sind täglich geöffnet, aber nicht alle.", uz: "Maslahat: ish vaqtini oʻqing! Koʻp kafelar har kuni ochiq, lekin hammasi emas."}
+    glossary:
+      - {de: "ein paar", uz: "bir nechta, ayrim"}
+      - {de: "wie", uz: "…dek, kabi"}
+      - {de: "das Amt, die Ämter", uz: "davlat idorasi"}
+      - {de: "zum Beispiel", uz: "masalan"}
+      - {de: "Lesen Sie …!", uz: "… oʻqing! (buyruq – 11-darsda)"}
+      - {de: "alle", uz: "hamma"}
+
+  - id: u08-t5
+    section: extra
+    type: dialog
+    title_de: Sardor arbeitet Schicht
+    title_uz: Sardor smenada ishlaydi
+    situation_uz: Qoʻshimcha dialog. Sardor fabrikada smenada ishlaydi. Aziz u bilan gaplashmoqda.
+    lines:
+      - {speaker: Aziz, de: "Sardor, du siehst müde aus!", uz: "Sardor, charchagan koʻrinasan!"}
+      - {speaker: Sardor, de: "Ja, diese Woche habe ich Frühschicht. Mein Wecker klingelt um vier Uhr!", uz: "Ha, bu hafta ertalabki smenadaman. Budilnigim soat toʻrtda jiringlaydi!"}
+      - {speaker: Aziz, de: "Um vier? Wann fängt die Schicht an?", uz: "Toʻrtdami? Smena qachon boshlanadi?"}
+      - {speaker: Sardor, de: "Um fünf. Ich bin immer pünktlich. Um neun habe ich eine Pause, und um eins ist Feierabend.", uz: "Beshda. Men doim vaqtida boraman. Toʻqqizda tanaffusim bor, birda esa ish tugaydi."}
+      - {speaker: Aziz, de: "Und am Nachmittag?", uz: "Tushdan keyin-chi?"}
+      - {speaker: Sardor, de: "Am Nachmittag schlafe ich. Dann räume ich auf und koche.", uz: "Tushdan keyin uxlayman. Keyin uyni yigʻishtiraman va ovqat pishiraman."}
+      - {speaker: Aziz, de: "Und am Wochenende?", uz: "Dam olish kunlari-chi?"}
+      - {speaker: Sardor, de: "Am Samstag schlafe ich aus – bis elf!", uz: "Shanba kuni toʻyib uxlayman – oʻn birgacha!"}
+    glossary:
+      - {de: "Du siehst müde aus.", uz: "Charchagan koʻrinasan."}
+      - {de: "diese Woche", uz: "bu hafta"}
+      - {de: "die Frühschicht", uz: "ertalabki smena"}
+      - {de: "klingelt", uz: "jiringlaydi"}
+      - {de: "wann?", uz: "qachon? (10-darsda)"}
+      - {de: "immer", uz: "doim"}
+
+grammar:
+  - title_uz: "Ajraladigan feʼllar"
+    explanation_uz: >-
+      Baʼzi feʼllarning old qoʻshimchasi (auf-, an-, ein-, fern-) gapda ajraladi: feʼl
+      2-oʻrinda, qoʻshimcha esa gap oxirida turadi. Urgʻu old qoʻshimchaga tushadi: AUFstehen.
+    table:
+      header: [infinitiv, 1-oʻrin, 2-oʻrin (feʼl), …, oxiri]
+      rows:
+        - [aufstehen, Ich, stehe, um sechs Uhr, auf.]
+        - [anfangen, Der Kurs, fängt, um neun Uhr, an.]
+        - [einkaufen, Am Montag, kaufe, ich, ein.]
+        - [fernsehen, Am Abend, sieht, Malika, fern.]
+  - title_uz: "Soat"
+    explanation_uz: >-
+      Rasmiy (radio, vokzal): 7.30 = sieben Uhr dreißig. Kundalik nutqda: nach (…dan oʻtdi),
+      vor (…ga qoldi), halb (yarim). Diqqat: halb acht = 7:30 – keyingi soat aytiladi!
+    table:
+      header: [vaqt, kundalik, rasmiy]
+      rows:
+        - ["8:00", acht (Uhr), acht Uhr]
+        - ["8:05", fünf nach acht, acht Uhr fünf]
+        - ["8:15", Viertel nach acht, acht Uhr fünfzehn]
+        - ["8:30", halb neun, acht Uhr dreißig]
+        - ["8:45", Viertel vor neun, acht Uhr fünfundvierzig]
+        - ["8:55", fünf vor neun, acht Uhr fünfundfünfzig]
+  - title_uz: "Vaqt predloglari: um, am, von … bis"
+    explanation_uz: >-
+      um – soat bilan; am – hafta kuni va kun qismi bilan (lekin: in der Nacht);
+      von … bis – …dan …gacha. Gap vaqt bilan boshlansa, feʼl baribir 2-oʻrinda:
+      Am Montag arbeite ich.
+    table:
+      header: [predlog, misol]
+      rows:
+        - [um, um acht Uhr / um halb neun]
+        - [am, am Montag / am Abend / am Wochenende]
+        - [von … bis, von neun bis zwölf]
+
+exercises:
+  - id: u08-x1
+    text: u08-t1
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Aziz steht um … auf.", options: ["6:30", "7:30", "5:30"], answer: "6:30"}
+      - {de: "Der Deutschkurs geht von …", options: [neun bis zwölf, zwei bis sechs, acht bis eins], answer: neun bis zwölf}
+      - {de: "Am Nachmittag …", options: [arbeitet Aziz, schläft Aziz, kocht Aziz], answer: arbeitet Aziz}
+
+  - id: u08-x2
+    type: match
+    instruction_uz: "Soatni moslang."
+    pairs:
+      - {left: "halb acht", right: "7:30"}
+      - {left: "Viertel nach drei", right: "3:15"}
+      - {left: "Viertel vor zwölf", right: "11:45"}
+      - {left: "zehn nach neun", right: "9:10"}
+      - {left: "halb zwei", right: "1:30"}
+
+  - id: u08-x3
+    type: gap
+    instruction_uz: "Feʼlni toʻgʻri shaklda yozing. Ajraladigan qismni unutmang!"
+    items:
+      - {de: "Ich ___ um sechs Uhr ___. (aufstehen)", answer: "stehe … auf"}
+      - {de: "Der Kurs ___ um neun ___. (anfangen)", answer: "fängt … an"}
+      - {de: "Am Samstag ___ wir ___. (einkaufen)", answer: "kaufen … ein"}
+      - {de: "Tom ___ am Abend ___. (fernsehen)", answer: "sieht … fern"}
+
+  - id: u08-x4
+    type: gap
+    instruction_uz: "um, am yoki von … bis?"
+    items:
+      - {de: "___ Montag habe ich Deutschkurs.", answer: Am}
+      - {de: "Der Kurs fängt ___ neun Uhr an.", answer: um}
+      - {de: "Ich arbeite ___ acht ___ vier.", answer: "von … bis"}
+      - {de: "___ Abend koche ich.", answer: Am}
+      - {de: "Mein Bus kommt ___ halb acht.", answer: um}
+
+  - id: u08-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing. Feʼl 2-oʻrinda!"
+    items:
+      - {words: [Am, arbeite, Montag, ich], answer: "Am Montag arbeite ich."}
+      - {words: [auf, stehe, früh, Ich], answer: "Ich stehe früh auf."}
+      - {words: [frühstücke, Dann, ich], answer: "Dann frühstücke ich."}
+      - {words: [ist, Wie, es, spät], answer: "Wie spät ist es?"}
+
+  - id: u08-x6
+    text: u08-t3
+    type: true_false
+    instruction_uz: "Malikaning rejasi: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Am Mittwoch hat Malika Deutschkurs.", answer: false}
+      - {de: "Am Donnerstag kochen Anna und Malika zusammen.", answer: true}
+      - {de: "Am Freitag arbeitet Malika von zwei bis sechs.", answer: true}
+      - {de: "Am Sonntag kauft Malika ein.", answer: false}
+
+  - id: u08-x7
+    section: telc
+    type: choice
+    instruction_uz: >-
+      telc Lesen, 2-qism. Eʼlonlarni oʻqing. Toʻgʻri javobni tanlang.
+    source_de: >-
+      A) Bäckerei Schmidt – Mo–Fr 6.00–18.00, Sa 6.00–13.00, So 7.30–11.00.
+      B) Supermarkt Frisch – Mo–Sa 7.00–22.00, Sonntag geschlossen.
+      C) Café am Park – täglich 9.00–19.00, Montag Ruhetag.
+      D) Bürgeramt – Mo, Di, Do 8.00–12.00 und 14.00–16.00, Mi und Fr 8.00–12.00.
+    glossary:
+      - {de: "das Bürgeramt", uz: "fuqarolar idorasi (roʻyxatga olish)"}
+    items:
+      - {de: "Sie möchten am Sonntag um acht Uhr Brötchen kaufen. Wo?", options: [A, B, C], answer: A}
+      - {de: "Sie möchten am Samstag um zwanzig Uhr einkaufen. Wo?", options: [A, B, C], answer: B}
+      - {de: "Sie möchten am Montag einen Kaffee trinken. Ist das Café geöffnet?", options: [ja, nein], answer: nein}
+      - {de: "Das Bürgeramt: Ist es am Mittwoch um fünfzehn Uhr geöffnet?", options: [ja, nein], answer: nein}
+
+  - id: u08-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism (takrorlash). Mavzu: Mein Tag. Kartadagi soʻz bilan savol bering
+      va javob bering.
+    cues: ["aufstehen?", "Frühstück?", "Wochenende?", "schlafen?"]
+    model_de: "Wann stehst du auf? – Um sieben. Was isst du zum Frühstück? – Brot und Käse. Was machst du am Wochenende? – Am Samstag kaufe ich ein. Wann schläfst du? – Um elf Uhr."
+    model_uz: "Qachon turasan? – Yettida. Nonushtaga nima yeysan? – Non va pishloq. Dam olish kunlari nima qilasan? – Shanba kuni xarid qilaman. Qachon uxlaysan? – Soat oʻn birda."
+
+  - id: u08-x9
+    text: u08-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Am Sonntag sind die Supermärkte geöffnet.", answer: false}
+      - {de: "Montag bis Samstag sind Werktage.", answer: true}
+      - {de: "Alle Cafés sind täglich geöffnet.", answer: false}

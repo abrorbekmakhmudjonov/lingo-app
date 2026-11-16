@@ -59,15 +59,15 @@ units:
     level: A1
     title_de: Essen und Trinken
     title_uz: Ovqat va ichimliklar
-    grammar_de: Akkusativ (einen, keinen, den); möchten
-    grammar_uz: Tushum kelishigi; möchten (xohlamoq)
+    grammar_de: Akkusativ (einen, den); möchten, mögen
+    grammar_uz: Tushum kelishigi (einen, den); möchten va mögen
     can_do_uz: [Kafeda buyurtma bera olaman, Nimani yaxshi koʻrishimni ayta olaman]
     telc: "Sprechen 3: um etwas bitten"
   - id: 7
     level: A1
     title_de: Einkaufen
     title_uz: Xarid qilish
-    grammar_de: Negation mit nicht und kein; Mengenangaben; Preise
+    grammar_de: Negation mit nicht und kein (kein, keine, keinen); Mengenangaben; Preise
     grammar_uz: nicht va kein bilan inkor; miqdor ifodalari; narxlar
     can_do_uz: [Doʻkonda narx soʻray olaman, Xarid roʻyxatini yoza olaman]
     telc: "Hören 2: Durchsagen im Geschäft"

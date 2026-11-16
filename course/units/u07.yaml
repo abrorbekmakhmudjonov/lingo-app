@@ -1,0 +1,59 @@
+unit: 7
+core:
+  - {id: u07-c01, de: "kaufen", pos: verb, forms: "kauft, hat gekauft", uz: "sotib olmoq", ex_de: "Ich kaufe Brot.", ex_uz: "Men non sotib olaman."}
+  - {id: u07-c02, de: "brauchen", pos: verb, forms: "braucht, hat gebraucht", uz: "kerak boʻlmoq, muhtoj boʻlmoq", ex_de: "Wir brauchen Milch.", ex_uz: "Bizga sut kerak.", note: "Oʻzbekchada „menga … kerak“, nemischa „ich brauche …“ + Akkusativ."}
+  - {id: u07-c03, de: "bezahlen", pos: verb, forms: "bezahlt, hat bezahlt", uz: "toʻlamoq", ex_de: "Ich bezahle bar.", ex_uz: "Naqd pul bilan toʻlayman."}
+  - {id: u07-c04, de: "nicht", pos: adv, uz: "emas, …ma-", ex_de: "Das Öl ist nicht teuer.", ex_uz: "Yogʻ qimmat emas.", note: "nicht feʼl, sifat yoki aniq artiklli otni inkor qiladi."}
+  - {id: u07-c05, de: "kein – keine", pos: pron, uz: "hech qanday … yoʻq", ex_de: "Wir haben keine Milch.", ex_uz: "Sutimiz yoʻq.", note: "kein ein/eine oʻrniga va artiklsiz ot oldidan keladi: ein Ei → kein Ei, Milch → keine Milch."}
+  - {id: u07-c06, de: "doch", pos: adv, uz: "yoʻq, …-ku (inkor savolga „ha“ javobi)", ex_de: "Hast du kein Geld? – Doch!", ex_uz: "Puling yoʻqmi? – Bor-ku!"}
+  - {id: u07-c07, de: "Supermarkt", pos: noun, article: der, plural: Supermärkte, uz: "supermarket", ex_de: "Der Supermarkt ist groß.", ex_uz: "Supermarket katta."}
+  - {id: u07-c08, de: "Markt", pos: noun, article: der, plural: Märkte, uz: "bozor", ex_de: "Der Markt ist heute.", ex_uz: "Bozor bugun."}
+  - {id: u07-c09, de: "Bäckerei", pos: noun, article: die, plural: Bäckereien, uz: "novvoyxona", ex_de: "Die Bäckerei ist klein, aber gut.", ex_uz: "Novvoyxona kichik, lekin yaxshi."}
+  - {id: u07-c10, de: "Geschäft", pos: noun, article: das, plural: Geschäfte, uz: "doʻkon", ex_de: "Das Geschäft ist klein.", ex_uz: "Doʻkon kichik."}
+  - {id: u07-c11, de: "Kasse", pos: noun, article: die, plural: Kassen, uz: "kassa", ex_de: "Kasse drei ist offen.", ex_uz: "Uchinchi kassa ochiq."}
+  - {id: u07-c12, de: "Kilo", pos: noun, article: das, plural: Kilos, uz: "kilogramm", ex_de: "Ein Kilo Äpfel, bitte.", ex_uz: "Bir kilo olma, iltimos.", note: "Miqdordan keyin: zwei Kilo (Kilos emas)."}
+  - {id: u07-c13, de: "Gramm", pos: noun, article: das, plural: Gramm, uz: "gramm", ex_de: "Zweihundert Gramm Käse, bitte.", ex_uz: "Ikki yuz gramm pishloq, iltimos."}
+  - {id: u07-c14, de: "Liter", pos: noun, article: der, plural: Liter, uz: "litr", ex_de: "Wir brauchen zwei Liter Milch.", ex_uz: "Bizga ikki litr sut kerak."}
+  - {id: u07-c15, de: "Packung", pos: noun, article: die, plural: Packungen, uz: "quti, paket", ex_de: "Eine Packung Mehl, bitte.", ex_uz: "Bir paket un, iltimos."}
+  - {id: u07-c16, de: "Flasche", pos: noun, article: die, plural: Flaschen, uz: "shisha (idish)", ex_de: "Eine Flasche Öl kostet zwei Euro.", ex_uz: "Bir shisha yogʻ ikki yevro turadi."}
+  - {id: u07-c17, de: "Dose", pos: noun, article: die, plural: Dosen, uz: "konserva bankasi", ex_de: "Eine Dose Tomaten, bitte.", ex_uz: "Bir banka pomidor konservasi, iltimos."}
+  - {id: u07-c18, de: "Stück", pos: noun, article: das, plural: Stücke, uz: "dona; boʻlak", ex_de: "Zehn Stück kosten zwei Euro.", ex_uz: "Oʻn donasi ikki yevro."}
+  - {id: u07-c19, de: "Tüte", pos: noun, article: die, plural: Tüten, uz: "xalta, paket", ex_de: "Brauchen Sie eine Tüte?", ex_uz: "Sizga paket kerakmi?"}
+  - {id: u07-c20, de: "Einkaufszettel", pos: noun, article: der, plural: Einkaufszettel, uz: "xarid roʻyxati", ex_de: "Ich schreibe einen Einkaufszettel.", ex_uz: "Xarid roʻyxatini yozyapman."}
+  - {id: u07-c21, de: "Angebot", pos: noun, article: das, plural: Angebote, uz: "aksiya, taklif", ex_de: "Das Angebot ist gut.", ex_uz: "Aksiya yaxshi."}
+  - {id: u07-c22, de: "Preis", pos: noun, article: der, plural: Preise, uz: "narx", ex_de: "Die Preise hier sind gut.", ex_uz: "Bu yerda narxlar yaxshi."}
+  - {id: u07-c23, de: "Geld", pos: noun, article: das, plural: null, uz: "pul", ex_de: "Ich habe kein Geld.", ex_uz: "Pulim yoʻq."}
+  - {id: u07-c24, de: "Karte", pos: noun, article: die, plural: Karten, uz: "karta (bank kartasi)", ex_de: "Bar oder mit Karte?", ex_uz: "Naqdmi yoki karta bilanmi?"}
+  - {id: u07-c25, de: "bar", pos: adv, uz: "naqd (pul bilan)", ex_de: "Ich bezahle bar.", ex_uz: "Naqd toʻlayman."}
+  - {id: u07-c26, de: "Banane", pos: noun, article: die, plural: Bananen, uz: "banan", ex_de: "Die Bananen sind günstig.", ex_uz: "Bananlar arzon."}
+  - {id: u07-c27, de: "Orange", pos: noun, article: die, plural: Orangen, uz: "apelsin", ex_de: "Ein Kilo Orangen, bitte.", ex_uz: "Bir kilo apelsin, iltimos."}
+  - {id: u07-c28, de: "Traube", pos: noun, article: die, plural: Trauben, uz: "uzum", ex_de: "Die Trauben sind süß.", ex_uz: "Uzum shirin.", note: "Koʻpincha koʻplikda: die Trauben."}
+  - {id: u07-c29, de: "Mehl", pos: noun, article: das, plural: null, uz: "un", ex_de: "Wir haben kein Mehl.", ex_uz: "Unimiz yoʻq."}
+  - {id: u07-c30, de: "Öl", pos: noun, article: das, plural: Öle, uz: "yogʻ (oʻsimlik yogʻi)", ex_de: "Für Plov braucht man viel Öl.", ex_uz: "Palovga koʻp yogʻ kerak."}
+  - {id: u07-c31, de: "Joghurt", pos: noun, article: der, plural: Joghurts, uz: "yogurt", ex_de: "Der Joghurt ist frisch.", ex_uz: "Yogurt yangi."}
+  - {id: u07-c32, de: "Wurst", pos: noun, article: die, plural: Würste, uz: "kolbasa", ex_de: "Ist die Wurst halal?", ex_uz: "Kolbasa halolmi?"}
+  - {id: u07-c33, de: "frisch", pos: adj, uz: "yangi, toza (oziq-ovqat)", ex_de: "Das Brot ist frisch.", ex_uz: "Non yangi."}
+  - {id: u07-c34, de: "günstig", pos: adj, uz: "arzon, qulay narxda", ex_de: "Das Obst ist heute günstig.", ex_uz: "Bugun meva arzon."}
+  - {id: u07-c35, de: "viel – wenig", pos: adv, uz: "koʻp – oz", ex_de: "Wir haben viel Saft, aber wenig Obst.", ex_uz: "Sharbatimiz koʻp, lekin mevamiz oz."}
+  - {id: u07-c36, de: "Was darf es sein?", pos: phrase, uz: "Nima beray? (sotuvchi)", ex_de: "Guten Tag! Was darf es sein?", ex_uz: "Xayrli kun! Nima beray?"}
+  - {id: u07-c37, de: "Sonst noch etwas?", pos: phrase, uz: "Yana biror narsa?", ex_de: "Sonst noch etwas? – Nein, danke.", ex_uz: "Yana biror narsa? – Yoʻq, rahmat."}
+  - {id: u07-c38, de: "Das ist alles.", pos: phrase, uz: "Hammasi shu.", ex_de: "Danke, das ist alles.", ex_uz: "Rahmat, hammasi shu."}
+  - {id: u07-c39, de: "Was kostet …?", pos: phrase, uz: "… qancha turadi?", ex_de: "Was kostet ein Kilo Trauben?", ex_uz: "Bir kilo uzum qancha turadi?"}
+
+extra:
+  - {id: u07-e01, de: "Kassenbon", pos: noun, article: der, plural: Kassenbons, uz: "chek", ex_de: "Brauchen Sie den Kassenbon?", ex_uz: "Sizga chek kerakmi?"}
+  - {id: u07-e02, de: "Pfand", pos: noun, article: das, plural: null, uz: "idish uchun garov puli", ex_de: "Die Flasche hat Pfand.", ex_uz: "Bu shishaning garov puli bor."}
+  - {id: u07-e03, de: "Kleingeld", pos: noun, article: das, plural: null, uz: "mayda pul", ex_de: "Haben Sie Kleingeld?", ex_uz: "Mayda pulingiz bormi?"}
+  - {id: u07-e04, de: "Einkaufswagen", pos: noun, article: der, plural: Einkaufswagen, uz: "xarid aravachasi", ex_de: "Der Einkaufswagen kostet einen Euro.", ex_uz: "Aravacha uchun bir yevro kerak."}
+  - {id: u07-e05, de: "Verkäufer", pos: noun, article: der, plural: Verkäufer, female: Verkäuferin, female_plural: Verkäuferinnen, uz: "sotuvchi", ex_de: "Die Verkäuferin ist nett.", ex_uz: "Sotuvchi ayol xushmuomala."}
+  - {id: u07-e06, de: "Kunde", pos: noun, article: der, plural: Kunden, female: Kundin, female_plural: Kundinnen, uz: "xaridor, mijoz", ex_de: "Der Kunde bezahlt bar.", ex_uz: "Xaridor naqd toʻlaydi."}
+  - {id: u07-e07, de: "Gurke", pos: noun, article: die, plural: Gurken, uz: "bodring", ex_de: "Die Gurken sind frisch.", ex_uz: "Bodringlar yangi."}
+  - {id: u07-e08, de: "Paprika", pos: noun, article: die, plural: Paprikas, uz: "bulgʻor qalampiri", ex_de: "Die Paprika ist rot.", ex_uz: "Bulgʻor qalampiri qizil."}
+  - {id: u07-e09, de: "Kirsche", pos: noun, article: die, plural: Kirschen, uz: "gilos", ex_de: "Die Kirschen sind süß.", ex_uz: "Gilos shirin."}
+  - {id: u07-e10, de: "Honig", pos: noun, article: der, plural: null, uz: "asal", ex_de: "Der Honig ist aus Usbekistan.", ex_uz: "Asal Oʻzbekistondan."}
+  - {id: u07-e11, de: "Marmelade", pos: noun, article: die, plural: Marmeladen, uz: "murabbo", ex_de: "Ich esse Brot mit Marmelade.", ex_uz: "Nonni murabbo bilan yeyman."}
+  - {id: u07-e12, de: "Wochenmarkt", pos: noun, article: der, plural: Wochenmärkte, uz: "haftalik bozor", ex_de: "Der Wochenmarkt ist heute.", ex_uz: "Haftalik bozor bugun."}
+  - {id: u07-e13, de: "Basar", pos: noun, article: der, plural: Basare, uz: "bozor (sharqona)", ex_de: "Der Basar in Taschkent heißt Chorsu.", ex_uz: "Toshkentdagi bozor Chorsu deb ataladi."}
+  - {id: u07-e14, de: "handeln", pos: verb, forms: "handelt, hat gehandelt", uz: "savdolashmoq", ex_de: "Hier handelt man.", ex_uz: "Bu yerda savdolashiladi."}
+  - {id: u07-e15, de: "bio", pos: adj, uz: "organik (bio)", ex_de: "Die Äpfel sind bio.", ex_uz: "Olmalar organik."}
+  - {id: u07-e16, de: "Rabatt", pos: noun, article: der, plural: Rabatte, uz: "chegirma", ex_de: "Heute gibt es zehn Prozent Rabatt.", ex_uz: "Bugun oʻn foiz chegirma bor."}
