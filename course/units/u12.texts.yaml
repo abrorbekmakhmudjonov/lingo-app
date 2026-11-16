@@ -1,0 +1,236 @@
+unit: 12
+
+intro:
+  uz: >-
+    Bu darsda chipta sotib olishni, qanday transportda borishingizni aytishni va vokzaldagi
+    eʼlonlarni tushunishni oʻrganasiz. Grammatika: mit, zu, nach, aus, bei, von
+    predloglaridan keyin doim Dativ keladi: mit dem Bus, zur Arbeit, bei meiner Tante.
+
+texts:
+  - id: u12-t1
+    section: texts
+    type: dialog
+    title_de: Eine Fahrkarte nach Hamburg
+    title_uz: Gamburgga chipta
+    situation_uz: Malika Leyptsig vokzalida, chipta kassasida.
+    lines:
+      - {speaker: Malika, de: "Guten Tag. Ich möchte eine Fahrkarte nach Hamburg, bitte.", uz: "Xayrli kun. Gamburgga chipta olmoqchiman."}
+      - {speaker: Mitarbeiterin, de: "Einfach oder hin und zurück?", uz: "Bir tomongami yoki borib-kelishgami?"}
+      - {speaker: Malika, de: "Hin und zurück. Ich fahre am Freitag und komme am Sonntag zurück.", uz: "Borib-kelish. Juma kuni ketaman va yakshanba kuni qaytaman."}
+      - {speaker: Mitarbeiterin, de: "Um wie viel Uhr möchten Sie am Freitag fahren?", uz: "Juma kuni soat nechada ketmoqchisiz?"}
+      - {speaker: Malika, de: "Am Vormittag, so um neun.", uz: "Tushgacha, taxminan soat toʻqqizda."}
+      - {speaker: Mitarbeiterin, de: "Der Zug fährt um neun Uhr zwölf ab, von Gleis drei.", uz: "Poyezd soat toʻqqiz-u oʻn ikkida, uchinchi yoʻldan joʻnaydi."}
+      - {speaker: Malika, de: "Fährt der Zug direkt nach Hamburg?", uz: "Poyezd toʻgʻri Gamburgga boradimi?"}
+      - {speaker: Mitarbeiterin, de: "Nein, Sie müssen in Hannover umsteigen.", uz: "Yoʻq, Gannoverda boshqa poyezdga oʻtishingiz kerak."}
+      - {speaker: Malika, de: "Wie lange dauert die Fahrt?", uz: "Yoʻl qancha vaqt oladi?"}
+      - {speaker: Mitarbeiterin, de: "Drei Stunden. Die Ankunft in Hamburg ist um zwölf Uhr zehn.", uz: "Uch soat. Gamburgga soat oʻn ikki-yu oʻnda yetib borasiz."}
+      - {speaker: Malika, de: "Und am Sonntag? Ich möchte am Nachmittag zurückfahren.", uz: "Yakshanba kuni-chi? Tushdan keyin qaytmoqchiman."}
+      - {speaker: Mitarbeiterin, de: "Abfahrt sechzehn Uhr dreißig. Dieser Zug fährt direkt, Sie müssen nicht umsteigen.", uz: "Joʻnash soat oʻn olti-yu oʻttizda. Bu poyezd toʻgʻri boradi, almashishingiz shart emas."}
+      - {speaker: Malika, de: "Super. Was kostet das?", uz: "Zoʻr. Narxi qancha?"}
+      - {speaker: Mitarbeiterin, de: "Neunundachtzig Euro. Bar oder mit Karte?", uz: "Sakson toʻqqiz yevro. Naqdmi yoki karta bilanmi?"}
+      - {speaker: Malika, de: "Mit Karte, bitte.", uz: "Karta bilan, iltimos."}
+    glossary:
+      - {de: "die Mitarbeiterin", uz: "xodim (ayol)"}
+      - {de: "zurückkommen / zurückfahren", uz: "qaytib kelmoq / qaytmoq (transportda)"}
+      - {de: "so um neun", uz: "taxminan toʻqqizda"}
+      - {de: "die Fahrt", uz: "yoʻl, safar (transportda)"}
+      - {de: "dieser Zug", uz: "bu poyezd"}
+      - {de: "Sie müssen nicht …", uz: "… shart emas"}
+
+  - id: u12-t2
+    section: texts
+    type: reading
+    title_de: Wie kommst du zur Arbeit?
+    title_uz: Ishga qanday borasan?
+    situation_uz: Kurs gazetasi soʻrovnomasi. Beshta odam javob berdi.
+    body:
+      - {de: "Aziz: Ich fahre mit dem Fahrrad zum Deutschkurs. Das dauert nur zehn Minuten.", uz: "Aziz: Nemis tili kursiga velosipedda boraman. Atigi oʻn daqiqa ketadi."}
+      - {de: "Anna: Ich fahre mit der U-Bahn zur Arbeit. Ich steige am Marktplatz ein und am Hauptbahnhof aus.", uz: "Anna: Ishga metroda boraman. Bozor maydonida chiqaman va Markaziy vokzalda tushaman."}
+      - {de: "Herr Braun: Ich fahre mit dem Auto. Aber am Morgen ist oft Stau!", uz: "Janob Braun: Mashinada boraman. Lekin ertalab koʻpincha tirbandlik boʻladi!"}
+      - {de: "Malika: Ich gehe zu Fuß zum Kurs. Am Wochenende fahre ich mit der Straßenbahn zu meiner Freundin Lena.", uz: "Malika: Kursga piyoda boraman. Dam olish kunlari dugonam Lenanikiga tramvayda boraman."}
+      - {de: "Sardor: Ich arbeite bei einer Firma am Stadtrand. Ich nehme den Bus – die Haltestelle ist vor meinem Haus. Nach der Arbeit fahre ich nicht mit dem Taxi nach Hause, das ist zu teuer. Um sieben bin ich zu Hause.", uz: "Sardor: Shahar chetidagi bir firmada ishlayman. Avtobusga chiqaman – bekat uyim oldida. Ishdan keyin uyga taksida qaytmayman, bu juda qimmat. Soat yettida uyda boʻlaman."}
+      - {de: "Tom: Ich arbeite nicht – ich habe Urlaub! Morgen fliege ich nach Taschkent. Ich fahre mit der Bahn zum Flughafen. Das Flugzeug fliegt um zweiundzwanzig Uhr ab.", uz: "Tom: Men ishlamayman – taʼtildaman! Ertaga Toshkentga uchaman. Aeroportga poyezdda boraman. Samolyot soat yigirma ikkida uchadi."}
+    glossary:
+      - {de: "der Hauptbahnhof", uz: "markaziy vokzal"}
+      - {de: "meine Freundin", uz: "dugonam, qiz doʻstim"}
+      - {de: "die Firma", uz: "firma (13-darsda)"}
+      - {de: "am Stadtrand", uz: "shahar chetida"}
+      - {de: "nach der Arbeit", uz: "ishdan keyin"}
+
+  - id: u12-t3
+    section: texts
+    type: reading
+    title_de: Durchsagen am Bahnhof
+    title_uz: Vokzaldagi eʼlonlar
+    situation_uz: Vokzalda karnaydan beshta eʼlon eshitiladi.
+    body:
+      - {de: "1. Am Gleis fünf: Der ICE nach München, Abfahrt zehn Uhr fünfzehn, hat heute zwanzig Minuten Verspätung.", uz: "1. Beshinchi yoʻlda: Myunxenga ketadigan ICE poyezdi, joʻnash soat oʻn-u oʻn beshda, bugun yigirma daqiqa kechikadi."}
+      - {de: "2. Information zum Regionalexpress nach Halle: Der Zug fährt heute nicht von Gleis zwei ab, sondern von Gleis sieben.", uz: "2. Hallega ketadigan mintaqaviy poyezd haqida maʼlumot: poyezd bugun ikkinchi yoʻldan emas, yettinchi yoʻldan joʻnaydi."}
+      - {de: "3. Am Gleis drei kommt der Intercity aus Berlin an. Bitte nicht einsteigen, der Zug endet hier.", uz: "3. Uchinchi yoʻlga Berlindan Intercity poyezdi kelmoqda. Iltimos, chiqmang, poyezd shu yerda toʻxtaydi (oxirgi bekat)."}
+      - {de: "4. Liebe Fahrgäste, bitte achten Sie auf Ihre Koffer und Taschen.", uz: "4. Hurmatli yoʻlovchilar, iltimos, chamadon va sumkalaringizga ehtiyot boʻling."}
+      - {de: "5. Ab Montag gibt es einen neuen Fahrplan. Den Fahrplan finden Sie im Internet. Wir wünschen eine gute Reise!", uz: "5. Dushanbadan boshlab yangi harakat jadvali amal qiladi. Jadvalni internetda topasiz. Oq yoʻl tilaymiz!"}
+    glossary:
+      - {de: "nicht …, sondern …", uz: "… emas, balki …"}
+      - {de: "endet hier", uz: "shu yerda tugaydi (oxirgi bekat)"}
+      - {de: "achten Sie auf …", uz: "…ga ehtiyot boʻling, …ga eʼtibor bering"}
+      - {de: "ab Montag", uz: "dushanbadan boshlab"}
+      - {de: "einen neuen Fahrplan", uz: "yangi jadval"}
+      - {de: "wünschen", uz: "tilamoq"}
+
+  - id: u12-t4
+    section: extra
+    type: reading
+    title_de: Reisen in Usbekistan
+    title_uz: Oʻzbekistonda sayohat
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Deutsche brauchen für Usbekistan kein Visum – nur einen Pass. Sie können dreißig Tage bleiben.", uz: "Nemislarga Oʻzbekiston uchun viza kerak emas – faqat pasport. Ular oʻttiz kun qolishi mumkin."}
+      - {de: "Von Taschkent fahren viele Touristen mit dem Zug nach Samarkand. Der Schnellzug heißt „Afrosiyob“. Die Fahrt dauert nur gut zwei Stunden.", uz: "Toshkentdan koʻp sayyohlar Samarqandga poyezdda boradi. Tezyurar poyezd „Afrosiyob“ deb ataladi. Yoʻl atigi ikki soatdan sal koʻproq vaqt oladi."}
+      - {de: "Die Fahrkarten kauft man am Schalter oder online. Man braucht einen Ausweis oder den Pass. Reservieren Sie früh – die Züge sind oft voll!", uz: "Chiptalarni kassadan yoki onlayn olishadi. Shaxsni tasdiqlovchi hujjat yoki pasport kerak. Erta band qiling – poyezdlar koʻpincha toʻla boʻladi!"}
+      - {de: "Auf der Fahrkarte stehen der Wagen und der Sitzplatz. Auf dem Bahnsteig warten Mitarbeiter und zeigen den Weg.", uz: "Chiptada vagon va joy raqami yozilgan. Perronda xodimlar kutib turadi va yoʻlni koʻrsatadi."}
+      - {de: "Tipp: Nehmen Sie nicht zu viel Gepäck mit. Ein Rucksack ist praktisch!", uz: "Maslahat: juda koʻp yuk olmang. Ryukzak qulay!"}
+    glossary:
+      - {de: "Sie können dreißig Tage bleiben", uz: "oʻttiz kun qolishingiz mumkin"}
+      - {de: "der Schnellzug", uz: "tezyurar poyezd"}
+      - {de: "gut zwei Stunden", uz: "ikki soatdan sal koʻproq"}
+      - {de: "auf der Fahrkarte stehen …", uz: "chiptada … yozilgan"}
+      - {de: "der Weg", uz: "yoʻl"}
+      - {de: "mitnehmen", uz: "oʻzi bilan olmoq"}
+      - {de: "praktisch", uz: "qulay"}
+
+  - id: u12-t5
+    section: extra
+    type: dialog
+    title_de: Im Bus
+    title_uz: Avtobusda
+    situation_uz: Qoʻshimcha dialog. Aziz avtobusda haydovchi ayoldan soʻramoqda.
+    lines:
+      - {speaker: Aziz, de: "Entschuldigung, fährt der Bus zum Rathaus?", uz: "Kechirasiz, avtobus hokimiyatga boradimi?"}
+      - {speaker: Fahrerin, de: "Ja. Haben Sie eine Fahrkarte?", uz: "Ha. Chiptangiz bormi?"}
+      - {speaker: Aziz, de: "Ja, ich habe eine Monatskarte. Hier ist mein Ausweis.", uz: "Ha, oylik chiptam bor. Mana guvohnomam."}
+      - {speaker: Fahrerin, de: "Gut. Hören Sie die Durchsage – dann müssen Sie aussteigen.", uz: "Yaxshi. Eʼlonni tinglang – keyin tushishingiz kerak."}
+      - {speaker: Aziz, de: "Danke! Fahren Sie jeden Tag diesen Bus?", uz: "Rahmat! Har kuni shu avtobusni haydaysizmi?"}
+      - {speaker: Fahrerin, de: "Ja, von sechs bis zwei. Ich bin gern Fahrerin. Ich habe jeden Tag dreihundert Fahrgäste!", uz: "Ha, oltidan ikkigacha. Haydovchilik ishimni yaxshi koʻraman. Har kuni uch yuzta yoʻlovchim boʻladi!"}
+      - {speaker: Aziz, de: "Und Sie haben bestimmt einen Führerschein für den Bus.", uz: "Sizda albatta avtobus uchun haydovchilik guvohnomasi bor."}
+      - {speaker: Fahrerin, de: "Natürlich! – Achtung: Nächste Haltestelle: Rathaus.", uz: "Albatta! – Diqqat: keyingi bekat – hokimiyat."}
+    glossary:
+      - {de: "diesen Bus", uz: "shu avtobusni"}
+      - {de: "nächste Haltestelle", uz: "keyingi bekat"}
+
+grammar:
+  - title_uz: "Dativ predloglari: mit, zu, nach, aus, bei, von"
+    explanation_uz: >-
+      Bu predloglardan keyin doim Dativ keladi. Qisqartmalar: zu dem = zum, zu der = zur,
+      bei dem = beim, von dem = vom. Shahar va davlat nomlari bilan: nach Berlin (…ga),
+      aus Berlin (…dan); odam va joylar bilan: zu Anna, zum Arzt (…ga), bei Anna (…nikida).
+    table:
+      header: [predlog, maʼno, misol]
+      rows:
+        - [mit, "bilan; transport", mit dem Bus / mit der Bahn]
+        - [zu, "…ga (odam, joy)", zum Bahnhof / zur Arbeit]
+        - [nach, "…ga (shahar, davlat)", nach Hamburg / nach Hause]
+        - [aus, "…dan (qayerdan)", aus Usbekistan / aus dem Haus]
+        - [bei, "…nikida, …da", bei meiner Tante / beim Arzt]
+        - [von, "…dan", von Gleis drei / vom Bahnhof]
+  - title_uz: "Dativ: artikl va egalik olmoshlari"
+    explanation_uz: >-
+      Dativda artikl va egalik olmoshi bir xil oxirni oladi: dem – meinem, der – meiner.
+      Koʻplikda otga -n qoʻshiladi: mit den Kindern.
+    table:
+      header: [jins, aniq artikl, noaniq, egalik]
+      rows:
+        - [der, mit dem Bus, mit einem Bus, mit meinem Bruder]
+        - [das, mit dem Auto, mit einem Auto, mit meinem Kind]
+        - [die, mit der Bahn, mit einer Freundin, mit meiner Mutter]
+        - [koʻplik, mit den Kindern, "mit – Kindern", mit meinen Kindern]
+
+exercises:
+  - id: u12-x1
+    text: u12-t1
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Malika möchte eine Fahrkarte …", options: [einfach, hin und zurück], answer: hin und zurück}
+      - {de: "Am Freitag fährt der Zug um … ab.", options: ["9.12 Uhr", "12.10 Uhr", "16.30 Uhr"], answer: "9.12 Uhr"}
+      - {de: "Malika muss in … umsteigen.", options: [Hannover, Hamburg, Berlin], answer: Hannover}
+      - {de: "Die Fahrkarte kostet …", options: ["89 €", "98 €", "19 €"], answer: "89 €"}
+
+  - id: u12-x2
+    text: u12-t2
+    type: match
+    instruction_uz: "Kim qanday boradi?"
+    pairs:
+      - {left: Aziz, right: mit dem Fahrrad}
+      - {left: Anna, right: mit der U-Bahn}
+      - {left: Herr Braun, right: mit dem Auto}
+      - {left: Malika, right: zu Fuß}
+      - {left: Sardor, right: mit dem Bus}
+
+  - id: u12-x3
+    type: gap
+    instruction_uz: "dem, der, zum yoki zur?"
+    items:
+      - {de: "Ich fahre mit ___ Bus.", answer: dem}
+      - {de: "Malika fährt mit ___ Straßenbahn.", answer: der}
+      - {de: "Wie komme ich ___ Flughafen?", answer: zum}
+      - {de: "Anna fährt ___ Arbeit.", answer: zur}
+      - {de: "Wir fahren mit ___ Auto.", answer: dem}
+      - {de: "Ich gehe ___ Haltestelle.", answer: zur}
+
+  - id: u12-x4
+    type: choice
+    instruction_uz: "nach, zu yoki bei?"
+    items:
+      - {de: "Tom fliegt ___ Taschkent.", options: [nach, zu, bei], answer: nach}
+      - {de: "Ich wohne ___ meiner Tante.", options: [nach, zu, bei], answer: bei}
+      - {de: "Ich gehe ___ Anna.", options: [nach, zu, bei], answer: zu}
+      - {de: "Am Abend fahre ich ___ Hause.", options: [nach, zu, bei], answer: nach}
+      - {de: "Am Sonntag bin ich ___ Hause.", options: [nach, zu, bei], answer: zu}
+
+  - id: u12-x5
+    type: gap
+    instruction_uz: "Feʼlni yozing: einsteigen, aussteigen, umsteigen, abfahren, ankommen."
+    items:
+      - {de: "Der Zug ___ um neun Uhr ___. (abfahren)", answer: "fährt … ab"}
+      - {de: "Ich ___ am Marktplatz ___. (einsteigen)", answer: "steige … ein"}
+      - {de: "Sie müssen in Hannover ___. (umsteigen)", answer: umsteigen}
+      - {de: "Wann ___ der Bus ___? (ankommen)", answer: "kommt … an"}
+
+  - id: u12-x6
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [dauert, die, lange, Wie, Fahrt], answer: "Wie lange dauert die Fahrt?"}
+      - {words: [fahre, Ich, Bus, mit, dem], answer: "Ich fahre mit dem Bus."}
+      - {words: [nach, Fahrkarte, Eine, Berlin, bitte], answer: "Eine Fahrkarte nach Berlin bitte."}
+
+  - id: u12-x7
+    section: telc
+    type: choice
+    text: u12-t3
+    instruction_uz: >-
+      telc Hören, 3-qism. Vokzaldagi eʼlonlarni tinglang. Toʻgʻri javobni tanlang.
+    items:
+      - {de: "1. Der ICE nach München …", options: [fährt pünktlich, hat zwanzig Minuten Verspätung, fährt heute nicht], answer: hat zwanzig Minuten Verspätung}
+      - {de: "2. Der Zug nach Halle fährt von Gleis …", options: [zwei, sieben, drei], answer: sieben}
+      - {de: "3. Der Intercity aus Berlin …", options: [fährt weiter, endet hier], answer: endet hier}
+      - {de: "5. Den neuen Fahrplan gibt es …", options: [ab Montag, ab Sonntag, ab heute], answer: ab Montag}
+
+  - id: u12-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen tayyorgarlik. Kassada chipta oling. Sherigingiz – kassir.
+    cues: ["Fahrkarte nach …", "hin und zurück", "Abfahrt?", "Gleis?", "Preis?"]
+    model_de: "Eine Fahrkarte nach Berlin, bitte. – Einfach oder hin und zurück? – Hin und zurück. Wann fährt der Zug ab? – Um zehn Uhr. – Von welchem Gleis? – Von Gleis vier. – Was kostet das? – Sechzig Euro."
+    model_uz: "Berlinga bitta chipta, iltimos. – Bir tomongami yoki borib-kelishgami? – Borib-kelish. Poyezd qachon joʻnaydi? – Soat oʻnda. – Qaysi yoʻldan? – Toʻrtinchi yoʻldan. – Narxi qancha? – Oltmish yevro."
+
+  - id: u12-x9
+    text: u12-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Deutsche brauchen ein Visum für Usbekistan.", answer: false}
+      - {de: "Der Zug nach Samarkand heißt „Afrosiyob“.", answer: true}
+      - {de: "Die Züge sind oft leer.", answer: false}

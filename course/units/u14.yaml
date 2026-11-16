@@ -1,0 +1,57 @@
+unit: 14
+core:
+  - {id: u14-c01, de: "dürfen", pos: verb, forms: "darf, hat gedurft", uz: "mumkin boʻlmoq, ruxsat boʻlmoq", ex_de: "Darf ich arbeiten?", ex_uz: "Ishlasam boʻladimi?", note: "ich darf, du darfst, er darf. nicht dürfen – mumkin emas."}
+  - {id: u14-c02, de: "sollen", pos: verb, forms: "soll, hat gesollt", uz: "…ishi kerak (birovning maslahati/talabi)", ex_de: "Der Arzt sagt, ich soll viel trinken.", ex_uz: "Shifokor koʻp suyuqlik ichishim kerakligini aytdi.", note: "ich soll, du sollst, er soll. müssen – oʻzim majburman; sollen – boshqa odam aytdi."}
+  - {id: u14-c03, de: "wehtun", pos: verb, forms: "tut weh, hat wehgetan", uz: "ogʻrimoq", ex_de: "Mein Kopf tut weh.", ex_uz: "Boshim ogʻriyapti.", note: "Koʻplikda: Meine Füße tun weh."}
+  - {id: u14-c04, de: "bleiben", pos: verb, forms: "bleibt, ist geblieben", uz: "qolmoq", ex_de: "Bleiben Sie zwei Tage im Bett.", ex_uz: "Ikki kun yotib dam oling."}
+  - {id: u14-c05, de: "untersuchen", pos: verb, forms: "untersucht, hat untersucht", uz: "tekshirmoq (tibbiy)", ex_de: "Die Ärztin untersucht den Patienten.", ex_uz: "Shifokor bemorni tekshiryapti."}
+  - {id: u14-c06, de: "Körper", pos: noun, article: der, plural: Körper, uz: "tana", ex_de: "Sport ist gut für den Körper.", ex_uz: "Sport tana uchun foydali."}
+  - {id: u14-c07, de: "Kopf", pos: noun, article: der, plural: Köpfe, uz: "bosh", ex_de: "Mein Kopf tut weh.", ex_uz: "Boshim ogʻriyapti."}
+  - {id: u14-c08, de: "Auge", pos: noun, article: das, plural: Augen, uz: "koʻz", ex_de: "Meine Augen sind müde.", ex_uz: "Koʻzlarim charchagan."}
+  - {id: u14-c09, de: "Ohr", pos: noun, article: das, plural: Ohren, uz: "quloq", ex_de: "Das Ohr tut weh.", ex_uz: "Quloq ogʻriyapti."}
+  - {id: u14-c10, de: "Nase", pos: noun, article: die, plural: Nasen, uz: "burun", ex_de: "Meine Nase läuft.", ex_uz: "Burnim oqyapti."}
+  - {id: u14-c11, de: "Mund", pos: noun, article: der, plural: Münder, uz: "ogʻiz", ex_de: "Machen Sie bitte den Mund auf.", ex_uz: "Iltimos, ogʻzingizni oching."}
+  - {id: u14-c12, de: "Zahn", pos: noun, article: der, plural: Zähne, uz: "tish", ex_de: "Ich putze die Zähne.", ex_uz: "Tishlarimni yuvaman."}
+  - {id: u14-c13, de: "Hals", pos: noun, article: der, plural: Hälse, uz: "tomoq; boʻyin", ex_de: "Der Hals tut weh.", ex_uz: "Tomogʻim ogʻriyapti."}
+  - {id: u14-c14, de: "Arm", pos: noun, article: der, plural: Arme, uz: "qoʻl (yelkadan)", ex_de: "Mein Arm tut weh.", ex_uz: "Qoʻlim ogʻriyapti."}
+  - {id: u14-c15, de: "Hand", pos: noun, article: die, plural: Hände, uz: "qoʻl (kaft)", ex_de: "Die Hände sind kalt.", ex_uz: "Qoʻllar sovuq."}
+  - {id: u14-c16, de: "Bein", pos: noun, article: das, plural: Beine, uz: "oyoq (butun oyoq)", ex_de: "Das Bein tut weh.", ex_uz: "Oyogʻim ogʻriyapti."}
+  - {id: u14-c17, de: "Fuß", pos: noun, article: der, plural: Füße, uz: "oyoq (panja)", ex_de: "Meine Füße tun weh.", ex_uz: "Oyoqlarim ogʻriyapti."}
+  - {id: u14-c18, de: "Bauch", pos: noun, article: der, plural: Bäuche, uz: "qorin", ex_de: "Der Bauch tut weh.", ex_uz: "Qornim ogʻriyapti."}
+  - {id: u14-c19, de: "Rücken", pos: noun, article: der, plural: Rücken, uz: "bel, orqa", ex_de: "Ich habe Rückenschmerzen. Mein Rücken tut weh.", ex_uz: "Belim ogʻriyapti."}
+  - {id: u14-c20, de: "Schmerz", pos: noun, article: der, plural: Schmerzen, uz: "ogʻriq", ex_de: "Haben Sie Schmerzen?", ex_uz: "Biror joyingiz ogʻriyaptimi?", note: "Koʻpincha koʻplikda: Kopfschmerzen, Bauchschmerzen."}
+  - {id: u14-c21, de: "Fieber", pos: noun, article: das, plural: null, uz: "isitma", ex_de: "Das Kind hat Fieber.", ex_uz: "Bolaning isitmasi bor."}
+  - {id: u14-c22, de: "Husten", pos: noun, article: der, plural: null, uz: "yoʻtal", ex_de: "Ich habe Husten.", ex_uz: "Yoʻtalyapman."}
+  - {id: u14-c23, de: "Schnupfen", pos: noun, article: der, plural: null, uz: "tumov", ex_de: "Ich habe Schnupfen.", ex_uz: "Tumov boʻldim."}
+  - {id: u14-c24, de: "Erkältung", pos: noun, article: die, plural: Erkältungen, uz: "shamollash", ex_de: "Das ist nur eine Erkältung.", ex_uz: "Bu shunchaki shamollash."}
+  - {id: u14-c25, de: "Tablette", pos: noun, article: die, plural: Tabletten, uz: "tabletka", ex_de: "Nehmen Sie eine Tablette.", ex_uz: "Bitta tabletka iching."}
+  - {id: u14-c26, de: "Medikament", pos: noun, article: das, plural: Medikamente, uz: "dori", ex_de: "Das Medikament ist in der Apotheke.", ex_uz: "Dori dorixonada."}
+  - {id: u14-c27, de: "Rezept", pos: noun, article: das, plural: Rezepte, uz: "retsept; (taom) retsepti", ex_de: "Hier ist das Rezept.", ex_uz: "Mana retsept."}
+  - {id: u14-c28, de: "Sprechstunde", pos: noun, article: die, plural: Sprechstunden, uz: "qabul vaqti (shifokor)", ex_de: "Die Sprechstunde ist von acht bis zwölf.", ex_uz: "Qabul soat sakkizdan oʻn ikkigacha."}
+  - {id: u14-c29, de: "Versichertenkarte", pos: noun, article: die, plural: Versichertenkarten, uz: "tibbiy sugʻurta kartasi", ex_de: "Haben Sie Ihre Versichertenkarte?", ex_uz: "Sugʻurta kartangiz bormi?"}
+  - {id: u14-c30, de: "Krankenkasse", pos: noun, article: die, plural: Krankenkassen, uz: "tibbiy sugʻurta kompaniyasi", ex_de: "Welche Krankenkasse haben Sie?", ex_uz: "Qaysi sugʻurta kompaniyasidasiz?"}
+  - {id: u14-c31, de: "Krankmeldung", pos: noun, article: die, plural: Krankmeldungen, uz: "kasallik varaqasi (ishdan ozod)", ex_de: "Ich brauche eine Krankmeldung für die Arbeit.", ex_uz: "Ish uchun kasallik varaqasi kerak."}
+  - {id: u14-c32, de: "krank", pos: adj, uz: "kasal", ex_de: "Ich bin krank.", ex_uz: "Men kasalman."}
+  - {id: u14-c33, de: "gesund", pos: adj, uz: "sogʻlom; foydali", ex_de: "Obst ist gesund.", ex_uz: "Meva foydali."}
+  - {id: u14-c34, de: "müde", pos: adj, uz: "charchagan", ex_de: "Ich bin sehr müde.", ex_uz: "Juda charchaganman."}
+  - {id: u14-c35, de: "Gute Besserung!", pos: phrase, uz: "Tezroq tuzalib keting!", ex_de: "Du bist krank? Gute Besserung!", ex_uz: "Kasalmisan? Tezroq tuzal!"}
+  - {id: u14-c36, de: "Was fehlt Ihnen?", pos: phrase, uz: "Sizni nima bezovta qilyapti?", ex_de: "Guten Tag! Was fehlt Ihnen?", ex_uz: "Xayrli kun! Sizni nima bezovta qilyapti?"}
+  - {id: u14-c37, de: "einmal – zweimal – dreimal", pos: adv, uz: "bir marta – ikki marta – uch marta", ex_de: "Nehmen Sie die Tabletten dreimal täglich.", ex_uz: "Tabletkalarni kuniga uch mahal iching."}
+
+extra:
+  - {id: u14-e01, de: "Notaufnahme", pos: noun, article: die, plural: Notaufnahmen, uz: "shoshilinch yordam boʻlimi", ex_de: "Die Notaufnahme ist im Krankenhaus.", ex_uz: "Shoshilinch yordam boʻlimi kasalxonada."}
+  - {id: u14-e02, de: "Notruf", pos: noun, article: der, plural: Notrufe, uz: "favqulodda qoʻngʻiroq raqami", ex_de: "Der Notruf ist 112.", ex_uz: "Favqulodda raqam – 112."}
+  - {id: u14-e03, de: "Krankenwagen", pos: noun, article: der, plural: Krankenwagen, uz: "tez yordam mashinasi", ex_de: "Der Krankenwagen kommt!", ex_uz: "Tez yordam kelyapti!"}
+  - {id: u14-e04, de: "Pflaster", pos: noun, article: das, plural: Pflaster, uz: "plastir", ex_de: "Ich brauche ein Pflaster.", ex_uz: "Menga plastir kerak."}
+  - {id: u14-e05, de: "Salbe", pos: noun, article: die, plural: Salben, uz: "malham, surtma dori", ex_de: "Die Salbe ist für die Haut.", ex_uz: "Malham teri uchun."}
+  - {id: u14-e06, de: "Allergie", pos: noun, article: die, plural: Allergien, uz: "allergiya", ex_de: "Ich habe eine Allergie.", ex_uz: "Menda allergiya bor."}
+  - {id: u14-e07, de: "Grippe", pos: noun, article: die, plural: null, uz: "gripp", ex_de: "Er hat Grippe.", ex_uz: "U gripp boʻldi."}
+  - {id: u14-e08, de: "Wartezimmer", pos: noun, article: das, plural: Wartezimmer, uz: "kutish xonasi", ex_de: "Bitte warten Sie im Wartezimmer.", ex_uz: "Iltimos, kutish xonasida kuting."}
+  - {id: u14-e09, de: "Spritze", pos: noun, article: die, plural: Spritzen, uz: "ukol", ex_de: "Ich habe Angst vor der Spritze.", ex_uz: "Ukoldan qoʻrqaman."}
+  - {id: u14-e10, de: "Gesundheit", pos: noun, article: die, plural: null, uz: "salomatlik", ex_de: "Gesundheit! – Danke!", ex_uz: "Sogʻ boʻling! – Rahmat! (aksa urganda)"}
+  - {id: u14-e11, de: "Haut", pos: noun, article: die, plural: Häute, uz: "teri", ex_de: "Die Haut ist rot.", ex_uz: "Teri qizargan."}
+  - {id: u14-e12, de: "Finger", pos: noun, article: der, plural: Finger, uz: "barmoq", ex_de: "Mein Finger blutet.", ex_uz: "Barmogʻimdan qon oqyapti."}
+  - {id: u14-e13, de: "Knie", pos: noun, article: das, plural: Knie, uz: "tizza", ex_de: "Das Knie tut weh.", ex_uz: "Tizzam ogʻriyapti."}
+  - {id: u14-e14, de: "Schulter", pos: noun, article: die, plural: Schultern, uz: "yelka", ex_de: "Meine Schulter tut weh.", ex_uz: "Yelkam ogʻriyapti."}
+  - {id: u14-e15, de: "Brille", pos: noun, article: die, plural: Brillen, uz: "koʻzoynak", ex_de: "Ich brauche eine Brille.", ex_uz: "Menga koʻzoynak kerak."}
+  - {id: u14-e16, de: "Tropfen", pos: noun, article: der, plural: Tropfen, uz: "tomchi (dori)", ex_de: "Nehmen Sie zehn Tropfen.", ex_uz: "Oʻn tomchi iching."}

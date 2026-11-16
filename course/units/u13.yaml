@@ -1,0 +1,57 @@
+unit: 13
+core:
+  - {id: u13-c01, de: "Beruf", pos: noun, article: der, plural: Berufe, uz: "kasb", ex_de: "Mein Beruf ist interessant.", ex_uz: "Mening kasbim qiziqarli."}
+  - {id: u13-c02, de: "Arbeit", pos: noun, article: die, plural: Arbeiten, uz: "ish", ex_de: "Die Arbeit ist schwer.", ex_uz: "Ish ogʻir."}
+  - {id: u13-c03, de: "Job", pos: noun, article: der, plural: Jobs, uz: "ish (koʻpincha vaqtinchalik)", ex_de: "Ich suche einen Job für das Wochenende.", ex_uz: "Dam olish kunlari uchun ish qidiryapman."}
+  - {id: u13-c04, de: "Firma", pos: noun, article: die, plural: Firmen, uz: "firma, kompaniya", ex_de: "Die Firma ist groß.", ex_uz: "Firma katta."}
+  - {id: u13-c05, de: "Büro", pos: noun, article: das, plural: Büros, uz: "ofis, idora", ex_de: "Ich arbeite im Büro.", ex_uz: "Men ofisda ishlayman."}
+  - {id: u13-c06, de: "Kollege", pos: noun, article: der, plural: Kollegen, female: Kollegin, female_plural: Kolleginnen, uz: "hamkasb", ex_de: "Meine Kollegen sind nett.", ex_uz: "Hamkasblarim xushmuomala."}
+  - {id: u13-c07, de: "Chef", pos: noun, article: der, plural: Chefs, female: Chefin, female_plural: Chefinnen, uz: "boshliq", ex_de: "Der Chef ist sehr nett.", ex_uz: "Boshliq juda xushmuomala."}
+  - {id: u13-c08, de: "Arzt", pos: noun, article: der, plural: Ärzte, female: Ärztin, female_plural: Ärztinnen, uz: "shifokor", ex_de: "Malika ist Ärztin.", ex_uz: "Malika shifokor."}
+  - {id: u13-c09, de: "Krankenpfleger", pos: noun, article: der, plural: Krankenpfleger, female: Krankenpflegerin, female_plural: Krankenpflegerinnen, uz: "hamshira", ex_de: "Er ist Krankenpfleger.", ex_uz: "U hamshira (erkak)."}
+  - {id: u13-c10, de: "Ingenieur", pos: noun, article: der, plural: Ingenieure, female: Ingenieurin, female_plural: Ingenieurinnen, uz: "muhandis", ex_de: "Aziz ist Ingenieur.", ex_uz: "Aziz muhandis."}
+  - {id: u13-c11, de: "Koch", pos: noun, article: der, plural: Köche, female: Köchin, female_plural: Köchinnen, uz: "oshpaz", ex_de: "Der Koch kocht sehr gut.", ex_uz: "Oshpaz juda yaxshi ovqat pishiradi.", note: "Diqqat: Koch – Köchin (unli oʻzgaradi)."}
+  - {id: u13-c12, de: "Mechaniker", pos: noun, article: der, plural: Mechaniker, female: Mechanikerin, female_plural: Mechanikerinnen, uz: "mexanik", ex_de: "Sardor ist Mechaniker.", ex_uz: "Sardor mexanik."}
+  - {id: u13-c13, de: "Friseur", pos: noun, article: der, plural: Friseure, female: Friseurin, female_plural: Friseurinnen, uz: "sartarosh", ex_de: "Die Friseurin ist sehr gut.", ex_uz: "Sartarosh ayol juda yaxshi."}
+  - {id: u13-c14, de: "Programmierer", pos: noun, article: der, plural: Programmierer, female: Programmiererin, female_plural: Programmiererinnen, uz: "dasturchi", ex_de: "Tom möchte Programmierer werden.", ex_uz: "Tom dasturchi boʻlmoqchi."}
+  - {id: u13-c15, de: "Polizist", pos: noun, article: der, plural: Polizisten, female: Polizistin, female_plural: Polizistinnen, uz: "politsiyachi", ex_de: "Mein Onkel ist Polizist.", ex_uz: "Amakim politsiyachi."}
+  - {id: u13-c16, de: "Elektriker", pos: noun, article: der, plural: Elektriker, female: Elektrikerin, female_plural: Elektrikerinnen, uz: "elektrik (usta)", ex_de: "Wir brauchen einen Elektriker.", ex_uz: "Bizga elektrik kerak."}
+  - {id: u13-c17, de: "Erzieher", pos: noun, article: der, plural: Erzieher, female: Erzieherin, female_plural: Erzieherinnen, uz: "tarbiyachi", ex_de: "Die Erzieherin heißt Frau Lang.", ex_uz: "Tarbiyachining ismi Lang xonim."}
+  - {id: u13-c18, de: "Stelle", pos: noun, article: die, plural: Stellen, uz: "ish oʻrni, lavozim", ex_de: "Ich suche eine Stelle als Ingenieur.", ex_uz: "Muhandis lavozimini qidiryapman."}
+  - {id: u13-c19, de: "Stellenanzeige", pos: noun, article: die, plural: Stellenanzeigen, uz: "ish eʼloni", ex_de: "Ich lese die Stellenanzeigen.", ex_uz: "Ish eʼlonlarini oʻqiyapman."}
+  - {id: u13-c20, de: "Bewerbung", pos: noun, article: die, plural: Bewerbungen, uz: "ishga ariza", ex_de: "Ich schreibe eine Bewerbung.", ex_uz: "Ishga ariza yozyapman."}
+  - {id: u13-c21, de: "Lebenslauf", pos: noun, article: der, plural: Lebensläufe, uz: "tarjimai hol (rezyume)", ex_de: "Der Lebenslauf ist fertig.", ex_uz: "Rezyume tayyor."}
+  - {id: u13-c22, de: "Erfahrung", pos: noun, article: die, plural: Erfahrungen, uz: "tajriba", ex_de: "Ich habe fünf Jahre Erfahrung.", ex_uz: "Besh yillik tajribam bor."}
+  - {id: u13-c23, de: "Gehalt", pos: noun, article: das, plural: Gehälter, uz: "maosh, oylik", ex_de: "Das Gehalt ist gut.", ex_uz: "Maosh yaxshi."}
+  - {id: u13-c24, de: "Ausbildung", pos: noun, article: die, plural: Ausbildungen, uz: "kasbiy taʼlim", ex_de: "Die Ausbildung dauert drei Jahre.", ex_uz: "Kasbiy taʼlim uch yil davom etadi.", note: "Germaniyada koʻp kasblar (mexanik, sartarosh, tarbiyachi) Ausbildung orqali oʻrganiladi."}
+  - {id: u13-c25, de: "Studium", pos: noun, article: das, plural: Studien, uz: "oliy taʼlim (universitetda oʻqish)", ex_de: "Das Studium war in Taschkent.", ex_uz: "Oliy taʼlimni Toshkentda olganman."}
+  - {id: u13-c26, de: "Praktikum", pos: noun, article: das, plural: Praktika, uz: "amaliyot", ex_de: "Das Praktikum dauert drei Wochen.", ex_uz: "Amaliyot uch hafta davom etadi."}
+  - {id: u13-c27, de: "Fabrik", pos: noun, article: die, plural: Fabriken, uz: "fabrika, zavod", ex_de: "Sardor arbeitet in einer Fabrik.", ex_uz: "Sardor fabrikada ishlaydi."}
+  - {id: u13-c28, de: "Kindergarten", pos: noun, article: der, plural: Kindergärten, uz: "bogʻcha", ex_de: "Der Kindergarten ist neben der Schule.", ex_uz: "Bogʻcha maktab yonida."}
+  - {id: u13-c29, de: "Teilzeit – Vollzeit", pos: phrase, uz: "yarim stavka – toʻliq stavka", ex_de: "Ich arbeite Teilzeit, zwanzig Stunden pro Woche.", ex_uz: "Yarim stavkada ishlayman, haftasiga yigirma soat."}
+  - {id: u13-c30, de: "arbeitslos", pos: adj, uz: "ishsiz", ex_de: "Er ist jetzt arbeitslos.", ex_uz: "U hozir ishsiz."}
+  - {id: u13-c31, de: "verdienen", pos: verb, forms: "verdient, hat verdient", uz: "(pul) topmoq, ishlab olmoq", ex_de: "Wie viel verdienst du?", ex_uz: "Qancha maosh olasan?"}
+  - {id: u13-c32, de: "studieren", pos: verb, forms: "studiert, hat studiert", uz: "oliy oʻquv yurtida oʻqimoq", ex_de: "Tom studiert Informatik.", ex_uz: "Tom informatika boʻyicha oʻqiydi.", note: "studieren – universitetda; lernen – umuman oʻrganmoq."}
+  - {id: u13-c33, de: "werden", pos: verb, forms: "wird, ist geworden", uz: "boʻlmoq (kimdir boʻlib yetishmoq)", ex_de: "Ich will Arzt werden.", ex_uz: "Men shifokor boʻlmoqchiman.", note: "du wirst, er wird."}
+  - {id: u13-c34, de: "Was sind Sie von Beruf?", pos: phrase, uz: "Kasbingiz nima?", ex_de: "Was sind Sie von Beruf? – Ich bin Lehrerin.", ex_uz: "Kasbingiz nima? – Men oʻqituvchiman.", note: "Kasb artiklsiz: Ich bin Lehrerin (eine Lehrerin emas)."}
+  - {id: u13-c35, de: "früher", pos: adv, uz: "ilgari, avval", ex_de: "Früher war ich Lehrer.", ex_uz: "Ilgari oʻqituvchi edim."}
+  - {id: u13-c36, de: "letztes Jahr", pos: phrase, uz: "oʻtgan yili", ex_de: "Letztes Jahr war ich in Taschkent.", ex_uz: "Oʻtgan yili Toshkentda edim."}
+  - {id: u13-c37, de: "war – hatte", pos: phrase, uz: "edi (sein) – bor edi (haben)", ex_de: "Ich war Ingenieur. Ich hatte eine Stelle in Taschkent.", ex_uz: "Men muhandis edim. Toshkentda ishim bor edi.", note: "sein va haben oʻtgan zamonda koʻpincha Präteritumda ishlatiladi."}
+
+extra:
+  - {id: u13-e01, de: "Zeugnis", pos: noun, article: das, plural: Zeugnisse, uz: "attestat, diplom ilovasi; ish tavsifnomasi", ex_de: "Die Zeugnisse sind in der Bewerbung.", ex_uz: "Hujjatlar arizaga ilova qilingan."}
+  - {id: u13-e02, de: "Vorstellungsgespräch", pos: noun, article: das, plural: Vorstellungsgespräche, uz: "ishga suhbat (intervyu)", ex_de: "Das Vorstellungsgespräch ist am Montag.", ex_uz: "Ishga suhbat dushanba kuni."}
+  - {id: u13-e03, de: "Arbeitsplatz", pos: noun, article: der, plural: Arbeitsplätze, uz: "ish joyi", ex_de: "Mein Arbeitsplatz ist am Fenster.", ex_uz: "Ish joyim deraza yonida."}
+  - {id: u13-e04, de: "Überstunden", pos: noun, article: die, plural: null, uz: "qoʻshimcha ish soatlari", ex_de: "Ich mache oft Überstunden.", ex_uz: "Tez-tez qoʻshimcha soat ishlayman.", note: "Faqat koʻplikda."}
+  - {id: u13-e05, de: "Kantine", pos: noun, article: die, plural: Kantinen, uz: "oshxona (ish joyidagi)", ex_de: "Das Essen in der Kantine ist günstig.", ex_uz: "Ish joyidagi oshxonada ovqat arzon."}
+  - {id: u13-e06, de: "Werkstatt", pos: noun, article: die, plural: Werkstätten, uz: "ustaxona", ex_de: "Das Auto ist in der Werkstatt.", ex_uz: "Mashina ustaxonada."}
+  - {id: u13-e07, de: "Baustelle", pos: noun, article: die, plural: Baustellen, uz: "qurilish maydoni", ex_de: "Er arbeitet auf einer Baustelle.", ex_uz: "U qurilishda ishlaydi."}
+  - {id: u13-e08, de: "Handwerker", pos: noun, article: der, plural: Handwerker, female: Handwerkerin, female_plural: Handwerkerinnen, uz: "hunarmand, usta", ex_de: "Handwerker sind in Deutschland gesucht.", ex_uz: "Germaniyada ustalarga talab katta."}
+  - {id: u13-e09, de: "Altenpfleger", pos: noun, article: der, plural: Altenpfleger, female: Altenpflegerin, female_plural: Altenpflegerinnen, uz: "qariyalarga qarovchi", ex_de: "Sie ist Altenpflegerin.", ex_uz: "U qariyalarga qarovchi boʻlib ishlaydi."}
+  - {id: u13-e10, de: "Taxifahrer", pos: noun, article: der, plural: Taxifahrer, female: Taxifahrerin, female_plural: Taxifahrerinnen, uz: "taksi haydovchisi", ex_de: "Mein Onkel ist Taxifahrer.", ex_uz: "Amakim taksi haydovchisi."}
+  - {id: u13-e11, de: "Landwirt", pos: noun, article: der, plural: Landwirte, female: Landwirtin, female_plural: Landwirtinnen, uz: "fermer, dehqon", ex_de: "Mein Großvater war Landwirt.", ex_uz: "Bobom dehqon edi."}
+  - {id: u13-e12, de: "selbstständig", pos: adj, uz: "oʻzini oʻzi ish bilan taʼminlagan (tadbirkor)", ex_de: "Frau Lang ist selbstständig.", ex_uz: "Lang xonim tadbirkor."}
+  - {id: u13-e13, de: "Lohn", pos: noun, article: der, plural: Löhne, uz: "ish haqi (soatbay, haftabay)", ex_de: "Der Lohn ist fünfzehn Euro pro Stunde.", ex_uz: "Ish haqi soatiga oʻn besh yevro."}
+  - {id: u13-e14, de: "Integrationskurs", pos: noun, article: der, plural: Integrationskurse, uz: "integratsiya kursi", ex_de: "Der Integrationskurs hat sechshundert Stunden Deutsch.", ex_uz: "Integratsiya kursida olti yuz soat nemis tili bor."}
+  - {id: u13-e15, de: "Anerkennung", pos: noun, article: die, plural: Anerkennungen, uz: "(diplomni) tan olish", ex_de: "Die Anerkennung dauert oft lange.", ex_uz: "Diplomni tan oldirish koʻpincha uzoq davom etadi."}
+  - {id: u13-e16, de: "Diplom", pos: noun, article: das, plural: Diplome, uz: "diplom", ex_de: "Mein Diplom ist aus Taschkent.", ex_uz: "Diplomim Toshkentdan."}

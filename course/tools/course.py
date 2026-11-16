@@ -138,7 +138,7 @@ class Grammar(BaseModel):
 class Exercise(BaseModel):
     model_config = ConfigDict(extra="allow")
     id: str
-    type: Literal["true_false", "match", "sort", "gap", "choice", "order", "speak", "form"]
+    type: Literal["true_false", "match", "sort", "gap", "choice", "order", "speak", "write", "form"]
     instruction_uz: str
     text: str | None = None
     section: Literal["texts", "telc", "extra"] = "texts"
@@ -230,8 +230,8 @@ def check_texts(unit: Unit, texts: TextsFile, errors: list[str], warnings: list[
                 errors.append(f"{where}: words do not make up the answer")
             if x.type == "true_false" and not isinstance(it.get("answer"), bool):
                 errors.append(f"{where}: answer must be true or false")
-        if x.type in ("speak",) and not (data.get("model_de") and data.get("model_uz")):
-            errors.append(f"{x.id}: speaking task needs model_de and model_uz")
+        if x.type in ("speak", "write") and not (data.get("model_de") and data.get("model_uz")):
+            errors.append(f"{x.id}: {x.type} task needs model_de and model_uz")
         for key_ in ("model_uz",):
             if key_ in data:
                 uz_strings.append((x.id, str(data[key_])))

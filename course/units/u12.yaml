@@ -1,0 +1,57 @@
+unit: 12
+core:
+  - {id: u12-c01, de: "Bus", pos: noun, article: der, plural: Busse, uz: "avtobus", ex_de: "Ich fahre mit dem Bus.", ex_uz: "Avtobusda boraman."}
+  - {id: u12-c02, de: "Bahn", pos: noun, article: die, plural: Bahnen, uz: "temir yoʻl; poyezd", ex_de: "Ich fahre mit der Bahn nach Berlin.", ex_uz: "Berlinga poyezdda boraman.", note: "die Deutsche Bahn – Germaniya temir yoʻli."}
+  - {id: u12-c03, de: "Zug", pos: noun, article: der, plural: Züge, uz: "poyezd", ex_de: "Der Zug kommt um zehn Uhr an.", ex_uz: "Poyezd soat oʻnda keladi."}
+  - {id: u12-c04, de: "U-Bahn", pos: noun, article: die, plural: U-Bahnen, uz: "metro", ex_de: "Die U-Bahn ist schnell.", ex_uz: "Metro tez."}
+  - {id: u12-c05, de: "Straßenbahn", pos: noun, article: die, plural: Straßenbahnen, uz: "tramvay", ex_de: "Die Straßenbahn hält hier.", ex_uz: "Tramvay shu yerda toʻxtaydi."}
+  - {id: u12-c06, de: "Taxi", pos: noun, article: das, plural: Taxis, uz: "taksi", ex_de: "Das Taxi ist teuer.", ex_uz: "Taksi qimmat."}
+  - {id: u12-c07, de: "Auto", pos: noun, article: das, plural: Autos, uz: "mashina, avtomobil", ex_de: "Ich fahre mit dem Auto zur Arbeit.", ex_uz: "Ishga mashinada boraman."}
+  - {id: u12-c08, de: "Flugzeug", pos: noun, article: das, plural: Flugzeuge, uz: "samolyot", ex_de: "Das Flugzeug fliegt nach Taschkent.", ex_uz: "Samolyot Toshkentga uchadi."}
+  - {id: u12-c09, de: "Flughafen", pos: noun, article: der, plural: Flughäfen, uz: "aeroport", ex_de: "Der Flughafen ist weit.", ex_uz: "Aeroport uzoqda."}
+  - {id: u12-c10, de: "Haltestelle", pos: noun, article: die, plural: Haltestellen, uz: "bekat", ex_de: "Die Haltestelle ist vor meinem Haus.", ex_uz: "Bekat uyim oldida."}
+  - {id: u12-c11, de: "Gleis", pos: noun, article: das, plural: Gleise, uz: "yoʻl (platforma raqami)", ex_de: "Der Zug fährt von Gleis drei ab.", ex_uz: "Poyezd uchinchi yoʻldan joʻnaydi."}
+  - {id: u12-c12, de: "Fahrkarte", pos: noun, article: die, plural: Fahrkarten, uz: "chipta (yoʻl chiptasi)", ex_de: "Eine Fahrkarte nach Hamburg, bitte.", ex_uz: "Gamburgga bitta chipta, iltimos.", note: "Yana: das Ticket."}
+  - {id: u12-c13, de: "Fahrplan", pos: noun, article: der, plural: Fahrpläne, uz: "harakat jadvali", ex_de: "Der Fahrplan ist an der Haltestelle.", ex_uz: "Harakat jadvali bekatda."}
+  - {id: u12-c14, de: "Abfahrt", pos: noun, article: die, plural: Abfahrten, uz: "joʻnash (vaqti)", ex_de: "Abfahrt: neun Uhr zwölf.", ex_uz: "Joʻnash: soat toʻqqiz-u oʻn ikki daqiqa."}
+  - {id: u12-c15, de: "Ankunft", pos: noun, article: die, plural: Ankünfte, uz: "yetib kelish (vaqti)", ex_de: "Die Ankunft ist um zwölf Uhr.", ex_uz: "Yetib kelish soat oʻn ikkida."}
+  - {id: u12-c16, de: "Verspätung", pos: noun, article: die, plural: Verspätungen, uz: "kechikish", ex_de: "Der Zug hat zehn Minuten Verspätung.", ex_uz: "Poyezd oʻn daqiqa kechikyapti."}
+  - {id: u12-c17, de: "einsteigen", pos: verb, forms: "steigt ein, ist eingestiegen", uz: "(transportga) chiqmoq", ex_de: "Ich steige am Bahnhof ein.", ex_uz: "Vokzalda (transportga) chiqaman."}
+  - {id: u12-c18, de: "aussteigen", pos: verb, forms: "steigt aus, ist ausgestiegen", uz: "(transportdan) tushmoq", ex_de: "Wo muss ich aussteigen?", ex_uz: "Qayerda tushishim kerak?"}
+  - {id: u12-c19, de: "umsteigen", pos: verb, forms: "steigt um, ist umgestiegen", uz: "(boshqa transportga) oʻtirmoq, almashmoq", ex_de: "Sie müssen in Hannover umsteigen.", ex_uz: "Gannoverda boshqa poyezdga oʻtishingiz kerak."}
+  - {id: u12-c20, de: "ankommen", pos: verb, forms: "kommt an, ist angekommen", uz: "yetib kelmoq", ex_de: "Wann kommt der Zug an?", ex_uz: "Poyezd qachon yetib keladi?"}
+  - {id: u12-c21, de: "abfahren", pos: verb, forms: "fährt ab, ist abgefahren", uz: "joʻnamoq", ex_de: "Der Bus fährt um acht ab.", ex_uz: "Avtobus soat sakkizda joʻnaydi."}
+  - {id: u12-c22, de: "fliegen", pos: verb, forms: "fliegt, ist geflogen", uz: "uchmoq", ex_de: "Ich fliege nach Taschkent.", ex_uz: "Toshkentga uchaman."}
+  - {id: u12-c23, de: "dauern", pos: verb, forms: "dauert, hat gedauert", uz: "davom etmoq (vaqt olmoq)", ex_de: "Die Fahrt dauert drei Stunden.", ex_uz: "Yoʻl uch soat davom etadi."}
+  - {id: u12-c24, de: "mit", pos: prep, uz: "bilan; …da (transport)", ex_de: "Ich fahre mit der U-Bahn.", ex_uz: "Metroda boraman.", note: "+ Dativ."}
+  - {id: u12-c25, de: "zu", pos: prep, uz: "…ga (odam yoki joyga)", ex_de: "Ich gehe zum Arzt.", ex_uz: "Shifokorga boraman.", note: "+ Dativ: zu dem = zum, zu der = zur."}
+  - {id: u12-c26, de: "nach", pos: prep, uz: "…ga (shahar, davlat); …dan keyin", ex_de: "Wir fahren nach Hamburg.", ex_uz: "Biz Gamburgga boramiz.", note: "+ Dativ. Shahar va davlat nomlari bilan: nach Berlin, nach Usbekistan."}
+  - {id: u12-c27, de: "bei", pos: prep, uz: "…nikida, …da (odam, kompaniya)", ex_de: "Ich wohne bei meiner Tante.", ex_uz: "Xolamnikida yashayman.", note: "+ Dativ: bei dem = beim."}
+  - {id: u12-c28, de: "von", pos: prep, uz: "…dan", ex_de: "Der Zug fährt von Gleis fünf.", ex_uz: "Poyezd beshinchi yoʻldan joʻnaydi.", note: "+ Dativ: von dem = vom."}
+  - {id: u12-c29, de: "einfach", pos: adj, uz: "bir tomonga (chipta); oson", ex_de: "Einfach oder hin und zurück?", ex_uz: "Bir tomongami yoki borib-kelishgami?"}
+  - {id: u12-c30, de: "hin und zurück", pos: phrase, uz: "borib-kelish", ex_de: "Eine Fahrkarte hin und zurück, bitte.", ex_uz: "Borib-kelish chiptasi, iltimos."}
+  - {id: u12-c31, de: "Wie lange …?", pos: phrase, uz: "Qancha vaqt …?", ex_de: "Wie lange dauert die Fahrt?", ex_uz: "Yoʻl qancha vaqt oladi?"}
+  - {id: u12-c32, de: "zu Fuß", pos: phrase, uz: "piyoda", ex_de: "Ich gehe zu Fuß.", ex_uz: "Piyoda boraman."}
+  - {id: u12-c33, de: "nach Hause", pos: phrase, uz: "uyga", ex_de: "Ich fahre jetzt nach Hause.", ex_uz: "Hozir uyga ketyapman.", note: "Wohin? – nach Hause (uyga); Wo? – zu Hause (uyda)."}
+  - {id: u12-c34, de: "zu Hause", pos: phrase, uz: "uyda", ex_de: "Am Sonntag bin ich zu Hause.", ex_uz: "Yakshanba kuni uydaman."}
+  - {id: u12-c35, de: "Reise", pos: noun, article: die, plural: Reisen, uz: "sayohat, safar", ex_de: "Gute Reise!", ex_uz: "Oq yoʻl!"}
+  - {id: u12-c36, de: "Koffer", pos: noun, article: der, plural: Koffer, uz: "chamadon", ex_de: "Mein Koffer ist schwer.", ex_uz: "Chamadonim ogʻir."}
+  - {id: u12-c37, de: "direkt", pos: adj, uz: "toʻgʻridan-toʻgʻri, bevosita", ex_de: "Der Zug fährt direkt nach Berlin.", ex_uz: "Poyezd toʻgʻridan-toʻgʻri Berlinga boradi."}
+
+extra:
+  - {id: u12-e01, de: "Bahnsteig", pos: noun, article: der, plural: Bahnsteige, uz: "perron", ex_de: "Ich warte auf dem Bahnsteig.", ex_uz: "Perronda kutyapman."}
+  - {id: u12-e02, de: "Durchsage", pos: noun, article: die, plural: Durchsagen, uz: "eʼlon (karnay orqali)", ex_de: "Die Durchsage ist sehr laut.", ex_uz: "Eʼlon juda baland."}
+  - {id: u12-e03, de: "Schalter", pos: noun, article: der, plural: Schalter, uz: "kassa (xizmat koʻrsatish oynasi)", ex_de: "Die Fahrkarte kaufe ich am Schalter.", ex_uz: "Chiptani kassadan olaman."}
+  - {id: u12-e04, de: "Wagen", pos: noun, article: der, plural: Wagen, uz: "vagon; mashina", ex_de: "Mein Platz ist in Wagen fünf.", ex_uz: "Mening joyim beshinchi vagonda."}
+  - {id: u12-e05, de: "reservieren", pos: verb, forms: "reserviert, hat reserviert", uz: "band qilmoq", ex_de: "Ich möchte einen Platz reservieren.", ex_uz: "Joy band qilmoqchiman."}
+  - {id: u12-e06, de: "Sitzplatz", pos: noun, article: der, plural: Sitzplätze, uz: "oʻtiradigan joy", ex_de: "Der Sitzplatz ist am Fenster.", ex_uz: "Joy deraza yonida."}
+  - {id: u12-e07, de: "Gepäck", pos: noun, article: das, plural: null, uz: "yuk, bagaj", ex_de: "Ich habe viel Gepäck.", ex_uz: "Yukim koʻp."}
+  - {id: u12-e08, de: "Rucksack", pos: noun, article: der, plural: Rucksäcke, uz: "ryukzak", ex_de: "Ich reise nur mit einem Rucksack.", ex_uz: "Faqat ryukzak bilan sayohat qilaman."}
+  - {id: u12-e09, de: "Fahrer", pos: noun, article: der, plural: Fahrer, female: Fahrerin, female_plural: Fahrerinnen, uz: "haydovchi", ex_de: "Die Fahrerin ist sehr nett.", ex_uz: "Haydovchi ayol juda xushmuomala."}
+  - {id: u12-e10, de: "Führerschein", pos: noun, article: der, plural: Führerscheine, uz: "haydovchilik guvohnomasi", ex_de: "Hast du einen Führerschein?", ex_uz: "Haydovchilik guvohnomang bormi?"}
+  - {id: u12-e11, de: "Pass", pos: noun, article: der, plural: Pässe, uz: "pasport", ex_de: "Ich brauche meinen Pass.", ex_uz: "Menga pasportim kerak."}
+  - {id: u12-e12, de: "Visum", pos: noun, article: das, plural: Visa, uz: "viza", ex_de: "Brauche ich ein Visum?", ex_uz: "Menga viza kerakmi?"}
+  - {id: u12-e13, de: "Monatskarte", pos: noun, article: die, plural: Monatskarten, uz: "oylik yoʻl chiptasi", ex_de: "Die Monatskarte kostet fünfzig Euro.", ex_uz: "Oylik chipta ellik yevro turadi."}
+  - {id: u12-e14, de: "Fahrgast", pos: noun, article: der, plural: Fahrgäste, uz: "yoʻlovchi", ex_de: "Liebe Fahrgäste!", ex_uz: "Hurmatli yoʻlovchilar!"}
+  - {id: u12-e15, de: "Stau", pos: noun, article: der, plural: Staus, uz: "tirbandlik", ex_de: "Am Morgen ist oft Stau.", ex_uz: "Ertalab koʻpincha tirbandlik boʻladi."}
+  - {id: u12-e16, de: "Ausweis", pos: noun, article: der, plural: Ausweise, uz: "shaxsiy guvohnoma (ID-karta)", ex_de: "Haben Sie einen Ausweis?", ex_uz: "Shaxsingizni tasdiqlovchi hujjatingiz bormi?"}

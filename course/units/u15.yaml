@@ -1,0 +1,57 @@
+unit: 15
+core:
+  - {id: u15-c01, de: "spazieren gehen", pos: verb, forms: "geht spazieren, ist spazieren gegangen", uz: "sayr qilmoq", ex_de: "Am Sonntag sind wir spazieren gegangen.", ex_uz: "Yakshanba kuni sayr qildik."}
+  - {id: u15-c02, de: "besichtigen", pos: verb, forms: "besichtigt, hat besichtigt", uz: "tomosha qilmoq (diqqatga sazovor joyni)", ex_de: "Wir haben die Altstadt besichtigt.", ex_uz: "Eski shaharni tomosha qildik.", note: "be- bilan boshlangan feʼllarda ge- yoʻq: besichtigt."}
+  - {id: u15-c03, de: "erzählen", pos: verb, forms: "erzählt, hat erzählt", uz: "hikoya qilmoq, aytib bermoq", ex_de: "Erzähl mal! Was hast du gemacht?", ex_uz: "Aytib ber-chi! Nima qilding?"}
+  - {id: u15-c04, de: "grillen", pos: verb, forms: "grillt, hat gegrillt", uz: "olovda pishirmoq (grill qilmoq)", ex_de: "Wir haben im Garten gegrillt.", ex_uz: "Bogʻda kabob pishirdik."}
+  - {id: u15-c05, de: "bekommen", pos: verb, forms: "bekommt, hat bekommen", uz: "olmoq (sovgʻa, xat)", ex_de: "Ich habe einen Brief bekommen.", ex_uz: "Xat oldim.", note: "Diqqat: bekommen ≠ „boʻlmoq“ (werden)."}
+  - {id: u15-c06, de: "schenken", pos: verb, forms: "schenkt, hat geschenkt", uz: "sovgʻa qilmoq", ex_de: "Was schenkst du Anna?", ex_uz: "Annaga nima sovgʻa qilasan?"}
+  - {id: u15-c07, de: "vergessen", pos: verb, forms: "vergisst, hat vergessen", uz: "unutmoq", ex_de: "Ich habe den Schlüssel vergessen.", ex_uz: "Kalitni unutib qoldirdim."}
+  - {id: u15-c08, de: "passieren", pos: verb, forms: "passiert, ist passiert", uz: "sodir boʻlmoq", ex_de: "Was ist passiert?", ex_uz: "Nima boʻldi?"}
+  - {id: u15-c09, de: "übernachten", pos: verb, forms: "übernachtet, hat übernachtet", uz: "tunamoq", ex_de: "Wir haben in einem Hotel übernachtet.", ex_uz: "Mehmonxonada tunadik."}
+  - {id: u15-c10, de: "zurückkommen", pos: verb, forms: "kommt zurück, ist zurückgekommen", uz: "qaytib kelmoq", ex_de: "Wir sind am Sonntag zurückgekommen.", ex_uz: "Yakshanba kuni qaytib keldik."}
+  - {id: u15-c11, de: "sagen", pos: verb, forms: "sagt, hat gesagt", uz: "aytmoq", ex_de: "Was hat er gesagt?", ex_uz: "U nima dedi?"}
+  - {id: u15-c12, de: "telefonieren", pos: verb, forms: "telefoniert, hat telefoniert", uz: "telefonda gaplashmoq", ex_de: "Ich habe mit meiner Mutter telefoniert.", ex_uz: "Onam bilan telefonda gaplashdim.", note: "-ieren bilan tugagan feʼllarda ge- yoʻq."}
+  - {id: u15-c13, de: "aufwachen", pos: verb, forms: "wacht auf, ist aufgewacht", uz: "uygʻonmoq", ex_de: "Ich bin um zehn aufgewacht.", ex_uz: "Soat oʻnda uygʻondim."}
+  - {id: u15-c14, de: "gestern", pos: adv, uz: "kecha", ex_de: "Gestern war Sonntag.", ex_uz: "Kecha yakshanba edi."}
+  - {id: u15-c15, de: "vorgestern", pos: adv, uz: "oʻtgan kuni", ex_de: "Vorgestern habe ich gearbeitet.", ex_uz: "Oʻtgan kuni ishladim."}
+  - {id: u15-c16, de: "letztes Wochenende", pos: phrase, uz: "oʻtgan dam olish kunlari", ex_de: "Letztes Wochenende war ich in Hamburg.", ex_uz: "Oʻtgan dam olish kunlari Gamburgda edim."}
+  - {id: u15-c17, de: "letzte Woche", pos: phrase, uz: "oʻtgan hafta", ex_de: "Letzte Woche habe ich viel gelernt.", ex_uz: "Oʻtgan hafta koʻp oʻqidim."}
+  - {id: u15-c18, de: "zuerst", pos: adv, uz: "avval, dastlab", ex_de: "Zuerst haben wir gefrühstückt.", ex_uz: "Avval nonushta qildik."}
+  - {id: u15-c19, de: "danach", pos: adv, uz: "undan keyin", ex_de: "Danach haben wir den Zoo besucht.", ex_uz: "Undan keyin hayvonot bogʻiga bordik."}
+  - {id: u15-c20, de: "später", pos: adv, uz: "keyinroq", ex_de: "Später sind wir nach Hause gefahren.", ex_uz: "Keyinroq uyga qaytdik."}
+  - {id: u15-c21, de: "endlich", pos: adv, uz: "nihoyat", ex_de: "Endlich Wochenende!", ex_uz: "Nihoyat dam olish kunlari!"}
+  - {id: u15-c22, de: "Ausstellung", pos: noun, article: die, plural: Ausstellungen, uz: "koʻrgazma", ex_de: "Die Ausstellung war sehr interessant.", ex_uz: "Koʻrgazma juda qiziqarli edi."}
+  - {id: u15-c23, de: "Zoo", pos: noun, article: der, plural: Zoos, uz: "hayvonot bogʻi", ex_de: "Der Zoo in Leipzig ist sehr groß.", ex_uz: "Leyptsigdagi hayvonot bogʻi juda katta."}
+  - {id: u15-c24, de: "Brief", pos: noun, article: der, plural: Briefe, uz: "xat", ex_de: "Ich schreibe einen Brief.", ex_uz: "Xat yozyapman."}
+  - {id: u15-c25, de: "Postkarte", pos: noun, article: die, plural: Postkarten, uz: "otkritka", ex_de: "Danke für die Postkarte!", ex_uz: "Otkritka uchun rahmat!"}
+  - {id: u15-c26, de: "Gruß", pos: noun, article: der, plural: Grüße, uz: "salom (xat oxirida)", ex_de: "Viele Grüße, Aziz", ex_uz: "Salom bilan, Aziz"}
+  - {id: u15-c27, de: "Nachbar", pos: noun, article: der, plural: Nachbarn, female: Nachbarin, female_plural: Nachbarinnen, uz: "qoʻshni", ex_de: "Mein Nachbar ist sehr nett.", ex_uz: "Qoʻshnim juda xushmuomala."}
+  - {id: u15-c28, de: "Bild", pos: noun, article: das, plural: Bilder, uz: "rasm, surat", ex_de: "Das Bild ist sehr schön.", ex_uz: "Rasm juda chiroyli."}
+  - {id: u15-c29, de: "lustig", pos: adj, uz: "kulgili, quvnoq", ex_de: "Die Party war lustig.", ex_uz: "Bazm quvnoq oʻtdi."}
+  - {id: u15-c30, de: "anstrengend", pos: adj, uz: "charchatadigan, ogʻir", ex_de: "Die Reise war anstrengend.", ex_uz: "Safar charchatadigan boʻldi."}
+  - {id: u15-c31, de: "schrecklich", pos: adj, uz: "dahshatli", ex_de: "Das war schrecklich!", ex_uz: "Bu dahshatli edi!"}
+  - {id: u15-c32, de: "wunderbar", pos: adj, uz: "ajoyib", ex_de: "Das Wochenende war wunderbar.", ex_uz: "Dam olish kunlari ajoyib oʻtdi."}
+  - {id: u15-c33, de: "nichts", pos: pron, uz: "hech narsa", ex_de: "Ich habe nichts gemacht.", ex_uz: "Hech narsa qilmadim."}
+  - {id: u15-c34, de: "schon einmal", pos: phrase, uz: "hech qachon … (avval)", ex_de: "Warst du schon einmal in Samarkand?", ex_uz: "Samarqandda hech boʻlganmisan?"}
+  - {id: u15-c35, de: "Wie war dein Wochenende?", pos: phrase, uz: "Dam olish kunlaring qanday oʻtdi?", ex_de: "Hallo! Wie war dein Wochenende?", ex_uz: "Salom! Dam olish kunlaring qanday oʻtdi?"}
+  - {id: u15-c36, de: "Was hast du gemacht?", pos: phrase, uz: "Nima qilding?", ex_de: "Was hast du am Sonntag gemacht?", ex_uz: "Yakshanba kuni nima qilding?"}
+  - {id: u15-c37, de: "Liebe … / Lieber …", pos: phrase, uz: "Aziz(im) … (xat boshida)", ex_de: "Liebe Lena, lieber Tom,", ex_uz: "Aziz Lena, aziz Tom,", note: "Ayolga – Liebe, erkakka – Lieber. Rasmiy: Sehr geehrte Frau …, sehr geehrter Herr …"}
+
+extra:
+  - {id: u15-e01, de: "Grill", pos: noun, article: der, plural: Grills, uz: "grill, mangal", ex_de: "Der Grill ist im Garten.", ex_uz: "Mangal bogʻda."}
+  - {id: u15-e02, de: "Flohmarkt", pos: noun, article: der, plural: Flohmärkte, uz: "barakholka (eski buyumlar bozori)", ex_de: "Am Samstag war ich auf dem Flohmarkt.", ex_uz: "Shanba kuni barakholkada boʻldim."}
+  - {id: u15-e03, de: "Zelt", pos: noun, article: das, plural: Zelte, uz: "chodir", ex_de: "Wir haben im Zelt geschlafen.", ex_uz: "Chodirda uxladik."}
+  - {id: u15-e04, de: "Campingplatz", pos: noun, article: der, plural: Campingplätze, uz: "kemping", ex_de: "Der Campingplatz war voll.", ex_uz: "Kemping toʻla edi."}
+  - {id: u15-e05, de: "Schloss", pos: noun, article: das, plural: Schlösser, uz: "qasr, saroy", ex_de: "Wir haben ein Schloss besichtigt.", ex_uz: "Saroyni tomosha qildik."}
+  - {id: u15-e06, de: "Burg", pos: noun, article: die, plural: Burgen, uz: "qalʼa", ex_de: "Die Burg ist sehr alt.", ex_uz: "Qalʼa juda qadimiy."}
+  - {id: u15-e07, de: "Insel", pos: noun, article: die, plural: Inseln, uz: "orol", ex_de: "Die Insel heißt Rügen.", ex_uz: "Orolning nomi Ryugen."}
+  - {id: u15-e08, de: "Schiff", pos: noun, article: das, plural: Schiffe, uz: "kema", ex_de: "Wir sind mit dem Schiff gefahren.", ex_uz: "Kemada sayr qildik."}
+  - {id: u15-e09, de: "Boot", pos: noun, article: das, plural: Boote, uz: "qayiq", ex_de: "Das Boot ist klein.", ex_uz: "Qayiq kichik."}
+  - {id: u15-e10, de: "Souvenir", pos: noun, article: das, plural: Souvenirs, uz: "esdalik sovgʻa", ex_de: "Ich habe ein Souvenir gekauft.", ex_uz: "Esdalik sovgʻa sotib oldim."}
+  - {id: u15-e11, de: "Akku", pos: noun, article: der, plural: Akkus, uz: "akkumulyator, batareya", ex_de: "Mein Akku ist leer.", ex_uz: "Telefonim zaryadi tugadi."}
+  - {id: u15-e12, de: "verlieren", pos: verb, forms: "verliert, hat verloren", uz: "yoʻqotmoq", ex_de: "Ich habe mein Handy verloren.", ex_uz: "Telefonimni yoʻqotib qoʻydim."}
+  - {id: u15-e13, de: "verpassen", pos: verb, forms: "verpasst, hat verpasst", uz: "(transportga) ulgurmay qolmoq", ex_de: "Ich habe den Zug verpasst.", ex_uz: "Poyezdga ulgurmay qoldim."}
+  - {id: u15-e14, de: "Erlebnis", pos: noun, article: das, plural: Erlebnisse, uz: "taassurot, voqea", ex_de: "Das Erlebnis war toll!", ex_uz: "Bu ajoyib taassurot boʻldi!"}
+  - {id: u15-e15, de: "Abenteuer", pos: noun, article: das, plural: Abenteuer, uz: "sarguzasht", ex_de: "Die Reise war ein Abenteuer.", ex_uz: "Safar haqiqiy sarguzasht boʻldi."}
+  - {id: u15-e16, de: "Kindergeburtstag", pos: noun, article: der, plural: Kindergeburtstage, uz: "bolalar tugʻilgan kuni", ex_de: "Der Kindergeburtstag war laut und lustig.", ex_uz: "Bolalar tugʻilgan kuni shovqinli va quvnoq oʻtdi."}

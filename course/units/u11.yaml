@@ -1,0 +1,58 @@
+unit: 11
+core:
+  - {id: u11-c01, de: "Bahnhof", pos: noun, article: der, plural: Bahnhöfe, uz: "vokzal", ex_de: "Der Bahnhof ist im Zentrum.", ex_uz: "Vokzal markazda."}
+  - {id: u11-c02, de: "Post", pos: noun, article: die, plural: null, uz: "pochta", ex_de: "Die Post ist neben der Bank.", ex_uz: "Pochta bankning yonida."}
+  - {id: u11-c03, de: "Bank", pos: noun, article: die, plural: Banken, uz: "bank", ex_de: "Ist hier eine Bank in der Nähe?", ex_uz: "Bu yerga yaqin bank bormi?", note: "die Bank, die Bänke – oʻrindiq (park skameykasi)."}
+  - {id: u11-c04, de: "Apotheke", pos: noun, article: die, plural: Apotheken, uz: "dorixona", ex_de: "Die Apotheke ist an der Ecke.", ex_uz: "Dorixona burchakda."}
+  - {id: u11-c05, de: "Krankenhaus", pos: noun, article: das, plural: Krankenhäuser, uz: "kasalxona", ex_de: "Das Krankenhaus ist nicht weit.", ex_uz: "Kasalxona uzoq emas."}
+  - {id: u11-c06, de: "Rathaus", pos: noun, article: das, plural: Rathäuser, uz: "shahar hokimiyati (meriya)", ex_de: "Das Rathaus ist am Marktplatz.", ex_uz: "Hokimiyat bozor maydonida."}
+  - {id: u11-c07, de: "Kirche", pos: noun, article: die, plural: Kirchen, uz: "cherkov", ex_de: "Die Kirche ist sehr alt.", ex_uz: "Cherkov juda eski."}
+  - {id: u11-c08, de: "Moschee", pos: noun, article: die, plural: Moscheen, uz: "masjid", ex_de: "Die Moschee ist hinter dem Bahnhof.", ex_uz: "Masjid vokzalning orqasida."}
+  - {id: u11-c09, de: "Museum", pos: noun, article: das, plural: Museen, uz: "muzey", ex_de: "Das Museum ist am Montag geschlossen.", ex_uz: "Muzey dushanba kuni yopiq."}
+  - {id: u11-c10, de: "Theater", pos: noun, article: das, plural: Theater, uz: "teatr", ex_de: "Das Theater ist gegenüber dem Museum.", ex_uz: "Teatr muzeyning roʻparasida."}
+  - {id: u11-c11, de: "Bibliothek", pos: noun, article: die, plural: Bibliotheken, uz: "kutubxona", ex_de: "In der Bibliothek lerne ich.", ex_uz: "Kutubxonada dars qilaman."}
+  - {id: u11-c12, de: "Schule", pos: noun, article: die, plural: Schulen, uz: "maktab", ex_de: "Die Schule ist neben dem Park.", ex_uz: "Maktab parkning yonida."}
+  - {id: u11-c13, de: "Hotel", pos: noun, article: das, plural: Hotels, uz: "mehmonxona (hotel)", ex_de: "Das Hotel ist vor dem Bahnhof.", ex_uz: "Mehmonxona vokzal oldida.", note: "Oʻzbekchadagi „mehmonxona“ (uydagi xona) – das Wohnzimmer; hotel – das Hotel."}
+  - {id: u11-c14, de: "Platz", pos: noun, article: der, plural: Plätze, uz: "maydon; joy", ex_de: "Der Platz ist groß.", ex_uz: "Maydon katta."}
+  - {id: u11-c15, de: "Ampel", pos: noun, article: die, plural: Ampeln, uz: "svetofor", ex_de: "An der Ampel gehen Sie links.", ex_uz: "Svetoforda chapga yuring."}
+  - {id: u11-c16, de: "Kreuzung", pos: noun, article: die, plural: Kreuzungen, uz: "chorraha", ex_de: "Wir sind an der Kreuzung.", ex_uz: "Biz chorrahadamiz."}
+  - {id: u11-c17, de: "Ecke", pos: noun, article: die, plural: Ecken, uz: "burchak", ex_de: "Die Bank ist an der Ecke.", ex_uz: "Bank burchakda."}
+  - {id: u11-c18, de: "Brücke", pos: noun, article: die, plural: Brücken, uz: "koʻprik", ex_de: "Das Museum ist an der Brücke.", ex_uz: "Muzey koʻprik yonida."}
+  - {id: u11-c19, de: "Stadtplan", pos: noun, article: der, plural: Stadtpläne, uz: "shahar xaritasi", ex_de: "Haben Sie einen Stadtplan?", ex_uz: "Shahar xaritangiz bormi?"}
+  - {id: u11-c20, de: "Zentrum", pos: noun, article: das, plural: Zentren, uz: "markaz", ex_de: "Ich wohne im Zentrum.", ex_uz: "Men markazda yashayman."}
+  - {id: u11-c21, de: "links", pos: adv, uz: "chapda, chapga", ex_de: "Gehen Sie links.", ex_uz: "Chapga yuring."}
+  - {id: u11-c22, de: "rechts", pos: adv, uz: "oʻngda, oʻngga", ex_de: "Die Post ist rechts.", ex_uz: "Pochta oʻng tomonda."}
+  - {id: u11-c23, de: "geradeaus", pos: adv, uz: "toʻgʻriga", ex_de: "Gehen Sie immer geradeaus.", ex_uz: "Toʻgʻriga yuravering."}
+  - {id: u11-c24, de: "weit", pos: adj, uz: "uzoq", ex_de: "Ist das weit?", ex_uz: "Bu uzoqmi?"}
+  - {id: u11-c25, de: "in der Nähe", pos: phrase, uz: "yaqinda, yaqin atrofda", ex_de: "Ist hier ein Supermarkt in der Nähe?", ex_uz: "Bu yerga yaqin supermarket bormi?"}
+  - {id: u11-c26, de: "gegenüber", pos: prep, uz: "roʻparasida", ex_de: "Die Post ist gegenüber dem Bahnhof.", ex_uz: "Pochta vokzalning roʻparasida.", note: "+ Dativ."}
+  - {id: u11-c27, de: "neben", pos: prep, uz: "yonida", ex_de: "Die Apotheke ist neben der Bank.", ex_uz: "Dorixona bankning yonida.", note: "Wo? savolida + Dativ."}
+  - {id: u11-c28, de: "vor", pos: prep, uz: "oldida", ex_de: "Ich warte vor dem Kino.", ex_uz: "Kinoteatr oldida kutaman.", note: "Wo? savolida + Dativ."}
+  - {id: u11-c29, de: "hinter", pos: prep, uz: "orqasida", ex_de: "Der Park ist hinter der Schule.", ex_uz: "Park maktabning orqasida.", note: "Wo? savolida + Dativ."}
+  - {id: u11-c30, de: "zwischen", pos: prep, uz: "orasida", ex_de: "Die Bank ist zwischen der Post und dem Hotel.", ex_uz: "Bank pochta bilan mehmonxona orasida.", note: "Wo? savolida + Dativ."}
+  - {id: u11-c31, de: "an – auf", pos: prep, uz: "yonida (cheti/devorida) – ustida", ex_de: "Der Spiegel ist an der Tür. Das Buch ist auf dem Tisch.", ex_uz: "Koʻzgu eshikka osilgan. Kitob stol ustida.", note: "Wo? savolida + Dativ: an dem = am."}
+  - {id: u11-c32, de: "abbiegen", pos: verb, forms: "biegt ab, ist abgebogen", uz: "burilmoq", ex_de: "Biegen Sie an der Ampel links ab.", ex_uz: "Svetoforda chapga buriling."}
+  - {id: u11-c33, de: "suchen", pos: verb, forms: "sucht, hat gesucht", uz: "qidirmoq", ex_de: "Ich suche den Bahnhof.", ex_uz: "Vokzalni qidiryapman."}
+  - {id: u11-c34, de: "finden", pos: verb, forms: "findet, hat gefunden", uz: "topmoq", ex_de: "Ich finde die Apotheke nicht.", ex_uz: "Dorixonani topa olmayapman."}
+  - {id: u11-c35, de: "zeigen", pos: verb, forms: "zeigt, hat gezeigt", uz: "koʻrsatmoq", ex_de: "Zeigen Sie das bitte auf dem Stadtplan.", ex_uz: "Iltimos, buni xaritada koʻrsating."}
+  - {id: u11-c36, de: "fragen", pos: verb, forms: "fragt, hat gefragt", uz: "soʻramoq", ex_de: "Frag doch die Frau da!", ex_uz: "Anavi ayoldan soʻra-chi!"}
+  - {id: u11-c37, de: "Wie komme ich zum …? / zur …?", pos: phrase, uz: "…ga qanday borsam boʻladi?", ex_de: "Entschuldigung, wie komme ich zum Bahnhof?", ex_uz: "Kechirasiz, vokzalga qanday borsam boʻladi?", note: "zum = zu dem (der, das); zur = zu der (die). Batafsil – 12-darsda."}
+  - {id: u11-c38, de: "Wo ist hier …?", pos: phrase, uz: "Bu yerda … qayerda?", ex_de: "Wo ist hier die Post?", ex_uz: "Bu yerda pochta qayerda?"}
+
+extra:
+  - {id: u11-e01, de: "Polizei", pos: noun, article: die, plural: null, uz: "politsiya", ex_de: "Die Polizei ist neben dem Rathaus.", ex_uz: "Politsiya hokimiyat yonida.", note: "Telefon: 110."}
+  - {id: u11-e02, de: "Feuerwehr", pos: noun, article: die, plural: Feuerwehren, uz: "yongʻin xizmati", ex_de: "Die Feuerwehr kommt schnell.", ex_uz: "Yongʻin xizmati tez keladi.", note: "Telefon: 112."}
+  - {id: u11-e03, de: "Denkmal", pos: noun, article: das, plural: Denkmäler, uz: "haykal, yodgorlik", ex_de: "Das Denkmal ist auf dem Platz.", ex_uz: "Haykal maydonda."}
+  - {id: u11-e04, de: "Sehenswürdigkeit", pos: noun, article: die, plural: Sehenswürdigkeiten, uz: "diqqatga sazovor joy", ex_de: "Die Stadt hat viele Sehenswürdigkeiten.", ex_uz: "Shaharda koʻp diqqatga sazovor joylar bor."}
+  - {id: u11-e05, de: "Altstadt", pos: noun, article: die, plural: Altstädte, uz: "eski shahar", ex_de: "Die Altstadt ist sehr schön.", ex_uz: "Eski shahar juda chiroyli."}
+  - {id: u11-e06, de: "Turm", pos: noun, article: der, plural: Türme, uz: "minora", ex_de: "Der Turm ist hoch.", ex_uz: "Minora baland."}
+  - {id: u11-e07, de: "Brunnen", pos: noun, article: der, plural: Brunnen, uz: "favvora; quduq", ex_de: "Vor dem Theater ist ein Brunnen.", ex_uz: "Teatr oldida favvora bor."}
+  - {id: u11-e08, de: "Fluss", pos: noun, article: der, plural: Flüsse, uz: "daryo", ex_de: "Der Fluss heißt Spree.", ex_uz: "Daryoning nomi Shpree."}
+  - {id: u11-e09, de: "Spielplatz", pos: noun, article: der, plural: Spielplätze, uz: "bolalar maydonchasi", ex_de: "Die Kinder sind auf dem Spielplatz.", ex_uz: "Bolalar oʻyin maydonchasida."}
+  - {id: u11-e10, de: "Parkplatz", pos: noun, article: der, plural: Parkplätze, uz: "avtoturargoh", ex_de: "Der Parkplatz ist hinter dem Supermarkt.", ex_uz: "Avtoturargoh supermarket orqasida."}
+  - {id: u11-e11, de: "Zebrastreifen", pos: noun, article: der, plural: Zebrastreifen, uz: "piyodalar oʻtish yoʻlagi", ex_de: "Der Zebrastreifen ist vor der Schule.", ex_uz: "Piyodalar yoʻlagi maktab oldida."}
+  - {id: u11-e12, de: "Tourist", pos: noun, article: der, plural: Touristen, female: Touristin, female_plural: Touristinnen, uz: "sayyoh", ex_de: "Viele Touristen besuchen die Altstadt.", ex_uz: "Koʻp sayyohlar eski shaharga boradi."}
+  - {id: u11-e13, de: "Kreisverkehr", pos: noun, article: der, plural: Kreisverkehre, uz: "aylanma harakat (doira)", ex_de: "Am Kreisverkehr fahren Sie rechts.", ex_uz: "Aylanmada oʻngga buriling."}
+  - {id: u11-e14, de: "Fußgängerzone", pos: noun, article: die, plural: Fußgängerzonen, uz: "piyodalar koʻchasi", ex_de: "In der Fußgängerzone sind viele Geschäfte.", ex_uz: "Piyodalar koʻchasida koʻp doʻkonlar bor."}
+  - {id: u11-e15, de: "Stadtteil", pos: noun, article: der, plural: Stadtteile, uz: "shahar tumani, mavze", ex_de: "Mein Stadtteil ist ruhig.", ex_uz: "Mening mavzeim tinch."}
+  - {id: u11-e16, de: "überqueren", pos: verb, forms: "überquert, hat überquert", uz: "kesib oʻtmoq", ex_de: "Überqueren Sie die Straße an der Ampel.", ex_uz: "Koʻchani svetoforda kesib oʻting."}

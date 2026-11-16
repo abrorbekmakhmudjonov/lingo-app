@@ -1,0 +1,233 @@
+unit: 15
+
+intro:
+  uz: >-
+    Bu darsda dam olish kunlarini qanday oʻtkazganingizni aytib berishni va doʻstingizga
+    qisqa xat yozishni oʻrganasiz. Grammatika: Perfekt – soʻzlashuvdagi asosiy oʻtgan
+    zamon: haben/sein + Partizip II (Ich habe gegrillt. Wir sind nach Hamburg gefahren.).
+    A1 darajasi shu dars bilan tugaydi – telc Start Deutsch 1 imtihoniga tayyorsiz!
+
+texts:
+  - id: u15-t1
+    section: texts
+    type: dialog
+    title_de: Wie war dein Wochenende?
+    title_uz: Dam olish kunlaring qanday oʻtdi?
+    situation_uz: Dushanba kuni ertalab. Tom va Malika kurs oldidan gaplashmoqda.
+    lines:
+      - {speaker: Tom, de: "Hallo Malika! Wie war dein Wochenende?", uz: "Salom, Malika! Dam olish kunlaring qanday oʻtdi?"}
+      - {speaker: Malika, de: "Super! Am Samstag bin ich mit Anna nach Hamburg gefahren.", uz: "Zoʻr! Shanba kuni Anna bilan Gamburgga bordim."}
+      - {speaker: Tom, de: "Toll! Was habt ihr gemacht?", uz: "Ajoyib! Nima qildinglar?"}
+      - {speaker: Malika, de: "Zuerst haben wir den Hafen besichtigt. Danach sind wir spazieren gegangen. Und am Abend haben wir Fisch gegessen.", uz: "Avval portni tomosha qildik. Undan keyin sayr qildik. Kechqurun esa baliq yedik."}
+      - {speaker: Tom, de: "Habt ihr in Hamburg übernachtet?", uz: "Gamburgda tunadinglarmi?"}
+      - {speaker: Malika, de: "Ja, in einem Hotel. Am Sonntag sind wir spät aufgewacht – um zehn! Am Nachmittag sind wir mit dem Zug zurückgekommen.", uz: "Ha, mehmonxonada. Yakshanba kuni kech uygʻondik – soat oʻnda! Tushdan keyin poyezdda qaytib keldik."}
+      - {speaker: Malika, de: "Es war anstrengend, aber wunderbar. Und du? Was hast du gemacht?", uz: "Charchatadigan, lekin ajoyib boʻldi. Sen-chi? Nima qilding?"}
+      - {speaker: Tom, de: "Nichts Besonderes. Am Samstag habe ich gelernt. Am Sonntag habe ich mit meinen Eltern telefoniert. Und am Abend habe ich mit den Nachbarn gegrillt.", uz: "Hech narsa alohida emas. Shanba kuni dars qildim. Yakshanba kuni ota-onam bilan telefonda gaplashdim. Kechqurun esa qoʻshnilar bilan kabob pishirdik."}
+      - {speaker: Malika, de: "Gegrillt? Lecker!", uz: "Kabobmi? Mazali!"}
+      - {speaker: Tom, de: "Ja, es war lustig. Aber dann habe ich meinen Schlüssel vergessen! Ich war bis Mitternacht bei den Nachbarn.", uz: "Ha, quvnoq oʻtdi. Lekin keyin kalitimni unutib qoʻyibman! Yarim tungacha qoʻshnilarnikida qoldim."}
+    glossary:
+      - {de: "der Hafen", uz: "port, bandargoh"}
+      - {de: "Nichts Besonderes.", uz: "Hech narsa alohida emas."}
+      - {de: "der Schlüssel", uz: "kalit"}
+      - {de: "bis Mitternacht", uz: "yarim tungacha"}
+
+  - id: u15-t2
+    section: texts
+    type: reading
+    title_de: Eine E-Mail an Lena
+    title_uz: Lenaga elektron xat
+    situation_uz: Aziz Venadagi dugonasi Lenaga elektron xat yozdi.
+    body:
+      - {de: "Liebe Lena,", uz: "Aziz Lena,"}
+      - {de: "danke für deine Postkarte aus Wien! Ich habe sie gestern bekommen.", uz: "Venadan yuborgan otkritkang uchun rahmat! Uni kecha oldim."}
+      - {de: "Letztes Wochenende war mein Geburtstag. Meine Freunde haben ein Buch und ein Bild geschenkt. Und sie haben Plov gekocht – wunderbar!", uz: "Oʻtgan dam olish kunlari tugʻilgan kunim edi. Doʻstlarim kitob va rasm sovgʻa qilishdi. Palov ham pishirishdi – ajoyib!"}
+      - {de: "Am Sonntag waren wir im Zoo. Danach haben wir eine Ausstellung im Museum besucht.", uz: "Yakshanba kuni hayvonot bogʻida boʻldik. Undan keyin muzeydagi koʻrgazmaga bordik."}
+      - {de: "Und vorgestern ist etwas passiert: Ich habe mein Handy verloren! Das war schrecklich. Aber später hat ein Mann das Handy gefunden. Endlich!", uz: "Oʻtgan kuni esa bir voqea boʻldi: telefonimni yoʻqotib qoʻydim! Bu dahshatli edi. Lekin keyinroq bir kishi telefonni topib berdi. Nihoyat!"}
+      - {de: "Warst du schon einmal im Zoo in Leipzig? Er ist toll! Ich erzähle bald mehr.", uz: "Leyptsig hayvonot bogʻida hech boʻlganmisan? U ajoyib! Tez orada koʻproq aytib beraman."}
+      - {de: "Viele Grüße", uz: "Salom bilan"}
+      - {de: "Aziz", uz: "Aziz"}
+    glossary:
+      - {de: "danke für …", uz: "… uchun rahmat"}
+      - {de: "etwas", uz: "biror narsa"}
+      - {de: "bald", uz: "tez orada"}
+      - {de: "mehr", uz: "koʻproq"}
+
+  - id: u15-t3
+    section: texts
+    type: dialog
+    title_de: Mama ruft an
+    title_uz: Oyim qoʻngʻiroq qildi
+    situation_uz: Malikaning onasi Toshkentdan qoʻngʻiroq qilmoqda. Ular nemischa gaplashib koʻrishmoqda.
+    lines:
+      - {speaker: Mama, de: "Malika, hast du meinen Brief bekommen?", uz: "Malika, xatimni oldingmi?"}
+      - {speaker: Malika, de: "Ja, gestern! Danke, Mama. Und das Bild von Laylo ist so schön!", uz: "Ha, kecha! Rahmat, oyi. Layloning rasmi juda chiroyli!"}
+      - {speaker: Mama, de: "Was hast du am Wochenende gemacht?", uz: "Dam olish kunlari nima qilding?"}
+      - {speaker: Malika, de: "Ich bin nach Hamburg gefahren. Wir haben viel Fisch gegessen.", uz: "Gamburgga bordim. Koʻp baliq yedik."}
+      - {speaker: Mama, de: "Dein Bruder hat gesagt, du hast eine neue Arbeit?", uz: "Akang aytdi, yangi ishing bor ekan?"}
+      - {speaker: Malika, de: "Ja! Das habe ich Jasur letzte Woche erzählt. Ich arbeite jetzt im Krankenhaus.", uz: "Ha! Buni Jasurga oʻtgan hafta aytib bergandim. Hozir kasalxonada ishlayapman."}
+      - {speaker: Mama, de: "Und hast du schon einmal Plov für deine Freunde gekocht?", uz: "Doʻstlaringga hech palov pishirib berganmisan?"}
+      - {speaker: Malika, de: "Ja, letztes Wochenende! Alle haben gesagt: Das ist wunderbar!", uz: "Ha, oʻtgan dam olish kunlari! Hamma aytdi: ajoyib!"}
+      - {speaker: Mama, de: "Gut! Viele Grüße an Anna!", uz: "Yaxshi! Annaga salom ayt!"}
+      - {speaker: Malika, de: "Danke, Mama. Grüße an Papa!", uz: "Rahmat, oyi. Dadamga salom!"}
+    glossary:
+      - {de: "eine neue Arbeit", uz: "yangi ish"}
+      - {de: "alle", uz: "hamma"}
+      - {de: "Grüße an …", uz: "…ga salom"}
+
+  - id: u15-t4
+    section: extra
+    type: reading
+    title_de: Ein Ausflug nach Potsdam
+    title_uz: Potsdamga sayohat
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Sardorning blogi.
+    body:
+      - {de: "Letzten Samstag haben wir einen Ausflug nach Potsdam gemacht. Zuerst haben wir das Schloss Sanssouci besichtigt. Es ist sehr schön!", uz: "Oʻtgan shanba kuni Potsdamga sayohatga bordik. Avval Sanssusi saroyini tomosha qildik. U juda chiroyli!"}
+      - {de: "Danach sind wir mit dem Schiff gefahren. Auf dem Wasser waren viele kleine Boote.", uz: "Undan keyin kemada sayr qildik. Suvda koʻp kichik qayiqlar bor edi."}
+      - {de: "Am Nachmittag waren wir auf einem Flohmarkt. Ich habe ein Souvenir gekauft – eine alte Postkarte.", uz: "Tushdan keyin barakholkada boʻldik. Esdalik sovgʻa sotib oldim – eski otkritka."}
+      - {de: "Wir haben auf einem Campingplatz übernachtet, im Zelt. Das war ein Abenteuer!", uz: "Kempingda, chodirda tunadik. Bu haqiqiy sarguzasht boʻldi!"}
+      - {de: "Nächsten Monat wollen wir eine Burg besichtigen. Oder wir fahren auf eine Insel – nach Rügen!", uz: "Kelasi oy qalʼani tomosha qilmoqchimiz. Yoki orolga – Ryugenga boramiz!"}
+    glossary:
+      - {de: "letzten Samstag", uz: "oʻtgan shanba"}
+      - {de: "auf dem Wasser", uz: "suvda"}
+      - {de: "nächsten Monat", uz: "kelasi oy"}
+      - {de: "auf eine Insel", uz: "orolga"}
+
+  - id: u15-t5
+    section: extra
+    type: dialog
+    title_de: Was ist passiert?
+    title_uz: Nima boʻldi?
+    situation_uz: Qoʻshimcha dialog. Anna Azizga qoʻngʻiroq qilmoqda – u kechikdi.
+    lines:
+      - {speaker: Anna, de: "Aziz, wo warst du? Der Kindergeburtstag von Laylo hat um drei angefangen!", uz: "Aziz, qayerda eding? Layloning tugʻilgan kuni soat uchda boshlandi-ku!"}
+      - {speaker: Aziz, de: "Tut mir leid! Ich habe den Bus verpasst. Und dann war mein Akku leer.", uz: "Kechirasan! Avtobusga ulgurmay qoldim. Keyin telefonim zaryadi tugadi."}
+      - {speaker: Anna, de: "Oh nein! Und das Geschenk?", uz: "Voy! Sovgʻa-chi?"}
+      - {speaker: Aziz, de: "Das habe ich nicht verloren – keine Angst! Ich komme in zehn Minuten.", uz: "Uni yoʻqotmadim – qoʻrqma! Oʻn daqiqada yetib kelaman."}
+      - {speaker: Anna, de: "Gut. Wir haben im Garten gegrillt, der Grill ist noch heiß.", uz: "Yaxshi. Bogʻda kabob pishirdik, mangal hali issiq."}
+      - {speaker: Aziz, de: "Super! Heute war wirklich ein Erlebnis!", uz: "Zoʻr! Bugun haqiqatan ham qiziq kun boʻldi!"}
+    glossary:
+      - {de: "leer", uz: "boʻsh"}
+      - {de: "Keine Angst!", uz: "Qoʻrqma!"}
+      - {de: "heiß", uz: "issiq"}
+
+grammar:
+  - title_uz: "Perfekt: haben/sein + Partizip II"
+    explanation_uz: >-
+      Perfekt – soʻzlashuvdagi asosiy oʻtgan zamon. haben yoki sein 2-oʻrinda tuslanadi,
+      Partizip II gap oxirida turadi. Koʻp feʼllar haben bilan. sein bilan: harakat
+      (gehen, fahren, fliegen, kommen), holat oʻzgarishi (aufwachen, aufstehen) va
+      sein, bleiben, passieren.
+    table:
+      header: [1-oʻrin, haben/sein, …, Partizip II]
+      rows:
+        - [Ich, habe, Fisch, gegessen.]
+        - [Wir, haben, den Hafen, besichtigt.]
+        - [Malika, ist, nach Hamburg, gefahren.]
+        - [Wann, bist, du, "aufgewacht?"]
+  - title_uz: "Partizip II qanday yasaladi?"
+    explanation_uz: >-
+      Toʻgʻri feʼllar: ge- + oʻzak + -t (machen → gemacht). Notoʻgʻri feʼllar: ge- + … + -en,
+      koʻpincha unli oʻzgaradi (gehen → gegangen) – ularni yodlang! Ajraladigan feʼllarda
+      ge- oʻrtada (aufwachen → aufgewacht). be-, ver-, er- va -ieren feʼllarida ge- yoʻq
+      (besichtigt, vergessen, erzählt, telefoniert).
+    table:
+      header: [turi, infinitiv, Partizip II]
+      rows:
+        - [toʻgʻri, machen, hat gemacht]
+        - [notoʻgʻri, essen, hat gegessen]
+        - [notoʻgʻri, fahren, ist gefahren]
+        - [ajraladigan, aufwachen, ist aufgewacht]
+        - [ajraladigan, einkaufen, hat eingekauft]
+        - [ge- yoʻq, besichtigen, hat besichtigt]
+        - [ge- yoʻq, telefonieren, hat telefoniert]
+
+exercises:
+  - id: u15-x1
+    text: u15-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Malika ist mit Anna nach Hamburg gefahren.", answer: true}
+      - {de: "Sie haben bei Freunden übernachtet.", answer: false}
+      - {de: "Tom hat am Sonntag mit seinen Eltern telefoniert.", answer: true}
+      - {de: "Tom hat seinen Schlüssel verloren.", answer: false}
+
+  - id: u15-x2
+    type: choice
+    instruction_uz: "haben yoki sein?"
+    items:
+      - {de: "Wir ___ nach Hamburg gefahren.", options: [haben, sind], answer: sind}
+      - {de: "Ich ___ Fisch gegessen.", options: [habe, bin], answer: habe}
+      - {de: "Malika ___ spät aufgewacht.", options: [hat, ist], answer: ist}
+      - {de: "___ du gestern gelernt?", options: [Hast, Bist], answer: Hast}
+      - {de: "Was ___ passiert?", options: [hat, ist], answer: ist}
+      - {de: "Tom ___ zu Hause geblieben.", options: [hat, ist], answer: ist}
+
+  - id: u15-x3
+    type: gap
+    instruction_uz: "Partizip II shaklini yozing."
+    items:
+      - {de: "Ich habe Tee ___. (trinken)", answer: getrunken}
+      - {de: "Wir haben Fußball ___. (spielen)", answer: gespielt}
+      - {de: "Sie hat ein Buch ___. (lesen)", answer: gelesen}
+      - {de: "Ich bin um sieben ___. (aufstehen)", answer: aufgestanden}
+      - {de: "Hast du schon ___? (einkaufen)", answer: eingekauft}
+      - {de: "Wir haben die Stadt ___. (besichtigen)", answer: besichtigt}
+
+  - id: u15-x4
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing. Partizip II oxirida!"
+    items:
+      - {words: [habe, gestern, Ich, gearbeitet], answer: "Ich habe gestern gearbeitet."}
+      - {words: [bist, du, Wann, aufgewacht], answer: "Wann bist du aufgewacht?"}
+      - {words: [hast, Was, gemacht, du], answer: "Was hast du gemacht?"}
+      - {words: [Zuerst, wir, gefrühstückt, haben], answer: "Zuerst haben wir gefrühstückt."}
+
+  - id: u15-x5
+    type: match
+    instruction_uz: "Infinitiv va Partizip II ni moslang."
+    pairs:
+      - {left: gehen, right: ist gegangen}
+      - {left: sehen, right: hat gesehen}
+      - {left: kommen, right: ist gekommen}
+      - {left: schreiben, right: hat geschrieben}
+      - {left: bekommen, right: hat bekommen}
+
+  - id: u15-x6
+    section: telc
+    type: write
+    instruction_uz: >-
+      telc Schreiben, 2-qism. Doʻstingiz Tomga qisqa xat yozing (taxminan 30 soʻz).
+      Shanba kuni uning tugʻilgan kuni. Siz kela olmaysiz. Yozing: nima uchun kela olmaysiz,
+      qachon uchrashish mumkin, sovgʻa haqida.
+    cues: ["Geburtstag – leider nicht", "warum?", "neuer Termin?", "Geschenk"]
+    model_de: "Lieber Tom, danke für die Einladung! Leider kann ich am Samstag nicht kommen. Meine Mutter kommt aus Taschkent und ich muss sie vom Flughafen abholen. Können wir am Sonntag zusammen Kaffee trinken? Ich habe ein Geschenk für dich! Viele Grüße, Malika"
+    model_uz: "Aziz Tom, taklif uchun rahmat! Afsuski, shanba kuni kela olmayman. Onam Toshkentdan keladi va uni aeroportdan kutib olishim kerak. Yakshanba kuni birga qahva ichsak boʻladimi? Senga sovgʻam bor! Salom bilan, Malika"
+
+  - id: u15-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism. Mavzu: Wochenende. Kartadagi soʻz bilan oʻtgan dam olish
+      kunlari haqida savol bering va javob bering.
+    cues: ["Samstag?", "Sonntag?", "Essen?", "Freunde?"]
+    model_de: "Was hast du am Samstag gemacht? – Ich habe eingekauft und gekocht. Und am Sonntag? – Ich bin spazieren gegangen. Was hast du gegessen? – Plov! Hast du Freunde getroffen? – Ja, ich habe Anna getroffen."
+    model_uz: "Shanba kuni nima qilding? – Xarid qildim va ovqat pishirdim. Yakshanba kuni-chi? – Sayr qildim. Nima yeding? – Palov! Doʻstlaring bilan uchrashdingmi? – Ha, Anna bilan uchrashdim."
+
+  - id: u15-x8
+    type: write
+    instruction_uz: >-
+      Oʻzingiz haqingizda yozing: oʻtgan dam olish kunlari nima qildingiz? Kamida 5 gap,
+      zuerst, danach, später soʻzlaridan foydalaning.
+    model_de: "Letztes Wochenende war schön. Am Samstag bin ich spät aufgewacht. Zuerst habe ich gefrühstückt. Danach habe ich meine Freundin besucht. Später sind wir ins Kino gegangen. Am Sonntag habe ich mit meiner Familie in Usbekistan telefoniert."
+    model_uz: "Oʻtgan dam olish kunlari yaxshi oʻtdi. Shanba kuni kech uygʻondim. Avval nonushta qildim. Undan keyin dugonamnikiga bordim. Keyinroq kinoga bordik. Yakshanba kuni Oʻzbekistondagi oilam bilan telefonda gaplashdim."
+
+  - id: u15-x9
+    text: u15-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Sardor hat das Schloss Sanssouci besichtigt.", answer: true}
+      - {de: "Er hat im Hotel übernachtet.", answer: false}
+      - {de: "Er hat auf dem Flohmarkt eine Postkarte gekauft.", answer: true}

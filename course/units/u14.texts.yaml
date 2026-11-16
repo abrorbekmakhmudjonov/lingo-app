@@ -1,0 +1,235 @@
+unit: 14
+
+intro:
+  uz: >-
+    Bu darsda shifokorga qayeringiz ogʻriyotganini aytishni, qabulga yozilishni va
+    shifokorning maslahatini tushunishni oʻrganasiz. Grammatika: dürfen (mumkin) va sollen
+    (…ishi kerak – boshqa odam aytdi) modal feʼllari hamda Sie bilan buyruq
+    (Nehmen Sie die Tabletten!).
+
+texts:
+  - id: u14-t1
+    section: texts
+    type: dialog
+    title_de: Beim Arzt
+    title_uz: Shifokor qabulida
+    situation_uz: Aziz kasal boʻlib qoldi. U doktor Veber qabulida.
+    lines:
+      - {speaker: Ärztin, de: "Guten Tag, Herr Karimov. Was fehlt Ihnen?", uz: "Xayrli kun, janob Karimov. Sizni nima bezovta qilyapti?"}
+      - {speaker: Aziz, de: "Ich bin krank. Mein Kopf tut weh, und mein Hals tut auch weh.", uz: "Kasal boʻlib qoldim. Boshim ogʻriyapti, tomogʻim ham ogʻriyapti."}
+      - {speaker: Ärztin, de: "Haben Sie Fieber?", uz: "Isitmangiz bormi?"}
+      - {speaker: Aziz, de: "Ja, achtunddreißig Komma fünf.", uz: "Ha, oʻttiz sakkiz butun beshdan."}
+      - {speaker: Ärztin, de: "Haben Sie auch Husten oder Schnupfen?", uz: "Yoʻtal yoki tumov ham bormi?"}
+      - {speaker: Aziz, de: "Ich habe Husten. Und ich bin sehr müde.", uz: "Yoʻtalyapman. Juda charchaganman ham."}
+      - {speaker: Ärztin, de: "Ich untersuche Sie jetzt. Machen Sie bitte den Mund auf. – Ja, der Hals ist rot. Das ist eine Erkältung.", uz: "Hozir sizni tekshiraman. Iltimos, ogʻzingizni oching. – Ha, tomogʻingiz qizargan. Bu shamollash."}
+      - {speaker: Aziz, de: "Darf ich arbeiten?", uz: "Ishlasam boʻladimi?"}
+      - {speaker: Ärztin, de: "Nein, Sie dürfen nicht arbeiten. Bleiben Sie drei Tage im Bett. Hier ist Ihre Krankmeldung.", uz: "Yoʻq, ishlashingiz mumkin emas. Uch kun yotib dam oling. Mana kasallik varaqangiz."}
+      - {speaker: Ärztin, de: "Und hier ist ein Rezept. Nehmen Sie die Tabletten dreimal täglich nach dem Essen.", uz: "Mana bu retsept. Tabletkalarni kuniga uch mahal ovqatdan keyin iching."}
+      - {speaker: Aziz, de: "Soll ich viel trinken?", uz: "Koʻp suyuqlik ichishim kerakmi?"}
+      - {speaker: Ärztin, de: "Ja, Sie sollen viel Tee und Wasser trinken. Gute Besserung!", uz: "Ha, koʻp choy va suv ichishingiz kerak. Tezroq tuzalib keting!"}
+      - {speaker: Aziz, de: "Danke schön! Auf Wiedersehen.", uz: "Katta rahmat! Xayr."}
+    glossary:
+      - {de: "achtunddreißig Komma fünf", uz: "38,5 (darajada)"}
+      - {de: "aufmachen – Machen Sie den Mund auf!", uz: "ochmoq – Ogʻzingizni oching!"}
+      - {de: "rot", uz: "qizil"}
+      - {de: "nach dem Essen", uz: "ovqatdan keyin"}
+
+  - id: u14-t2
+    section: texts
+    type: dialog
+    title_de: Ein Termin für Laylo
+    title_uz: Laylo uchun qabul
+    situation_uz: Karimova xonim bolalar shifokori qabulxonasiga qoʻngʻiroq qilmoqda.
+    lines:
+      - {speaker: Praxis, de: "Praxis Doktor Weber, guten Morgen.", uz: "Doktor Veber klinikasi, xayrli tong."}
+      - {speaker: Frau Karimova, de: "Guten Morgen, hier ist Karimova. Meine Tochter Laylo ist krank. Ihr Bauch tut sehr weh.", uz: "Xayrli tong, men Karimova. Qizim Laylo kasal. Uning qorni qattiq ogʻriyapti."}
+      - {speaker: Praxis, de: "Hat sie auch Fieber?", uz: "Isitmasi ham bormi?"}
+      - {speaker: Frau Karimova, de: "Ja, ein bisschen. Und sie hat auch Schmerzen im Kopf.", uz: "Ha, ozgina. Boshi ham ogʻriyapti."}
+      - {speaker: Praxis, de: "Können Sie heute um elf Uhr kommen? Die Sprechstunde ist heute von acht bis zwölf.", uz: "Bugun soat oʻn birda kela olasizmi? Bugun qabul sakkizdan oʻn ikkigacha."}
+      - {speaker: Frau Karimova, de: "Ja, das geht. Was soll ich mitbringen?", uz: "Ha, boʻladi. Oʻzim bilan nima olib kelishim kerak?"}
+      - {speaker: Praxis, de: "Bringen Sie bitte die Versichertenkarte mit. Bei welcher Krankenkasse ist Laylo?", uz: "Iltimos, sugʻurta kartasini olib keling. Laylo qaysi sugʻurta kompaniyasida?"}
+      - {speaker: Frau Karimova, de: "Bei der AOK. Darf sie etwas essen?", uz: "AOKda. Unga biror narsa yesa boʻladimi?"}
+      - {speaker: Praxis, de: "Nur ein bisschen. Sie soll viel trinken. Bis um elf!", uz: "Faqat ozgina. Koʻp suyuqlik ichishi kerak. Soat oʻn birda koʻrishamiz!"}
+    glossary:
+      - {de: "Schmerzen im Kopf", uz: "bosh ogʻrigʻi"}
+      - {de: "mitbringen – Bringen Sie … mit!", uz: "olib kelmoq – … olib keling!"}
+      - {de: "bei welcher Krankenkasse?", uz: "qaysi sugʻurta kompaniyasida?"}
+      - {de: "die AOK", uz: "Germaniyadagi yirik sugʻurta kompaniyasi"}
+
+  - id: u14-t3
+    section: texts
+    type: reading
+    title_de: So bleiben Sie gesund!
+    title_uz: Sogʻlom boʻlish uchun!
+    situation_uz: Dorixona jurnalidan maslahatlar.
+    body:
+      - {de: "Sechs Tipps für Ihren Körper:", uz: "Tanangiz uchun oltita maslahat:"}
+      - {de: "1. Gehen Sie jeden Tag dreißig Minuten zu Fuß. Das ist gut für die Beine, die Füße und den Rücken.", uz: "1. Har kuni oʻttiz daqiqa piyoda yuring. Bu oyoqlar va bel uchun foydali."}
+      - {de: "2. Arbeiten Sie viel am Computer? Machen Sie Pausen! Die Augen brauchen Ruhe. Bewegen Sie die Arme und die Hände.", uz: "2. Kompyuterda koʻp ishlaysizmi? Tanaffus qiling! Koʻzlar dam olishi kerak. Qoʻllaringizni harakatlantiring."}
+      - {de: "3. Putzen Sie zweimal am Tag die Zähne.", uz: "3. Kuniga ikki marta tish yuving."}
+      - {de: "4. Musik ist schön, aber nicht zu laut! Die Ohren sind wichtig.", uz: "4. Musiqa yaxshi, lekin juda baland emas! Quloqlar muhim."}
+      - {de: "5. Sie haben Schnupfen, die Nase läuft? Bleiben Sie zu Hause. Nehmen Sie nicht zu viele Medikamente – fragen Sie den Arzt oder die Apotheke.", uz: "5. Tumov boʻldingizmi, burningiz oqyaptimi? Uyda qoling. Juda koʻp dori ichmang – shifokor yoki dorixonadan soʻrang."}
+      - {de: "6. Schlafen Sie sieben bis acht Stunden. Dann bleibt der Körper gesund!", uz: "6. Yetti-sakkiz soat uxlang. Shunda tanangiz sogʻlom boʻladi!"}
+    glossary:
+      - {de: "am Computer", uz: "kompyuterda"}
+      - {de: "die Ruhe", uz: "dam, osoyishtalik"}
+      - {de: "bewegen", uz: "harakatlantirmoq"}
+      - {de: "am Tag", uz: "kuniga"}
+      - {de: "die Nase läuft", uz: "burun oqyapti"}
+      - {de: "zu viele", uz: "juda koʻp"}
+
+  - id: u14-t4
+    section: extra
+    type: reading
+    title_de: Im Notfall
+    title_uz: Favqulodda holatda
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "In Deutschland ist der Notruf 112. Dann kommt ein Krankenwagen. Die Polizei hat die Nummer 110.", uz: "Germaniyada favqulodda raqam – 112. Shunda tez yordam keladi. Politsiyaning raqami – 110."}
+      - {de: "Ist es nachts oder am Wochenende? Dann gehen Sie in die Notaufnahme im Krankenhaus. Oder rufen Sie 116 117 an – das ist der ärztliche Bereitschaftsdienst.", uz: "Kechasimi yoki dam olish kunimi? Unda kasalxonaning shoshilinch yordam boʻlimiga boring. Yoki 116 117 ga qoʻngʻiroq qiling – bu navbatchi shifokorlar xizmati."}
+      - {de: "Kleine Probleme? In der Apotheke bekommen Sie ein Pflaster oder eine Salbe – ohne Rezept.", uz: "Kichik muammolarmi? Dorixonadan retseptsiz plastir yoki malham olishingiz mumkin."}
+      - {de: "Haben Sie eine Allergie? Sagen Sie das dem Arzt – auch vor einer Spritze!", uz: "Allergiyangiz bormi? Buni shifokorga ayting – ukoldan oldin ham!"}
+      - {de: "Im Winter haben viele Menschen Grippe. Die Grippeimpfung ist für viele Menschen kostenlos.", uz: "Qishda koʻp odamlar gripp boʻladi. Grippga qarshi emlash koʻp odamlar uchun bepul."}
+    glossary:
+      - {de: "nachts", uz: "kechasi"}
+      - {de: "in die Notaufnahme", uz: "shoshilinch yordam boʻlimiga"}
+      - {de: "der ärztliche Bereitschaftsdienst", uz: "navbatchi shifokorlar xizmati"}
+      - {de: "bekommen", uz: "olmoq"}
+      - {de: "ohne Rezept", uz: "retseptsiz"}
+      - {de: "Sagen Sie das dem Arzt.", uz: "Buni shifokorga ayting."}
+      - {de: "die Impfung", uz: "emlash"}
+      - {de: "kostenlos", uz: "bepul"}
+
+  - id: u14-t5
+    section: extra
+    type: dialog
+    title_de: Im Wartezimmer
+    title_uz: Kutish xonasida
+    situation_uz: Qoʻshimcha dialog. Sardor va bir keksa ayol shifokor qabulini kutmoqda.
+    lines:
+      - {speaker: Frau, de: "Hatschi!", uz: "Aksh-sh!"}
+      - {speaker: Sardor, de: "Gesundheit!", uz: "Sogʻ boʻling!"}
+      - {speaker: Frau, de: "Danke! Ich habe eine Allergie. Und Sie? Was haben Sie?", uz: "Rahmat! Menda allergiya bor. Sizga nima boʻldi?"}
+      - {speaker: Sardor, de: "Mein Knie tut weh, und die Schulter auch. Ich arbeite in einer Fabrik.", uz: "Tizzam ogʻriyapti, yelkam ham. Fabrikada ishlayman."}
+      - {speaker: Frau, de: "Und Ihr Finger? Da ist ein Pflaster.", uz: "Barmogʻingiz-chi? Unda plastir bor."}
+      - {speaker: Sardor, de: "Ach, das ist nichts. Und Sie haben eine neue Brille?", uz: "E, bu arzimas narsa. Sizda yangi koʻzoynakmi?"}
+      - {speaker: Frau, de: "Ja, und Tropfen für die Augen. Und eine Salbe für die Haut. Das Alter!", uz: "Ha, koʻz uchun tomchilar ham. Teri uchun malham ham. Qarilik-da!"}
+      - {speaker: Praxis, de: "Herr Aliyev, bitte! – Und Frau Lang, bitte warten Sie noch fünf Minuten im Wartezimmer.", uz: "Janob Aliyev, marhamat! – Lang xonim, iltimos, yana besh daqiqa kutish xonasida kuting."}
+    glossary:
+      - {de: "Hatschi!", uz: "(aksa urish tovushi)"}
+      - {de: "nichts", uz: "hech narsa"}
+      - {de: "eine neue Brille", uz: "yangi koʻzoynak"}
+      - {de: "das Alter", uz: "yosh; qarilik"}
+
+grammar:
+  - title_uz: "dürfen va sollen"
+    explanation_uz: >-
+      dürfen – ruxsat (mumkin); nicht dürfen – taʼqiq (mumkin emas). sollen – boshqa odam
+      (shifokor, boshliq) aytgan narsa: Der Arzt sagt: Trinken Sie viel! → Ich soll viel
+      trinken. Gapda: modal feʼl 2-oʻrinda, infinitiv oxirida.
+    table:
+      header: [shaxs, dürfen, sollen]
+      rows:
+        - [ich, darf, soll]
+        - [du, darfst, sollst]
+        - [er/sie/es, darf, soll]
+        - [wir, dürfen, sollen]
+        - [ihr, dürft, sollt]
+        - [sie/Sie, dürfen, sollen]
+  - title_uz: "Sie bilan buyruq (takrorlash)"
+    explanation_uz: >-
+      Feʼl 1-oʻrinda, keyin Sie. Ajraladigan qism oxirida. sein: Seien Sie …!
+    table:
+      header: [infinitiv, buyruq]
+      rows:
+        - [nehmen, Nehmen Sie die Tabletten!]
+        - [bleiben, Bleiben Sie im Bett!]
+        - [aufmachen, Machen Sie den Mund auf!]
+        - [mitbringen, Bringen Sie die Karte mit!]
+        - [sein, Seien Sie vorsichtig!]
+
+exercises:
+  - id: u14-x1
+    text: u14-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Aziz hat Fieber.", answer: true}
+      - {de: "Aziz hat Schnupfen.", answer: false}
+      - {de: "Aziz darf drei Tage nicht arbeiten.", answer: true}
+      - {de: "Er soll die Tabletten einmal täglich nehmen.", answer: false}
+
+  - id: u14-x2
+    type: match
+    instruction_uz: "Rasm oʻrniga: tana qismini moslang."
+    pairs:
+      - {left: der Kopf, right: bosh}
+      - {left: das Auge, right: koʻz}
+      - {left: der Bauch, right: qorin}
+      - {left: der Rücken, right: bel}
+      - {left: der Fuß, right: oyoq (panja)}
+      - {left: der Hals, right: tomoq}
+
+  - id: u14-x3
+    type: gap
+    instruction_uz: "tut weh yoki tun weh?"
+    items:
+      - {de: "Mein Kopf ___.", answer: tut weh}
+      - {de: "Meine Füße ___.", answer: tun weh}
+      - {de: "Der Rücken ___.", answer: tut weh}
+      - {de: "Die Augen ___.", answer: tun weh}
+
+  - id: u14-x4
+    type: gap
+    instruction_uz: "dürfen yoki sollen – toʻgʻri shaklda yozing."
+    items:
+      - {de: "___ ich heute arbeiten? – Nein, Sie sind krank. (dürfen)", answer: Darf}
+      - {de: "Der Arzt sagt, ich ___ viel trinken. (sollen)", answer: soll}
+      - {de: "Laylo ___ heute nicht zur Schule gehen. (dürfen)", answer: darf}
+      - {de: "Was ___ wir mitbringen? (sollen)", answer: sollen}
+
+  - id: u14-x5
+    type: gap
+    instruction_uz: "Shifokorning maslahati: Sie bilan buyruq shaklini yozing."
+    items:
+      - {de: "(viel Tee trinken) ___!", answer: Trinken Sie viel Tee}
+      - {de: "(im Bett bleiben) ___!", answer: Bleiben Sie im Bett}
+      - {de: "(die Tabletten nehmen) ___!", answer: Nehmen Sie die Tabletten}
+      - {de: "(den Mund aufmachen) ___!", answer: Machen Sie den Mund auf}
+
+  - id: u14-x6
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [Ihnen, Was, fehlt], answer: "Was fehlt Ihnen?"}
+      - {words: [Kopf, tut, Mein, weh], answer: "Mein Kopf tut weh."}
+      - {words: [nicht, Sie, arbeiten, dürfen], answer: "Sie dürfen nicht arbeiten."}
+
+  - id: u14-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 3-qism. Kartaga qarab iltimos qiling yoki soʻrang. Sherigingiz –
+      klinika xodimi.
+    cues: ["Termin", "heute?", "Versichertenkarte", "Krankmeldung"]
+    model_de: "Ich möchte einen Termin, bitte. – Gern. Können Sie morgen um zehn? / Kann ich heute kommen? – Ja, um elf Uhr. / Brauche ich die Versichertenkarte? – Ja, bringen Sie sie bitte mit. / Ich brauche eine Krankmeldung. – Kein Problem."
+    model_uz: "Qabulga yozilmoqchiman. – Mamnuniyat bilan. Ertaga soat oʻnda kela olasizmi? / Bugun kelsam boʻladimi? – Ha, soat oʻn birda. / Sugʻurta kartasi kerakmi? – Ha, iltimos, olib keling. / Menga kasallik varaqasi kerak. – Muammo yoʻq."
+
+  - id: u14-x8
+    type: speak
+    instruction_uz: >-
+      Juftlikda: biri bemor, biri shifokor. Bemor nima ogʻriyotganini aytadi, shifokor
+      maslahat beradi (Sie bilan buyruq, dürfen, sollen).
+    cues: ["Was fehlt Ihnen?", "Fieber?", "arbeiten?", "Tabletten"]
+    model_de: "Was fehlt Ihnen? – Mein Bauch tut weh. – Haben Sie Fieber? – Nein. – Darf ich arbeiten? – Ja, aber essen Sie nicht viel. Nehmen Sie die Tabletten zweimal täglich. Gute Besserung!"
+    model_uz: "Sizni nima bezovta qilyapti? – Qornim ogʻriyapti. – Isitmangiz bormi? – Yoʻq. – Ishlasam boʻladimi? – Ha, lekin koʻp yemang. Tabletkalarni kuniga ikki mahal iching. Tezroq tuzaling!"
+
+  - id: u14-x9
+    text: u14-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Der Notruf in Deutschland ist 112.", answer: true}
+      - {de: "Ein Pflaster bekommt man nur mit Rezept.", answer: false}
+      - {de: "Die Polizei hat die Nummer 110.", answer: true}
