@@ -18,7 +18,8 @@ COURSE = Path(__file__).resolve().parents[1]
 MIN_CORE, MIN_EXTRA = 35, 15
 BAD_APOSTROPHES = re.compile(r"['`‘’]")  # Uzbek uses ʻ (U+02BB) and ʼ (U+02BC)
 # "heißt, hat geheißen" · "steht auf, ist aufgestanden" · "möchte, –" (no Perfekt)
-VERB_FORMS = re.compile(r"^\S+( \S+)?, ((hat|ist) \S+( \S+)?|–)$")
+# reflexive: "lernt sich kennen, hat sich kennengelernt"
+VERB_FORMS = re.compile(r"^\S+( \S+){0,2}, ((hat|ist) \S+( \S+){0,2}|–)$")
 
 Pos = Literal[
     "noun", "verb", "adj", "adv", "pron", "prep", "conj", "num", "name", "phrase", "interj"
@@ -172,13 +173,16 @@ def patterns(item: Item) -> list[str]:
     if item.pos == "verb":
         if item.de == "sein":
             return [r"\b(bin|bist|ist|sind|seid|war\w*|gewesen)\b"]
-        stem = re.sub(r"e?n$", "", item.de)
+        de = item.de.removeprefix("sich ")  # reflexive: "sich treffen" is used as "treffen uns"
+        stem = re.sub(r"e?n$", "", de)
         third, perfect = item.forms.split(", ") if item.forms else ("", "")
+        third = third.replace(" sich", "")
+        perfect = perfect.replace(" sich", "")
         participle = "" if perfect == "–" else perfect.split(" ", 1)[-1]
         out = [rf"\b{re.escape(f)}\w*" for f in (stem, participle) if f]
         if " " in third:  # separable: "steht auf" also matches "stehe … auf" in one sentence
             verb, particle = third.split(" ", 1)
-            base = re.sub(r"e?n$", "", item.de.removeprefix(particle))
+            base = re.sub(r"e?n$", "", de.removeprefix(particle))
             for f in (base, verb):
                 out.append(rf"\b{re.escape(f)}\w*\b[^.!?\n]*\b{re.escape(particle)}\b")
         elif third:

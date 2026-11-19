@@ -1,0 +1,57 @@
+unit: 18
+core:
+  - {id: u18-c01, de: "Fest", pos: noun, article: das, plural: Feste, uz: "bayram", ex_de: "Navruz ist ein Fest im Frühling.", ex_uz: "Navroʻz – bahor bayrami."}
+  - {id: u18-c02, de: "Weihnachten", pos: noun, article: das, plural: null, uz: "Rojdestvo", ex_de: "Weihnachten ist am 25. Dezember.", ex_uz: "Rojdestvo 25-dekabrda.", note: "Odatda artiklsiz: an Weihnachten – Rojdestvoda."}
+  - {id: u18-c03, de: "Ostern", pos: noun, article: das, plural: null, uz: "Pasxa", ex_de: "Ostern ist im Frühling.", ex_uz: "Pasxa bahorda boʻladi."}
+  - {id: u18-c04, de: "Silvester", pos: noun, article: das, plural: null, uz: "yil oxirgi kuni (31-dekabr)", ex_de: "An Silvester gibt es ein Feuerwerk.", ex_uz: "31-dekabr kuni mushakbozlik boʻladi."}
+  - {id: u18-c05, de: "Neujahr", pos: noun, article: das, plural: null, uz: "Yangi yil (1-yanvar)", ex_de: "Neujahr ist ein Feiertag.", ex_uz: "Yangi yil – bayram kuni."}
+  - {id: u18-c06, de: "Ramadan", pos: noun, article: der, plural: null, uz: "Ramazon", ex_de: "Im Ramadan fasten viele Muslime.", ex_uz: "Ramazonda koʻp musulmonlar roʻza tutadi."}
+  - {id: u18-c07, de: "Zuckerfest", pos: noun, article: das, plural: Zuckerfeste, uz: "Ramazon hayiti", ex_de: "Nach dem Ramadan feiert man das Zuckerfest.", ex_uz: "Ramazondan keyin Ramazon hayiti nishonlanadi."}
+  - {id: u18-c08, de: "Opferfest", pos: noun, article: das, plural: Opferfeste, uz: "Qurbon hayiti", ex_de: "Das Opferfest ist sehr wichtig.", ex_uz: "Qurbon hayiti juda muhim bayram."}
+  - {id: u18-c09, de: "Navruz", pos: name, uz: "Navroʻz", ex_de: "Navruz ist am 21. März.", ex_uz: "Navroʻz 21-martda.", note: "Nemis matnlarida Nouruz yoki Nowruz deb ham yoziladi."}
+  - {id: u18-c10, de: "Blume", pos: noun, article: die, plural: Blumen, uz: "gul", ex_de: "Wir schenken ihr Blumen.", ex_uz: "Unga gul sovgʻa qilamiz."}
+  - {id: u18-c11, de: "Glückwunschkarte", pos: noun, article: die, plural: Glückwunschkarten, uz: "tabriknoma", ex_de: "Ich schreibe ihm eine Glückwunschkarte.", ex_uz: "Unga tabriknoma yozaman."}
+  - {id: u18-c12, de: "Kerze", pos: noun, article: die, plural: Kerzen, uz: "sham", ex_de: "Auf der Torte sind dreißig Kerzen.", ex_uz: "Tortda oʻttizta sham bor."}
+  - {id: u18-c13, de: "Paket", pos: noun, article: das, plural: Pakete, uz: "posilka, quti", ex_de: "Das Paket ist für dich.", ex_uz: "Posilka senga."}
+  - {id: u18-c14, de: "geben", pos: verb, forms: "gibt, hat gegeben", uz: "bermoq", ex_de: "Ich gebe dir das Buch.", ex_uz: "Senga kitobni beraman.", note: "kimga (Dativ) + nimani (Akkusativ): Ich gebe dem Kind einen Apfel."}
+  - {id: u18-c15, de: "schicken", pos: verb, forms: "schickt, hat geschickt", uz: "yubormoq", ex_de: "Ich schicke meiner Mutter ein Paket.", ex_uz: "Onamga posilka yuboraman."}
+  - {id: u18-c16, de: "bringen", pos: verb, forms: "bringt, hat gebracht", uz: "olib kelmoq", ex_de: "Ich bringe dir einen Kuchen.", ex_uz: "Senga pirog olib kelaman."}
+  - {id: u18-c17, de: "helfen", pos: verb, forms: "hilft, hat geholfen", uz: "yordam bermoq", ex_de: "Kannst du mir helfen?", ex_uz: "Menga yordam bera olasanmi?", note: "Faqat Dativ bilan: Ich helfe dir (dich emas!)."}
+  - {id: u18-c18, de: "gefallen", pos: verb, forms: "gefällt, hat gefallen", uz: "yoqmoq", ex_de: "Das Geschenk gefällt mir.", ex_uz: "Sovgʻa menga yoqdi.", note: "Dativ bilan: Das gefällt mir – bu menga yoqadi."}
+  - {id: u18-c19, de: "gehören", pos: verb, forms: "gehört, hat gehört", uz: "tegishli boʻlmoq", ex_de: "Das Paket gehört mir.", ex_uz: "Posilka meniki."}
+  - {id: u18-c20, de: "danken", pos: verb, forms: "dankt, hat gedankt", uz: "minnatdorchilik bildirmoq", ex_de: "Ich danke dir!", ex_uz: "Senga rahmat!"}
+  - {id: u18-c21, de: "gratulieren", pos: verb, forms: "gratuliert, hat gratuliert", uz: "tabriklamoq", ex_de: "Wir gratulieren dir zum Geburtstag!", ex_uz: "Seni tugʻilgan kuning bilan tabriklaymiz!"}
+  - {id: u18-c22, de: "wünschen", pos: verb, forms: "wünscht, hat gewünscht", uz: "tilamoq", ex_de: "Ich wünsche Ihnen alles Gute!", ex_uz: "Sizga hamma yaxshiliklarni tilayman!"}
+  - {id: u18-c23, de: "einpacken", pos: verb, forms: "packt ein, hat eingepackt", uz: "oʻramoq (sovgʻani)", ex_de: "Können Sie das Geschenk einpacken?", ex_uz: "Sovgʻani oʻrab bera olasizmi?"}
+  - {id: u18-c24, de: "empfehlen", pos: verb, forms: "empfiehlt, hat empfohlen", uz: "tavsiya qilmoq", ex_de: "Was empfehlen Sie mir?", ex_uz: "Menga nima tavsiya qilasiz?"}
+  - {id: u18-c25, de: "mir – dir – ihm – ihr", pos: pron, uz: "menga – senga – unga (erkak) – unga (ayol)", ex_de: "Ich gebe dir das Buch und ihm die Karte.", ex_uz: "Senga kitobni, unga esa tabriknomani beraman."}
+  - {id: u18-c26, de: "uns – euch – ihnen – Ihnen", pos: pron, uz: "bizga – sizlarga – ularga – Sizga", ex_de: "Wir helfen euch gern.", ex_uz: "Sizlarga mamnuniyat bilan yordam beramiz."}
+  - {id: u18-c27, de: "Herzlichen Glückwunsch!", pos: phrase, uz: "Chin qalbdan tabriklayman!", ex_de: "Herzlichen Glückwunsch zum Geburtstag!", ex_uz: "Tugʻilgan kuning bilan chin qalbdan tabriklayman!"}
+  - {id: u18-c28, de: "Alles Gute zum Geburtstag!", pos: phrase, uz: "Tugʻilgan kuning muborak!", ex_de: "Liebe Anna, alles Gute zum Geburtstag!", ex_uz: "Aziz Anna, tugʻilgan kuning muborak!"}
+  - {id: u18-c29, de: "Frohe Weihnachten!", pos: phrase, uz: "Rojdestvo muborak!", ex_de: "Frohe Weihnachten und ein gutes neues Jahr!", ex_uz: "Rojdestvo va Yangi yil muborak!"}
+  - {id: u18-c30, de: "Frohes neues Jahr!", pos: phrase, uz: "Yangi yil muborak!", ex_de: "Frohes neues Jahr, Mama!", ex_uz: "Yangi yil muborak, oyi!"}
+  - {id: u18-c31, de: "Vielen Dank für …!", pos: phrase, uz: "… uchun katta rahmat!", ex_de: "Vielen Dank für die Einladung!", ex_uz: "Taklif uchun katta rahmat!"}
+  - {id: u18-c32, de: "Tradition", pos: noun, article: die, plural: Traditionen, uz: "anʼana", ex_de: "Sumalak ist eine Tradition an Navruz.", ex_uz: "Sumalak – Navroʻz anʼanasi."}
+  - {id: u18-c33, de: "Feuerwerk", pos: noun, article: das, plural: Feuerwerke, uz: "mushakbozlik", ex_de: "Das Feuerwerk ist um zwölf Uhr.", ex_uz: "Mushakbozlik soat oʻn ikkida."}
+  - {id: u18-c34, de: "Torte", pos: noun, article: die, plural: Torten, uz: "tort", ex_de: "Die Torte ist sehr süß.", ex_uz: "Tort juda shirin."}
+  - {id: u18-c35, de: "Süßigkeiten", pos: noun, article: die, plural: null, uz: "shirinliklar", ex_de: "Die Kinder bekommen Süßigkeiten.", ex_uz: "Bolalarga shirinlik beriladi.", note: "Koʻpincha koʻplikda."}
+  - {id: u18-c36, de: "fasten", pos: verb, forms: "fastet, hat gefastet", uz: "roʻza tutmoq", ex_de: "Im Ramadan fastet meine Familie.", ex_uz: "Ramazonda oilam roʻza tutadi."}
+  - {id: u18-c37, de: "Stimmung", pos: noun, article: die, plural: Stimmungen, uz: "kayfiyat, muhit", ex_de: "Die Stimmung auf der Party ist toll.", ex_uz: "Bazmdagi kayfiyat ajoyib."}
+
+extra:
+  - {id: u18-e01, de: "Weihnachtsbaum", pos: noun, article: der, plural: Weihnachtsbäume, uz: "archa (Rojdestvo archasi)", ex_de: "Der Weihnachtsbaum ist im Wohnzimmer.", ex_uz: "Archa mehmonxonada."}
+  - {id: u18-e02, de: "Osterei", pos: noun, article: das, plural: Ostereier, uz: "Pasxa tuxumi", ex_de: "Die Kinder suchen Ostereier.", ex_uz: "Bolalar Pasxa tuxumlarini qidiradi."}
+  - {id: u18-e03, de: "Adventskalender", pos: noun, article: der, plural: Adventskalender, uz: "advent taqvimi (Rojdestvogacha kunlar)", ex_de: "Der Adventskalender hat 24 Türen.", ex_uz: "Advent taqvimida 24 ta eshikcha bor."}
+  - {id: u18-e04, de: "Sumalak", pos: noun, article: das, plural: null, uz: "sumalak", ex_de: "Sumalak kocht man die ganze Nacht.", ex_uz: "Sumalak tun boʻyi pishiriladi."}
+  - {id: u18-e05, de: "Brautpaar", pos: noun, article: das, plural: Brautpaare, uz: "kelin-kuyov", ex_de: "Das Brautpaar tanzt.", ex_uz: "Kelin-kuyov raqsga tushyapti."}
+  - {id: u18-e06, de: "Braut", pos: noun, article: die, plural: Bräute, uz: "kelin", ex_de: "Die Braut trägt ein Kleid in Weiß.", ex_uz: "Kelin oq koʻylak kiygan."}
+  - {id: u18-e07, de: "Bräutigam", pos: noun, article: der, plural: Bräutigame, uz: "kuyov", ex_de: "Der Bräutigam heißt Jasur.", ex_uz: "Kuyovning ismi Jasur."}
+  - {id: u18-e08, de: "Gutschein", pos: noun, article: der, plural: Gutscheine, uz: "sovgʻa sertifikati", ex_de: "Wir schenken ihr einen Gutschein.", ex_uz: "Unga sovgʻa sertifikati beramiz."}
+  - {id: u18-e09, de: "Luftballon", pos: noun, article: der, plural: Luftballons, uz: "havo shari", ex_de: "Die Luftballons sind bunt.", ex_uz: "Havo sharlari rang-barang."}
+  - {id: u18-e10, de: "Muttertag", pos: noun, article: der, plural: Muttertage, uz: "Onalar kuni", ex_de: "Am Muttertag schenken Kinder ihrer Mutter Blumen.", ex_uz: "Onalar kunida bolalar onasiga gul sovgʻa qiladi."}
+  - {id: u18-e11, de: "Frauentag", pos: noun, article: der, plural: Frauentage, uz: "Xotin-qizlar kuni (8-mart)", ex_de: "In Usbekistan ist der Frauentag ein Feiertag.", ex_uz: "Oʻzbekistonda 8-mart bayram kuni."}
+  - {id: u18-e12, de: "Geschenkpapier", pos: noun, article: das, plural: null, uz: "sovgʻa qogʻozi", ex_de: "Das Geschenkpapier ist rot.", ex_uz: "Sovgʻa qogʻozi qizil."}
+  - {id: u18-e13, de: "Schleife", pos: noun, article: die, plural: Schleifen, uz: "lenta, bant", ex_de: "Auf dem Paket ist eine Schleife.", ex_uz: "Qutida bant bor."}
+  - {id: u18-e14, de: "Glückwunsch", pos: noun, article: der, plural: Glückwünsche, uz: "tabrik", ex_de: "Viele Glückwünsche zur Hochzeit!", ex_uz: "Toʻyingiz muborak boʻlsin!"}
+  - {id: u18-e15, de: "Dekoration", pos: noun, article: die, plural: Dekorationen, uz: "bezak", ex_de: "Die Dekoration ist schön.", ex_uz: "Bezak chiroyli."}
+  - {id: u18-e16, de: "Konfetti", pos: noun, article: das, plural: null, uz: "konfetti", ex_de: "Überall ist Konfetti!", ex_uz: "Hamma yoqda konfetti!"}

@@ -1,0 +1,227 @@
+unit: 19
+
+intro:
+  uz: >-
+    Bu darsda kvartira eʼlonlarini oʻqishni, kvartira haqida soʻrashni va xonani
+    tasvirlashni oʻrganasiz. Grammatika: ikki kelishikli predloglar – Wo? (qayerda?) + Dativ,
+    Wohin? (qayerga?) + Akkusativ – va joylashtirish feʼllari: stellen – stehen,
+    legen – liegen, hängen.
+
+texts:
+  - id: u19-t1
+    section: texts
+    type: dialog
+    title_de: Die Besichtigung
+    title_uz: Kvartirani koʻrish
+    situation_uz: Aziz yangi ishga yaqinroq kvartira qidiryapti. Rieltor Frau Lang unga kvartirani koʻrsatmoqda.
+    lines:
+      - {speaker: Frau Lang, de: "Guten Tag, Herr Karimov! Kommen Sie rein. Die Wohnung ist im Altbau – sehen Sie, die Decke ist sehr hoch.", uz: "Xayrli kun, janob Karimov! Kiring. Kvartira eski binoda – qarang, shifti juda baland."}
+      - {speaker: Aziz, de: "Schön! Und die Lage ist super – sehr zentral.", uz: "Chiroyli! Joylashuvi ham zoʻr – juda markazda."}
+      - {speaker: Frau Lang, de: "Ja. Hier ist das Wohnzimmer. Der Boden ist neu, und die Küche ist renoviert.", uz: "Ha. Mana mehmonxona. Poli yangi, oshxona esa taʼmirlangan."}
+      - {speaker: Aziz, de: "Wie hoch ist die Miete?", uz: "Ijara haqi qancha?"}
+      - {speaker: Frau Lang, de: "Die Kaltmiete ist 520 Euro. Mit Heizung und Wasser ist die Warmmiete 640 Euro. Der Strom kostet extra.", uz: "Kommunal xizmatlarsiz ijara 520 yevro. Isitish va suv bilan – 640 yevro. Elektr alohida toʻlanadi."}
+      - {speaker: Aziz, de: "Und die Kaution?", uz: "Garov puli-chi?"}
+      - {speaker: Frau Lang, de: "Zwei Kaltmieten, also 1040 Euro.", uz: "Ikki oylik ijara, yaʼni 1040 yevro."}
+      - {speaker: Aziz, de: "Wer wohnt über der Wohnung und unter der Wohnung?", uz: "Kvartiraning tepasida va pastida kim yashaydi?"}
+      - {speaker: Frau Lang, de: "Über Ihnen wohnt eine Familie mit Kind. Unter Ihnen ist ein Café.", uz: "Tepangizda bolali oila yashaydi. Pastingizda kafe bor."}
+      - {speaker: Aziz, de: "Ab wann ist die Wohnung frei?", uz: "Kvartira qachondan boʻsh?"}
+      - {speaker: Frau Lang, de: "Sie ist frei ab 1. Januar. Möchten Sie den Mietvertrag gleich unterschreiben?", uz: "1-yanvardan boʻsh. Ijara shartnomasini hoziroq imzolaysizmi?"}
+      - {speaker: Aziz, de: "Ja, sehr gern! Ich ziehe am zweiten Januar ein.", uz: "Ha, juda mamnuniyat bilan! Ikkinchi yanvarda koʻchib kiraman."}
+    glossary:
+      - {de: "Kommen Sie rein!", uz: "Kiring!"}
+      - {de: "Wie hoch ist …?", uz: "… qancha? (narx, miqdor)"}
+      - {de: "also", uz: "yaʼni, demak"}
+      - {de: "unterschreiben", uz: "imzolamoq"}
+
+  - id: u19-t2
+    section: texts
+    type: dialog
+    title_de: Der Umzug
+    title_uz: Koʻchish
+    situation_uz: 2-yanvar. Malika va Tom Azizga koʻchishda yordam bermoqda.
+    lines:
+      - {speaker: Malika, de: "So, Aziz, heute ziehst du um! Wo fangen wir an?", uz: "Xoʻsh, Aziz, bugun koʻchyapsan! Nimadan boshlaymiz?"}
+      - {speaker: Tom, de: "Aziz, wohin stellen wir das Sofa?", uz: "Aziz, divanni qayerga qoʻyamiz?"}
+      - {speaker: Aziz, de: "Stellt es bitte an die Wand, neben das Fenster.", uz: "Iltimos, uni devor yoniga, derazaning yoniga qoʻyinglar."}
+      - {speaker: Malika, de: "Und die Bücher? Wohin legen wir die Bücher?", uz: "Kitoblar-chi? Kitoblarni qayerga qoʻyamiz?"}
+      - {speaker: Aziz, de: "Legt sie erst mal auf den Tisch. Das Regal steht noch im Flur.", uz: "Hozircha stol ustiga qoʻyinglar. Javon hali dahlizda turibdi."}
+      - {speaker: Tom, de: "Ich hänge den Vorhang ans Fenster. Hast du einen Hammer?", uz: "Men pardani derazaga ilaman. Bolgʻang bormi?"}
+      - {speaker: Aziz, de: "Ja, er liegt unter dem Bett. – Nein, Moment, er liegt in der Kiste auf dem Boden.", uz: "Ha, karavot tagida yotibdi. – Yoʻq, toʻxta, u poldagi qutida yotibdi."}
+      - {speaker: Malika, de: "Und wo sitzt deine Katze? Ich sehe sie nicht.", uz: "Mushuging qayerda oʻtiribdi? Uni koʻrmayapman."}
+      - {speaker: Aziz, de: "Sie sitzt auf dem Schrank! Sie mag den Umzug nicht.", uz: "U shkaf ustida oʻtiribdi! Koʻchish unga yoqmayapti."}
+      - {speaker: Malika, de: "Ich habe dir eine Pflanze und zwei Kissen mitgebracht. Wohin stelle ich die Pflanze?", uz: "Senga gul va ikkita yostiq olib keldim. Gulni qayerga qoʻyay?"}
+      - {speaker: Aziz, de: "Danke! Stell sie bitte auf den Balkon. Und die Kissen legen wir aufs Sofa.", uz: "Rahmat! Uni balkonga qoʻy. Yostiqlarni esa divanga qoʻyamiz."}
+      - {speaker: Tom, de: "So, fertig! Jetzt stehen die Möbel, und das Bild hängt an der Wand.", uz: "Mana, tayyor! Endi mebellar joyida, rasm esa devorda osilib turibdi."}
+    glossary:
+      - {de: "erst mal", uz: "hozircha, avval"}
+      - {de: "ans Fenster = an das Fenster", uz: "derazaga"}
+      - {de: "aufs Sofa = auf das Sofa", uz: "divanga"}
+      - {de: "der Hammer", uz: "bolgʻa"}
+      - {de: "die Kiste", uz: "quti"}
+      - {de: "die Möbel", uz: "mebel"}
+
+  - id: u19-t3
+    section: texts
+    type: reading
+    title_de: Wohnungsanzeigen
+    title_uz: Kvartira eʼlonlari
+    situation_uz: Internetdagi toʻrtta eʼlon.
+    body:
+      - {de: "A) Neubau, 2 Zimmer, 55 m², Balkon, Aufzug. Kaltmiete 610 €, Nebenkosten 140 €. Frei ab 1. Februar. Keine Haustiere.", uz: "A) Yangi bino, 2 xona, 55 m², balkon, lift. Ijara 610 €, kommunal xizmatlar 140 €. 1-fevraldan boʻsh. Uy hayvonlari mumkin emas."}
+      - {de: "B) WG-Zimmer, 16 m², möbliert. Wir sind drei Studenten und suchen eine Mitbewohnerin. Warmmiete 380 €. Katze erlaubt!", uz: "B) WG-xona, 16 m², jihozlangan. Biz uchta talabamiz, uydosh qiz qidiryapmiz. Barcha xizmatlar bilan 380 €. Mushuk mumkin!"}
+      - {de: "C) Altbau, 3 Zimmer, 85 m², sehr zentral, renoviert. Kaltmiete 890 €, Kaution 3 Kaltmieten. Besichtigung am Samstag, 10 bis 12 Uhr.", uz: "C) Eski bino, 3 xona, 85 m², juda markazda, taʼmirlangan. Ijara 890 €, garov puli – 3 oylik ijara. Koʻrish shanba kuni soat 10 dan 12 gacha."}
+      - {de: "D) Haus mit Garten am Stadtrand, 4 Zimmer. Für Familien mit Kindern und Haustieren. Miete 1300 € warm. Makler: Tel. 0341 555 210.", uz: "D) Shahar chetida bogʻli uy, 4 xona. Bolali va uy hayvoni bor oilalar uchun. Barcha xizmatlar bilan 1300 €. Rieltor: tel. 0341 555 210."}
+      - {de: "Tipp: Sie möchten eine Wohnung mieten? Dann lesen Sie jeden Tag die Anzeigen!", uz: "Maslahat: kvartira ijaraga olmoqchimisiz? Unda har kuni eʼlonlarni oʻqing!"}
+    glossary:
+      - {de: "m² (Quadratmeter)", uz: "kvadrat metr"}
+      - {de: "keine Haustiere", uz: "uy hayvonlari mumkin emas"}
+      - {de: "warm", uz: "(ijara) barcha xizmatlar bilan"}
+      - {de: "am Stadtrand", uz: "shahar chetida"}
+
+  - id: u19-t4
+    section: extra
+    type: reading
+    title_de: Die Hausordnung
+    title_uz: Uy qoidalari
+    situation_uz: Qoʻshimcha matn. Azizning yangi uyidagi qoidalar.
+    body:
+      - {de: "Liebe Mieterinnen und Mieter, bitte lesen Sie die Hausordnung.", uz: "Hurmatli ijarachilar, iltimos, uy qoidalarini oʻqing."}
+      - {de: "Ruhezeit: von 22 bis 6 Uhr und am Sonntag. Im Treppenhaus stehen keine Fahrräder und keine Schuhe.", uz: "Sokinlik vaqti: soat 22 dan 6 gacha va yakshanba kuni. Podyezdda velosiped va oyoq kiyim qoldirilmaydi."}
+      - {de: "Den Müll trennen wir: Papier, Plastik, Glas und Restmüll. Die Tonnen stehen hinter dem Haus.", uz: "Chiqindini saralaymiz: qogʻoz, plastik, shisha va qolgan chiqindilar. Qutilar uyning orqasida turadi."}
+      - {de: "Die Waschküche ist im Keller. Die Garage ist nur für Autos.", uz: "Kir yuvish xonasi yertoʻlada. Garaj faqat mashinalar uchun."}
+      - {de: "Die Klingel oder eine Steckdose ist kaputt? Rufen Sie den Hausmeister an: Herr Schulz, Tel. 0341 555 300.", uz: "Eshik qoʻngʻirogʻi yoki rozetka buzildimi? Uy ustasiga qoʻngʻiroq qiling: janob Shuls, tel. 0341 555 300."}
+      - {de: "Ihren Schlüssel für den Briefkasten bekommen Sie beim Einzug.", uz: "Pochta qutisi kalitini koʻchib kirganda olasiz."}
+    glossary:
+      - {de: "die Mieter, die Mieterinnen", uz: "ijarachilar"}
+      - {de: "die Ruhezeit", uz: "sokinlik vaqti"}
+      - {de: "Papier, Plastik, Glas, Restmüll", uz: "qogʻoz, plastik, shisha, qolgan chiqindi"}
+      - {de: "die Tonne, die Tonnen", uz: "chiqindi qutisi"}
+      - {de: "beim Einzug", uz: "koʻchib kirganda"}
+
+  - id: u19-t5
+    section: extra
+    type: dialog
+    title_de: Tom sucht ein Zimmer
+    title_uz: Tom xona qidiryapti
+    situation_uz: Qoʻshimcha dialog. Tom yotoqxonadan koʻchmoqchi.
+    lines:
+      - {speaker: Tom, de: "Mein Zimmer im Wohnheim ist zu klein. Ich suche etwas Neues.", uz: "Yotoqxonadagi xonam juda kichik. Yangi joy qidiryapman."}
+      - {speaker: Sardor, de: "Mein Mitbewohner zieht aus. Wir suchen einen Nachmieter! Das Zimmer ist im Dachgeschoss.", uz: "Uydoshim koʻchib ketyapti. Keyingi ijarachini qidiryapmiz! Xona mansardada."}
+      - {speaker: Tom, de: "Toll! Ist die Treppe nicht anstrengend?", uz: "Zoʻr! Zinapoya charchatmaydimi?"}
+      - {speaker: Sardor, de: "Doch, fünf Stockwerke ohne Aufzug! Aber du hast viele Umzugskartons, oder? Das ist gut für deine Beine.", uz: "Charchatadi, liftsiz beshta qavat! Lekin senda koʻp quti bor-ku? Bu oyoqlaring uchun foydali."}
+      - {speaker: Tom, de: "Ha ha. Ist das Untermiete?", uz: "Ha-ha. Bu ijarachidan ijaramni?"}
+      - {speaker: Sardor, de: "Nein, du bekommst einen Mietvertrag.", uz: "Yoʻq, senga ijara shartnomasi beriladi."}
+    glossary:
+      - {de: "etwas Neues", uz: "yangi narsa"}
+      - {de: "ausziehen – er zieht aus", uz: "(uydan) koʻchib ketmoq"}
+      - {de: "das Stockwerk, die Stockwerke", uz: "qavat"}
+
+grammar:
+  - title_uz: "Ikki kelishikli predloglar: Wo? va Wohin?"
+    explanation_uz: >-
+      in, an, auf, über, unter, vor, hinter, neben, zwischen. Wo? (qayerda – joy) → Dativ:
+      Das Bild hängt an der Wand. Wohin? (qayerga – harakat) → Akkusativ: Ich hänge das Bild
+      an die Wand. Qisqartmalar: in das = ins, an das = ans, auf das = aufs.
+    table:
+      header: [jins, "Wo? (Dativ)", "Wohin? (Akkusativ)"]
+      rows:
+        - [der, auf dem Tisch, auf den Tisch]
+        - [das, im Zimmer, ins Zimmer]
+        - [die, an der Wand, an die Wand]
+        - [koʻplik, in den Kisten, in die Kisten]
+  - title_uz: "stellen – stehen, legen – liegen, hängen"
+    explanation_uz: >-
+      Harakat (kimdir qoʻyadi) – Wohin? + Akkusativ, feʼl haben bilan toʻgʻri tuslanadi:
+      stellen, legen, hängen (hat gehängt). Natija (narsa turadi) – Wo? + Dativ:
+      stehen, liegen, hängen (hat gehangen). Tik narsalar – stellen/stehen,
+      yotiq narsalar – legen/liegen.
+    table:
+      header: ["Wohin? (harakat)", "Wo? (natija)"]
+      rows:
+        - [Ich stelle das Sofa an die Wand., Das Sofa steht an der Wand.]
+        - [Ich lege das Buch auf den Tisch., Das Buch liegt auf dem Tisch.]
+        - [Ich hänge das Bild an die Wand., Das Bild hängt an der Wand.]
+        - [Ich setze das Kind auf den Stuhl., Das Kind sitzt auf dem Stuhl.]
+
+exercises:
+  - id: u19-x1
+    text: u19-t1
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Die Wohnung ist im …", options: [Altbau, Neubau, Hochhaus], answer: Altbau}
+      - {de: "Die Warmmiete ist …", options: ["520 €", "640 €", "1040 €"], answer: "640 €"}
+      - {de: "Unter der Wohnung ist …", options: [ein Café, eine Familie, ein Supermarkt], answer: ein Café}
+      - {de: "Aziz zieht am … ein.", options: [2. Januar, 1. Januar, 1. Februar], answer: 2. Januar}
+
+  - id: u19-x2
+    type: choice
+    instruction_uz: "Wo? (Dativ) yoki Wohin? (Akkusativ) – toʻgʻri artiklni tanlang."
+    items:
+      - {de: "Ich stelle das Sofa an ___ Wand.", options: [die, der], answer: die}
+      - {de: "Das Sofa steht an ___ Wand.", options: [die, der], answer: der}
+      - {de: "Ich lege das Buch auf ___ Tisch.", options: [den, dem], answer: den}
+      - {de: "Das Buch liegt auf ___ Tisch.", options: [den, dem], answer: dem}
+      - {de: "Die Katze sitzt unter ___ Bett.", options: [das, dem], answer: dem}
+
+  - id: u19-x3
+    type: choice
+    instruction_uz: "Toʻgʻri feʼlni tanlang."
+    items:
+      - {de: "Das Bild ___ an der Wand.", options: [hängt, stellt], answer: hängt}
+      - {de: "Ich ___ die Pflanze auf den Balkon.", options: [stelle, stehe], answer: stelle}
+      - {de: "Der Teppich ___ auf dem Boden.", options: [liegt, legt], answer: liegt}
+      - {de: "___ die Kissen bitte aufs Sofa!", options: [Legt, Liegt], answer: Legt}
+
+  - id: u19-x4
+    type: match
+    instruction_uz: "Eʼlondagi soʻzlarni moslang."
+    pairs:
+      - {left: Kaltmiete, right: kommunal xizmatlarsiz ijara}
+      - {left: Kaution, right: garov puli}
+      - {left: frei ab, right: …dan boʻsh}
+      - {left: möbliert, right: jihozlangan}
+      - {left: WG, right: sheriklar bilan kvartira}
+
+  - id: u19-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [stellen, Wohin, wir, Sofa, das], answer: "Wohin stellen wir das Sofa?"}
+      - {words: [hängt, Wand, Das, an, Bild, der], answer: "Das Bild hängt an der Wand."}
+      - {words: [ist, die, frei, Ab, Wohnung, wann], answer: "Ab wann ist die Wohnung frei?"}
+
+  - id: u19-x6
+    section: telc
+    type: match
+    text: u19-t3
+    instruction_uz: >-
+      telc Lesen (A2). Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A–D) toʻgʻri keladi?
+    pairs:
+      - {left: "Laylo studiert und hat eine Katze. Sie hat nicht viel Geld.", right: B}
+      - {left: "Familie Braun hat zwei Kinder und einen Hund.", right: D}
+      - {left: "Herr Klein möchte im Zentrum wohnen. Er hat drei Kinder, aber keine Tiere.", right: C}
+      - {left: "Frau Petrova sucht eine kleine Wohnung mit Aufzug. Sie hat keine Tiere.", right: A}
+
+  - id: u19-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen (A2). Siz kvartira eʼloniga qoʻngʻiroq qilyapsiz. Sherigingiz – rieltor.
+      Kartadagi savollarni bering.
+    cues: ["Miete?", "Nebenkosten?", "Haustiere?", "Besichtigung – wann?"]
+    model_de: "Guten Tag, ich rufe wegen der Wohnung an. Wie hoch ist die Miete? – 610 Euro kalt. – Und die Nebenkosten? – 140 Euro. – Sind Haustiere erlaubt? – Nein, leider nicht. – Wann kann ich die Wohnung besichtigen? – Am Samstag um zehn."
+    model_uz: "Xayrli kun, kvartira boʻyicha qoʻngʻiroq qilyapman. Ijara haqi qancha? – 610 yevro, xizmatlarsiz. – Kommunal xizmatlar-chi? – 140 yevro. – Uy hayvonlariga ruxsat bormi? – Afsuski, yoʻq. – Kvartirani qachon koʻrsam boʻladi? – Shanba kuni soat oʻnda."
+    glossary:
+      - {de: "wegen der Wohnung", uz: "kvartira boʻyicha"}
+      - {de: "besichtigen", uz: "koʻrmoq (kvartirani)"}
+
+  - id: u19-x8
+    text: u19-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Am Sonntag ist Ruhezeit.", answer: true}
+      - {de: "Die Fahrräder stehen im Treppenhaus.", answer: false}
+      - {de: "Die Waschküche ist im Keller.", answer: true}

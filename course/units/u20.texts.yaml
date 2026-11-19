@@ -1,0 +1,222 @@
+unit: 20
+
+intro:
+  uz: >-
+    Bu darsda doʻstlaringiz haqida gapirishni, his-tuygʻularingizni ifodalashni va
+    uchrashuvga kelishishni oʻrganasiz. Grammatika: oʻzlik feʼllari – sich bilan keladigan
+    feʼllar: Ich freue mich. Wir treffen uns. Wie habt ihr euch kennengelernt?
+
+texts:
+  - id: u20-t1
+    section: texts
+    type: dialog
+    title_de: Wie habt ihr euch kennengelernt?
+    title_uz: Qanday tanishgansizlar?
+    situation_uz: Malika kafeda Anna bilan suhbatlashmoqda. Anna va Tom endi juftlik.
+    lines:
+      - {speaker: Malika, de: "Anna, du siehst so glücklich aus! Bist du verliebt?", uz: "Anna, juda baxtli koʻrinasan! Sevib qoldingmi?"}
+      - {speaker: Anna, de: "Ja … Tom und ich sind jetzt ein Paar!", uz: "Ha … Tom bilan endi juftlikmiz!"}
+      - {speaker: Malika, de: "Wirklich? Ich freue mich so für euch! Wie habt ihr euch kennengelernt?", uz: "Rostdanmi? Sizlar uchun juda xursandman! Qanday tanishgansizlar?"}
+      - {speaker: Anna, de: "Im Deutschkurs, am ersten Tag – das weißt du doch! Tom hat sich vorgestellt, und ich habe gedacht: Er ist nett! Aber wir haben uns lange nur unterhalten.", uz: "Nemis tili kursida, birinchi kuni – buni bilasan-ku! Tom oʻzini tanishtirdi, men esa oʻyladim: u yoqimli ekan! Lekin uzoq vaqt faqat suhbatlashib yurdik."}
+      - {speaker: Malika, de: "Und dann?", uz: "Keyin-chi?"}
+      - {speaker: Anna, de: "Dann haben wir uns zum Kino verabredet. Tom war so nervös! Er war zwanzig Minuten zu früh da.", uz: "Keyin kinoga borishga kelishdik. Tom juda hayajonlangan edi! U yigirma daqiqa erta kelgan edi."}
+      - {speaker: Malika, de: "Wie süß! Versteht ihr euch gut?", uz: "Qanday yoqimli! Yaxshi chiqishasizlarmi?"}
+      - {speaker: Anna, de: "Sehr gut. Wir interessieren uns beide für Musik und Sport. Nur manchmal ist Tom ein bisschen eifersüchtig.", uz: "Juda yaxshi. Ikkalamiz ham musiqa va sportga qiziqamiz. Faqat Tom baʼzan biroz rashk qiladi."}
+      - {speaker: Malika, de: "Eifersüchtig? Auf wen?", uz: "Rashk qiladimi? Kimdan?"}
+      - {speaker: Anna, de: "Auf Aziz! Aber das ist nur ein Spaß. Oh, es ist schon sieben – ich muss mich beeilen. Wir treffen uns um halb acht!", uz: "Azizdan! Lekin bu shunchaki hazil. Oh, soat yetti boʻlibdi – shoshilishim kerak. Yetti yarimda uchrashamiz!"}
+    glossary:
+      - {de: "Du siehst glücklich aus.", uz: "Baxtli koʻrinasan."}
+      - {de: "für euch", uz: "sizlar uchun"}
+      - {de: "das weißt du doch", uz: "buni bilasan-ku (wissen)"}
+      - {de: "ich habe gedacht", uz: "oʻyladim (denken)"}
+      - {de: "lange", uz: "uzoq vaqt"}
+      - {de: "nervös", uz: "hayajonlangan"}
+      - {de: "zu früh", uz: "juda erta"}
+      - {de: "beide", uz: "ikkalasi"}
+      - {de: "auf wen?", uz: "kimga? kimdan? (eifersüchtig auf + Akk.)"}
+
+  - id: u20-t2
+    section: texts
+    type: dialog
+    title_de: Bist du sauer?
+    title_uz: Jahling chiqdimi?
+    situation_uz: Aziz va Sardor janjallashib qolishdi. Ertasi kuni Aziz Sardorga qoʻngʻiroq qildi.
+    lines:
+      - {speaker: Aziz, de: "Hallo Sardor. Bist du noch sauer?", uz: "Salom, Sardor. Hali ham jahling chiqib turibdimi?"}
+      - {speaker: Sardor, de: "Ein bisschen. Ich habe mich gestern sehr geärgert.", uz: "Biroz. Kecha juda jahlim chiqdi."}
+      - {speaker: Aziz, de: "Ich weiß. Ich möchte mich entschuldigen. Ich habe dein Geheimnis erzählt – das war nicht in Ordnung.", uz: "Bilaman. Kechirim soʻramoqchiman. Sening siringni aytib qoʻydim – bu toʻgʻri emas edi."}
+      - {speaker: Sardor, de: "Ja. Ein Freund muss zuverlässig sein. Vertrauen ist wichtig.", uz: "Ha. Doʻst ishonchli boʻlishi kerak. Ishonch muhim."}
+      - {speaker: Aziz, de: "Du hast recht. Unsere Freundschaft ist mir sehr wichtig. Wir streiten uns doch nie!", uz: "Haqsan. Doʻstligimiz men uchun juda muhim. Biz axir hech qachon janjallashmaymiz-ku!"}
+      - {speaker: Sardor, de: "Stimmt. Okay, der Streit ist vorbei. Ich fühle mich schon besser.", uz: "Toʻgʻri. Mayli, janjal tugadi. Oʻzimni allaqachon yaxshiroq his qilyapman."}
+      - {speaker: Aziz, de: "Super! Wollen wir uns am Samstag treffen? Ich lade dich zum Plov ein.", uz: "Zoʻr! Shanba kuni uchrashamizmi? Seni palovga taklif qilaman."}
+      - {speaker: Sardor, de: "Gern! Danke, Aziz. Du bist ein ehrlicher Freund.", uz: "Mamnuniyat bilan! Rahmat, Aziz. Sen rostgoʻy doʻstsan."}
+    glossary:
+      - {de: "Ich weiß.", uz: "Bilaman. (wissen)"}
+      - {de: "nicht in Ordnung", uz: "toʻgʻri emas, yaxshi emas"}
+      - {de: "Du hast recht.", uz: "Haqsan."}
+      - {de: "ist mir wichtig", uz: "men uchun muhim"}
+      - {de: "vorbei", uz: "tugadi, oʻtdi"}
+      - {de: "ein ehrlicher Freund", uz: "rostgoʻy doʻst (sifat oxiri – 24-darsda)"}
+
+  - id: u20-t3
+    section: texts
+    type: reading
+    title_de: Was ist ein guter Freund?
+    title_uz: Yaxshi doʻst qanday boʻladi?
+    situation_uz: Kurs gazetasidagi soʻrovnoma. Kursantlar javob berdi.
+    body:
+      - {de: "Malika: Ein Freund ist hilfsbereit. Ich bin neu in Leipzig, und meine Freunde helfen mir sehr. Danke für eure Hilfe! Aber ich vermisse auch meine Freundinnen in Taschkent. Manchmal bin ich ein bisschen traurig.", uz: "Malika: Doʻst yordam berishga tayyor boʻladi. Men Leyptsigda yangiman, doʻstlarim menga juda yordam beradi. Yordamingiz uchun rahmat! Lekin Toshkentdagi dugonalarimni ham sogʻinaman. Baʼzan biroz xafa boʻlaman."}
+      - {de: "Tom: Ein Freund ist ehrlich. Er sagt mir auch unangenehme Dinge.", uz: "Tom: Doʻst rostgoʻy boʻladi. U menga yoqimsiz narsalarni ham aytadi."}
+      - {de: "Sardor: Ein Freund kann ein Geheimnis behalten. Ohne Vertrauen gibt es keine Freundschaft.", uz: "Sardor: Doʻst sir saqlay oladi. Ishonchsiz doʻstlik boʻlmaydi."}
+      - {de: "Anna: Mit Freunden fühle ich mich wohl. Wir unterhalten uns stundenlang. Und Liebe? Das ist eine Beziehung mit dem besten Freund!", uz: "Anna: Doʻstlar bilan oʻzimni yaxshi his qilaman. Soatlab suhbatlashamiz. Sevgi-chi? Bu eng yaxshi doʻst bilan munosabat!"}
+      - {de: "Herr Braun: Freunde sind nett und freundlich – aber sie sagen auch: Nein, das ist falsch. Und: Sie streiten sich und verstehen sich danach wieder.", uz: "Janob Braun: Doʻstlar yoqimli va samimiy – lekin ular „Yoʻq, bu notoʻgʻri“ ham deyishadi. Va janjallashib, keyin yana yarashishadi."}
+    glossary:
+      - {de: "unangenehme Dinge", uz: "yoqimsiz narsalar"}
+      - {de: "behalten", uz: "saqlamoq (sirni)"}
+      - {de: "sich wohl fühlen", uz: "oʻzini yaxshi his qilmoq"}
+      - {de: "stundenlang", uz: "soatlab"}
+      - {de: "mit dem besten Freund", uz: "eng yaxshi doʻst bilan"}
+
+  - id: u20-t4
+    section: extra
+    type: reading
+    title_de: Freunde finden in Deutschland
+    title_uz: Germaniyada doʻst topish
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Viele Menschen sagen: In Deutschland ist es nicht so leicht, Freunde zu finden. Die Leute sind freundlich, aber manchmal ein bisschen schüchtern.", uz: "Koʻp odamlar aytadi: Germaniyada doʻst topish unchalik oson emas. Odamlar samimiy, lekin baʼzan biroz uyatchan."}
+      - {de: "Ein Tipp: Suchen Sie einen Sprachpartner oder eine Sprachpartnerin. Sie sprechen eine Stunde Deutsch und eine Stunde Usbekisch.", uz: "Maslahat: til hamkori toping. Bir soat nemischa, bir soat oʻzbekcha gaplashasiz."}
+      - {de: "In einem Verein findet man schnell einen Kumpel oder eine Clique, und der Freundeskreis wird größer. Geduld ist wichtig – eine Freundschaft braucht Zeit.", uz: "Klubda tezda oshna yoki doʻstlar davrasini topasiz, doʻstlar doirangiz kengayadi. Sabr muhim – doʻstlik vaqt talab qiladi."}
+      - {de: "Und im Internet? Man chattet mit Leuten aus der ganzen Welt. Viele haben eine Brieffreundin oder einen Brieffreund.", uz: "Internetda-chi? Butun dunyodagi odamlar bilan chatda yozishasiz. Koʻpchilikning yozishma doʻsti bor."}
+      - {de: "Manchmal gibt es ein Missverständnis: Ein Deutscher sagt: „Wir treffen uns mal!“ – aber er meint vielleicht nicht morgen. Haben Sie Respekt und seien Sie neugierig!", uz: "Baʼzan anglashilmovchilik boʻladi: nemis „Bir uchrashamiz!“ deydi – lekin balki ertaga demoqchi emasdir. Hurmat qiling va qiziquvchan boʻling!"}
+    glossary:
+      - {de: "leicht", uz: "oson"}
+      - {de: "Freunde zu finden", uz: "doʻst topish"}
+      - {de: "aus der ganzen Welt", uz: "butun dunyodan"}
+      - {de: "meinen", uz: "nazarda tutmoq"}
+
+  - id: u20-t5
+    section: extra
+    type: dialog
+    title_de: Neuigkeiten aus Taschkent
+    title_uz: Toshkentdan yangiliklar
+    situation_uz: Qoʻshimcha dialog. Malika va Aziz chatda yozishmoqda.
+    lines:
+      - {speaker: Malika, de: "Aziz, Neuigkeiten! Mein Bruder Jasur hat sich verlobt!", uz: "Aziz, yangilik bor! Akam Jasur unashtirildi!"}
+      - {speaker: Aziz, de: "Herzlichen Glückwunsch! Schick ihm meine Grüße im Chat! Wann war die Verlobung?", uz: "Tabriklayman! Unga chatda mendan salom yubor! Unashtiruv qachon boʻldi?"}
+      - {speaker: Malika, de: "Letzte Woche. Und die Hochzeit ist im Sommer!", uz: "Oʻtgan hafta. Toʻy esa yozda!"}
+      - {speaker: Aziz, de: "Toll! Und Sardor? Ist er immer noch Single?", uz: "Zoʻr! Sardor-chi? Haliyam yolgʻizmi?"}
+      - {speaker: Malika, de: "Ja. Und seine Cousine hat sich von ihrem Freund getrennt. Aber pssst – das ist ein Geheimnis!", uz: "Ha. Uning amakivachchasi esa yigiti bilan ajrashibdi. Lekin jim – bu sir!"}
+    glossary:
+      - {de: "die Neuigkeit, die Neuigkeiten", uz: "yangilik"}
+      - {de: "immer noch", uz: "hali ham"}
+      - {de: "die Cousine", uz: "amakivachcha (qiz)"}
+
+grammar:
+  - title_uz: "Oʻzlik feʼllari (reflexive Verben)"
+    explanation_uz: >-
+      Baʼzi feʼllar oʻzlik olmoshi bilan keladi: sich freuen, sich treffen, sich beeilen.
+      Olmosh egaga mos keladi: ich – mich, du – dich, er/sie/es – sich, wir – uns,
+      ihr – euch, sie/Sie – sich. Perfektda: Ich habe mich gefreut. Koʻplikda sich
+      „bir-birini“ maʼnosini ham beradi: Wir treffen uns.
+    table:
+      header: [shaxs, sich freuen, sich treffen]
+      rows:
+        - [ich, freue mich, treffe mich]
+        - [du, freust dich, triffst dich]
+        - [er/sie/es, freut sich, trifft sich]
+        - [wir, freuen uns, treffen uns]
+        - [ihr, freut euch, trefft euch]
+        - [sie/Sie, freuen sich, treffen sich]
+  - title_uz: "Oʻzlik olmoshi gapda qayerda?"
+    explanation_uz: >-
+      Odatda tuslangan feʼldan keyin: Ich freue mich. Inversiyada – egadan keyin:
+      Heute treffen wir uns. Modal feʼl bilan: Ich muss mich beeilen. Buyruqda:
+      Beeil dich! Beeilen Sie sich!
+    table:
+      header: [gap turi, misol]
+      rows:
+        - [oddiy, Wir treffen uns um acht.]
+        - [inversiya, Am Samstag treffen wir uns.]
+        - [modal feʼl bilan, Ich muss mich beeilen.]
+        - [Perfekt, Wir haben uns im Kurs kennengelernt.]
+        - [buyruq, Beeil dich! / Entschuldigen Sie sich!]
+
+exercises:
+  - id: u20-x1
+    text: u20-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Anna und Tom haben sich im Deutschkurs kennengelernt.", answer: true}
+      - {de: "Tom ist zu spät zum Kino gekommen.", answer: false}
+      - {de: "Anna und Tom interessieren sich für Musik.", answer: true}
+      - {de: "Anna ist eifersüchtig auf Malika.", answer: false}
+
+  - id: u20-x2
+    text: u20-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Warum ist Sardor sauer?", options: [Aziz hat sein Geheimnis erzählt., Aziz ist zu spät gekommen., Aziz hat kein Geld.], answer: Aziz hat sein Geheimnis erzählt.}
+      - {de: "Was macht Aziz?", options: [Er entschuldigt sich., Er ärgert sich., Er streitet sich.], answer: Er entschuldigt sich.}
+      - {de: "Wann treffen sie sich?", options: [am Samstag, am Sonntag, heute], answer: am Samstag}
+
+  - id: u20-x3
+    type: gap
+    instruction_uz: "Oʻzlik olmoshini yozing: mich, dich, sich, uns, euch."
+    items:
+      - {de: "Ich freue ___ auf das Wochenende.", answer: mich}
+      - {de: "Beeil ___, Tom!", answer: dich}
+      - {de: "Anna interessiert ___ für Musik.", answer: sich}
+      - {de: "Wir treffen ___ um acht.", answer: uns}
+      - {de: "Wie habt ihr ___ kennengelernt?", answer: euch}
+      - {de: "Entschuldigen Sie ___!", answer: sich}
+
+  - id: u20-x4
+    type: match
+    instruction_uz: "Feʼl va maʼnoni moslang."
+    pairs:
+      - {left: sich ärgern, right: jahli chiqmoq}
+      - {left: sich beeilen, right: shoshilmoq}
+      - {left: sich streiten, right: janjallashmoq}
+      - {left: sich verlieben, right: sevib qolmoq}
+      - {left: sich unterhalten, right: suhbatlashmoq}
+
+  - id: u20-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [uns, Wir, um, treffen, acht], answer: "Wir treffen uns um acht."}
+      - {words: [mich, muss, beeilen, Ich], answer: "Ich muss mich beeilen."}
+      - {words: [Samstag, Wollen, am, treffen, uns, wir], answer: "Wollen wir uns am Samstag treffen?"}
+
+  - id: u20-x6
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism (A2). Oʻzingiz haqingizda gapirib bering: doʻstlaringiz,
+      boʻsh vaqtingiz, nimaga qiziqasiz. Sherigingiz savol beradi.
+    cues: ["bester Freund / beste Freundin?", "kennengelernt – wo?", "zusammen machen?", "Streit?"]
+    model_de: "Mein bester Freund heißt Sardor. Wir haben uns in Leipzig kennengelernt, im Deutschkurs. Wir treffen uns oft am Wochenende und spielen Fußball. Wir interessieren uns beide für Sport. Manchmal streiten wir uns, aber wir verstehen uns danach schnell wieder."
+    model_uz: "Eng yaqin doʻstimning ismi Sardor. Biz Leyptsigda, nemis tili kursida tanishganmiz. Dam olish kunlari tez-tez uchrashib, futbol oʻynaymiz. Ikkalamiz ham sportga qiziqamiz. Baʼzan janjallashamiz, lekin keyin tez yarashib ketamiz."
+    glossary:
+      - {de: "mein bester Freund / meine beste Freundin", uz: "eng yaqin doʻstim / dugonam"}
+
+  - id: u20-x7
+    type: write
+    instruction_uz: >-
+      Doʻstingizga chatda yozing (30–40 soʻz): uchrashishni taklif qiling, qachon va
+      qayerda, nima qilasizlar.
+    model_de: "Hallo Anna! Wie geht's? Ich vermisse dich! Wollen wir uns am Samstag treffen? Wir können um drei Uhr ins Café am Markt gehen und uns unterhalten. Danach gehen wir vielleicht spazieren. Ich freue mich! Malika"
+    model_uz: "Salom, Anna! Ishlar qalay? Seni sogʻindim! Shanba kuni uchrashamizmi? Soat uchda bozor yonidagi kafega borib suhbatlashsak boʻladi. Keyin balki sayr qilarmiz. Xursand boʻlaman! Malika"
+
+  - id: u20-x8
+    text: u20-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Ein Sprachpartner hilft beim Lernen.", answer: true}
+      - {de: "Eine Freundschaft braucht keine Zeit.", answer: false}
+      - {de: "„Wir treffen uns mal!“ heißt nicht immer „morgen“.", answer: true}

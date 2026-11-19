@@ -1,0 +1,237 @@
+unit: 17
+
+intro:
+  uz: >-
+    Bu darsda ob-havo haqida gapirishni, ob-havo maʼlumotini tushunishni va sanani aytishni
+    oʻrganasiz. Grammatika: orttirma daraja (am wärmsten, am besten), shaxssiz es
+    (es regnet, es ist kalt) va tartib sonlar: der erste Mai – am ersten Mai.
+
+texts:
+  - id: u17-t1
+    section: texts
+    type: dialog
+    title_de: Wie ist das Wetter in Taschkent?
+    title_uz: Toshkentda ob-havo qanday?
+    situation_uz: Noyabr. Malika akasi Jasur bilan video orqali gaplashmoqda.
+    lines:
+      - {speaker: Jasur, de: "Hallo Malika! Wie ist das Wetter in Leipzig?", uz: "Salom, Malika! Leyptsigda ob-havo qanday?"}
+      - {speaker: Malika, de: "Schrecklich! Es regnet schon drei Tage. Der Himmel ist immer bewölkt, und es ist kalt – nur fünf Grad.", uz: "Dahshat! Uch kundan beri yomgʻir yogʻyapti. Osmon doim bulutli, sovuq – atigi besh daraja."}
+      - {speaker: Jasur, de: "Hast du keinen Regenschirm?", uz: "Soyaboning yoʻqmi?"}
+      - {speaker: Malika, de: "Doch, aber der Wind ist so stark! Meine Schuhe sind immer nass. Und wie ist das Wetter in Taschkent?", uz: "Bor, lekin shamol juda kuchli! Tuflim doim hoʻl. Toshkentda ob-havo qanday?"}
+      - {speaker: Jasur, de: "Die Sonne scheint! Es ist sonnig und warm – fünfzehn Grad. Draußen sitzen die Leute im Park.", uz: "Quyosh charaqlayapti! Quyoshli va iliq – oʻn besh daraja. Odamlar tashqarida, parkda oʻtirishibdi."}
+      - {speaker: Malika, de: "Das Klima in Usbekistan ist einfach besser!", uz: "Oʻzbekistonning iqlimi shunchaki yaxshiroq!"}
+      - {speaker: Jasur, de: "Im Herbst, ja. Aber im Sommer ist es zu heiß – im Juli über vierzig Grad!", uz: "Kuzda, ha. Lekin yozda juda issiq – iyulda qirq darajadan yuqori!"}
+      - {speaker: Malika, de: "Stimmt. Was sagt der Wetterbericht für morgen in Leipzig?", uz: "Toʻgʻri. Ertaga Leyptsig uchun ob-havo maʼlumoti nima deyapti?"}
+      - {speaker: Jasur, de: "Moment … Morgen regnet es nicht. Aber es schneit vielleicht!", uz: "Bir daqiqa … Ertaga yomgʻir yogʻmaydi. Lekin balki qor yogʻar!"}
+    glossary:
+      - {de: "schon drei Tage", uz: "uch kundan beri"}
+      - {de: "stark", uz: "kuchli"}
+      - {de: "die Leute", uz: "odamlar"}
+      - {de: "einfach", uz: "(bu yerda) shunchaki"}
+      - {de: "über vierzig Grad", uz: "qirq darajadan yuqori"}
+      - {de: "Stimmt.", uz: "Toʻgʻri."}
+
+  - id: u17-t2
+    section: texts
+    type: reading
+    title_de: Der Wetterbericht
+    title_uz: Ob-havo maʼlumoti
+    situation_uz: Radioda ertangi ob-havo haqida maʼlumot.
+    body:
+      - {de: "Und jetzt das Wetter für morgen, Freitag, den zwanzigsten November.", uz: "Endi ertangi kun – yigirmanchi noyabr, juma uchun ob-havo."}
+      - {de: "Im Norden ist es bewölkt und windig. Am Vormittag regnet es, am Nachmittag bleibt es trocken. Temperaturen: sechs bis acht Grad.", uz: "Shimolda bulutli va shamolli. Tushgacha yomgʻir yogʻadi, tushdan keyin quruq boʻladi. Harorat: olti-sakkiz daraja."}
+      - {de: "Im Osten, zum Beispiel in Leipzig und Dresden, ist es kühl, nur drei Grad. In der Nacht schneit es vielleicht.", uz: "Sharqda, masalan, Leyptsig va Drezdenda havo salqin, atigi uch daraja. Tunda balki qor yogʻadi."}
+      - {de: "Im Süden scheint die Sonne. Am wärmsten ist es am Rhein, mit zwölf Grad.", uz: "Janubda quyosh charaqlaydi. Eng iliq joy – Reyn boʻyi, oʻn ikki daraja."}
+      - {de: "Am kältesten ist es in den Alpen: minus fünf Grad und Schnee.", uz: "Eng sovuq – Alp togʻlarida: minus besh daraja va qor."}
+      - {de: "Am Wochenende kommt Regen, am Sonntag vielleicht auch ein Gewitter.", uz: "Dam olish kunlari yomgʻir yogʻadi, yakshanba kuni balki momaqaldiroq ham boʻlar."}
+    glossary:
+      - {de: "den zwanzigsten November", uz: "yigirmanchi noyabr"}
+      - {de: "bleibt es trocken", uz: "quruq boʻladi (yomgʻir yogʻmaydi)"}
+      - {de: "im Norden / Osten / Süden / Westen", uz: "shimolda / sharqda / janubda / gʻarbda"}
+      - {de: "am Rhein", uz: "Reyn daryosi boʻyida"}
+      - {de: "in den Alpen", uz: "Alp togʻlarida"}
+
+  - id: u17-t3
+    section: texts
+    type: dialog
+    title_de: Wann hast du Geburtstag?
+    title_uz: Tugʻilgan kuning qachon?
+    situation_uz: Tanaffusda Tom, Anna va Aziz sanalar va fasllar haqida gaplashmoqda.
+    lines:
+      - {speaker: Tom, de: "Der Wievielte ist heute?", uz: "Bugun nechanchi sana?"}
+      - {speaker: Anna, de: "Heute ist der neunzehnte November. Warum?", uz: "Bugun oʻn toʻqqizinchi noyabr. Nimaga?"}
+      - {speaker: Tom, de: "Am einundzwanzigsten November hat meine Mutter Geburtstag. Das ist schon übermorgen!", uz: "Yigirma birinchi noyabrda onamning tugʻilgan kuni. Bu indinga-ku!"}
+      - {speaker: Anna, de: "Und du, Aziz? Wann hast du Geburtstag?", uz: "Sen-chi, Aziz? Tugʻilgan kuning qachon?"}
+      - {speaker: Aziz, de: "Mein Geburtstag ist der dritte März. Im Frühling – die beste Jahreszeit!", uz: "Tugʻilgan kunim – uchinchi mart. Bahorda – eng yaxshi fasl!"}
+      - {speaker: Tom, de: "Warum ist der Frühling am besten?", uz: "Nima uchun bahor eng yaxshi?"}
+      - {speaker: Aziz, de: "Am einundzwanzigsten März ist Navruz, unser Neujahr. Es ist warm, aber nicht heiß, und alles ist grün.", uz: "Yigirma birinchi martda Navroʻz – bizning yangi yilimiz. Havo iliq, lekin issiq emas, hamma yoq yam-yashil."}
+      - {speaker: Anna, de: "Ich mag den Sommer am meisten. Ich schwimme so gern!", uz: "Men yozni hammasidan koʻproq yoqtiraman. Suzishni juda yaxshi koʻraman!"}
+      - {speaker: Tom, de: "Und ich den Winter. Der Schnee, der Himmel so blau, keine Wolke …", uz: "Men esa qishni. Qor, osmon shunday moviy, birorta bulut yoʻq …"}
+      - {speaker: Aziz, de: "Na ja, bald ist Winter. Dann bist du glücklich!", uz: "Xoʻsh, tez orada qish keladi. Unda sen baxtli boʻlasan!"}
+    glossary:
+      - {de: "Warum?", uz: "Nimaga? Nima uchun?"}
+      - {de: "übermorgen", uz: "indinga"}
+      - {de: "die beste Jahreszeit", uz: "eng yaxshi fasl"}
+      - {de: "unser Neujahr", uz: "bizning yangi yilimiz"}
+      - {de: "Na ja.", uz: "Xoʻsh. / Mayli."}
+      - {de: "glücklich", uz: "baxtli (20-darsda)"}
+
+  - id: u17-t4
+    section: extra
+    type: reading
+    title_de: Das Klima in Usbekistan
+    title_uz: Oʻzbekiston iqlimi
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Usbekistan hat ein kontinentales Klima: Der Sommer ist heiß und trocken, der Winter ist kalt.", uz: "Oʻzbekistonda kontinental iqlim: yoz issiq va quruq, qish sovuq."}
+      - {de: "Im Juli ist die Hitze sehr stark – oft über vierzig Grad. Man braucht eine Sonnenbrille, Sonnencreme und eine Klimaanlage. Man schwitzt viel.", uz: "Iyulda jazirama juda kuchli – koʻpincha qirq darajadan yuqori. Qora koʻzoynak, quyosh kremi va konditsioner kerak boʻladi. Odam koʻp terlaydi."}
+      - {de: "Im Winter gibt es manchmal Schnee. Die Kinder bauen einen Schneemann. Am Morgen ist oft Nebel, und auf der Straße ist manchmal Glatteis.", uz: "Qishda baʼzan qor yogʻadi. Bolalar qordan odam yasaydi. Ertalab koʻpincha tuman boʻladi, koʻchada baʼzan yaxmalak boʻladi."}
+      - {de: "In Deutschland ist die Luft feucht. Die Kälte ist nicht so stark, aber man friert trotzdem.", uz: "Germaniyada havo nam. Sovuq unchalik kuchli emas, lekin baribir odam sovqotadi."}
+      - {de: "Im Sommer kommen in Deutschland oft Sturm und Gewitter: erst ein Blitz, dann der Donner – und danach manchmal ein Regenbogen.", uz: "Yozda Germaniyada tez-tez boʻron va momaqaldiroq boʻladi: avval chaqmoq, keyin momaqaldiroq ovozi – undan keyin baʼzan kamalak."}
+      - {de: "Tipp: Lesen Sie jeden Morgen die Wettervorhersage!", uz: "Maslahat: har kuni ertalab ob-havo prognozini oʻqing!"}
+    glossary:
+      - {de: "ein kontinentales Klima", uz: "kontinental iqlim"}
+      - {de: "die Luft", uz: "havo"}
+      - {de: "trotzdem", uz: "baribir"}
+      - {de: "erst …, dann …", uz: "avval …, keyin …"}
+
+  - id: u17-t5
+    section: extra
+    type: dialog
+    title_de: Was ziehe ich an?
+    title_uz: Nima kiysam ekan?
+    situation_uz: Qoʻshimcha dialog. Sardor ertalab Tomga qoʻngʻiroq qildi.
+    lines:
+      - {speaker: Sardor, de: "Tom, wie ist das Wetter heute? Ich habe keinen Fernseher.", uz: "Tom, bugun ob-havo qanday? Televizorim yoʻq."}
+      - {speaker: Tom, de: "Am Morgen Nebel, dann ein Sturm am Nachmittag. Und die Straßen – Vorsicht, Glatteis!", uz: "Ertalab tuman, tushdan keyin boʻron. Koʻchalar esa – ehtiyot boʻl, yaxmalak!"}
+      - {speaker: Sardor, de: "Oh nein. Ich friere schon jetzt.", uz: "Voy. Hozirdanoq sovqotyapman."}
+      - {speaker: Tom, de: "Zieh einen Mantel an, eine Mütze und Handschuhe!", uz: "Palto, shapka va qoʻlqop kiy!"}
+      - {speaker: Sardor, de: "Im Sommer in Taschkent schwitze ich, im Winter in Leipzig friere ich. Wann ist das Wetter endlich gut?", uz: "Yozda Toshkentda terlayman, qishda Leyptsigda sovqotaman. Qachon ob-havo nihoyat yaxshi boʻladi?"}
+      - {speaker: Tom, de: "Im Mai! Dann ist es feucht, aber warm – und manchmal gibt es einen Regenbogen.", uz: "Mayda! Unda havo nam, lekin iliq – baʼzan kamalak ham chiqadi."}
+    glossary:
+      - {de: "der Fernseher", uz: "televizor"}
+      - {de: "anziehen – Zieh … an!", uz: "kiymoq – … kiy!"}
+      - {de: "Vorsicht!", uz: "Ehtiyot boʻl!"}
+
+grammar:
+  - title_uz: "Orttirma daraja (Superlativ)"
+    explanation_uz: >-
+      am + sifat + -sten: am kältesten, am wärmsten. -t, -z, -s, -ß bilan tugaganda -esten:
+      am heißesten. Qisqa sifatlarda unli oʻzgaradi: warm → am wärmsten, kalt → am kältesten.
+      Notoʻgʻri shakllar: gut – besser – am besten, viel – mehr – am meisten,
+      gern – lieber – am liebsten.
+    table:
+      header: [sifat, Komparativ, Superlativ]
+      rows:
+        - [kalt, kälter, am kältesten]
+        - [warm, wärmer, am wärmsten]
+        - [heiß, heißer, am heißesten]
+        - [schön, schöner, am schönsten]
+        - [gut, besser, am besten]
+        - [viel, mehr, am meisten]
+        - [gern, lieber, am liebsten]
+  - title_uz: "Shaxssiz es"
+    explanation_uz: >-
+      Ob-havo va vaqt haqida gapirganda es ishlatiladi – u hech kimni bildirmaydi:
+      Es regnet. Es schneit. Es ist kalt. Es ist acht Uhr. Inversiyada es feʼldan keyin
+      turadi: Heute regnet es.
+    table:
+      header: [es bilan, oʻzbekcha]
+      rows:
+        - [Es regnet., Yomgʻir yogʻyapti.]
+        - [Es schneit., Qor yogʻyapti.]
+        - [Es ist kalt / warm / windig., Havo sovuq / iliq / shamolli.]
+        - [Heute ist es sonnig., Bugun quyoshli.]
+  - title_uz: "Tartib sonlar va sana"
+    explanation_uz: >-
+      1–19: son + -te (zwei → zweite), 20 dan: son + -ste (zwanzig → zwanzigste).
+      Istisnolar: erste, dritte, siebte. Sana: Heute ist der dritte Mai. Qachon? –
+      am dritten Mai (-ten). Yozuvda: der 3. Mai, am 3. Mai.
+    table:
+      header: [son, "Der Wievielte ist heute?", "Wann?"]
+      rows:
+        - ["1.", der erste, am ersten]
+        - ["2.", der zweite, am zweiten]
+        - ["3.", der dritte, am dritten]
+        - ["7.", der siebte, am siebten]
+        - ["20.", der zwanzigste, am zwanzigsten]
+        - ["21.", der einundzwanzigste, am einundzwanzigsten]
+
+exercises:
+  - id: u17-x1
+    text: u17-t1
+    type: sort
+    instruction_uz: "Leyptsig yoki Toshkent? Ob-havoni ajrating."
+    groups:
+      Leipzig: [es regnet, bewölkt, kalt, windig]
+      Taschkent: [sonnig, warm, fünfzehn Grad]
+
+  - id: u17-x2
+    type: gap
+    instruction_uz: "Orttirma darajani yozing (am …sten)."
+    items:
+      - {de: "Im Juli ist es ___. (heiß)", answer: am heißesten}
+      - {de: "In den Alpen ist es ___. (kalt)", answer: am kältesten}
+      - {de: "Der Frühling ist ___. (gut)", answer: am besten}
+      - {de: "Ich schwimme ___. (gern)", answer: am liebsten}
+      - {de: "Am Rhein ist es ___. (warm)", answer: am wärmsten}
+
+  - id: u17-x3
+    type: gap
+    instruction_uz: "Sanani soʻz bilan yozing."
+    items:
+      - {de: "Heute ist der ___ (3.) Mai.", answer: dritte}
+      - {de: "Navruz ist am ___ (21.) März.", answer: einundzwanzigsten}
+      - {de: "Mein Geburtstag ist am ___ (1.) Juli.", answer: ersten}
+      - {de: "Morgen ist der ___ (20.) November.", answer: zwanzigste}
+      - {de: "Weihnachten ist am ___ (25.) Dezember.", answer: fünfundzwanzigsten}
+
+  - id: u17-x4
+    type: match
+    instruction_uz: "Rasm oʻrniga: ob-havoni moslang."
+    pairs:
+      - {left: Es regnet., right: yomgʻir yogʻyapti}
+      - {left: Es schneit., right: qor yogʻyapti}
+      - {left: Die Sonne scheint., right: quyosh charaqlayapti}
+      - {left: Es ist windig., right: shamol esyapti}
+      - {left: Es ist bewölkt., right: osmon bulutli}
+
+  - id: u17-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [regnet, Heute, es], answer: "Heute regnet es."}
+      - {words: [ist, Wetter, Wie, das], answer: "Wie ist das Wetter?"}
+      - {words: [Wievielte, heute, Der, ist], answer: "Der Wievielte ist heute?"}
+
+  - id: u17-x6
+    section: telc
+    type: choice
+    text: u17-t2
+    instruction_uz: >-
+      telc Hören (A2). Ob-havo maʼlumotini tinglang va toʻgʻri javobni tanlang.
+    items:
+      - {de: "1. Im Norden regnet es …", options: [am Vormittag, am Nachmittag, in der Nacht], answer: am Vormittag}
+      - {de: "2. In Leipzig ist es …", options: [drei Grad, acht Grad, zwölf Grad], answer: drei Grad}
+      - {de: "3. Wo ist es am wärmsten?", options: [am Rhein, in den Alpen, im Norden], answer: am Rhein}
+      - {de: "4. Am Sonntag gibt es vielleicht …", options: [ein Gewitter, Schnee, Nebel], answer: ein Gewitter}
+
+  - id: u17-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism (A2). Mavzu: Wetter und Jahreszeiten. Sherigingiz bilan
+      gaplashing.
+    cues: ["Lieblingsjahreszeit?", "Wetter heute?", "Geburtstag?", "Wetter in Usbekistan?"]
+    model_de: "Welche Jahreszeit magst du am liebsten? – Den Herbst. Er ist nicht so heiß. / Wie ist das Wetter heute? – Es ist kalt und es regnet. / Wann hast du Geburtstag? – Am siebten Juni. / Wie ist das Wetter in Usbekistan im Sommer? – Sehr heiß und trocken."
+    model_uz: "Qaysi faslni eng yoqtirasan? – Kuzni. U unchalik issiq emas. / Bugun ob-havo qanday? – Sovuq va yomgʻir yogʻyapti. / Tugʻilgan kuning qachon? – Yettinchi iyunda. / Oʻzbekistonda yozda ob-havo qanday? – Juda issiq va quruq."
+
+  - id: u17-x8
+    text: u17-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Der Sommer in Usbekistan ist heiß und trocken.", answer: true}
+      - {de: "Im Winter gibt es in Usbekistan nie Schnee.", answer: false}
+      - {de: "In Deutschland ist die Luft feucht.", answer: true}

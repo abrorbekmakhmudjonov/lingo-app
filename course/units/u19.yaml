@@ -1,0 +1,57 @@
+unit: 19
+core:
+  - {id: u19-c01, de: "Anzeige", pos: noun, article: die, plural: Anzeigen, uz: "eʼlon", ex_de: "Ich lese die Anzeigen im Internet.", ex_uz: "Internetdagi eʼlonlarni oʻqiyapman."}
+  - {id: u19-c02, de: "Makler", pos: noun, article: der, plural: Makler, female: Maklerin, female_plural: Maklerinnen, uz: "rieltor, vositachi", ex_de: "Die Maklerin zeigt uns die Wohnung.", ex_uz: "Rieltor bizga kvartirani koʻrsatyapti."}
+  - {id: u19-c03, de: "Kaution", pos: noun, article: die, plural: Kautionen, uz: "garov puli (ijara uchun)", ex_de: "Die Kaution ist zwei Monatsmieten.", ex_uz: "Garov puli – ikki oylik ijara haqi."}
+  - {id: u19-c04, de: "Besichtigung", pos: noun, article: die, plural: Besichtigungen, uz: "(kvartirani) koʻrish", ex_de: "Die Besichtigung ist am Montag um zehn.", ex_uz: "Kvartirani koʻrish dushanba kuni soat oʻnda."}
+  - {id: u19-c05, de: "Mietvertrag", pos: noun, article: der, plural: Mietverträge, uz: "ijara shartnomasi", ex_de: "Ich unterschreibe den Mietvertrag.", ex_uz: "Ijara shartnomasini imzolayman."}
+  - {id: u19-c06, de: "Altbau", pos: noun, article: der, plural: Altbauten, uz: "eski bino", ex_de: "Die Wohnung ist im Altbau.", ex_uz: "Kvartira eski binoda."}
+  - {id: u19-c07, de: "Neubau", pos: noun, article: der, plural: Neubauten, uz: "yangi bino", ex_de: "Der Neubau hat einen Aufzug.", ex_uz: "Yangi binoda lift bor."}
+  - {id: u19-c08, de: "Lage", pos: noun, article: die, plural: Lagen, uz: "joylashuv", ex_de: "Die Lage ist sehr gut.", ex_uz: "Joylashuvi juda yaxshi."}
+  - {id: u19-c09, de: "Heizung", pos: noun, article: die, plural: Heizungen, uz: "isitish (tizimi), batareya", ex_de: "Die Heizung ist neu.", ex_uz: "Isitish tizimi yangi."}
+  - {id: u19-c10, de: "Strom", pos: noun, article: der, plural: null, uz: "elektr energiyasi", ex_de: "Der Strom kostet extra.", ex_uz: "Elektr alohida toʻlanadi."}
+  - {id: u19-c11, de: "Wand", pos: noun, article: die, plural: Wände, uz: "devor", ex_de: "Das Bild hängt an der Wand.", ex_uz: "Rasm devorda osilib turibdi."}
+  - {id: u19-c12, de: "Boden", pos: noun, article: der, plural: Böden, uz: "pol", ex_de: "Die Kiste steht auf dem Boden.", ex_uz: "Quti polda turibdi."}
+  - {id: u19-c13, de: "Decke", pos: noun, article: die, plural: Decken, uz: "shift; adyol", ex_de: "Die Decke ist sehr hoch.", ex_uz: "Shift juda baland.", note: "Ikki maʼno: shift (xonada) va adyol (karavotda)."}
+  - {id: u19-c14, de: "Kissen", pos: noun, article: das, plural: Kissen, uz: "yostiq", ex_de: "Das Kissen liegt auf dem Sofa.", ex_uz: "Yostiq divan ustida."}
+  - {id: u19-c15, de: "Vorhang", pos: noun, article: der, plural: Vorhänge, uz: "parda", ex_de: "Ich hänge den Vorhang an das Fenster.", ex_uz: "Pardani derazaga ilaman."}
+  - {id: u19-c16, de: "Pflanze", pos: noun, article: die, plural: Pflanzen, uz: "oʻsimlik, gul (tuvakda)", ex_de: "Die Pflanze steht am Fenster.", ex_uz: "Gul deraza yonida turibdi."}
+  - {id: u19-c17, de: "Umzug", pos: noun, article: der, plural: Umzüge, uz: "koʻchish", ex_de: "Der Umzug ist am Samstag.", ex_uz: "Koʻchish shanba kuni."}
+  - {id: u19-c18, de: "WG", pos: noun, article: die, plural: WGs, uz: "birgalikda ijaraga olingan kvartira", ex_de: "Ich wohne in einer WG.", ex_uz: "Men sheriklar bilan birga ijaradagi kvartirada yashayman.", note: "WG = Wohngemeinschaft: har kimning oʻz xonasi, oshxona va vannaxona umumiy."}
+  - {id: u19-c19, de: "Mitbewohner", pos: noun, article: der, plural: Mitbewohner, female: Mitbewohnerin, female_plural: Mitbewohnerinnen, uz: "uydosh (birga yashovchi)", ex_de: "Anna ist meine Mitbewohnerin.", ex_uz: "Anna – mening uydoshim."}
+  - {id: u19-c20, de: "Haustier", pos: noun, article: das, plural: Haustiere, uz: "uy hayvoni", ex_de: "Haustiere sind nicht erlaubt.", ex_uz: "Uy hayvonlari mumkin emas."}
+  - {id: u19-c21, de: "umziehen", pos: verb, forms: "zieht um, ist umgezogen", uz: "koʻchmoq (boshqa uyga)", ex_de: "Ich ziehe im Januar um.", ex_uz: "Yanvarda koʻchaman."}
+  - {id: u19-c22, de: "einziehen", pos: verb, forms: "zieht ein, ist eingezogen", uz: "(yangi uyga) koʻchib kirmoq", ex_de: "Wann ziehst du ein?", ex_uz: "Qachon koʻchib kirasan?"}
+  - {id: u19-c23, de: "mieten", pos: verb, forms: "mietet, hat gemietet", uz: "ijaraga olmoq", ex_de: "Wir mieten eine Wohnung.", ex_uz: "Biz kvartira ijaraga olamiz."}
+  - {id: u19-c24, de: "stellen", pos: verb, forms: "stellt, hat gestellt", uz: "qoʻymoq (tik)", ex_de: "Ich stelle das Sofa an die Wand.", ex_uz: "Divanni devor yoniga qoʻyaman.", note: "Wohin? + Akkusativ. Natija: Das Sofa steht an der Wand."}
+  - {id: u19-c25, de: "stehen", pos: verb, forms: "steht, hat gestanden", uz: "turmoq (tik holatda)", ex_de: "Der Tisch steht in der Küche.", ex_uz: "Stol oshxonada turibdi.", note: "Wo? + Dativ."}
+  - {id: u19-c26, de: "legen", pos: verb, forms: "legt, hat gelegt", uz: "qoʻymoq (yotqizib)", ex_de: "Ich lege das Buch auf den Tisch.", ex_uz: "Kitobni stol ustiga qoʻyaman.", note: "Wohin? + Akkusativ. Natija: Das Buch liegt auf dem Tisch."}
+  - {id: u19-c27, de: "liegen", pos: verb, forms: "liegt, hat gelegen", uz: "yotmoq (yotiq holatda)", ex_de: "Der Teppich liegt auf dem Boden.", ex_uz: "Gilam polda yotibdi.", note: "Wo? + Dativ."}
+  - {id: u19-c28, de: "hängen", pos: verb, forms: "hängt, hat gehängt", uz: "ilmoq; osilib turmoq", ex_de: "Ich hänge das Bild an die Wand. Jetzt hängt es an der Wand.", ex_uz: "Rasmni devorga ilaman. Endi u devorda osilib turibdi.", note: "Wohin? (ilmoq) – hat gehängt; Wo? (osilib turmoq) – hat gehangen."}
+  - {id: u19-c29, de: "sitzen", pos: verb, forms: "sitzt, hat gesessen", uz: "oʻtirmoq", ex_de: "Die Katze sitzt auf dem Sofa.", ex_uz: "Mushuk divanda oʻtiribdi."}
+  - {id: u19-c30, de: "über", pos: prep, uz: "ustida, tepasida", ex_de: "Die Lampe hängt über dem Tisch.", ex_uz: "Chiroq stol tepasida osilib turibdi."}
+  - {id: u19-c31, de: "unter", pos: prep, uz: "ostida, tagida", ex_de: "Die Katze liegt unter dem Bett.", ex_uz: "Mushuk karavot tagida yotibdi."}
+  - {id: u19-c32, de: "wo? – wohin?", pos: phrase, uz: "qayerda? – qayerga?", ex_de: "Wo steht das Sofa? Wohin stellen wir den Tisch?", ex_uz: "Divan qayerda turibdi? Stolni qayerga qoʻyamiz?", note: "wo? – Dativ (an der Wand); wohin? – Akkusativ (an die Wand)."}
+  - {id: u19-c33, de: "Kaltmiete – Warmmiete", pos: phrase, uz: "kommunal xizmatlarsiz ijara – kommunal xizmatlar bilan ijara", ex_de: "Die Kaltmiete ist 500 Euro, die Warmmiete 650 Euro.", ex_uz: "Kommunal xizmatlarsiz ijara 500 yevro, ular bilan – 650 yevro."}
+  - {id: u19-c34, de: "zentral", pos: adj, uz: "markazda (joylashgan)", ex_de: "Die Wohnung liegt zentral.", ex_uz: "Kvartira markazda joylashgan."}
+  - {id: u19-c35, de: "renoviert", pos: adj, uz: "taʼmirlangan", ex_de: "Die Küche ist renoviert.", ex_uz: "Oshxona taʼmirlangan."}
+  - {id: u19-c36, de: "erlaubt", pos: adj, uz: "ruxsat etilgan", ex_de: "Haustiere sind erlaubt.", ex_uz: "Uy hayvonlariga ruxsat bor."}
+  - {id: u19-c37, de: "frei ab …", pos: phrase, uz: "…dan boʻsh (koʻchib kirish mumkin)", ex_de: "Die Wohnung ist frei ab 1. Januar.", ex_uz: "Kvartira 1-yanvardan boʻsh."}
+
+extra:
+  - {id: u19-e01, de: "Briefkasten", pos: noun, article: der, plural: Briefkästen, uz: "pochta qutisi", ex_de: "Der Briefkasten ist unten im Flur.", ex_uz: "Pochta qutisi pastda, dahlizda."}
+  - {id: u19-e02, de: "Klingel", pos: noun, article: die, plural: Klingeln, uz: "eshik qoʻngʻirogʻi", ex_de: "Die Klingel ist kaputt.", ex_uz: "Eshik qoʻngʻirogʻi buzilgan."}
+  - {id: u19-e03, de: "Schlüssel", pos: noun, article: der, plural: Schlüssel, uz: "kalit", ex_de: "Hier sind Ihre Schlüssel.", ex_uz: "Mana kalitlaringiz."}
+  - {id: u19-e04, de: "Treppe", pos: noun, article: die, plural: Treppen, uz: "zinapoya", ex_de: "Die Treppe ist steil.", ex_uz: "Zinapoya tik."}
+  - {id: u19-e05, de: "Treppenhaus", pos: noun, article: das, plural: Treppenhäuser, uz: "podyezd (zina boʻlmasi)", ex_de: "Im Treppenhaus ist es dunkel.", ex_uz: "Podyezdda qorongʻi."}
+  - {id: u19-e06, de: "Dachgeschoss", pos: noun, article: das, plural: Dachgeschosse, uz: "tom ostidagi qavat (mansarda)", ex_de: "Die Wohnung ist im Dachgeschoss.", ex_uz: "Kvartira mansardada."}
+  - {id: u19-e07, de: "Hausordnung", pos: noun, article: die, plural: Hausordnungen, uz: "uy tartib-qoidalari", ex_de: "Lesen Sie die Hausordnung!", ex_uz: "Uy qoidalarini oʻqing!"}
+  - {id: u19-e08, de: "Müll", pos: noun, article: der, plural: null, uz: "chiqindi", ex_de: "Den Müll trennt man in Deutschland.", ex_uz: "Germaniyada chiqindi saralanadi."}
+  - {id: u19-e09, de: "Hausmeister", pos: noun, article: der, plural: Hausmeister, female: Hausmeisterin, female_plural: Hausmeisterinnen, uz: "uy boshqaruvchisi (farrosh-usta)", ex_de: "Der Hausmeister repariert die Heizung.", ex_uz: "Uy ustasi isitish tizimini tuzatyapti."}
+  - {id: u19-e10, de: "Garage", pos: noun, article: die, plural: Garagen, uz: "garaj", ex_de: "Das Auto steht in der Garage.", ex_uz: "Mashina garajda turibdi."}
+  - {id: u19-e11, de: "Steckdose", pos: noun, article: die, plural: Steckdosen, uz: "rozetka", ex_de: "Die Steckdose ist hinter dem Sofa.", ex_uz: "Rozetka divan orqasida."}
+  - {id: u19-e12, de: "Umzugskarton", pos: noun, article: der, plural: Umzugskartons, uz: "koʻchish qutisi", ex_de: "Wir brauchen zwanzig Umzugskartons.", ex_uz: "Bizga yigirmata quti kerak."}
+  - {id: u19-e13, de: "Wohnheim", pos: noun, article: das, plural: Wohnheime, uz: "yotoqxona (talabalar)", ex_de: "Tom wohnt im Wohnheim.", ex_uz: "Tom yotoqxonada yashaydi."}
+  - {id: u19-e14, de: "Untermiete", pos: noun, article: die, plural: null, uz: "ijaraga olinganni qayta ijaraga berish", ex_de: "Ich wohne zur Untermiete.", ex_uz: "Men ijarachidan ijaraga olib yashayman."}
+  - {id: u19-e15, de: "Nachmieter", pos: noun, article: der, plural: Nachmieter, female: Nachmieterin, female_plural: Nachmieterinnen, uz: "keyingi ijarachi", ex_de: "Wir suchen einen Nachmieter.", ex_uz: "Keyingi ijarachini qidiryapmiz."}
+  - {id: u19-e16, de: "Waschküche", pos: noun, article: die, plural: Waschküchen, uz: "kir yuvish xonasi (umumiy)", ex_de: "Die Waschküche ist im Keller.", ex_uz: "Kir yuvish xonasi yertoʻlada."}

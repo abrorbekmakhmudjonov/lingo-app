@@ -1,0 +1,56 @@
+unit: 17
+core:
+  - {id: u17-c01, de: "Wetter", pos: noun, article: das, plural: null, uz: "ob-havo", ex_de: "Das Wetter ist heute schön.", ex_uz: "Bugun ob-havo yaxshi."}
+  - {id: u17-c02, de: "Sonne", pos: noun, article: die, plural: Sonnen, uz: "quyosh", ex_de: "Die Sonne scheint.", ex_uz: "Quyosh charaqlab turibdi."}
+  - {id: u17-c03, de: "Regen", pos: noun, article: der, plural: null, uz: "yomgʻir", ex_de: "Morgen kommt Regen.", ex_uz: "Ertaga yomgʻir yogʻadi."}
+  - {id: u17-c04, de: "Schnee", pos: noun, article: der, plural: null, uz: "qor", ex_de: "Im Winter liegt oft Schnee.", ex_uz: "Qishda koʻpincha qor yotadi."}
+  - {id: u17-c05, de: "Wind", pos: noun, article: der, plural: Winde, uz: "shamol", ex_de: "Der Wind ist sehr stark.", ex_uz: "Shamol juda kuchli."}
+  - {id: u17-c06, de: "Wolke", pos: noun, article: die, plural: Wolken, uz: "bulut", ex_de: "Am Himmel sind viele Wolken.", ex_uz: "Osmonda koʻp bulut bor."}
+  - {id: u17-c07, de: "Gewitter", pos: noun, article: das, plural: Gewitter, uz: "momaqaldiroq (boʻron)", ex_de: "Am Abend gibt es ein Gewitter.", ex_uz: "Kechqurun momaqaldiroq boʻladi."}
+  - {id: u17-c08, de: "Grad", pos: noun, article: das, plural: Grad, uz: "daraja (harorat)", ex_de: "Es ist zwanzig Grad.", ex_uz: "Havo yigirma daraja.", note: "Miqdordan keyin: zwanzig Grad (Grade emas). Minus fünf Grad – minus besh daraja."}
+  - {id: u17-c09, de: "Temperatur", pos: noun, article: die, plural: Temperaturen, uz: "harorat", ex_de: "Die Temperatur ist heute hoch.", ex_uz: "Bugun harorat yuqori."}
+  - {id: u17-c10, de: "Jahreszeit", pos: noun, article: die, plural: Jahreszeiten, uz: "fasl", ex_de: "Das Jahr hat vier Jahreszeiten.", ex_uz: "Yilda toʻrt fasl bor."}
+  - {id: u17-c11, de: "Frühling", pos: noun, article: der, plural: Frühlinge, uz: "bahor", ex_de: "Im Frühling ist Navruz.", ex_uz: "Navroʻz bahorda boʻladi.", note: "Fasl bilan: im Frühling, im Sommer, im Herbst, im Winter."}
+  - {id: u17-c12, de: "Sommer", pos: noun, article: der, plural: Sommer, uz: "yoz", ex_de: "Im Sommer ist es heiß.", ex_uz: "Yozda havo issiq."}
+  - {id: u17-c13, de: "Herbst", pos: noun, article: der, plural: Herbste, uz: "kuz", ex_de: "Im Herbst regnet es oft.", ex_uz: "Kuzda tez-tez yomgʻir yogʻadi."}
+  - {id: u17-c14, de: "Winter", pos: noun, article: der, plural: Winter, uz: "qish", ex_de: "Der Winter in Leipzig ist kalt.", ex_uz: "Leyptsigda qish sovuq."}
+  - {id: u17-c15, de: "regnen", pos: verb, forms: "regnet, hat geregnet", uz: "yomgʻir yogʻmoq", ex_de: "Es regnet.", ex_uz: "Yomgʻir yogʻyapti.", note: "Faqat es bilan: es regnet."}
+  - {id: u17-c16, de: "schneien", pos: verb, forms: "schneit, hat geschneit", uz: "qor yogʻmoq", ex_de: "Es schneit!", ex_uz: "Qor yogʻyapti!", note: "Faqat es bilan: es schneit."}
+  - {id: u17-c17, de: "scheinen", pos: verb, forms: "scheint, hat geschienen", uz: "charaqlamoq (quyosh)", ex_de: "Die Sonne scheint.", ex_uz: "Quyosh charaqlayapti."}
+  - {id: u17-c18, de: "heiß", pos: adj, uz: "issiq (juda)", ex_de: "Im Juli ist es heiß.", ex_uz: "Iyulda havo jazirama."}
+  - {id: u17-c19, de: "warm", pos: adj, uz: "iliq", ex_de: "Heute ist es warm.", ex_uz: "Bugun havo iliq."}
+  - {id: u17-c20, de: "kalt", pos: adj, uz: "sovuq", ex_de: "Heute ist es kalt.", ex_uz: "Bugun havo sovuq."}
+  - {id: u17-c21, de: "kühl", pos: adj, uz: "salqin", ex_de: "Am Abend ist es kühl.", ex_uz: "Kechqurun havo salqin."}
+  - {id: u17-c22, de: "sonnig", pos: adj, uz: "quyoshli", ex_de: "Morgen ist es sonnig.", ex_uz: "Ertaga havo quyoshli."}
+  - {id: u17-c23, de: "bewölkt", pos: adj, uz: "bulutli", ex_de: "Der Himmel ist bewölkt.", ex_uz: "Osmon bulutli."}
+  - {id: u17-c24, de: "windig", pos: adj, uz: "shamolli", ex_de: "An der Nordsee ist es oft windig.", ex_uz: "Shimoliy dengizda koʻpincha shamol boʻladi."}
+  - {id: u17-c25, de: "trocken", pos: adj, uz: "quruq", ex_de: "Der Sommer in Usbekistan ist trocken.", ex_uz: "Oʻzbekistonda yoz quruq boʻladi."}
+  - {id: u17-c26, de: "nass", pos: adj, uz: "hoʻl", ex_de: "Meine Schuhe sind nass.", ex_uz: "Tuflim hoʻl boʻlib ketdi."}
+  - {id: u17-c27, de: "Wetterbericht", pos: noun, article: der, plural: Wetterberichte, uz: "ob-havo maʼlumoti", ex_de: "Was sagt der Wetterbericht?", ex_uz: "Ob-havo maʼlumotida nima deyilyapti?"}
+  - {id: u17-c28, de: "Himmel", pos: noun, article: der, plural: Himmel, uz: "osmon", ex_de: "Der Himmel ist blau.", ex_uz: "Osmon moviy."}
+  - {id: u17-c29, de: "Klima", pos: noun, article: das, plural: Klimas, uz: "iqlim", ex_de: "Das Klima in Usbekistan ist trocken.", ex_uz: "Oʻzbekistonning iqlimi quruq."}
+  - {id: u17-c30, de: "Regenschirm", pos: noun, article: der, plural: Regenschirme, uz: "soyabon", ex_de: "Nimm einen Regenschirm mit!", ex_uz: "Soyabon olib ol!"}
+  - {id: u17-c31, de: "draußen", pos: adv, uz: "tashqarida", ex_de: "Draußen ist es kalt.", ex_uz: "Tashqarida sovuq."}
+  - {id: u17-c32, de: "bald", pos: adv, uz: "tez orada", ex_de: "Bald ist Frühling!", ex_uz: "Tez orada bahor keladi!"}
+  - {id: u17-c33, de: "Wie ist das Wetter?", pos: phrase, uz: "Ob-havo qanday?", ex_de: "Wie ist das Wetter in Taschkent?", ex_uz: "Toshkentda ob-havo qanday?"}
+  - {id: u17-c34, de: "Der Wievielte ist heute?", pos: phrase, uz: "Bugun nechanchi sana?", ex_de: "Der Wievielte ist heute? – Der neunzehnte November.", ex_uz: "Bugun nechanchi sana? – Oʻn toʻqqizinchi noyabr."}
+  - {id: u17-c35, de: "erste – zweite – dritte", pos: num, uz: "birinchi – ikkinchi – uchinchi", ex_de: "Heute ist der erste März. Mein Geburtstag ist am dritten März.", ex_uz: "Bugun birinchi mart. Tugʻilgan kunim uchinchi martda.", note: "1.–19.: -te (zweite, vierte; istisno: erste, dritte, siebte); 20 dan: -ste (zwanzigste). Sanada: der dritte Mai – am dritten Mai."}
+  - {id: u17-c36, de: "am besten – am meisten", pos: adv, uz: "eng yaxshi – eng koʻp", ex_de: "Der Frühling ist am besten. Ich mag ihn am meisten.", ex_uz: "Bahor eng yaxshi fasl. Uni hammasidan koʻproq yoqtiraman.", note: "gut – besser – am besten; viel – mehr – am meisten; gern – lieber – am liebsten."}
+
+extra:
+  - {id: u17-e01, de: "Nebel", pos: noun, article: der, plural: null, uz: "tuman", ex_de: "Am Morgen ist oft Nebel.", ex_uz: "Ertalab koʻpincha tuman boʻladi."}
+  - {id: u17-e02, de: "Glatteis", pos: noun, article: das, plural: null, uz: "yaxmalak", ex_de: "Vorsicht, Glatteis!", ex_uz: "Ehtiyot boʻling, yaxmalak!"}
+  - {id: u17-e03, de: "Hitze", pos: noun, article: die, plural: null, uz: "jazirama, issiq", ex_de: "Die Hitze im Juli ist stark.", ex_uz: "Iyuldagi jazirama kuchli."}
+  - {id: u17-e04, de: "Kälte", pos: noun, article: die, plural: null, uz: "sovuq (ayoz)", ex_de: "Ich mag die Kälte nicht.", ex_uz: "Sovuqni yoqtirmayman."}
+  - {id: u17-e05, de: "Sturm", pos: noun, article: der, plural: Stürme, uz: "boʻron", ex_de: "Der Sturm war sehr stark.", ex_uz: "Boʻron juda kuchli edi."}
+  - {id: u17-e06, de: "Blitz", pos: noun, article: der, plural: Blitze, uz: "chaqmoq", ex_de: "Der Blitz ist hell.", ex_uz: "Chaqmoq yorqin."}
+  - {id: u17-e07, de: "Donner", pos: noun, article: der, plural: null, uz: "momaqaldiroq (ovozi)", ex_de: "Der Donner ist laut.", ex_uz: "Momaqaldiroq ovozi baland."}
+  - {id: u17-e08, de: "Sonnenbrille", pos: noun, article: die, plural: Sonnenbrillen, uz: "quyoshdan saqlovchi koʻzoynak", ex_de: "Im Sommer brauche ich eine Sonnenbrille.", ex_uz: "Yozda menga qora koʻzoynak kerak."}
+  - {id: u17-e09, de: "Sonnencreme", pos: noun, article: die, plural: Sonnencremes, uz: "quyoshdan himoya kremi", ex_de: "Vergiss die Sonnencreme nicht!", ex_uz: "Quyosh kremini unutma!"}
+  - {id: u17-e10, de: "Schneemann", pos: noun, article: der, plural: Schneemänner, uz: "qorbobo (qordan odam)", ex_de: "Die Kinder bauen einen Schneemann.", ex_uz: "Bolalar qordan odam yasashyapti."}
+  - {id: u17-e11, de: "Wettervorhersage", pos: noun, article: die, plural: Wettervorhersagen, uz: "ob-havo prognozi", ex_de: "Die Wettervorhersage für morgen ist gut.", ex_uz: "Ertangi ob-havo prognozi yaxshi."}
+  - {id: u17-e12, de: "feucht", pos: adj, uz: "nam", ex_de: "Die Luft ist feucht.", ex_uz: "Havo nam."}
+  - {id: u17-e13, de: "frieren", pos: verb, forms: "friert, hat gefroren", uz: "sovqotmoq; muzlamoq", ex_de: "Ich friere!", ex_uz: "Sovqotyapman!"}
+  - {id: u17-e14, de: "schwitzen", pos: verb, forms: "schwitzt, hat geschwitzt", uz: "terlamoq", ex_de: "Im Sommer schwitze ich viel.", ex_uz: "Yozda koʻp terlayman."}
+  - {id: u17-e15, de: "Klimaanlage", pos: noun, article: die, plural: Klimaanlagen, uz: "konditsioner", ex_de: "Die Klimaanlage ist kaputt.", ex_uz: "Konditsioner buzilgan."}
+  - {id: u17-e16, de: "Regenbogen", pos: noun, article: der, plural: Regenbögen, uz: "kamalak", ex_de: "Schau mal, ein Regenbogen!", ex_uz: "Qara, kamalak!"}

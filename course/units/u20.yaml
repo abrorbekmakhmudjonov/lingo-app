@@ -1,0 +1,56 @@
+unit: 20
+core:
+  - {id: u20-c01, de: "sich treffen", pos: verb, forms: "trifft sich, hat sich getroffen", uz: "uchrashmoq (bir-biri bilan)", ex_de: "Wir treffen uns um acht vor dem Kino.", ex_uz: "Soat sakkizda kinoteatr oldida uchrashamiz."}
+  - {id: u20-c02, de: "sich freuen", pos: verb, forms: "freut sich, hat sich gefreut", uz: "xursand boʻlmoq", ex_de: "Ich freue mich sehr!", ex_uz: "Juda xursandman!", note: "sich freuen auf + Akk. – kelajakdagi narsadan; über + Akk. – boʻlgan narsadan (26-darsda)."}
+  - {id: u20-c03, de: "sich kennenlernen", pos: verb, forms: "lernt sich kennen, hat sich kennengelernt", uz: "tanishmoq", ex_de: "Wir haben uns im Deutschkurs kennengelernt.", ex_uz: "Biz nemis tili kursida tanishganmiz."}
+  - {id: u20-c04, de: "sich verlieben", pos: verb, forms: "verliebt sich, hat sich verliebt", uz: "sevib qolmoq", ex_de: "Tom hat sich in Anna verliebt.", ex_uz: "Tom Annani sevib qoldi.", note: "sich verlieben in + Akk."}
+  - {id: u20-c05, de: "sich streiten", pos: verb, forms: "streitet sich, hat sich gestritten", uz: "janjallashmoq", ex_de: "Die Kinder streiten sich oft.", ex_uz: "Bolalar tez-tez janjallashadi."}
+  - {id: u20-c06, de: "sich verstehen", pos: verb, forms: "versteht sich, hat sich verstanden", uz: "bir-birini tushunmoq, chiqishmoq", ex_de: "Wir verstehen uns sehr gut.", ex_uz: "Biz juda yaxshi chiqishamiz."}
+  - {id: u20-c07, de: "sich unterhalten", pos: verb, forms: "unterhält sich, hat sich unterhalten", uz: "suhbatlashmoq", ex_de: "Wir unterhalten uns auf Deutsch.", ex_uz: "Biz nemischa suhbatlashamiz."}
+  - {id: u20-c08, de: "sich verabreden", pos: verb, forms: "verabredet sich, hat sich verabredet", uz: "uchrashuvga kelishmoq", ex_de: "Ich verabrede mich mit Anna.", ex_uz: "Anna bilan uchrashuvga kelishaman."}
+  - {id: u20-c09, de: "sich ärgern", pos: verb, forms: "ärgert sich, hat sich geärgert", uz: "jahli chiqmoq", ex_de: "Ärgere dich nicht!", ex_uz: "Jahling chiqmasin!"}
+  - {id: u20-c10, de: "sich beeilen", pos: verb, forms: "beeilt sich, hat sich beeilt", uz: "shoshilmoq", ex_de: "Beeil dich, der Film fängt an!", ex_uz: "Shoshil, film boshlanyapti!"}
+  - {id: u20-c11, de: "sich interessieren", pos: verb, forms: "interessiert sich, hat sich interessiert", uz: "qiziqmoq", ex_de: "Ich interessiere mich für Musik.", ex_uz: "Men musiqaga qiziqaman.", note: "sich interessieren für + Akk."}
+  - {id: u20-c12, de: "sich fühlen", pos: verb, forms: "fühlt sich, hat sich gefühlt", uz: "oʻzini his qilmoq", ex_de: "Ich fühle mich gut.", ex_uz: "Oʻzimni yaxshi his qilyapman."}
+  - {id: u20-c13, de: "sich entschuldigen", pos: verb, forms: "entschuldigt sich, hat sich entschuldigt", uz: "kechirim soʻramoq", ex_de: "Ich entschuldige mich.", ex_uz: "Kechirim soʻrayman."}
+  - {id: u20-c14, de: "sich vorstellen", pos: verb, forms: "stellt sich vor, hat sich vorgestellt", uz: "oʻzini tanishtirmoq", ex_de: "Darf ich mich vorstellen? Ich bin Sardor.", ex_uz: "Oʻzimni tanishtirsam maylimi? Men Sardorman."}
+  - {id: u20-c15, de: "mich – dich – sich – uns – euch", pos: pron, uz: "oʻzimni – oʻzingni – oʻzini – oʻzimizni – oʻzingizni", ex_de: "Ich freue mich. Freust du dich? Er freut sich.", ex_uz: "Men xursandman. Sen xursandmisan? U xursand.", note: "sich – er, sie, es, sie (koʻplik) va Sie uchun."}
+  - {id: u20-c16, de: "Freundschaft", pos: noun, article: die, plural: Freundschaften, uz: "doʻstlik", ex_de: "Unsere Freundschaft ist sehr wichtig.", ex_uz: "Doʻstligimiz juda muhim."}
+  - {id: u20-c17, de: "Beziehung", pos: noun, article: die, plural: Beziehungen, uz: "munosabat", ex_de: "Anna und Tom haben eine Beziehung.", ex_uz: "Anna va Tom uchrashib yurishadi."}
+  - {id: u20-c18, de: "Liebe", pos: noun, article: die, plural: null, uz: "sevgi", ex_de: "Das ist Liebe!", ex_uz: "Bu sevgi!"}
+  - {id: u20-c19, de: "Paar", pos: noun, article: das, plural: Paare, uz: "juftlik", ex_de: "Anna und Tom sind jetzt ein Paar.", ex_uz: "Anna va Tom endi juftlik."}
+  - {id: u20-c20, de: "Streit", pos: noun, article: der, plural: Streite, uz: "janjal", ex_de: "Der Streit war dumm.", ex_uz: "Janjal ahmoqona edi."}
+  - {id: u20-c21, de: "Vertrauen", pos: noun, article: das, plural: null, uz: "ishonch", ex_de: "Vertrauen ist in einer Freundschaft wichtig.", ex_uz: "Doʻstlikda ishonch muhim."}
+  - {id: u20-c22, de: "Geheimnis", pos: noun, article: das, plural: Geheimnisse, uz: "sir", ex_de: "Das ist ein Geheimnis!", ex_uz: "Bu sir!"}
+  - {id: u20-c23, de: "Hilfe", pos: noun, article: die, plural: Hilfen, uz: "yordam", ex_de: "Danke für deine Hilfe!", ex_uz: "Yordaming uchun rahmat!"}
+  - {id: u20-c24, de: "nett", pos: adj, uz: "yoqimli, xushmuomala", ex_de: "Deine Freundin ist sehr nett.", ex_uz: "Dugonang juda yoqimli."}
+  - {id: u20-c25, de: "freundlich", pos: adj, uz: "mehribon, samimiy", ex_de: "Die Nachbarn sind freundlich.", ex_uz: "Qoʻshnilar samimiy."}
+  - {id: u20-c26, de: "ehrlich", pos: adj, uz: "rostgoʻy, halol", ex_de: "Ein Freund muss ehrlich sein.", ex_uz: "Doʻst rostgoʻy boʻlishi kerak."}
+  - {id: u20-c27, de: "hilfsbereit", pos: adj, uz: "yordam berishga tayyor", ex_de: "Aziz ist immer hilfsbereit.", ex_uz: "Aziz har doim yordam berishga tayyor."}
+  - {id: u20-c28, de: "eifersüchtig", pos: adj, uz: "rashkchi", ex_de: "Tom ist ein bisschen eifersüchtig.", ex_uz: "Tom biroz rashkchi."}
+  - {id: u20-c29, de: "verliebt", pos: adj, uz: "oshiq, sevib qolgan", ex_de: "Anna ist verliebt.", ex_uz: "Anna sevib qolgan."}
+  - {id: u20-c30, de: "traurig", pos: adj, uz: "gʻamgin, xafa", ex_de: "Malika ist heute traurig.", ex_uz: "Malika bugun xafa."}
+  - {id: u20-c31, de: "glücklich", pos: adj, uz: "baxtli", ex_de: "Die beiden sind sehr glücklich.", ex_uz: "Ikkovi juda baxtli."}
+  - {id: u20-c32, de: "sauer", pos: adj, uz: "jahli chiqqan; nordon", ex_de: "Bist du sauer auf mich?", ex_uz: "Mendan jahling chiqdimi?", note: "Soʻzlashuv tilida: sauer = jahli chiqqan."}
+  - {id: u20-c33, de: "zuverlässig", pos: adj, uz: "ishonchli", ex_de: "Sardor ist sehr zuverlässig.", ex_uz: "Sardor juda ishonchli."}
+  - {id: u20-c34, de: "vermissen", pos: verb, forms: "vermisst, hat vermisst", uz: "sogʻinmoq", ex_de: "Ich vermisse meine Familie.", ex_uz: "Oilamni sogʻindim."}
+  - {id: u20-c35, de: "Wie habt ihr euch kennengelernt?", pos: phrase, uz: "Qanday tanishgansizlar?", ex_de: "Anna, Tom, wie habt ihr euch kennengelernt?", ex_uz: "Anna, Tom, qanday tanishgansizlar?"}
+  - {id: u20-c36, de: "Wollen wir uns … treffen?", pos: phrase, uz: "Uchrashamizmi?", ex_de: "Wollen wir uns am Samstag treffen?", ex_uz: "Shanba kuni uchrashamizmi?"}
+
+extra:
+  - {id: u20-e01, de: "Kumpel", pos: noun, article: der, plural: Kumpel, uz: "oshna, ogʻayni", ex_de: "Sardor ist mein Kumpel.", ex_uz: "Sardor – oshnam."}
+  - {id: u20-e02, de: "Clique", pos: noun, article: die, plural: Cliquen, uz: "doʻstlar davrasi (guruh)", ex_de: "Unsere Clique trifft sich jeden Freitag.", ex_uz: "Davramiz har juma uchrashadi."}
+  - {id: u20-e03, de: "Freundeskreis", pos: noun, article: der, plural: Freundeskreise, uz: "doʻstlar doirasi", ex_de: "Mein Freundeskreis ist international.", ex_uz: "Doʻstlarim turli millatdan."}
+  - {id: u20-e04, de: "Brieffreund", pos: noun, article: der, plural: Brieffreunde, female: Brieffreundin, female_plural: Brieffreundinnen, uz: "yozishma orqali doʻst", ex_de: "Meine Brieffreundin wohnt in Wien.", ex_uz: "Yozishma doʻstim Venada yashaydi."}
+  - {id: u20-e05, de: "Chat", pos: noun, article: der, plural: Chats, uz: "chat, yozishma", ex_de: "Der Chat mit Anna ist lang.", ex_uz: "Anna bilan yozishma uzun."}
+  - {id: u20-e06, de: "chatten", pos: verb, forms: "chattet, hat gechattet", uz: "chatda yozishmoq", ex_de: "Wir chatten jeden Abend.", ex_uz: "Har kecha chatda yozishamiz."}
+  - {id: u20-e07, de: "Single", pos: noun, article: der, plural: Singles, uz: "yolgʻiz (juftligi yoʻq odam)", ex_de: "Sardor ist Single.", ex_uz: "Sardorning juftligi yoʻq."}
+  - {id: u20-e08, de: "Verlobung", pos: noun, article: die, plural: Verlobungen, uz: "unashtiruv", ex_de: "Die Verlobung ist im Mai.", ex_uz: "Unashtiruv mayda."}
+  - {id: u20-e09, de: "sich verloben", pos: verb, forms: "verlobt sich, hat sich verlobt", uz: "unashtirilmoq", ex_de: "Jasur und Nilufar haben sich verlobt.", ex_uz: "Jasur va Nilufar unashtirildi."}
+  - {id: u20-e10, de: "sich trennen", pos: verb, forms: "trennt sich, hat sich getrennt", uz: "ajrashmoq (juftlik)", ex_de: "Sie haben sich getrennt.", ex_uz: "Ular ajrashishdi."}
+  - {id: u20-e11, de: "Geduld", pos: noun, article: die, plural: null, uz: "sabr", ex_de: "Freundschaft braucht Geduld.", ex_uz: "Doʻstlik sabr talab qiladi."}
+  - {id: u20-e12, de: "Respekt", pos: noun, article: der, plural: null, uz: "hurmat", ex_de: "Respekt ist wichtig.", ex_uz: "Hurmat muhim."}
+  - {id: u20-e13, de: "schüchtern", pos: adj, uz: "uyatchan", ex_de: "Sardor ist ein bisschen schüchtern.", ex_uz: "Sardor biroz uyatchan."}
+  - {id: u20-e14, de: "neugierig", pos: adj, uz: "qiziquvchan", ex_de: "Sei nicht so neugierig!", ex_uz: "Unchalik qiziquvchan boʻlma!"}
+  - {id: u20-e15, de: "Sprachpartner", pos: noun, article: der, plural: Sprachpartner, female: Sprachpartnerin, female_plural: Sprachpartnerinnen, uz: "til hamkori", ex_de: "Meine Sprachpartnerin lernt Usbekisch.", ex_uz: "Til hamkorim oʻzbek tilini oʻrganyapti."}
+  - {id: u20-e16, de: "Missverständnis", pos: noun, article: das, plural: Missverständnisse, uz: "anglashilmovchilik", ex_de: "Das war ein Missverständnis.", ex_uz: "Bu anglashilmovchilik edi."}

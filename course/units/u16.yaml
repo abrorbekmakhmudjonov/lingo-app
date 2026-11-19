@@ -1,0 +1,59 @@
+unit: 16
+core:
+  - {id: u16-c01, de: "Kleidung", pos: noun, article: die, plural: null, uz: "kiyim-kechak", ex_de: "Die Kleidung hier ist modern.", ex_uz: "Bu yerdagi kiyimlar zamonaviy.", note: "Faqat birlikda: die Kleidung (kiyimlar)."}
+  - {id: u16-c02, de: "Hose", pos: noun, article: die, plural: Hosen, uz: "shim", ex_de: "Die Hose ist zu lang.", ex_uz: "Shim juda uzun.", note: "Bitta shim – eine Hose (birlikda)."}
+  - {id: u16-c03, de: "Jeans", pos: noun, article: die, plural: Jeans, uz: "jinsi shim", ex_de: "Die Jeans ist blau.", ex_uz: "Jinsi shim koʻk."}
+  - {id: u16-c04, de: "Hemd", pos: noun, article: das, plural: Hemden, uz: "koʻylak (erkaklar)", ex_de: "Das Hemd ist weiß.", ex_uz: "Koʻylak oq."}
+  - {id: u16-c05, de: "T-Shirt", pos: noun, article: das, plural: T-Shirts, uz: "futbolka", ex_de: "Das T-Shirt kostet zehn Euro.", ex_uz: "Futbolka oʻn yevro turadi."}
+  - {id: u16-c06, de: "Pullover", pos: noun, article: der, plural: Pullover, uz: "sviter", ex_de: "Der Pullover ist warm.", ex_uz: "Sviter issiq."}
+  - {id: u16-c07, de: "Jacke", pos: noun, article: die, plural: Jacken, uz: "kurtka", ex_de: "Diese Jacke ist billiger.", ex_uz: "Bu kurtka arzonroq."}
+  - {id: u16-c08, de: "Mantel", pos: noun, article: der, plural: Mäntel, uz: "palto", ex_de: "Im Winter trage ich einen Mantel.", ex_uz: "Qishda palto kiyaman."}
+  - {id: u16-c09, de: "Kleid", pos: noun, article: das, plural: Kleider, uz: "koʻylak (ayollar)", ex_de: "Das Kleid ist sehr schön.", ex_uz: "Koʻylak juda chiroyli.", note: "Oʻzbekchada ikkalasi ham „koʻylak“: das Hemd – erkaklar, das Kleid – ayollar koʻylagi."}
+  - {id: u16-c10, de: "Rock", pos: noun, article: der, plural: Röcke, uz: "yubka", ex_de: "Der Rock ist zu kurz.", ex_uz: "Yubka juda kalta."}
+  - {id: u16-c11, de: "Bluse", pos: noun, article: die, plural: Blusen, uz: "bluzka", ex_de: "Die Bluse ist gelb.", ex_uz: "Bluzka sariq."}
+  - {id: u16-c12, de: "Anzug", pos: noun, article: der, plural: Anzüge, uz: "kostyum (erkaklar)", ex_de: "Aziz braucht einen Anzug.", ex_uz: "Azizga kostyum kerak."}
+  - {id: u16-c13, de: "Schuh", pos: noun, article: der, plural: Schuhe, uz: "poyabzal, tufli", ex_de: "Die Schuhe sind bequem.", ex_uz: "Tufli qulay."}
+  - {id: u16-c14, de: "Stiefel", pos: noun, article: der, plural: Stiefel, uz: "etik", ex_de: "Im Winter brauche ich Stiefel.", ex_uz: "Qishda menga etik kerak."}
+  - {id: u16-c15, de: "Socke", pos: noun, article: die, plural: Socken, uz: "paypoq", ex_de: "Die Socken sind schwarz.", ex_uz: "Paypoqlar qora."}
+  - {id: u16-c16, de: "Mütze", pos: noun, article: die, plural: Mützen, uz: "shapka, doʻppi", ex_de: "Die Mütze ist warm.", ex_uz: "Shapka issiq."}
+  - {id: u16-c17, de: "Schal", pos: noun, article: der, plural: Schals, uz: "sharf", ex_de: "Der Schal ist aus Wolle.", ex_uz: "Sharf jundan."}
+  - {id: u16-c18, de: "Größe", pos: noun, article: die, plural: Größen, uz: "oʻlcham, razmer", ex_de: "Welche Größe haben Sie?", ex_uz: "Oʻlchamingiz qanday?"}
+  - {id: u16-c19, de: "Farbe", pos: noun, article: die, plural: Farben, uz: "rang", ex_de: "Welche Farbe magst du?", ex_uz: "Qaysi rangni yoqtirasan?"}
+  - {id: u16-c20, de: "rot", pos: adj, uz: "qizil", ex_de: "Die Jacke ist rot.", ex_uz: "Kurtka qizil."}
+  - {id: u16-c21, de: "blau", pos: adj, uz: "koʻk", ex_de: "Der Pullover ist blau.", ex_uz: "Sviter koʻk."}
+  - {id: u16-c22, de: "grün", pos: adj, uz: "yashil", ex_de: "Die Mütze ist grün.", ex_uz: "Shapka yashil."}
+  - {id: u16-c23, de: "gelb", pos: adj, uz: "sariq", ex_de: "Die Bluse ist gelb.", ex_uz: "Bluzka sariq."}
+  - {id: u16-c24, de: "schwarz", pos: adj, uz: "qora", ex_de: "Der Anzug ist schwarz.", ex_uz: "Kostyum qora."}
+  - {id: u16-c25, de: "weiß", pos: adj, uz: "oq", ex_de: "Das Hemd ist weiß.", ex_uz: "Koʻylak oq."}
+  - {id: u16-c26, de: "grau", pos: adj, uz: "kulrang", ex_de: "Der Mantel ist grau.", ex_uz: "Palto kulrang."}
+  - {id: u16-c27, de: "braun", pos: adj, uz: "jigarrang", ex_de: "Die Schuhe sind braun.", ex_uz: "Tufli jigarrang."}
+  - {id: u16-c28, de: "anprobieren", pos: verb, forms: "probiert an, hat anprobiert", uz: "kiyib koʻrmoq", ex_de: "Kann ich die Hose anprobieren?", ex_uz: "Shimni kiyib koʻrsam boʻladimi?"}
+  - {id: u16-c29, de: "tragen", pos: verb, forms: "trägt, hat getragen", uz: "kiymoq (kiyib yurmoq); koʻtarmoq", ex_de: "Malika trägt gern Kleider.", ex_uz: "Malika koʻylak kiyishni yaxshi koʻradi.", note: "a → ä: du trägst, er trägt."}
+  - {id: u16-c30, de: "umtauschen", pos: verb, forms: "tauscht um, hat umgetauscht", uz: "almashtirmoq (doʻkonda)", ex_de: "Kann ich die Schuhe umtauschen?", ex_uz: "Tuflini almashtirsam boʻladimi?"}
+  - {id: u16-c31, de: "eng", pos: adj, uz: "tor", ex_de: "Die Jeans ist zu eng.", ex_uz: "Jinsi shim juda tor."}
+  - {id: u16-c32, de: "kurz – lang", pos: adj, uz: "kalta – uzun", ex_de: "Der Rock ist kurz, das Kleid ist lang.", ex_uz: "Yubka kalta, koʻylak uzun."}
+  - {id: u16-c33, de: "elegant", pos: adj, uz: "nafis, oʻziga yarashgan", ex_de: "Der Anzug ist sehr elegant.", ex_uz: "Kostyum juda nafis."}
+  - {id: u16-c34, de: "hässlich", pos: adj, uz: "xunuk", ex_de: "Die Farbe ist hässlich.", ex_uz: "Rangi xunuk."}
+  - {id: u16-c35, de: "als", pos: conj, uz: "…dan (solishtirishda)", ex_de: "Die Jacke ist billiger als der Mantel.", ex_uz: "Kurtka paltodan arzonroq."}
+  - {id: u16-c36, de: "gut – besser", pos: adj, uz: "yaxshi – yaxshiroq", ex_de: "Das Blau ist gut, aber das Grau ist besser.", ex_uz: "Koʻki yaxshi, lekin kulrangi yaxshiroq.", note: "Notoʻgʻri shakllar: gut – besser, viel – mehr, gern – lieber."}
+  - {id: u16-c37, de: "welcher? – dieser", pos: pron, uz: "qaysi? – bu", ex_de: "Welcher Mantel? – Dieser hier.", ex_uz: "Qaysi palto? – Mana bu."}
+  - {id: u16-c38, de: "Ich hätte gern …", pos: phrase, uz: "Menga … kerak edi (xushmuomala)", ex_de: "Ich hätte gern eine Jacke in Größe 38.", ex_uz: "Menga 38-oʻlchamdagi kurtka kerak edi.", note: "Xushmuomala soʻrash. Grammatikasi 22-darsda."}
+  - {id: u16-c39, de: "Umkleidekabine", pos: noun, article: die, plural: Umkleidekabinen, uz: "kiyinish xonasi (doʻkonda)", ex_de: "Die Umkleidekabine ist da hinten.", ex_uz: "Kiyinish xonasi anavi orqada."}
+
+extra:
+  - {id: u16-e01, de: "Handschuh", pos: noun, article: der, plural: Handschuhe, uz: "qoʻlqop", ex_de: "Die Handschuhe sind warm.", ex_uz: "Qoʻlqoplar issiq."}
+  - {id: u16-e02, de: "Gürtel", pos: noun, article: der, plural: Gürtel, uz: "kamar", ex_de: "Der Gürtel ist braun.", ex_uz: "Kamar jigarrang."}
+  - {id: u16-e03, de: "Krawatte", pos: noun, article: die, plural: Krawatten, uz: "galstuk", ex_de: "Die Krawatte ist rot.", ex_uz: "Galstuk qizil."}
+  - {id: u16-e04, de: "Tasche", pos: noun, article: die, plural: Taschen, uz: "sumka", ex_de: "Die Tasche ist aus Leder.", ex_uz: "Sumka charmdan."}
+  - {id: u16-e05, de: "Unterwäsche", pos: noun, article: die, plural: null, uz: "ichki kiyim", ex_de: "Die Unterwäsche ist im Regal.", ex_uz: "Ichki kiyim javonda."}
+  - {id: u16-e06, de: "Schlafanzug", pos: noun, article: der, plural: Schlafanzüge, uz: "pijama", ex_de: "Der Schlafanzug ist bequem.", ex_uz: "Pijama qulay."}
+  - {id: u16-e07, de: "Kopftuch", pos: noun, article: das, plural: Kopftücher, uz: "roʻmol", ex_de: "Das Kopftuch ist aus Seide.", ex_uz: "Roʻmol ipakdan."}
+  - {id: u16-e08, de: "Seide", pos: noun, article: die, plural: null, uz: "ipak", ex_de: "Atlas ist Seide aus Usbekistan.", ex_uz: "Atlas – oʻzbek ipagi."}
+  - {id: u16-e09, de: "Baumwolle", pos: noun, article: die, plural: null, uz: "paxta (mato)", ex_de: "Das T-Shirt ist aus Baumwolle.", ex_uz: "Futbolka paxtadan."}
+  - {id: u16-e10, de: "Wolle", pos: noun, article: die, plural: null, uz: "jun", ex_de: "Der Pullover ist aus Wolle.", ex_uz: "Sviter jundan."}
+  - {id: u16-e11, de: "Mode", pos: noun, article: die, plural: Moden, uz: "moda", ex_de: "Mode ist für Anna sehr wichtig.", ex_uz: "Anna uchun moda juda muhim."}
+  - {id: u16-e12, de: "modisch", pos: adj, uz: "zamonaviy (modali)", ex_de: "Die Jacke ist sehr modisch.", ex_uz: "Kurtka juda modali."}
+  - {id: u16-e13, de: "lila", pos: adj, uz: "binafsharang", ex_de: "Das Kleid ist lila.", ex_uz: "Koʻylak binafsharang.", note: "lila, rosa, orange – oʻzgarmaydi."}
+  - {id: u16-e14, de: "rosa", pos: adj, uz: "pushti", ex_de: "Der Schal ist rosa.", ex_uz: "Sharf pushti."}
+  - {id: u16-e15, de: "Schlussverkauf", pos: noun, article: der, plural: Schlussverkäufe, uz: "mavsum oxiridagi chegirmali savdo", ex_de: "Im Schlussverkauf ist alles billiger.", ex_uz: "Mavsum oxiridagi savdoda hammasi arzonroq."}
+  - {id: u16-e16, de: "Muster", pos: noun, article: das, plural: Muster, uz: "naqsh, gul (matoda)", ex_de: "Das Muster ist typisch usbekisch.", ex_uz: "Naqsh oʻzbekona."}
