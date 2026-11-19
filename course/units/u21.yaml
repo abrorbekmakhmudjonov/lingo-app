@@ -1,0 +1,57 @@
+unit: 21
+core:
+  - {id: u21-c01, de: "weil", pos: conj, uz: "chunki, …gani uchun", ex_de: "Ich lerne Deutsch, weil ich in Deutschland arbeite.", ex_uz: "Nemis tilini oʻrganyapman, chunki Germaniyada ishlayman.", note: "weil-gapda tuslangan feʼl oxiriga oʻtadi."}
+  - {id: u21-c02, de: "dass", pos: conj, uz: "…ki, …ganini", ex_de: "Ich glaube, dass die Prüfung leicht ist.", ex_uz: "Menimcha, imtihon oson.", note: "dass-gapda ham feʼl oxirida turadi. das (artikl) bilan adashtirmang!"}
+  - {id: u21-c03, de: "warum?", pos: adv, uz: "nega? nima uchun?", ex_de: "Warum lernst du Deutsch? – Weil ich in Leipzig studieren möchte.", ex_uz: "Nega nemis tilini oʻrganyapsan? – Chunki Leyptsigda oʻqimoqchiman."}
+  - {id: u21-c04, de: "Prüfung", pos: noun, article: die, plural: Prüfungen, uz: "imtihon", ex_de: "Die Prüfung ist am Freitag.", ex_uz: "Imtihon juma kuni."}
+  - {id: u21-c05, de: "Test", pos: noun, article: der, plural: Tests, uz: "test, nazorat ishi", ex_de: "Morgen schreiben wir einen Test.", ex_uz: "Ertaga test yozamiz."}
+  - {id: u21-c06, de: "Note", pos: noun, article: die, plural: Noten, uz: "baho", ex_de: "Malika hat in der Prüfung die Note 1 bekommen.", ex_uz: "Malika imtihonda 1 baho oldi.", note: "Germaniyada 1 – eng yaxshi baho, 6 – eng yomon."}
+  - {id: u21-c07, de: "Klasse", pos: noun, article: die, plural: Klassen, uz: "sinf", ex_de: "Mein Bruder geht in die fünfte Klasse.", ex_uz: "Ukam beshinchi sinfda oʻqiydi."}
+  - {id: u21-c08, de: "Fach", pos: noun, article: das, plural: Fächer, uz: "fan (maktab fani)", ex_de: "Welches Fach magst du? – Mathematik.", ex_uz: "Qaysi fanni yoqtirasan? – Matematikani."}
+  - {id: u21-c09, de: "Unterricht", pos: noun, article: der, plural: null, uz: "dars, mashgʻulot", ex_de: "Der Unterricht beginnt um neun.", ex_uz: "Dars soat toʻqqizda boshlanadi."}
+  - {id: u21-c10, de: "Stundenplan", pos: noun, article: der, plural: Stundenpläne, uz: "dars jadvali", ex_de: "Hast du den Stundenplan?", ex_uz: "Dars jadvali senda bormi?"}
+  - {id: u21-c11, de: "Universität", pos: noun, article: die, plural: Universitäten, uz: "universitet", ex_de: "Tom studiert an der Universität Leipzig.", ex_uz: "Tom Leyptsig universitetida oʻqiydi.", note: "Soʻzlashuvda: die Uni."}
+  - {id: u21-c12, de: "Grammatik", pos: noun, article: die, plural: null, uz: "grammatika", ex_de: "Die Grammatik ist nicht leicht.", ex_uz: "Grammatika oson emas."}
+  - {id: u21-c13, de: "Wort", pos: noun, article: das, plural: Wörter, uz: "soʻz", ex_de: "Ich lerne jeden Tag zehn Wörter.", ex_uz: "Har kuni oʻnta soʻz yodlayman."}
+  - {id: u21-c14, de: "Wörterbuch", pos: noun, article: das, plural: Wörterbücher, uz: "lugʻat", ex_de: "Das Wort suche ich im Wörterbuch.", ex_uz: "Bu soʻzni lugʻatdan qidiraman."}
+  - {id: u21-c15, de: "Heft", pos: noun, article: das, plural: Hefte, uz: "daftar", ex_de: "Schreibt die Wörter ins Heft!", ex_uz: "Soʻzlarni daftarga yozinglar!"}
+  - {id: u21-c16, de: "Kugelschreiber", pos: noun, article: der, plural: Kugelschreiber, uz: "ruchka", ex_de: "Hast du einen Kugelschreiber für mich?", ex_uz: "Menga ruchka bormi?", note: "Soʻzlashuvda: der Kuli."}
+  - {id: u21-c17, de: "Tafel", pos: noun, article: die, plural: Tafeln, uz: "doska", ex_de: "Frau Weber schreibt das Wort an die Tafel.", ex_uz: "Frau Weber soʻzni doskaga yozadi."}
+  - {id: u21-c18, de: "Fehler", pos: noun, article: der, plural: Fehler, uz: "xato", ex_de: "Ich mache noch viele Fehler.", ex_uz: "Hali koʻp xato qilaman."}
+  - {id: u21-c19, de: "Aufgabe", pos: noun, article: die, plural: Aufgaben, uz: "topshiriq, vazifa", ex_de: "Die Aufgabe ist schwer.", ex_uz: "Topshiriq qiyin."}
+  - {id: u21-c20, de: "Zertifikat", pos: noun, article: das, plural: Zertifikate, uz: "sertifikat", ex_de: "Für das Visum brauche ich ein Zertifikat.", ex_uz: "Viza uchun menga sertifikat kerak."}
+  - {id: u21-c21, de: "Mathematik", pos: noun, article: die, plural: null, uz: "matematika", ex_de: "Aziz ist gut in Mathematik.", ex_uz: "Aziz matematikani yaxshi biladi.", note: "Soʻzlashuvda: Mathe."}
+  - {id: u21-c22, de: "Geschichte", pos: noun, article: die, plural: Geschichten, uz: "tarix; hikoya", ex_de: "Geschichte finde ich interessant.", ex_uz: "Tarix menga qiziq."}
+  - {id: u21-c23, de: "bestehen", pos: verb, forms: "besteht, hat bestanden", uz: "(imtihondan) oʻtmoq", ex_de: "Tom hat die Prüfung bestanden!", ex_uz: "Tom imtihondan oʻtdi!"}
+  - {id: u21-c24, de: "wiederholen", pos: verb, forms: "wiederholt, hat wiederholt", uz: "takrorlamoq", ex_de: "Können Sie das bitte wiederholen?", ex_uz: "Iltimos, buni takrorlay olasizmi?"}
+  - {id: u21-c25, de: "üben", pos: verb, forms: "übt, hat geübt", uz: "mashq qilmoq", ex_de: "Wir üben die Aussprache.", ex_uz: "Talaffuzni mashq qilamiz."}
+  - {id: u21-c26, de: "erklären", pos: verb, forms: "erklärt, hat erklärt", uz: "tushuntirmoq", ex_de: "Frau Weber erklärt die Grammatik sehr gut.", ex_uz: "Frau Weber grammatikani juda yaxshi tushuntiradi."}
+  - {id: u21-c27, de: "wissen", pos: verb, forms: "weiß, hat gewusst", uz: "bilmoq", ex_de: "Ich weiß, dass du recht hast.", ex_uz: "Haq ekaningni bilaman.", note: "ich weiß, du weißt, er weiß – kennen esa: odam yoki joyni tanimoq."}
+  - {id: u21-c28, de: "denken", pos: verb, forms: "denkt, hat gedacht", uz: "oʻylamoq", ex_de: "Ich denke, dass Deutsch nicht so schwer ist.", ex_uz: "Menimcha, nemis tili unchalik qiyin emas."}
+  - {id: u21-c29, de: "glauben", pos: verb, forms: "glaubt, hat geglaubt", uz: "ishonmoq; deb oʻylamoq", ex_de: "Ich glaube, er kommt heute nicht.", ex_uz: "Menimcha, u bugun kelmaydi."}
+  - {id: u21-c30, de: "meinen", pos: verb, forms: "meint, hat gemeint", uz: "fikrda boʻlmoq; nazarda tutmoq", ex_de: "Was meinst du?", ex_uz: "Sen nima deysan?"}
+  - {id: u21-c31, de: "sich anmelden", pos: verb, forms: "meldet sich an, hat sich angemeldet", uz: "roʻyxatdan oʻtmoq, yozilmoq", ex_de: "Ich melde mich für den Kurs an.", ex_uz: "Kursga yoziliman."}
+  - {id: u21-c32, de: "schwer", pos: adj, uz: "qiyin; ogʻir", ex_de: "Die Prüfung war schwer.", ex_uz: "Imtihon qiyin edi."}
+  - {id: u21-c33, de: "leicht", pos: adj, uz: "oson; yengil", ex_de: "Der Test war leicht.", ex_uz: "Test oson edi."}
+  - {id: u21-c34, de: "fleißig", pos: adj, uz: "tirishqoq", ex_de: "Malika ist sehr fleißig.", ex_uz: "Malika juda tirishqoq."}
+  - {id: u21-c35, de: "wichtig", pos: adj, uz: "muhim", ex_de: "Die Hausaufgabe ist wichtig.", ex_uz: "Uy vazifasi muhim."}
+  - {id: u21-c36, de: "Ich glaube, dass …", pos: phrase, uz: "Menimcha, …", ex_de: "Ich glaube, dass du die Prüfung bestehst.", ex_uz: "Menimcha, sen imtihondan oʻtasan."}
+  - {id: u21-c37, de: "Was bedeutet …?", pos: phrase, uz: "… nimani anglatadi?", ex_de: "Was bedeutet „fleißig“?", ex_uz: "„Fleißig“ nimani anglatadi?"}
+
+extra:
+  - {id: u21-e01, de: "Grundschule", pos: noun, article: die, plural: Grundschulen, uz: "boshlangʻich maktab (1–4-sinf)", ex_de: "Meine Tochter geht in die Grundschule.", ex_uz: "Qizim boshlangʻich maktabga boradi."}
+  - {id: u21-e02, de: "Gymnasium", pos: noun, article: das, plural: Gymnasien, uz: "gimnaziya (oliygohga tayyorlovchi maktab)", ex_de: "Anna war auf dem Gymnasium.", ex_uz: "Anna gimnaziyada oʻqigan."}
+  - {id: u21-e03, de: "Abitur", pos: noun, article: das, plural: null, uz: "abitur (maktab bitiruv imtihoni)", ex_de: "Mit dem Abitur kann man studieren.", ex_uz: "Abitur bilan universitetda oʻqish mumkin."}
+  - {id: u21-e04, de: "Semester", pos: noun, article: das, plural: Semester, uz: "semestr", ex_de: "Tom ist im zweiten Semester.", ex_uz: "Tom ikkinchi semestrda."}
+  - {id: u21-e05, de: "Vorlesung", pos: noun, article: die, plural: Vorlesungen, uz: "maʼruza", ex_de: "Die Vorlesung beginnt um zehn.", ex_uz: "Maʼruza soat oʻnda boshlanadi."}
+  - {id: u21-e06, de: "Mensa", pos: noun, article: die, plural: Mensen, uz: "talabalar oshxonasi", ex_de: "Wir essen in der Mensa.", ex_uz: "Talabalar oshxonasida ovqatlanamiz."}
+  - {id: u21-e07, de: "Stipendium", pos: noun, article: das, plural: Stipendien, uz: "stipendiya, grant", ex_de: "Tom hat ein Stipendium.", ex_uz: "Tomda stipendiya bor."}
+  - {id: u21-e08, de: "Volkshochschule", pos: noun, article: die, plural: Volkshochschulen, uz: "kattalar taʼlim markazi (VHS)", ex_de: "Die Volkshochschule hat viele Kurse.", ex_uz: "Kattalar taʼlim markazida kurslar koʻp."}
+  - {id: u21-e09, de: "Vokabel", pos: noun, article: die, plural: Vokabeln, uz: "(yangi) soʻz, lugʻat soʻzi", ex_de: "Ich lerne die Vokabeln mit dem Handy.", ex_uz: "Soʻzlarni telefon bilan yodlayman."}
+  - {id: u21-e10, de: "Aussprache", pos: noun, article: die, plural: null, uz: "talaffuz", ex_de: "Deine Aussprache ist sehr gut.", ex_uz: "Talaffuzing juda yaxshi."}
+  - {id: u21-e11, de: "Einstufungstest", pos: noun, article: der, plural: Einstufungstests, uz: "darajani aniqlash testi", ex_de: "Am Anfang macht man einen Einstufungstest.", ex_uz: "Avval darajani aniqlash testi topshiriladi."}
+  - {id: u21-e12, de: "Kursgebühr", pos: noun, article: die, plural: Kursgebühren, uz: "kurs toʻlovi", ex_de: "Die Kursgebühr ist 120 Euro.", ex_uz: "Kurs toʻlovi 120 yevro."}
+  - {id: u21-e13, de: "Nachhilfe", pos: noun, article: die, plural: null, uz: "qoʻshimcha dars (repetitorlik)", ex_de: "Mein Sohn bekommt Nachhilfe in Mathe.", ex_uz: "Oʻglim matematikadan qoʻshimcha dars oladi."}
+  - {id: u21-e14, de: "Lerngruppe", pos: noun, article: die, plural: Lerngruppen, uz: "birga oʻqish guruhi", ex_de: "Unsere Lerngruppe trifft sich am Montag.", ex_uz: "Oʻqish guruhimiz dushanba kuni yigʻiladi."}
+  - {id: u21-e15, de: "schwänzen", pos: verb, forms: "schwänzt, hat geschwänzt", uz: "darsni qoldirmoq (sababsiz)", ex_de: "Tom hat heute den Unterricht geschwänzt.", ex_uz: "Tom bugun darsni qoldirdi."}
+  - {id: u21-e16, de: "auswendig lernen", pos: verb, forms: "lernt auswendig, hat auswendig gelernt", uz: "yod olmoq", ex_de: "Ich lerne das Gedicht auswendig.", ex_uz: "Sheʼrni yod olaman."}

@@ -1,0 +1,57 @@
+unit: 24
+core:
+  - {id: u24-c01, de: "seit", pos: prep, uz: "…dan beri", ex_de: "Ich wohne seit einem Jahr in Leipzig.", ex_uz: "Bir yildan beri Leyptsigda yashayman.", note: "seit + Dativ. Hozirgacha davom etayotgan ish – feʼl hozirgi zamonda!"}
+  - {id: u24-c02, de: "vor … (Zeit)", pos: prep, uz: "… oldin", ex_de: "Vor einem Monat war ich in Taschkent.", ex_uz: "Bir oy oldin Toshkentda edim.", note: "vor + Dativ: vor einer Woche, vor zwei Jahren."}
+  - {id: u24-c03, de: "nach … (Zeit)", pos: prep, uz: "…dan keyin", ex_de: "Nach dem Frühstück gehen wir wandern.", ex_uz: "Nonushtadan keyin sayrga chiqamiz.", note: "nach + Dativ: nach dem Essen, nach der Arbeit."}
+  - {id: u24-c04, de: "Strand", pos: noun, article: der, plural: Strände, uz: "plyaj, sohil", ex_de: "Der Strand ist lang und schön.", ex_uz: "Plyaj uzun va chiroyli."}
+  - {id: u24-c05, de: "Meer", pos: noun, article: das, plural: Meere, uz: "dengiz", ex_de: "In Usbekistan gibt es kein Meer.", ex_uz: "Oʻzbekistonda dengiz yoʻq."}
+  - {id: u24-c06, de: "Berg", pos: noun, article: der, plural: Berge, uz: "togʻ", ex_de: "Im Winter fahren wir in die Berge.", ex_uz: "Qishda togʻlarga boramiz."}
+  - {id: u24-c07, de: "See", pos: noun, article: der, plural: Seen, uz: "koʻl", ex_de: "Am See ist es ruhig.", ex_uz: "Koʻl boʻyi tinch.", note: "die See – dengiz (kamdan-kam)."}
+  - {id: u24-c08, de: "Wald", pos: noun, article: der, plural: Wälder, uz: "oʻrmon", ex_de: "Wir gehen im Wald spazieren.", ex_uz: "Oʻrmonda sayr qilamiz."}
+  - {id: u24-c09, de: "Doppelzimmer", pos: noun, article: das, plural: Doppelzimmer, uz: "ikki kishilik xona", ex_de: "Ein Doppelzimmer kostet 140 Euro.", ex_uz: "Ikki kishilik xona 140 yevro turadi."}
+  - {id: u24-c10, de: "Einzelzimmer", pos: noun, article: das, plural: Einzelzimmer, uz: "bir kishilik xona", ex_de: "Haben Sie ein Einzelzimmer?", ex_uz: "Bir kishilik xonangiz bormi?"}
+  - {id: u24-c11, de: "Rezeption", pos: noun, article: die, plural: Rezeptionen, uz: "qabulxona (mehmonxonada)", ex_de: "Den Schlüssel bekommen Sie an der Rezeption.", ex_uz: "Kalitni qabulxonadan olasiz."}
+  - {id: u24-c12, de: "Halbpension", pos: noun, article: die, plural: null, uz: "nonushta va kechki ovqat bilan", ex_de: "Mit Halbpension kostet das Zimmer 170 Euro.", ex_uz: "Nonushta va kechki ovqat bilan xona 170 yevro."}
+  - {id: u24-c13, de: "Unterkunft", pos: noun, article: die, plural: Unterkünfte, uz: "turar joy (safarda)", ex_de: "Die Unterkunft war ein kleines Hotel.", ex_uz: "Turar joyimiz kichkina mehmonxona edi."}
+  - {id: u24-c14, de: "Ferienwohnung", pos: noun, article: die, plural: Ferienwohnungen, uz: "ijaraga beriladigan dam olish kvartirasi", ex_de: "Wir mieten eine Ferienwohnung am Meer.", ex_uz: "Dengiz boʻyida dam olish kvartirasini ijaraga olamiz."}
+  - {id: u24-c15, de: "Jugendherberge", pos: noun, article: die, plural: Jugendherbergen, uz: "yoshlar mehmonxonasi (hostel)", ex_de: "Die Jugendherberge ist billig.", ex_uz: "Yoshlar mehmonxonasi arzon."}
+  - {id: u24-c16, de: "Reisebüro", pos: noun, article: das, plural: Reisebüros, uz: "sayohat agentligi", ex_de: "Im Reisebüro bekommt man viele Prospekte.", ex_uz: "Sayohat agentligida koʻp risola beriladi."}
+  - {id: u24-c17, de: "Buchung", pos: noun, article: die, plural: Buchungen, uz: "bron", ex_de: "Die Buchung bekommen Sie per E-Mail.", ex_uz: "Bron tasdigʻini elektron pochta orqali olasiz."}
+  - {id: u24-c18, de: "buchen", pos: verb, forms: "bucht, hat gebucht", uz: "bron qilmoq", ex_de: "Ich buche das Hotel online.", ex_uz: "Mehmonxonani onlayn bron qilaman."}
+  - {id: u24-c19, de: "Aussicht", pos: noun, article: die, plural: Aussichten, uz: "manzara (derazadan koʻrinish)", ex_de: "Das Zimmer hat eine tolle Aussicht.", ex_uz: "Xonadan ajoyib manzara ochiladi."}
+  - {id: u24-c20, de: "Stadtrundfahrt", pos: noun, article: die, plural: Stadtrundfahrten, uz: "shahar boʻylab ekskursiya (avtobusda)", ex_de: "Die Stadtrundfahrt dauert zwei Stunden.", ex_uz: "Shahar boʻylab ekskursiya ikki soat davom etadi."}
+  - {id: u24-c21, de: "Reiseführer", pos: noun, article: der, plural: Reiseführer, female: Reiseführerin, female_plural: Reiseführerinnen, uz: "gid; yoʻl koʻrsatkich kitob", ex_de: "Unser Reiseführer spricht gut Deutsch.", ex_uz: "Gidimiz nemischani yaxshi gapiradi."}
+  - {id: u24-c22, de: "Landschaft", pos: noun, article: die, plural: Landschaften, uz: "tabiat manzarasi", ex_de: "Die Landschaft ist wunderschön.", ex_uz: "Tabiat manzarasi juda goʻzal."}
+  - {id: u24-c23, de: "Gegend", pos: noun, article: die, plural: Gegenden, uz: "atrof, hudud", ex_de: "Die Gegend ist ruhig.", ex_uz: "Atrof tinch."}
+  - {id: u24-c24, de: "Reiseziel", pos: noun, article: das, plural: Reiseziele, uz: "sayohat manzili", ex_de: "Was ist dein Reiseziel?", ex_uz: "Qayerga sayohat qilmoqchisan?"}
+  - {id: u24-c25, de: "Saison", pos: noun, article: die, plural: Saisons, uz: "mavsum", ex_de: "Im Dezember ist Saison.", ex_uz: "Dekabrda mavsum."}
+  - {id: u24-c26, de: "Erinnerung", pos: noun, article: die, plural: Erinnerungen, uz: "xotira, esdalik", ex_de: "Das Foto ist eine schöne Erinnerung.", ex_uz: "Bu rasm – chiroyli esdalik."}
+  - {id: u24-c27, de: "packen", pos: verb, forms: "packt, hat gepackt", uz: "(jomadonni) yigʻmoq", ex_de: "Hast du schon deinen Koffer gepackt?", ex_uz: "Jomadoningni yigʻib boʻldingmi?"}
+  - {id: u24-c28, de: "sich erholen", pos: verb, forms: "erholt sich, hat sich erholt", uz: "dam olmoq, hordiq chiqarmoq", ex_de: "Im Urlaub möchte ich mich erholen.", ex_uz: "Taʼtilda hordiq chiqarmoqchiman."}
+  - {id: u24-c29, de: "sich entscheiden", pos: verb, forms: "entscheidet sich, hat sich entschieden", uz: "qaror qilmoq", ex_de: "Wir entscheiden uns für das Meer.", ex_uz: "Dengizni tanlashga qaror qildik.", note: "sich entscheiden für + Akk."}
+  - {id: u24-c30, de: "landen", pos: verb, forms: "landet, ist gelandet", uz: "qoʻnmoq (samolyot)", ex_de: "Das Flugzeug ist pünktlich gelandet.", ex_uz: "Samolyot oʻz vaqtida qoʻndi."}
+  - {id: u24-c31, de: "verreisen", pos: verb, forms: "verreist, ist verreist", uz: "safarga ketmoq", ex_de: "Im Sommer verreisen wir.", ex_uz: "Yozda safarga ketamiz."}
+  - {id: u24-c32, de: "ausgebucht", pos: adj, uz: "toʻlib boʻlgan (joy qolmagan)", ex_de: "Das Hotel ist leider ausgebucht.", ex_uz: "Afsuski, mehmonxonada joy qolmagan."}
+  - {id: u24-c33, de: "inklusive", pos: prep, uz: "… bilan birga, … kiritilgan", ex_de: "Das Zimmer kostet 140 Euro inklusive Frühstück.", ex_uz: "Xona nonushta bilan birga 140 yevro."}
+  - {id: u24-c34, de: "wunderschön", pos: adj, uz: "juda goʻzal", ex_de: "Die Gegend ist wunderschön.", ex_uz: "Atrof juda goʻzal."}
+  - {id: u24-c35, de: "berühmt", pos: adj, uz: "mashhur", ex_de: "Samarkand ist berühmt für den Registan.", ex_uz: "Samarqand Registoni bilan mashhur."}
+  - {id: u24-c36, de: "Haben Sie noch ein Zimmer frei?", pos: phrase, uz: "Boʻsh xonangiz bormi?", ex_de: "Guten Tag! Haben Sie noch ein Zimmer frei?", ex_uz: "Xayrli kun! Boʻsh xonangiz bormi?"}
+  - {id: u24-c37, de: "Gute Reise!", pos: phrase, uz: "Oq yoʻl!", ex_de: "Tschüs und gute Reise!", ex_uz: "Xayr, oq yoʻl!"}
+
+extra:
+  - {id: u24-e01, de: "Vollpension", pos: noun, article: die, plural: null, uz: "uch mahal ovqat bilan", ex_de: "Das Hotel bietet Vollpension.", ex_uz: "Mehmonxonada uch mahal ovqat beriladi."}
+  - {id: u24-e02, de: "Pauschalreise", pos: noun, article: die, plural: Pauschalreisen, uz: "tayyor sayohat paketi (yoʻl + mehmonxona)", ex_de: "Die Pauschalreise kostet 599 Euro.", ex_uz: "Sayohat paketi 599 yevro."}
+  - {id: u24-e03, de: "Kreuzfahrt", pos: noun, article: die, plural: Kreuzfahrten, uz: "kemada sayohat (kruiz)", ex_de: "Eine Kreuzfahrt ist teuer.", ex_uz: "Kruiz qimmat."}
+  - {id: u24-e04, de: "Wohnmobil", pos: noun, article: das, plural: Wohnmobile, uz: "uy-avtomobil (karvon)", ex_de: "Mit dem Wohnmobil fahren wir nach Norwegen.", ex_uz: "Uy-avtomobilda Norvegiyaga boramiz."}
+  - {id: u24-e05, de: "Sonnenuntergang", pos: noun, article: der, plural: Sonnenuntergänge, uz: "quyosh botishi", ex_de: "Der Sonnenuntergang am Meer ist romantisch.", ex_uz: "Dengizda quyosh botishi romantik."}
+  - {id: u24-e06, de: "Wüste", pos: noun, article: die, plural: Wüsten, uz: "choʻl, sahro", ex_de: "Die Kysylkum ist eine Wüste in Usbekistan.", ex_uz: "Qizilqum – Oʻzbekistondagi choʻl."}
+  - {id: u24-e07, de: "Seidenstraße", pos: noun, article: die, plural: null, uz: "Buyuk ipak yoʻli", ex_de: "Buchara liegt an der Seidenstraße.", ex_uz: "Buxoro Buyuk ipak yoʻlida joylashgan."}
+  - {id: u24-e08, de: "Minarett", pos: noun, article: das, plural: Minarette, uz: "minora", ex_de: "Das Kalon-Minarett in Buchara ist sehr hoch.", ex_uz: "Buxorodagi Minorai Kalon juda baland."}
+  - {id: u24-e09, de: "Reiseleiter", pos: noun, article: der, plural: Reiseleiter, female: Reiseleiterin, female_plural: Reiseleiterinnen, uz: "guruh rahbari (sayohatda)", ex_de: "Die Reiseleiterin erklärt alles.", ex_uz: "Guruh rahbari hammasini tushuntiradi."}
+  - {id: u24-e10, de: "Schlafsack", pos: noun, article: der, plural: Schlafsäcke, uz: "uxlash xaltasi", ex_de: "Bring deinen Schlafsack mit!", ex_uz: "Uxlash xaltangni olib kel!"}
+  - {id: u24-e11, de: "Wanderweg", pos: noun, article: der, plural: Wanderwege, uz: "piyoda sayr yoʻli", ex_de: "Der Wanderweg ist zehn Kilometer lang.", ex_uz: "Piyoda sayr yoʻli oʻn kilometr."}
+  - {id: u24-e12, de: "Hafen", pos: noun, article: der, plural: Häfen, uz: "port, bandargoh", ex_de: "Das Schiff fährt vom Hafen ab.", ex_uz: "Kema portdan joʻnaydi."}
+  - {id: u24-e13, de: "Küste", pos: noun, article: die, plural: Küsten, uz: "qirgʻoq", ex_de: "Wir wohnen eine Woche an der Küste.", ex_uz: "Bir hafta qirgʻoqda yashaymiz."}
+  - {id: u24-e14, de: "Trinkgeld", pos: noun, article: das, plural: null, uz: "choychaqa", ex_de: "Im Restaurant gibt man Trinkgeld.", ex_uz: "Restoranda choychaqa beriladi."}
+  - {id: u24-e15, de: "Fernweh", pos: noun, article: das, plural: null, uz: "uzoq yurtlarga safar qilish ishtiyoqi", ex_de: "Ich habe Fernweh!", ex_uz: "Uzoqlarga ketgim kelyapti!"}
+  - {id: u24-e16, de: "Heimweh", pos: noun, article: das, plural: null, uz: "vatan sogʻinchi", ex_de: "Manchmal habe ich Heimweh.", ex_uz: "Baʼzan vatanimni sogʻinaman."}

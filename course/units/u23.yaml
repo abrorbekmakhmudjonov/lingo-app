@@ -1,0 +1,57 @@
+unit: 23
+core:
+  - {id: u23-c01, de: "Computer", pos: noun, article: der, plural: Computer, uz: "kompyuter", ex_de: "Der Computer ist sehr langsam.", ex_uz: "Kompyuter juda sekin ishlaydi."}
+  - {id: u23-c02, de: "Laptop", pos: noun, article: der, plural: Laptops, uz: "noutbuk", ex_de: "Der silberne Laptop ist billiger.", ex_uz: "Kumushrang noutbuk arzonroq."}
+  - {id: u23-c03, de: "Tablet", pos: noun, article: das, plural: Tablets, uz: "planshet", ex_de: "Meine Mutter liest auf dem Tablet.", ex_uz: "Onam planshetda oʻqiydi."}
+  - {id: u23-c04, de: "Bildschirm", pos: noun, article: der, plural: Bildschirme, uz: "ekran", ex_de: "Der große Bildschirm ist toll.", ex_uz: "Katta ekran zoʻr."}
+  - {id: u23-c05, de: "Tastatur", pos: noun, article: die, plural: Tastaturen, uz: "klaviatura", ex_de: "Die deutsche Tastatur hat ä, ö und ü.", ex_uz: "Nemischa klaviaturada ä, ö va ü bor."}
+  - {id: u23-c06, de: "Maus", pos: noun, article: die, plural: Mäuse, uz: "sichqoncha (kompyuter)", ex_de: "Die kleine Maus kostet 15 Euro.", ex_uz: "Kichkina sichqoncha 15 yevro turadi."}
+  - {id: u23-c07, de: "Drucker", pos: noun, article: der, plural: Drucker, uz: "printer", ex_de: "Der weiße Drucker kann auch scannen.", ex_uz: "Oq printer skaner ham qila oladi."}
+  - {id: u23-c08, de: "Kamera", pos: noun, article: die, plural: Kameras, uz: "kamera", ex_de: "Die Kamera ist aus.", ex_uz: "Kamera oʻchiq."}
+  - {id: u23-c09, de: "Internet", pos: noun, article: das, plural: null, uz: "internet", ex_de: "Ich suche das Wort im Internet.", ex_uz: "Soʻzni internetdan qidiraman."}
+  - {id: u23-c10, de: "WLAN", pos: noun, article: das, plural: null, uz: "Wi-Fi, simsiz internet", ex_de: "Gibt es hier WLAN?", ex_uz: "Bu yerda Wi-Fi bormi?"}
+  - {id: u23-c11, de: "Programm", pos: noun, article: das, plural: Programme, uz: "dastur; (TV) koʻrsatuv", ex_de: "Das Programm ist einfach.", ex_uz: "Dastur oddiy."}
+  - {id: u23-c12, de: "App", pos: noun, article: die, plural: Apps, uz: "ilova", ex_de: "Ich lerne mit einer App Deutsch.", ex_uz: "Nemis tilini ilova bilan oʻrganyapman."}
+  - {id: u23-c13, de: "Passwort", pos: noun, article: das, plural: Passwörter, uz: "parol", ex_de: "Wie ist das WLAN-Passwort?", ex_uz: "Wi-Fi paroli qanday?"}
+  - {id: u23-c14, de: "Datei", pos: noun, article: die, plural: Dateien, uz: "fayl", ex_de: "Ich speichere die Datei.", ex_uz: "Faylni saqlayman."}
+  - {id: u23-c15, de: "Anhang", pos: noun, article: der, plural: Anhänge, uz: "ilova (xatga biriktirilgan fayl)", ex_de: "Den Lebenslauf schicke ich im Anhang.", ex_uz: "Tarjimai holni ilovada yuboraman."}
+  - {id: u23-c16, de: "Link", pos: noun, article: der, plural: Links, uz: "havola", ex_de: "Schick mir bitte den Link!", ex_uz: "Menga havolani yubor, iltimos!"}
+  - {id: u23-c17, de: "Ladegerät", pos: noun, article: das, plural: Ladegeräte, uz: "quvvatlagich", ex_de: "Ist das Ladegerät dabei?", ex_uz: "Quvvatlagich ham bormi?"}
+  - {id: u23-c18, de: "Kopfhörer", pos: noun, article: der, plural: Kopfhörer, uz: "quloqchin", ex_de: "Nimm die Kopfhörer!", ex_uz: "Quloqchinni ol!"}
+  - {id: u23-c19, de: "Fernseher", pos: noun, article: der, plural: Fernseher, uz: "televizor", ex_de: "Der Fernseher im Wohnzimmer ist alt.", ex_uz: "Mehmonxonadagi televizor eski."}
+  - {id: u23-c20, de: "Zeitung", pos: noun, article: die, plural: Zeitungen, uz: "gazeta", ex_de: "Herr Braun liest jeden Morgen die Zeitung.", ex_uz: "Janob Braun har kuni ertalab gazeta oʻqiydi."}
+  - {id: u23-c21, de: "Zeitschrift", pos: noun, article: die, plural: Zeitschriften, uz: "jurnal", ex_de: "Die Zeitschrift kommt jeden Monat.", ex_uz: "Jurnal har oy chiqadi."}
+  - {id: u23-c22, de: "Radio", pos: noun, article: das, plural: Radios, uz: "radio", ex_de: "Im Auto höre ich Radio.", ex_uz: "Mashinada radio tinglayman."}
+  - {id: u23-c23, de: "drucken", pos: verb, forms: "druckt, hat gedruckt", uz: "chop etmoq, printerdan chiqarmoq", ex_de: "Kannst du das Dokument drucken?", ex_uz: "Hujjatni chiqarib bera olasanmi?"}
+  - {id: u23-c24, de: "speichern", pos: verb, forms: "speichert, hat gespeichert", uz: "saqlamoq (faylni)", ex_de: "Hast du die Datei gespeichert?", ex_uz: "Faylni saqladingmi?"}
+  - {id: u23-c25, de: "herunterladen", pos: verb, forms: "lädt herunter, hat heruntergeladen", uz: "yuklab olmoq", ex_de: "Ich lade die App herunter.", ex_uz: "Ilovani yuklab olaman."}
+  - {id: u23-c26, de: "löschen", pos: verb, forms: "löscht, hat gelöscht", uz: "oʻchirmoq (faylni)", ex_de: "Lösch die alten Fotos!", ex_uz: "Eski rasmlarni oʻchir!"}
+  - {id: u23-c27, de: "einschalten", pos: verb, forms: "schaltet ein, hat eingeschaltet", uz: "yoqmoq (qurilmani)", ex_de: "Wie schalte ich den Laptop ein?", ex_uz: "Noutbukni qanday yoqaman?"}
+  - {id: u23-c28, de: "ausschalten", pos: verb, forms: "schaltet aus, hat ausgeschaltet", uz: "oʻchirmoq (qurilmani)", ex_de: "Bitte schalten Sie das Handy aus.", ex_uz: "Iltimos, telefonni oʻchiring."}
+  - {id: u23-c29, de: "klicken", pos: verb, forms: "klickt, hat geklickt", uz: "bosmoq (sichqoncha bilan)", ex_de: "Klick hier!", ex_uz: "Shu yerni bos!"}
+  - {id: u23-c30, de: "funktionieren", pos: verb, forms: "funktioniert, hat funktioniert", uz: "ishlamoq (qurilma)", ex_de: "Der Drucker funktioniert nicht.", ex_uz: "Printer ishlamayapti."}
+  - {id: u23-c31, de: "kaputt", pos: adj, uz: "buzuq, singan", ex_de: "Mein Laptop ist kaputt.", ex_uz: "Noutbukim buzilib qoldi."}
+  - {id: u23-c32, de: "neu", pos: adj, uz: "yangi", ex_de: "Der neue Laptop ist super.", ex_uz: "Yangi noutbuk zoʻr."}
+  - {id: u23-c33, de: "schnell", pos: adj, uz: "tez", ex_de: "Das Internet ist hier sehr schnell.", ex_uz: "Bu yerda internet juda tez."}
+  - {id: u23-c34, de: "praktisch", pos: adj, uz: "qulay, amaliy", ex_de: "Das kleine Tablet ist sehr praktisch.", ex_uz: "Kichkina planshet juda qulay."}
+  - {id: u23-c35, de: "digital", pos: adj, uz: "raqamli", ex_de: "Die digitale Welt ist nicht leicht.", ex_uz: "Raqamli dunyo oson emas."}
+  - {id: u23-c36, de: "online", pos: adv, uz: "onlayn, internetda", ex_de: "Jetzt bist du online.", ex_uz: "Endi sen onlaynsan."}
+  - {id: u23-c37, de: "Wie funktioniert das?", pos: phrase, uz: "Bu qanday ishlaydi?", ex_de: "Das neue Handy? Wie funktioniert das?", ex_uz: "Yangi telefon-a? Bu qanday ishlaydi?"}
+
+extra:
+  - {id: u23-e01, de: "Smartphone", pos: noun, article: das, plural: Smartphones, uz: "smartfon", ex_de: "Das Smartphone ist immer dabei.", ex_uz: "Smartfon doim yonimda."}
+  - {id: u23-e02, de: "Lautsprecher", pos: noun, article: der, plural: Lautsprecher, uz: "karnay, kolonka", ex_de: "Der Lautsprecher ist zu laut.", ex_uz: "Kolonka juda baland."}
+  - {id: u23-e03, de: "Webseite", pos: noun, article: die, plural: Webseiten, uz: "veb-sayt", ex_de: "Die Webseite der Firma ist gut.", ex_uz: "Firmaning veb-sayti yaxshi."}
+  - {id: u23-e04, de: "Suchmaschine", pos: noun, article: die, plural: Suchmaschinen, uz: "qidiruv tizimi", ex_de: "Ich suche das Rezept mit der Suchmaschine.", ex_uz: "Retseptni qidiruv tizimi orqali qidiraman."}
+  - {id: u23-e05, de: "Benutzername", pos: noun, article: der, plural: Benutzernamen, uz: "foydalanuvchi nomi, login", ex_de: "Wie ist dein Benutzername?", ex_uz: "Loginging qanday?"}
+  - {id: u23-e06, de: "Update", pos: noun, article: das, plural: Updates, uz: "yangilanish", ex_de: "Das Handy braucht ein Update.", ex_uz: "Telefonga yangilanish kerak."}
+  - {id: u23-e07, de: "Virus", pos: noun, article: das, plural: Viren, uz: "virus", ex_de: "Der Computer hat ein Virus.", ex_uz: "Kompyuterga virus tushgan.", note: "Soʻzlashuvda: der Virus ham deyiladi."}
+  - {id: u23-e08, de: "Podcast", pos: noun, article: der, plural: Podcasts, uz: "podkast", ex_de: "Ich höre einen Podcast auf Deutsch.", ex_uz: "Nemischa podkast tinglayman."}
+  - {id: u23-e09, de: "Werbung", pos: noun, article: die, plural: null, uz: "reklama", ex_de: "Die Werbung im Fernsehen ist langweilig.", ex_uz: "Televizordagi reklama zerikarli."}
+  - {id: u23-e10, de: "Datenschutz", pos: noun, article: der, plural: null, uz: "shaxsiy maʼlumotlarni himoya qilish", ex_de: "Datenschutz ist in Deutschland sehr wichtig.", ex_uz: "Germaniyada shaxsiy maʼlumotlar himoyasi juda muhim."}
+  - {id: u23-e11, de: "USB-Stick", pos: noun, article: der, plural: USB-Sticks, uz: "fleshka", ex_de: "Die Datei ist auf dem USB-Stick.", ex_uz: "Fayl fleshkada."}
+  - {id: u23-e12, de: "Ladekabel", pos: noun, article: das, plural: Ladekabel, uz: "quvvatlash simi", ex_de: "Hast du ein Ladekabel für mich?", ex_uz: "Menga quvvatlash simi bormi?"}
+  - {id: u23-e13, de: "Bildschirmzeit", pos: noun, article: die, plural: null, uz: "ekran oldida oʻtkazilgan vaqt", ex_de: "Meine Bildschirmzeit ist zu lang.", ex_uz: "Ekran oldida juda koʻp vaqt oʻtkazaman."}
+  - {id: u23-e14, de: "posten", pos: verb, forms: "postet, hat gepostet", uz: "joylamoq (ijtimoiy tarmoqqa)", ex_de: "Lena postet jeden Tag Fotos.", ex_uz: "Lena har kuni rasm joylaydi."}
+  - {id: u23-e15, de: "streamen", pos: verb, forms: "streamt, hat gestreamt", uz: "onlayn tomosha qilmoq / tinglamoq", ex_de: "Wir streamen den Film.", ex_uz: "Filmni onlayn koʻramiz."}
+  - {id: u23-e16, de: "scannen", pos: verb, forms: "scannt, hat gescannt", uz: "skanerlamoq", ex_de: "Ich scanne das Zeugnis.", ex_uz: "Shahodatnomani skanerlayman."}

@@ -1,0 +1,58 @@
+unit: 22
+core:
+  - {id: u22-c01, de: "wenn", pos: conj, uz: "agar, …sa", ex_de: "Wenn ich Zeit habe, helfe ich dir.", ex_uz: "Vaqtim boʻlsa, senga yordam beraman.", note: "wenn-gapda feʼl oxirida. wenn-gap birinchi kelsa, bosh gap feʼl bilan boshlanadi."}
+  - {id: u22-c02, de: "Könnten Sie bitte …?", pos: phrase, uz: "… qila olasizmi? (xushmuomala soʻrov)", ex_de: "Könnten Sie bitte die Tür zumachen?", ex_uz: "Eshikni yopib qoʻya olasizmi?"}
+  - {id: u22-c03, de: "Würden Sie bitte …?", pos: phrase, uz: "… qilib yuborasizmi? (xushmuomala soʻrov)", ex_de: "Würden Sie bitte das Formular unterschreiben?", ex_uz: "Iltimos, blankaga imzo qoʻyib yuborasizmi?"}
+  - {id: u22-c04, de: "Ich würde gern …", pos: phrase, uz: "… qilmoqchi edim", ex_de: "Ich würde gern im Dezember Urlaub nehmen.", ex_uz: "Dekabrda taʼtil olmoqchi edim."}
+  - {id: u22-c05, de: "Hätten Sie Zeit?", pos: phrase, uz: "Vaqtingiz bormidi?", ex_de: "Hätten Sie Zeit? Ich habe eine Frage.", ex_uz: "Vaqtingiz bormidi? Bir savolim bor edi."}
+  - {id: u22-c06, de: "Wie wäre es mit …?", pos: phrase, uz: "…-chi? … qalay boʻladi?", ex_de: "Wie wäre es mit Montag um zehn?", ex_uz: "Dushanba soat oʻn qalay?"}
+  - {id: u22-c07, de: "Besprechung", pos: noun, article: die, plural: Besprechungen, uz: "majlis, yigʻilish", ex_de: "Die Besprechung beginnt um zehn.", ex_uz: "Majlis soat oʻnda boshlanadi."}
+  - {id: u22-c08, de: "Abteilung", pos: noun, article: die, plural: Abteilungen, uz: "boʻlim", ex_de: "Ich arbeite in der Abteilung Technik.", ex_uz: "Texnika boʻlimida ishlayman."}
+  - {id: u22-c09, de: "Projekt", pos: noun, article: das, plural: Projekte, uz: "loyiha", ex_de: "Das Projekt ist sehr interessant.", ex_uz: "Loyiha juda qiziq."}
+  - {id: u22-c10, de: "Vertrag", pos: noun, article: der, plural: Verträge, uz: "shartnoma", ex_de: "Der Kunde unterschreibt den Vertrag.", ex_uz: "Mijoz shartnomani imzolaydi."}
+  - {id: u22-c11, de: "Auftrag", pos: noun, article: der, plural: Aufträge, uz: "buyurtma, topshiriq", ex_de: "Wir haben einen Auftrag aus Hamburg.", ex_uz: "Gamburgdan buyurtmamiz bor."}
+  - {id: u22-c12, de: "Arbeitszeit", pos: noun, article: die, plural: Arbeitszeiten, uz: "ish vaqti", ex_de: "Meine Arbeitszeit ist von acht bis fünf.", ex_uz: "Ish vaqtim sakkizdan beshgacha."}
+  - {id: u22-c13, de: "Schreibtisch", pos: noun, article: der, plural: Schreibtische, uz: "ish stoli", ex_de: "Die Unterlagen liegen auf dem Schreibtisch.", ex_uz: "Hujjatlar ish stolida turibdi."}
+  - {id: u22-c14, de: "Unterlagen", pos: noun, article: die, plural: null, uz: "hujjatlar", ex_de: "Bitte bringen Sie alle Unterlagen mit.", ex_uz: "Iltimos, barcha hujjatlarni olib keling.", note: "Faqat koʻplikda ishlatiladi."}
+  - {id: u22-c15, de: "Mitarbeiter", pos: noun, article: der, plural: Mitarbeiter, female: Mitarbeiterin, female_plural: Mitarbeiterinnen, uz: "xodim", ex_de: "Die Firma hat vierzig Mitarbeiter.", ex_uz: "Firmada qirqta xodim bor."}
+  - {id: u22-c16, de: "Team", pos: noun, article: das, plural: Teams, uz: "jamoa", ex_de: "Unser Team ist klein, aber gut.", ex_uz: "Jamoamiz kichik, lekin yaxshi."}
+  - {id: u22-c17, de: "Arbeitgeber", pos: noun, article: der, plural: Arbeitgeber, female: Arbeitgeberin, female_plural: Arbeitgeberinnen, uz: "ish beruvchi", ex_de: "Rufen Sie Ihren Arbeitgeber an.", ex_uz: "Ish beruvchingizga qoʻngʻiroq qiling."}
+  - {id: u22-c18, de: "Kündigung", pos: noun, article: die, plural: Kündigungen, uz: "ishdan boʻshash (arizasi); shartnomani bekor qilish", ex_de: "Die Kündigung muss man schriftlich machen.", ex_uz: "Ishdan boʻshash arizasi yozma boʻlishi kerak."}
+  - {id: u22-c19, de: "kündigen", pos: verb, forms: "kündigt, hat gekündigt", uz: "ishdan boʻshamoq; shartnomani bekor qilmoq", ex_de: "Sardor will kündigen.", ex_uz: "Sardor ishdan boʻshamoqchi."}
+  - {id: u22-c20, de: "unterschreiben", pos: verb, forms: "unterschreibt, hat unterschrieben", uz: "imzolamoq", ex_de: "Hier unterschreiben, bitte.", ex_uz: "Shu yerga imzo qoʻying, iltimos."}
+  - {id: u22-c21, de: "erledigen", pos: verb, forms: "erledigt, hat erledigt", uz: "bajarmoq, hal qilmoq", ex_de: "Ich habe alles erledigt.", ex_uz: "Hammasini bajardim."}
+  - {id: u22-c22, de: "vereinbaren", pos: verb, forms: "vereinbart, hat vereinbart", uz: "kelishmoq, belgilamoq", ex_de: "Wir vereinbaren einen Termin.", ex_uz: "Uchrashuv vaqtini kelishib olamiz."}
+  - {id: u22-c23, de: "sich bewerben", pos: verb, forms: "bewirbt sich, hat sich beworben", uz: "(ishga) ariza bermoq", ex_de: "Malika bewirbt sich als Ärztin.", ex_uz: "Malika shifokorlik lavozimiga ariza beryapti.", note: "sich bewerben um eine Stelle / als Ärztin / bei einer Firma."}
+  - {id: u22-c24, de: "informieren", pos: verb, forms: "informiert, hat informiert", uz: "xabardor qilmoq", ex_de: "Bitte informieren Sie das Team.", ex_uz: "Iltimos, jamoani xabardor qiling."}
+  - {id: u22-c25, de: "teilnehmen", pos: verb, forms: "nimmt teil, hat teilgenommen", uz: "qatnashmoq", ex_de: "Ich nehme an der Besprechung teil.", ex_uz: "Majlisda qatnashaman.", note: "teilnehmen an + Dativ."}
+  - {id: u22-c26, de: "leiten", pos: verb, forms: "leitet, hat geleitet", uz: "boshqarmoq, rahbarlik qilmoq", ex_de: "Frau Hoffmann leitet die Abteilung.", ex_uz: "Frau Hoffmann boʻlimga rahbarlik qiladi."}
+  - {id: u22-c27, de: "kontrollieren", pos: verb, forms: "kontrolliert, hat kontrolliert", uz: "tekshirmoq", ex_de: "Ich kontrolliere die Unterlagen.", ex_uz: "Hujjatlarni tekshiraman."}
+  - {id: u22-c28, de: "vorschlagen", pos: verb, forms: "schlägt vor, hat vorgeschlagen", uz: "taklif qilmoq", ex_de: "Ich schlage Montag vor.", ex_uz: "Dushanbani taklif qilaman."}
+  - {id: u22-c29, de: "Vorschlag", pos: noun, article: der, plural: Vorschläge, uz: "taklif", ex_de: "Der Vorschlag ist gut!", ex_uz: "Taklif yaxshi!"}
+  - {id: u22-c30, de: "zufrieden", pos: adj, uz: "mamnun, rozi", ex_de: "Die Chefin ist zufrieden.", ex_uz: "Boshliq mamnun."}
+  - {id: u22-c31, de: "gestresst", pos: adj, uz: "charchagan, asabi taranglashgan (stressda)", ex_de: "Ich bin total gestresst.", ex_uz: "Juda stressdaman."}
+  - {id: u22-c32, de: "flexibel", pos: adj, uz: "moslashuvchan", ex_de: "Meine Arbeitszeit ist flexibel.", ex_uz: "Ish vaqtim moslashuvchan."}
+  - {id: u22-c33, de: "höflich", pos: adj, uz: "xushmuomala, odobli", ex_de: "Das ist nicht höflich.", ex_uz: "Bu odobdan emas."}
+  - {id: u22-c34, de: "Bescheid sagen", pos: phrase, uz: "xabar bermoq", ex_de: "Kannst du mir Bescheid sagen?", ex_uz: "Menga xabar bera olasanmi?"}
+  - {id: u22-c35, de: "Frist", pos: noun, article: die, plural: Fristen, uz: "muddat", ex_de: "Die Frist ist am Freitag.", ex_uz: "Muddat juma kuni tugaydi."}
+  - {id: u22-c36, de: "Erfolg", pos: noun, article: der, plural: Erfolge, uz: "muvaffaqiyat", ex_de: "Viel Erfolg!", ex_uz: "Omad tilayman!"}
+  - {id: u22-c37, de: "Dienstreise", pos: noun, article: die, plural: Dienstreisen, uz: "xizmat safari", ex_de: "Anna ist auf Dienstreise in München.", ex_uz: "Anna Myunxenda xizmat safarida."}
+  - {id: u22-c38, de: "Homeoffice", pos: noun, article: das, plural: null, uz: "uydan ishlash", ex_de: "Am Freitag arbeite ich im Homeoffice.", ex_uz: "Juma kuni uydan ishlayman."}
+
+extra:
+  - {id: u22-e01, de: "Gleitzeit", pos: noun, article: die, plural: null, uz: "erkin ish jadvali (ishni boshlash vaqti erkin)", ex_de: "Wir haben Gleitzeit.", ex_uz: "Bizda ish vaqti erkin."}
+  - {id: u22-e02, de: "Betriebsrat", pos: noun, article: der, plural: Betriebsräte, uz: "xodimlar kengashi", ex_de: "Sprechen Sie mit dem Betriebsrat.", ex_uz: "Xodimlar kengashi bilan gaplashing."}
+  - {id: u22-e03, de: "Probezeit", pos: noun, article: die, plural: Probezeiten, uz: "sinov muddati", ex_de: "Die Probezeit ist sechs Monate.", ex_uz: "Sinov muddati olti oy."}
+  - {id: u22-e04, de: "befristet", pos: adj, uz: "muddatli", ex_de: "Der Vertrag ist befristet.", ex_uz: "Shartnoma muddatli."}
+  - {id: u22-e05, de: "unbefristet", pos: adj, uz: "muddatsiz, doimiy", ex_de: "Jetzt ist mein Vertrag unbefristet.", ex_uz: "Endi shartnomam muddatsiz."}
+  - {id: u22-e06, de: "Gehaltserhöhung", pos: noun, article: die, plural: Gehaltserhöhungen, uz: "maoshni oshirish", ex_de: "Ich möchte eine Gehaltserhöhung.", ex_uz: "Maoshimni oshirishlarini istayman."}
+  - {id: u22-e07, de: "Kündigungsfrist", pos: noun, article: die, plural: Kündigungsfristen, uz: "ishdan boʻshash uchun ogohlantirish muddati", ex_de: "Die Kündigungsfrist ist vier Wochen.", ex_uz: "Ogohlantirish muddati toʻrt hafta."}
+  - {id: u22-e08, de: "Teamleiter", pos: noun, article: der, plural: Teamleiter, female: Teamleiterin, female_plural: Teamleiterinnen, uz: "jamoa rahbari", ex_de: "Frau Hoffmann ist meine Teamleiterin.", ex_uz: "Frau Hoffmann – jamoa rahbarim."}
+  - {id: u22-e09, de: "Azubi", pos: noun, article: der, plural: Azubis, female: Azubi, female_plural: Azubis, uz: "kasb oʻrganuvchi (shogird)", ex_de: "Wir haben zwei Azubis.", ex_uz: "Bizda ikkita shogird bor.", note: "Auszubildende(r) soʻzining qisqasi."}
+  - {id: u22-e10, de: "Schichtarbeit", pos: noun, article: die, plural: null, uz: "smenali ish", ex_de: "Schichtarbeit ist anstrengend.", ex_uz: "Smenali ish charchatadi."}
+  - {id: u22-e11, de: "Urlaubsantrag", pos: noun, article: der, plural: Urlaubsanträge, uz: "taʼtil arizasi", ex_de: "Mein Urlaubsantrag ist noch nicht unterschrieben.", ex_uz: "Taʼtil arizam hali imzolanmagan."}
+  - {id: u22-e12, de: "Personalabteilung", pos: noun, article: die, plural: Personalabteilungen, uz: "kadrlar boʻlimi", ex_de: "Schicken Sie die Bewerbung an die Personalabteilung.", ex_uz: "Arizani kadrlar boʻlimiga yuboring."}
+  - {id: u22-e13, de: "Visitenkarte", pos: noun, article: die, plural: Visitenkarten, uz: "vizitka", ex_de: "Hier ist meine Visitenkarte.", ex_uz: "Mana mening vizitkam."}
+  - {id: u22-e14, de: "Telefonkonferenz", pos: noun, article: die, plural: Telefonkonferenzen, uz: "telefon orqali majlis", ex_de: "Der Chef hat eine Telefonkonferenz.", ex_uz: "Boshliqda telefon orqali majlis bor."}
+  - {id: u22-e15, de: "Dienstplan", pos: noun, article: der, plural: Dienstpläne, uz: "navbatchilik (ish) jadvali", ex_de: "Der Dienstplan für Dezember ist da.", ex_uz: "Dekabr uchun ish jadvali chiqdi."}
+  - {id: u22-e16, de: "Arbeitskleidung", pos: noun, article: die, plural: null, uz: "ish kiyimi", ex_de: "Die Arbeitskleidung bekommen Sie von uns.", ex_uz: "Ish kiyimini bizdan olasiz."}

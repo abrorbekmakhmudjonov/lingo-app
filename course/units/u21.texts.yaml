@@ -1,0 +1,222 @@
+unit: 21
+
+intro:
+  uz: >-
+    Bu darsda maktab va oʻqish haqida gapirishni, sababini tushuntirishni va fikringizni
+    aytishni oʻrganasiz. Grammatika: weil va dass bilan ergash gaplar – ularda tuslangan
+    feʼl gap oxiriga oʻtadi: Ich lerne Deutsch, weil ich in Leipzig arbeite.
+
+texts:
+  - id: u21-t1
+    section: texts
+    type: dialog
+    title_de: Heute ist Test!
+    title_uz: Bugun test!
+    situation_uz: Nemis tili kursi. Dars boshlanishidan oldin Tom juda hayajonlanmoqda.
+    lines:
+      - {speaker: Tom, de: "Malika, hast du einen Kugelschreiber für mich? Ich habe meinen vergessen.", uz: "Malika, menga ruchka bormi? Oʻzimnikini unutib qoldiribman."}
+      - {speaker: Malika, de: "Hier, bitte. Bist du nervös?", uz: "Mana, ol. Hayajonlanyapsanmi?"}
+      - {speaker: Tom, de: "Ja, sehr. Heute schreiben wir einen Test, und die Grammatik ist so schwer!", uz: "Ha, juda. Bugun test yozamiz, grammatika esa juda qiyin!"}
+      - {speaker: Malika, de: "Ich glaube, dass du den Test bestehst. Du bist doch fleißig.", uz: "Menimcha, testdan oʻtasan. Axir sen tirishqoqsan-ku."}
+      - {speaker: Tom, de: "Na ja … Gestern habe ich nicht geübt, weil ich mit Anna im Kino war.", uz: "Hmm … Kecha mashq qilmadim, chunki Anna bilan kinoda edim."}
+      - {speaker: Frau Weber, de: "Guten Morgen! Bitte legen Sie die Hefte und die Wörterbücher in die Tasche. Sie haben dreißig Minuten.", uz: "Xayrli tong! Iltimos, daftar va lugʻatlarni sumkaga solib qoʻying. Sizda oʻttiz daqiqa bor."}
+      - {speaker: Tom, de: "Frau Weber, was bedeutet das Wort in der dritten Aufgabe?", uz: "Frau Weber, uchinchi topshiriqdagi soʻz nimani anglatadi?"}
+      - {speaker: Frau Weber, de: "Das Wort steht doch an der Tafel. Aber ich erkläre es heute nicht – das ist ein Test!", uz: "Bu soʻz doskada yozilgan-ku. Lekin bugun tushuntirmayman – bu test!"}
+      - {speaker: Frau Weber, de: "(Am nächsten Tag) So, hier sind die Tests. Malika, sehr gut – eine Eins! Tom, Sie haben viele Fehler gemacht. Warum?", uz: "(Ertasi kuni) Xoʻsh, mana testlar. Malika, juda yaxshi – 1 baho! Tom, siz koʻp xato qilibsiz. Nega?"}
+      - {speaker: Tom, de: "Weil ich nicht gelernt habe. Ich weiß, ich weiß …", uz: "Chunki oʻqimagan edim. Bilaman, bilaman …"}
+      - {speaker: Frau Weber, de: "Wiederholen Sie bitte die Grammatik zu Hause. Die Prüfung im Februar ist wichtig!", uz: "Iltimos, grammatikani uyda takrorlang. Fevraldagi imtihon muhim!"}
+    glossary:
+      - {de: "Ich habe meinen vergessen.", uz: "Oʻzimnikini unutibman."}
+      - {de: "nervös", uz: "hayajonlangan"}
+      - {de: "na ja", uz: "hmm, xoʻsh (ikkilanish)"}
+      - {de: "in der dritten Aufgabe", uz: "uchinchi topshiriqda"}
+      - {de: "am nächsten Tag", uz: "ertasi kuni"}
+      - {de: "eine Eins", uz: "1 baho (Germaniyada eng yaxshi baho)"}
+
+  - id: u21-t2
+    section: texts
+    type: reading
+    title_de: Meine Schulzeit in Usbekistan
+    title_uz: Oʻzbekistondagi maktab yillarim
+    situation_uz: Kursda har kim oʻz maktabi haqida yozdi. Bu – Azizning matni.
+    body:
+      - {de: "In Usbekistan geht man elf Jahre in die Schule. In meiner Klasse waren dreißig Schüler. Der Unterricht hat um acht Uhr angefangen, und wir hatten jeden Tag sechs Stunden.", uz: "Oʻzbekistonda maktabda oʻn bir yil oʻqiladi. Sinfimizda oʻttizta oʻquvchi bor edi. Dars soat sakkizda boshlanardi, har kuni oltita darsimiz boʻlardi."}
+      - {de: "Wir hatten viele Fächer. Auf dem Stundenplan waren Mathematik, Usbekisch, Russisch, Englisch, Geschichte, Biologie und Sport.", uz: "Fanlarimiz koʻp edi. Dars jadvalida matematika, oʻzbek tili, rus tili, ingliz tili, tarix, biologiya va jismoniy tarbiya bor edi."}
+      - {de: "Mein Lieblingsfach war Mathematik, weil unsere Lehrerin alles sehr gut erklärt hat. Geschichte war für mich nicht leicht, weil man so viele Jahreszahlen lernen muss.", uz: "Eng yoqtirgan fanim matematika edi, chunki oʻqituvchimiz hammasini juda yaxshi tushuntirardi. Tarix men uchun oson emas edi, chunki juda koʻp sanalarni yodlash kerak."}
+      - {de: "In Usbekistan ist die Note 5 sehr gut und die 2 schlecht. In Deutschland ist es umgekehrt: Die 1 ist sehr gut, die 6 ist schlecht. Das finde ich lustig!", uz: "Oʻzbekistonda 5 baho – aʼlo, 2 esa yomon. Germaniyada aksincha: 1 – aʼlo, 6 – yomon. Bu menga kulgili tuyuladi!"}
+      - {de: "Ich denke, dass die Schule in Usbekistan strenger ist als in Deutschland. Aber das weiß ich nicht genau. Was meinen Sie?", uz: "Menimcha, Oʻzbekistonda maktab Germaniyadagidan qattiqroq. Lekin buni aniq bilmayman. Siz nima deysiz?"}
+    glossary:
+      - {de: "in meiner Klasse", uz: "sinfimda"}
+      - {de: "die Jahreszahl, die Jahreszahlen", uz: "yil (sana sifatida), masalan 1991"}
+      - {de: "schlecht", uz: "yomon"}
+      - {de: "umgekehrt", uz: "aksincha, teskari"}
+      - {de: "streng – strenger", uz: "qattiqqoʻl – qattiqroq"}
+
+  - id: u21-t3
+    section: texts
+    type: reading
+    title_de: Kursangebote
+    title_uz: Kurs eʼlonlari
+    situation_uz: Leyptsigdagi taʼlim markazining eʼlonlar taxtasi.
+    body:
+      - {de: "A) Deutsch A2 – Intensivkurs. Montag bis Freitag, 9 bis 13 Uhr. Am Ende: Prüfung telc Deutsch A2 mit Zertifikat. Kursgebühr: 390 Euro. Melden Sie sich jetzt an – nur noch fünf Plätze frei!", uz: "A) Nemis tili A2 – jadal kurs. Dushanbadan jumagacha, soat 9 dan 13 gacha. Oxirida: telc Deutsch A2 imtihoni va sertifikat. Kurs toʻlovi: 390 yevro. Hoziroq yoziling – faqat beshta joy qoldi!"}
+      - {de: "B) Mathematik für Schüler (5. bis 10. Klasse). Nachhilfe am Nachmittag, Gruppen mit nur vier Schülern. Wir helfen bei Hausaufgaben und Tests.", uz: "B) Oʻquvchilar uchun matematika (5–10-sinf). Tushdan keyin qoʻshimcha dars, guruhda atigi toʻrtta oʻquvchi. Uy vazifasi va testlarga yordam beramiz."}
+      - {de: "C) Deutsch für die Universität (B2 – C1). Für Studenten aus dem Ausland. Zweimal pro Woche am Abend. Wir üben: Texte lesen, Fragen stellen, Referate halten.", uz: "C) Universitet uchun nemis tili (B2 – C1). Chet ellik talabalar uchun. Haftasiga ikki marta, kechqurun. Mashq qilamiz: matn oʻqish, savol berish, maʼruza qilish."}
+      - {de: "D) Englisch für Anfänger – Volkshochschule. Dienstag und Donnerstag, 18 bis 19.30 Uhr. Kein Test, keine Prüfung – Sie lernen nur für sich!", uz: "D) Boshlovchilar uchun ingliz tili – kattalar taʼlim markazi. Seshanba va payshanba, soat 18 dan 19.30 gacha. Test ham, imtihon ham yoʻq – faqat oʻzingiz uchun oʻqiysiz!"}
+    glossary:
+      - {de: "der Intensivkurs", uz: "jadal (intensiv) kurs"}
+      - {de: "nur noch fünf Plätze frei", uz: "faqat beshta boʻsh joy qoldi"}
+      - {de: "der Anfänger", uz: "boshlovchi, yangi oʻrganuvchi"}
+      - {de: "ein Referat halten", uz: "maʼruza (referat) qilmoq"}
+      - {de: "für sich", uz: "oʻzi uchun"}
+
+  - id: u21-t4
+    section: extra
+    type: reading
+    title_de: So lernen Sie Wörter!
+    title_uz: Soʻzlarni shunday yodlang!
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Kurs gazetasidan maslahatlar.
+    body:
+      - {de: "Viele Kursteilnehmer fragen: Wie lerne ich am besten Vokabeln? Hier sind fünf Tipps.", uz: "Koʻp kursantlar soʻraydi: soʻzlarni qanday qilib eng yaxshi yodlayman? Mana beshta maslahat."}
+      - {de: "Eins: Lernen Sie jeden Tag ein bisschen. Zehn Minuten am Tag sind besser als zwei Stunden am Sonntag.", uz: "Birinchi: har kuni ozgina oʻqing. Kuniga oʻn daqiqa yakshanbadagi ikki soatdan yaxshiroq."}
+      - {de: "Zwei: Schreiben Sie die Wörter auf Lernkarten – vorne Deutsch, hinten Usbekisch. Nomen lernt man immer mit Artikel auswendig: der Tisch, die Lampe, das Bett.", uz: "Ikkinchi: soʻzlarni kartochkalarga yozing – old tomonda nemischa, orqa tomonda oʻzbekcha. Otlar doim artikli bilan yod olinadi: der Tisch, die Lampe, das Bett."}
+      - {de: "Drei: Hören Sie die Audios und sprechen Sie laut mit. So wird Ihre Aussprache besser.", uz: "Uchinchi: audiolarni tinglang va baland ovozda takrorlang. Shunda talaffuzingiz yaxshilanadi."}
+      - {de: "Vier: Suchen Sie eine Lerngruppe. Zusammen lernen macht mehr Spaß!", uz: "Toʻrtinchi: birga oʻqish guruhini toping. Birga oʻqish qiziqroq!"}
+      - {de: "Fünf: Sie haben große Probleme mit der Grammatik? Dann ist Nachhilfe vielleicht eine Idee.", uz: "Beshinchi: grammatikada katta muammolaringiz bormi? Unda qoʻshimcha dars yaxshi fikr boʻlishi mumkin."}
+    glossary:
+      - {de: "die Lernkarte, die Lernkarten", uz: "soʻz kartochkasi"}
+      - {de: "vorne – hinten", uz: "old tomonda – orqa tomonda"}
+      - {de: "das Nomen", uz: "ot (soʻz turkumi)"}
+      - {de: "laut mitsprechen", uz: "baland ovozda takrorlamoq"}
+      - {de: "große Probleme", uz: "katta muammolar"}
+
+  - id: u21-t5
+    section: extra
+    type: dialog
+    title_de: Studieren in Deutschland
+    title_uz: Germaniyada oʻqish
+    situation_uz: Qoʻshimcha dialog. Malika Tomdan universitet haqida soʻrayapti.
+    lines:
+      - {speaker: Malika, de: "Tom, du studierst doch an der Uni. Ist das schwer?", uz: "Tom, sen universitetda oʻqiysan-ku. Qiyinmi?"}
+      - {speaker: Tom, de: "Am Anfang schon. Ich bin jetzt im zweiten Semester. Die Vorlesungen sind noch auf Englisch, aber bald studiere ich auf Deutsch. Die Professoren sprechen sehr schnell!", uz: "Boshida qiyin edi. Hozir ikkinchi semestrdaman. Maʼruzalar hozircha ingliz tilida, lekin tez orada nemis tilida oʻqiyman. Professorlar juda tez gapiradi!"}
+      - {speaker: Malika, de: "Und wie bezahlst du das alles?", uz: "Bularning hammasiga qanday pul toʻlaysan?"}
+      - {speaker: Tom, de: "Ich habe ein Stipendium. Und das Essen in der Mensa ist billig.", uz: "Menda stipendiya bor. Talabalar oshxonasida ovqat ham arzon."}
+      - {speaker: Malika, de: "Gehst du jeden Tag zur Uni?", uz: "Universitetga har kuni borasanmi?"}
+      - {speaker: Tom, de: "Na ja … manchmal schwänze ich eine Vorlesung. Aber pssst!", uz: "Hmm … baʼzan bitta-yarimta maʼruzani qoldiraman. Lekin jim!"}
+      - {speaker: Malika, de: "Und die Deutschen? Wie lange gehen sie in die Schule?", uz: "Nemislar-chi? Ular necha yil maktabda oʻqiydi?"}
+      - {speaker: Tom, de: "Zuerst vier Jahre in die Grundschule. Dann gehen viele auf das Gymnasium und machen am Ende das Abitur.", uz: "Avval toʻrt yil boshlangʻich maktabda. Keyin koʻpchilik gimnaziyaga boradi va oxirida abitur topshiradi."}
+      - {speaker: Malika, de: "Ich möchte auch studieren. Was brauche ich?", uz: "Men ham oʻqimoqchiman. Menga nima kerak?"}
+      - {speaker: Tom, de: "Ein Zertifikat, B2 oder C1. Die Volkshochschule hat viele Kurse, und die Kursgebühr ist nicht so hoch. Zuerst machst du einen Einstufungstest.", uz: "Sertifikat – B2 yoki C1. Kattalar taʼlim markazida kurslar koʻp, toʻlovi ham unchalik baland emas. Avval darajani aniqlash testini topshirasan."}
+    glossary:
+      - {de: "die Uni", uz: "universitet (qisqa)"}
+      - {de: "am Anfang schon", uz: "boshida ha (qiyin edi)"}
+      - {de: "im zweiten Semester", uz: "ikkinchi semestrda"}
+      - {de: "der Professor, die Professoren", uz: "professor"}
+      - {de: "hoch", uz: "baland, yuqori"}
+
+grammar:
+  - title_uz: "weil – sababni bildiruvchi ergash gap"
+    explanation_uz: >-
+      weil „chunki“ deganidir. weil-gapda tuslangan feʼl eng oxiriga oʻtadi. Bosh gap va
+      ergash gap orasiga vergul qoʻyiladi. Savol: Warum? – Javob: Weil … . Perfektda va
+      modal feʼl bilan ham yordamchi feʼl oxirida turadi: weil ich gelernt habe, weil ich
+      lernen muss. Ajraladigan feʼl birga yoziladi: weil ich früh aufstehe.
+    table:
+      header: [bosh gap, ergash gap (weil … feʼl)]
+      rows:
+        - ["Ich lerne Deutsch,", "weil ich in Leipzig arbeite."]
+        - ["Tom ist nervös,", "weil er nicht geübt hat."]
+        - ["Ich gehe früh ins Bett,", "weil ich morgen früh aufstehe."]
+        - ["Malika lernt viel,", "weil sie die Prüfung bestehen will."]
+  - title_uz: "dass – fikr va bilimni bildiruvchi ergash gap"
+    explanation_uz: >-
+      dass bilan fikr, bilim yoki xabar aytiladi: Ich glaube, dass … / Ich weiß, dass … /
+      Ich denke, dass … . Bu yerda ham feʼl oxirida turadi. Ogʻzaki nutqda dass tushib
+      qolishi mumkin, unda tartib oddiy: Ich glaube, er kommt heute nicht.
+    table:
+      header: [bosh gap, dass … feʼl]
+      rows:
+        - ["Ich glaube,", "dass du den Test bestehst."]
+        - ["Ich weiß,", "dass die Prüfung im Februar ist."]
+        - ["Aziz denkt,", "dass die Schule in Usbekistan strenger ist."]
+        - ["Frau Weber sagt,", "dass Malika sehr fleißig ist."]
+
+exercises:
+  - id: u21-x1
+    text: u21-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Tom hat keinen Kugelschreiber dabei.", answer: true}
+      - {de: "Tom hat gestern viel geübt.", answer: false}
+      - {de: "Frau Weber erklärt das Wort im Test.", answer: false}
+      - {de: "Malika hat eine Eins bekommen.", answer: true}
+
+  - id: u21-x2
+    text: u21-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Wie viele Jahre geht man in Usbekistan in die Schule?", options: ["elf", "zehn", "zwölf"], answer: "elf"}
+      - {de: "Warum war Mathematik Aziz' Lieblingsfach?", options: [Die Lehrerin hat gut erklärt., Mathematik ist leicht., Er hatte viele Stunden.], answer: Die Lehrerin hat gut erklärt.}
+      - {de: "Welche Note ist in Deutschland sehr gut?", options: ["1", "5", "6"], answer: "1"}
+
+  - id: u21-x3
+    type: gap
+    instruction_uz: "weil yoki dass?"
+    items:
+      - {de: "Ich glaube, ___ Tom die Prüfung besteht.", answer: dass}
+      - {de: "Tom ist nervös, ___ er nicht geübt hat.", answer: weil}
+      - {de: "Ich weiß, ___ Grammatik wichtig ist.", answer: dass}
+      - {de: "Malika lernt viel, ___ sie studieren möchte.", answer: weil}
+      - {de: "Aziz denkt, ___ die Schule in Usbekistan strenger ist.", answer: dass}
+
+  - id: u21-x4
+    type: order
+    instruction_uz: "Ergash gapni toʻgʻri tartibda yozing. Feʼl oxirida!"
+    items:
+      - {words: [weil, arbeite, in, ich, Leipzig], answer: "weil ich in Leipzig arbeite"}
+      - {words: [dass, Test, leicht, der, ist], answer: "dass der Test leicht ist"}
+      - {words: [weil, gelernt, ich, habe, nicht], answer: "weil ich nicht gelernt habe"}
+      - {words: [dass, bestehst, du, Prüfung, die], answer: "dass du die Prüfung bestehst"}
+
+  - id: u21-x5
+    type: match
+    instruction_uz: "Gapning ikki qismini moslang."
+    pairs:
+      - {left: "Ich lerne Deutsch,", right: "weil ich in Deutschland studieren möchte."}
+      - {left: "Ich bleibe heute zu Hause,", right: "weil ich krank bin."}
+      - {left: "Ich glaube,", right: "dass der Test morgen ist."}
+      - {left: "Frau Weber sagt,", right: "dass die Prüfung wichtig ist."}
+
+  - id: u21-x6
+    section: telc
+    type: match
+    text: u21-t3
+    instruction_uz: >-
+      telc Lesen (A2). Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A–D) toʻgʻri keladi?
+    pairs:
+      - {left: "Laylo braucht schnell ein Zertifikat A2 für das Visum.", right: A}
+      - {left: "Frau Petrova sucht Hilfe in Mathe für ihren Sohn. Er ist in der siebten Klasse.", right: B}
+      - {left: "Paul möchte am Abend Englisch lernen – ohne Stress und ohne Prüfung.", right: D}
+      - {left: "Olga möchte an der Universität studieren. Sie spricht schon gut Deutsch.", right: C}
+
+  - id: u21-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 2-qism (A2). Oʻqish haqingizda gapirib bering. Sherigingiz savol beradi.
+      Javoblarda weil va dass ishlating.
+    cues: ["Warum Deutsch?", "Schule – Lieblingsfach?", "Was ist schwer / leicht?", "Prüfung?"]
+    model_de: "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. In der Schule war mein Lieblingsfach Englisch, weil ich Sprachen mag. Ich finde, dass die Grammatik schwer ist, aber die Wörter sind leicht. Ich glaube, dass ich die Prüfung im Februar bestehe, weil ich jeden Tag übe."
+    model_uz: "Nemis tilini oʻrganyapman, chunki Germaniyada ishlamoqchiman. Maktabda eng yoqtirgan fanim ingliz tili edi, chunki tillarni yaxshi koʻraman. Menimcha, grammatika qiyin, lekin soʻzlar oson. Fevraldagi imtihondan oʻtaman deb oʻylayman, chunki har kuni mashq qilaman."
+
+  - id: u21-x8
+    text: u21-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Zwei Stunden am Sonntag sind besser als zehn Minuten am Tag.", answer: false}
+      - {de: "Man lernt Nomen mit Artikel.", answer: true}
+      - {de: "Eine Lerngruppe macht das Lernen langweilig.", answer: false}

@@ -1,0 +1,58 @@
+unit: 25
+core:
+  - {id: u25-c01, de: "ob", pos: conj, uz: "…mi, …mi yoʻqmi (bilvosita savol)", ex_de: "Ich weiß nicht, ob das Restaurant heute offen ist.", ex_uz: "Restoran bugun ochiqmi yoki yoʻqmi, bilmayman.", note: "ob – ha/yoʻq savoli uchun. W-savol uchun W-soʻzning oʻzi: Wissen Sie, wann …?"}
+  - {id: u25-c02, de: "konnte – musste – wollte – durfte", pos: phrase, uz: "qila oldi – kerak edi – xohladi – ruxsat berildi", ex_de: "Ich wollte kochen, aber ich konnte nicht.", ex_uz: "Ovqat pishirmoqchi edim, lekin qila olmadim.", note: "Modal feʼllar oʻtgan zamonda koʻpincha Präteritumda ishlatiladi."}
+  - {id: u25-c03, de: "Wissen Sie, ob …?", pos: phrase, uz: "…mi, bilmaysizmi?", ex_de: "Wissen Sie, ob in der Soße Knoblauch ist?", ex_uz: "Sousda sarimsoq bormi, bilmaysizmi?"}
+  - {id: u25-c04, de: "Können Sie mir sagen, …?", pos: phrase, uz: "Ayta olasizmi, …?", ex_de: "Können Sie mir sagen, welches Gericht vegetarisch ist?", ex_uz: "Qaysi taom vegetarian ekanini ayta olasizmi?"}
+  - {id: u25-c05, de: "Vorspeise", pos: noun, article: die, plural: Vorspeisen, uz: "birinchi (yengil) taom, gazak", ex_de: "Als Vorspeise nehme ich die Suppe.", ex_uz: "Gazakka shoʻrva olaman."}
+  - {id: u25-c06, de: "Hauptgericht", pos: noun, article: das, plural: Hauptgerichte, uz: "asosiy taom", ex_de: "Das Hauptgericht ist Fisch mit Reis.", ex_uz: "Asosiy taom – guruchli baliq."}
+  - {id: u25-c07, de: "Nachtisch", pos: noun, article: der, plural: Nachtische, uz: "shirinlik (ovqatdan keyin)", ex_de: "Was gibt es zum Nachtisch?", ex_uz: "Shirinlikka nima bor?"}
+  - {id: u25-c08, de: "Gericht", pos: noun, article: das, plural: Gerichte, uz: "taom", ex_de: "Plov ist ein usbekisches Gericht.", ex_uz: "Palov – oʻzbek taomi."}
+  - {id: u25-c09, de: "Getränk", pos: noun, article: das, plural: Getränke, uz: "ichimlik", ex_de: "Hier sind Ihre Getränke.", ex_uz: "Mana ichimliklaringiz."}
+  - {id: u25-c10, de: "Rechnung", pos: noun, article: die, plural: Rechnungen, uz: "hisob (toʻlov uchun)", ex_de: "Die Rechnung, bitte!", ex_uz: "Hisobni keltiring, iltimos!"}
+  - {id: u25-c11, de: "Reservierung", pos: noun, article: die, plural: Reservierungen, uz: "bron (stol)", ex_de: "Haben Sie eine Reservierung?", ex_uz: "Stol bron qilganmisiz?"}
+  - {id: u25-c12, de: "Bedienung", pos: noun, article: die, plural: null, uz: "xizmat koʻrsatish; ofitsiant", ex_de: "Die Bedienung war sehr freundlich.", ex_uz: "Xizmat koʻrsatish juda samimiy edi."}
+  - {id: u25-c13, de: "Zutat", pos: noun, article: die, plural: Zutaten, uz: "masalliq", ex_de: "Für Plov braucht man nicht viele Zutaten.", ex_uz: "Palov uchun koʻp masalliq kerak emas."}
+  - {id: u25-c14, de: "Pfanne", pos: noun, article: die, plural: Pfannen, uz: "tova", ex_de: "Ich brate das Fleisch in der Pfanne.", ex_uz: "Goʻshtni tovada qovuraman."}
+  - {id: u25-c15, de: "Topf", pos: noun, article: der, plural: Töpfe, uz: "qozon, kastryul", ex_de: "Die Suppe kocht im Topf.", ex_uz: "Shoʻrva kastryulda qaynayapti."}
+  - {id: u25-c16, de: "Ofen", pos: noun, article: der, plural: Öfen, uz: "pech, duxovka", ex_de: "Das Brot kommt frisch aus dem Ofen.", ex_uz: "Non pechdan yangi uzilgan."}
+  - {id: u25-c17, de: "Schüssel", pos: noun, article: die, plural: Schüsseln, uz: "kosa, tovoq (chuqur)", ex_de: "Legen Sie den Reis in eine Schüssel mit Wasser.", ex_uz: "Guruchni suvli kosaga soling."}
+  - {id: u25-c18, de: "Knoblauch", pos: noun, article: der, plural: null, uz: "sarimsoq", ex_de: "Ich esse keinen Knoblauch.", ex_uz: "Sarimsoq yemayman."}
+  - {id: u25-c19, de: "Pfeffer", pos: noun, article: der, plural: null, uz: "murch", ex_de: "Bitte noch etwas Pfeffer!", ex_uz: "Iltimos, yana ozgina murch!"}
+  - {id: u25-c20, de: "Sahne", pos: noun, article: die, plural: null, uz: "qaymoq, slivka", ex_de: "Kuchen mit Sahne ist lecker.", ex_uz: "Qaymoqli pirog mazali."}
+  - {id: u25-c21, de: "Beschwerde", pos: noun, article: die, plural: Beschwerden, uz: "shikoyat", ex_de: "Ich habe eine Beschwerde.", ex_uz: "Mening shikoyatim bor."}
+  - {id: u25-c22, de: "schneiden", pos: verb, forms: "schneidet, hat geschnitten", uz: "kesmoq, toʻgʻramoq", ex_de: "Schneiden Sie die Zwiebeln in Ringe.", ex_uz: "Piyozni halqa qilib toʻgʻrang."}
+  - {id: u25-c23, de: "braten", pos: verb, forms: "brät, hat gebraten", uz: "qovurmoq", ex_de: "Zuerst braten Sie das Fleisch.", ex_uz: "Avval goʻshtni qovuring."}
+  - {id: u25-c24, de: "backen", pos: verb, forms: "backt, hat gebacken", uz: "pishirmoq (pechda)", ex_de: "Meine Oma backt jeden Freitag Brot.", ex_uz: "Buvim har juma non yopadi."}
+  - {id: u25-c25, de: "mischen", pos: verb, forms: "mischt, hat gemischt", uz: "aralashtirmoq", ex_de: "Mischen Sie alles gut.", ex_uz: "Hammasini yaxshilab aralashtiring."}
+  - {id: u25-c26, de: "probieren", pos: verb, forms: "probiert, hat probiert", uz: "tatib koʻrmoq", ex_de: "Probier mal den Plov!", ex_uz: "Palovni tatib koʻr-chi!"}
+  - {id: u25-c27, de: "bestellen", pos: verb, forms: "bestellt, hat bestellt", uz: "buyurtma bermoq", ex_de: "Möchten Sie schon bestellen?", ex_uz: "Buyurtma berasizmi?"}
+  - {id: u25-c28, de: "sich beschweren", pos: verb, forms: "beschwert sich, hat sich beschwert", uz: "shikoyat qilmoq", ex_de: "Ich möchte mich nicht beschweren, aber die Suppe ist kalt.", ex_uz: "Shikoyat qilmoqchi emasman, lekin shoʻrva sovuq."}
+  - {id: u25-c29, de: "servieren", pos: verb, forms: "serviert, hat serviert", uz: "dasturxonga tortmoq", ex_de: "Man serviert Plov auf einem großen Teller.", ex_uz: "Palov katta laganda tortiladi."}
+  - {id: u25-c30, de: "schmecken", pos: verb, forms: "schmeckt, hat geschmeckt", uz: "mazali boʻlmoq, yoqmoq (taom)", ex_de: "Der Fisch schmeckt sehr gut.", ex_uz: "Baliq juda mazali."}
+  - {id: u25-c31, de: "salzig", pos: adj, uz: "shoʻr", ex_de: "Die Suppe ist zu salzig.", ex_uz: "Shoʻrva juda shoʻr."}
+  - {id: u25-c32, de: "fettig", pos: adj, uz: "yogʻli", ex_de: "Plov ist ein bisschen fettig.", ex_uz: "Palov biroz yogʻli."}
+  - {id: u25-c33, de: "roh", pos: adj, uz: "xom", ex_de: "Die Zwiebeln im Salat sind roh.", ex_uz: "Salatdagi piyoz xom."}
+  - {id: u25-c34, de: "vegetarisch", pos: adj, uz: "vegetarian, goʻshtsiz", ex_de: "Das Gericht ist vegetarisch.", ex_uz: "Bu taom goʻshtsiz."}
+  - {id: u25-c35, de: "satt", pos: adj, uz: "toʻq", ex_de: "Danke, ich bin satt.", ex_uz: "Rahmat, toʻydim."}
+  - {id: u25-c36, de: "Hat es Ihnen geschmeckt?", pos: phrase, uz: "Ovqat yoqdimi?", ex_de: "Hat es Ihnen geschmeckt? – Ja, sehr!", ex_uz: "Ovqat yoqdimi? – Ha, juda!"}
+  - {id: u25-c37, de: "Getrennt oder zusammen?", pos: phrase, uz: "Alohida toʻlaysizmi yoki birga?", ex_de: "Getrennt oder zusammen? – Zusammen, bitte.", ex_uz: "Alohidami yoki birga? – Birga, iltimos."}
+  - {id: u25-c38, de: "Stimmt so!", pos: phrase, uz: "Qaytimi kerak emas!", ex_de: "Das macht 47,60 Euro. – 52, bitte. Stimmt so!", ex_uz: "47,60 yevro boʻladi. – Mana 52, qaytimi kerak emas!"}
+
+extra:
+  - {id: u25-e01, de: "Gewürz", pos: noun, article: das, plural: Gewürze, uz: "ziravor", ex_de: "Gewürze sind in der usbekischen Küche wichtig.", ex_uz: "Oʻzbek oshxonasida ziravorlar muhim."}
+  - {id: u25-e02, de: "Kreuzkümmel", pos: noun, article: der, plural: null, uz: "zira", ex_de: "Ohne Kreuzkümmel ist Plov kein Plov.", ex_uz: "Zirasiz palov palov emas."}
+  - {id: u25-e03, de: "Koriander", pos: noun, article: der, plural: null, uz: "kashnich", ex_de: "Koriander kommt am Ende dazu.", ex_uz: "Kashnich oxirida qoʻshiladi."}
+  - {id: u25-e04, de: "Dill", pos: noun, article: der, plural: null, uz: "ukrop, shivit", ex_de: "Auf die Manti kommt etwas Dill.", ex_uz: "Mantiga ozgina shivit sepiladi."}
+  - {id: u25-e05, de: "Kessel", pos: noun, article: der, plural: Kessel, uz: "qozon (katta, chuqur)", ex_de: "Plov kocht man in einem Kessel.", ex_uz: "Palov qozonda damlanadi."}
+  - {id: u25-e06, de: "Teig", pos: noun, article: der, plural: Teige, uz: "xamir", ex_de: "Der Teig für die Manti ist fertig.", ex_uz: "Manti uchun xamir tayyor."}
+  - {id: u25-e07, de: "Brühe", pos: noun, article: die, plural: Brühen, uz: "qaynatma shoʻrva (bulyon)", ex_de: "Schurpa ist eine Suppe mit Brühe aus Lammfleisch.", ex_uz: "Shoʻrva – qoʻy goʻshti qaynatmasidan tayyorlangan suyuq taom."}
+  - {id: u25-e08, de: "Schneidebrett", pos: noun, article: das, plural: Schneidebretter, uz: "taxta (toʻgʻrash uchun)", ex_de: "Das Schneidebrett liegt neben dem Herd.", ex_uz: "Toʻgʻrash taxtasi plita yonida."}
+  - {id: u25-e09, de: "Esslöffel", pos: noun, article: der, plural: Esslöffel, uz: "osh qoshigʻi", ex_de: "Nehmen Sie zwei Esslöffel Öl.", ex_uz: "Ikki osh qoshiq yogʻ oling."}
+  - {id: u25-e10, de: "Teelöffel", pos: noun, article: der, plural: Teelöffel, uz: "choy qoshigʻi", ex_de: "Einen Teelöffel Salz, bitte.", ex_uz: "Bir choy qoshiq tuz, iltimos."}
+  - {id: u25-e11, de: "Prise", pos: noun, article: die, plural: Prisen, uz: "chimdim", ex_de: "Eine Prise Pfeffer reicht.", ex_uz: "Bir chimdim murch yetadi."}
+  - {id: u25-e12, de: "Tagesgericht", pos: noun, article: das, plural: Tagesgerichte, uz: "kun taomi", ex_de: "Das Tagesgericht kostet 8,90 Euro.", ex_uz: "Kun taomi 8,90 yevro."}
+  - {id: u25-e13, de: "Stammgast", pos: noun, article: der, plural: Stammgäste, uz: "doimiy mijoz", ex_de: "Herr Braun ist hier Stammgast.", ex_uz: "Janob Braun bu yerning doimiy mijozi."}
+  - {id: u25-e14, de: "Imbiss", pos: noun, article: der, plural: Imbisse, uz: "tezkor ovqatlanish joyi", ex_de: "Am Bahnhof gibt es einen Imbiss.", ex_uz: "Vokzalda tezkor ovqatlanish joyi bor."}
+  - {id: u25-e15, de: "Lieferdienst", pos: noun, article: der, plural: Lieferdienste, uz: "ovqat yetkazib berish xizmati", ex_de: "Heute bestellen wir beim Lieferdienst.", ex_uz: "Bugun yetkazib berish xizmatidan buyurtma qilamiz."}
+  - {id: u25-e16, de: "glutenfrei", pos: adj, uz: "kleykovinasiz (glyutensiz)", ex_de: "Ist das Brot glutenfrei?", ex_uz: "Bu non glyutensizmi?"}

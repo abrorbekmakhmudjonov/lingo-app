@@ -1,0 +1,224 @@
+unit: 22
+
+intro:
+  uz: >-
+    Bu darsda ishda xushmuomala soʻrov qilishni, vaqt kelishishni va ish shartlari haqida
+    soʻrashni oʻrganasiz. Grammatika: wenn bilan shart ergash gap (Wenn ich Zeit habe, …)
+    va xushmuomala shakllar: Könnten Sie …? Würden Sie …? Ich würde gern … Hätten Sie Zeit?
+
+texts:
+  - id: u22-t1
+    section: texts
+    type: dialog
+    title_de: Hätten Sie Zeit, Herr Karimov?
+    title_uz: Vaqtingiz bormidi, janob Karimov?
+    situation_uz: Aziz firmada muhandis boʻlib ishlayapti. Ertalab boʻlim rahbari Frau Hoffmann uning oldiga keldi.
+    lines:
+      - {speaker: Frau Hoffmann, de: "Guten Morgen, Herr Karimov. Hätten Sie Zeit? Nur fünf Minuten.", uz: "Xayrli tong, janob Karimov. Vaqtingiz bormidi? Faqat besh daqiqa."}
+      - {speaker: Aziz, de: "Natürlich, Frau Hoffmann. Worum geht es?", uz: "Albatta, Frau Hoffmann. Gap nima haqida?"}
+      - {speaker: Frau Hoffmann, de: "Um das Projekt in Hamburg. Der Kunde möchte den Vertrag bis Freitag haben.", uz: "Gamburgdagi loyiha haqida. Mijoz shartnomani jumagacha olmoqchi."}
+      - {speaker: Aziz, de: "Bis Freitag? Das ist knapp. Ich muss noch viele Unterlagen kontrollieren.", uz: "Jumagacha? Vaqt juda oz. Hali koʻp hujjatlarni tekshirishim kerak."}
+      - {speaker: Frau Hoffmann, de: "Ich weiß. Könnten Sie bitte heute die Unterlagen kontrollieren? Dann unterschreibe ich den Vertrag morgen.", uz: "Bilaman. Iltimos, hujjatlarni bugun tekshira olasizmi? Unda men ertaga shartnomani imzolayman."}
+      - {speaker: Aziz, de: "Ja, das mache ich. Ich würde gern noch Herrn Schmidt fragen. Er kennt den Kunden gut.", uz: "Ha, qilaman. Yana janob Shmidtdan ham soʻramoqchi edim. U mijozni yaxshi taniydi."}
+      - {speaker: Frau Hoffmann, de: "Gute Idee. Und wenn Sie Fragen haben, können Sie mir immer Bescheid sagen.", uz: "Yaxshi fikr. Savollaringiz boʻlsa, menga istalgan vaqt xabar berishingiz mumkin."}
+      - {speaker: Aziz, de: "Danke. Wann ist die Besprechung mit der Abteilung?", uz: "Rahmat. Boʻlim bilan majlis qachon?"}
+      - {speaker: Frau Hoffmann, de: "Am Donnerstag um zehn. Würden Sie bitte das Team informieren?", uz: "Payshanba soat oʻnda. Iltimos, jamoani xabardor qilib qoʻyasizmi?"}
+      - {speaker: Aziz, de: "Gern. Und noch etwas: Ich würde gern im Dezember eine Woche Urlaub nehmen.", uz: "Mamnuniyat bilan. Yana bir narsa: dekabrda bir hafta taʼtil olmoqchi edim."}
+      - {speaker: Frau Hoffmann, de: "Das geht bestimmt. Wenn alles erledigt ist, machen Sie gern Urlaub. Sie arbeiten sehr gut – ich bin zufrieden!", uz: "Albatta mumkin. Hammasi bajarilgan boʻlsa, bemalol taʼtilga chiqing. Siz juda yaxshi ishlayapsiz – men mamnunman!"}
+    glossary:
+      - {de: "Worum geht es?", uz: "Gap nima haqida?"}
+      - {de: "um das Projekt", uz: "loyiha haqida"}
+      - {de: "bis Freitag", uz: "jumagacha"}
+      - {de: "knapp", uz: "kam, zoʻrgʻa yetadigan (vaqt)"}
+      - {de: "Herrn Schmidt", uz: "janob Shmidtni / Shmidtdan (Herr → Herrn)"}
+
+  - id: u22-t2
+    section: texts
+    type: dialog
+    title_de: Wann hast du Zeit?
+    title_uz: Qachon boʻshsan?
+    situation_uz: Malika shifokor lavozimiga ariza bermoqchi. Anna yordam beradi, lekin ikkalasi ham band.
+    lines:
+      - {speaker: Malika, de: "Anna, ich möchte mich als Ärztin bewerben. Könntest du mir helfen?", uz: "Anna, shifokorlik lavozimiga ariza bermoqchiman. Yordam bera olasanmi?"}
+      - {speaker: Anna, de: "Natürlich! Wann hast du Zeit?", uz: "Albatta! Qachon boʻshsan?"}
+      - {speaker: Malika, de: "Das ist schwer. Diese Woche habe ich Nachtschicht. Meine Arbeitszeit ist von 22 bis 6 Uhr. Ich bin total gestresst.", uz: "Bu qiyin. Bu hafta tungi smenadaman. Ish vaqtim soat 22 dan 6 gacha. Juda charchaganman."}
+      - {speaker: Anna, de: "Und ich bin nächste Woche auf Dienstreise in München. Wie wäre es mit Samstag?", uz: "Men esa kelasi hafta Myunxenda xizmat safarida boʻlaman. Shanba qalay?"}
+      - {speaker: Malika, de: "Samstag muss ich leider arbeiten. Ich schlage Sonntag vor, um drei?", uz: "Afsuski, shanba kuni ishlashim kerak. Yakshanbani taklif qilaman, soat uchda?"}
+      - {speaker: Anna, de: "Um drei besuche ich meine Eltern. Aber wenn du am Abend Zeit hast – um sieben?", uz: "Soat uchda ota-onamnikiga boraman. Lekin kechqurun vaqting boʻlsa – soat yettida?"}
+      - {speaker: Malika, de: "Der Vorschlag ist gut! Dann vereinbaren wir: Sonntag um sieben bei mir.", uz: "Taklif yaxshi! Unda kelishdik: yakshanba soat yettida, menikida."}
+      - {speaker: Anna, de: "Super. Am Freitag arbeite ich im Homeoffice, da bin ich flexibel. Wenn du willst, lese ich deinen Lebenslauf vorher. Schick ihn mir einfach!", uz: "Zoʻr. Juma kuni uydan ishlayman, oʻshanda vaqtim erkin. Xohlasang, tarjimai holingni oldindan oʻqib chiqaman. Shunchaki menga yubor!"}
+      - {speaker: Malika, de: "Danke, du bist ein Schatz! Wenn ich die Stelle bekomme, lade ich dich zum Essen ein.", uz: "Rahmat, sen juda yaxshi dugonasan! Agar ishga olishsa, seni ovqatga taklif qilaman."}
+    glossary:
+      - {de: "Könntest du …?", uz: "… qila olasanmi? (Könnten Sie – sizlab, könntest du – senlab)"}
+      - {de: "die Nachtschicht", uz: "tungi smena"}
+      - {de: "bei mir", uz: "menikida"}
+      - {de: "vorher", uz: "oldindan"}
+      - {de: "Du bist ein Schatz!", uz: "Sen juda yaxshisan! (soʻzma-soʻz: xazina)"}
+
+  - id: u22-t3
+    section: texts
+    type: reading
+    title_de: Arbeiten in Deutschland – Fragen und Antworten
+    title_uz: Germaniyada ishlash – savol va javoblar
+    situation_uz: Aziz ishlaydigan firmaning yangi xodimlar uchun varaqasi.
+    body:
+      - {de: "Frau Hoffmann leitet die Abteilung Technik. Viele Mitarbeiter kommen aus dem Ausland. Hier sind ihre Antworten auf fünf Fragen.", uz: "Frau Hoffmann texnika boʻlimiga rahbarlik qiladi. Koʻp xodimlar chet eldan kelgan. Mana uning beshta savolga javoblari."}
+      - {de: "Muss ich immer pünktlich sein? – Ja! Und wenn Sie zu spät kommen, rufen Sie an. Das ist höflich.", uz: "Doim oʻz vaqtida kelishim shartmi? – Ha! Kechiksangiz, qoʻngʻiroq qiling. Bu odobdan."}
+      - {de: "Was mache ich, wenn ich krank bin? – Rufen Sie am Morgen Ihren Arbeitgeber an. Ab dem dritten Tag brauchen Sie eine Krankmeldung vom Arzt.", uz: "Kasal boʻlsam, nima qilaman? – Ertalab ish beruvchingizga qoʻngʻiroq qiling. Uchinchi kundan boshlab shifokordan kasallik varaqasi kerak."}
+      - {de: "Muss ich an jeder Besprechung teilnehmen? – Ja, wenn Ihr Chef Sie einlädt. Bringen Sie immer Ihren Kalender mit!", uz: "Har bir majlisda qatnashishim kerakmi? – Ha, agar boshligʻingiz sizni taklif qilsa. Kalendaringizni doim olib keling!"}
+      - {de: "Wie kündige ich? – Die Kündigung muss man schriftlich machen, mit Unterschrift. Und es gibt eine Frist: meistens vier Wochen.", uz: "Ishdan qanday boʻshayman? – Ariza yozma boʻlishi va imzolangan boʻlishi kerak. Muddat ham bor: odatda toʻrt hafta."}
+      - {de: "Und noch ein Tipp: Ihr Schreibtisch ist kein Esstisch! Und erledigen Sie jeden Auftrag pünktlich. Dann haben Sie Erfolg.", uz: "Yana bir maslahat: ish stolingiz ovqat stoli emas! Har bir topshiriqni oʻz vaqtida bajaring. Shunda muvaffaqiyatga erishasiz."}
+    glossary:
+      - {de: "ihre Antworten", uz: "uning (ayolning) javoblari"}
+      - {de: "zu spät", uz: "kech, kechikib"}
+      - {de: "ab dem dritten Tag", uz: "uchinchi kundan boshlab"}
+      - {de: "jeder, jede, jedes", uz: "har bir"}
+      - {de: "schriftlich", uz: "yozma"}
+      - {de: "die Unterschrift", uz: "imzo"}
+      - {de: "der Esstisch", uz: "ovqat stoli"}
+
+  - id: u22-t4
+    section: extra
+    type: reading
+    title_de: Stellenangebote
+    title_uz: Ish eʼlonlari
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Gazetadagi ikkita ish eʼloni.
+    body:
+      - {de: "A) Elektro Lang sucht ab sofort einen Elektriker oder eine Elektrikerin in Vollzeit. Der Vertrag ist zuerst befristet auf ein Jahr, dann unbefristet. Die Probezeit ist sechs Monate.", uz: "A) „Elektro Lang“ firmasi darhol toʻliq stavkaga elektrik qidirmoqda. Shartnoma avval bir yilga muddatli, keyin muddatsiz. Sinov muddati olti oy."}
+      - {de: "Schichtarbeit ist möglich. Die Arbeitskleidung bekommen Sie von uns. Wir bilden auch Azubis aus. Bitte schicken Sie Ihre Bewerbung an die Personalabteilung.", uz: "Smenali ish boʻlishi mumkin. Ish kiyimini bizdan olasiz. Shogirdlarni ham oʻqitamiz. Arizangizni kadrlar boʻlimiga yuboring."}
+      - {de: "B) Büro Meyer sucht eine Assistenz in Teilzeit, 20 Stunden pro Woche. Wir haben Gleitzeit: Sie beginnen zwischen 7 und 10 Uhr. Bei uns gibt es auch einen Betriebsrat.", uz: "B) „Meyer“ idorasi yarim stavkaga, haftasiga 20 soatga yordamchi qidirmoqda. Bizda ish vaqti erkin: soat 7 bilan 10 orasida boshlaysiz. Bizda xodimlar kengashi ham bor."}
+    glossary:
+      - {de: "ab sofort", uz: "darhol, hozirdan"}
+      - {de: "möglich", uz: "mumkin"}
+      - {de: "ausbilden", uz: "kasbga oʻqitmoq"}
+      - {de: "die Assistenz", uz: "yordamchi (lavozim)"}
+
+  - id: u22-t5
+    section: extra
+    type: dialog
+    title_de: Ärger in der Fabrik
+    title_uz: Fabrikadagi muammo
+    situation_uz: Qoʻshimcha dialog. Sardor fabrikadagi ishidan norozi.
+    lines:
+      - {speaker: Sardor, de: "Aziz, ist das deine Visitenkarte? „Aziz Karimov, Ingenieur“ – toll!", uz: "Aziz, bu sening vizitkangmi? „Aziz Karimov, muhandis“ – zoʻr!"}
+      - {speaker: Aziz, de: "Danke! Und wie ist es in der Fabrik?", uz: "Rahmat! Fabrikada ishlar qalay?"}
+      - {speaker: Sardor, de: "Stressig. Der Dienstplan für Dezember ist da – ich habe drei Wochenenden Schicht. Und mein Urlaubsantrag ist noch nicht unterschrieben.", uz: "Stress. Dekabr uchun ish jadvali chiqdi – uchta dam olish kuni smenadaman. Taʼtil arizam ham hali imzolanmagan."}
+      - {speaker: Aziz, de: "Sprich doch mit deinem Teamleiter!", uz: "Jamoa rahbaring bilan gaplashsang-chi!"}
+      - {speaker: Sardor, de: "Er ist nie da. Er hat immer eine Telefonkonferenz! Ich möchte eine Gehaltserhöhung – oder ich kündige.", uz: "U hech qachon joyida boʻlmaydi. Doim telefon orqali majlisda! Maoshimni oshirishsin – boʻlmasa ishdan ketaman."}
+      - {speaker: Aziz, de: "Langsam! Wie lang ist deine Kündigungsfrist?", uz: "Shoshilma! Ogohlantirish muddating qancha?"}
+      - {speaker: Sardor, de: "Vier Wochen. Aber du hast recht – zuerst rede ich mit ihm.", uz: "Toʻrt hafta. Lekin haqsan – avval u bilan gaplashaman."}
+    glossary:
+      - {de: "der Ärger", uz: "muammo, norozilik"}
+      - {de: "stressig", uz: "stressli"}
+      - {de: "Langsam!", uz: "Shoshilma! (soʻzma-soʻz: sekin)"}
+      - {de: "reden", uz: "gaplashmoq"}
+
+grammar:
+  - title_uz: "wenn – shart ergash gapi"
+    explanation_uz: >-
+      wenn „agar … -sa“ deganidir. wenn-gapda tuslangan feʼl oxirida turadi. Agar wenn-gap
+      birinchi kelsa, bosh gap feʼl bilan boshlanadi (feʼl – feʼl): Wenn ich Zeit habe,
+      helfe ich dir. Bosh gap birinchi kelsa, tartib oddiy: Ich helfe dir, wenn ich Zeit habe.
+    table:
+      header: [wenn-gap (feʼl oxirida), bosh gap (feʼl birinchi)]
+      rows:
+        - ["Wenn ich Zeit habe,", "helfe ich dir."]
+        - ["Wenn Sie krank sind,", "rufen Sie Ihren Arbeitgeber an."]
+        - ["Wenn alles erledigt ist,", "machen Sie Urlaub."]
+        - ["Wenn ich die Stelle bekomme,", "lade ich dich ein."]
+  - title_uz: "Xushmuomala shakllar (Konjunktiv II)"
+    explanation_uz: >-
+      Ishda, doʻkonda, idorada xushmuomala soʻrash uchun könnte, würde va hätte ishlatiladi.
+      Könnten Sie …? / Würden Sie …? – iltimos; Ich würde gern … – istak; Ich hätte gern … /
+      Hätten Sie Zeit? – xohish va savol. Ikkinchi feʼl (infinitiv) gap oxirida turadi.
+    table:
+      header: [shaxs, können → könnte, werden → würde, haben → hätte]
+      rows:
+        - [ich, könnte, würde, hätte]
+        - [du, könntest, würdest, hättest]
+        - [er/sie/es, könnte, würde, hätte]
+        - [wir, könnten, würden, hätten]
+        - [ihr, könntet, würdet, hättet]
+        - [sie/Sie, könnten, würden, hätten]
+
+exercises:
+  - id: u22-x1
+    text: u22-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Der Kunde möchte den Vertrag bis Freitag haben.", answer: true}
+      - {de: "Frau Hoffmann kontrolliert die Unterlagen.", answer: false}
+      - {de: "Die Besprechung ist am Donnerstag.", answer: true}
+      - {de: "Aziz möchte im Januar Urlaub nehmen.", answer: false}
+
+  - id: u22-x2
+    text: u22-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Malika möchte sich bewerben als …", options: [Ärztin, Krankenpflegerin, Lehrerin], answer: Ärztin}
+      - {de: "Anna ist nächste Woche …", options: [in München, im Urlaub, krank], answer: in München}
+      - {de: "Wann treffen sich die beiden?", options: [Sonntag um sieben, Samstag um drei, Sonntag um drei], answer: Sonntag um sieben}
+
+  - id: u22-x3
+    type: choice
+    instruction_uz: "Toʻgʻri shaklni tanlang."
+    items:
+      - {de: "___ Sie bitte das Fenster aufmachen?", options: [Könnten, Hätten], answer: Könnten}
+      - {de: "___ Sie Zeit? Ich habe eine Frage.", options: [Hätten, Würden], answer: Hätten}
+      - {de: "Ich ___ gern im Homeoffice arbeiten.", options: [würde, hätte], answer: würde}
+      - {de: "___ du mir helfen?", options: [Könntest, Könnten], answer: Könntest}
+      - {de: "Ich ___ gern einen Kaffee.", options: [hätte, würde], answer: hätte}
+
+  - id: u22-x4
+    type: order
+    instruction_uz: "Gapni wenn bilan boshlang."
+    items:
+      - {words: [Wenn, Zeit, habe, ich, helfe, dir, ich], answer: "Wenn ich Zeit habe, helfe ich dir."}
+      - {words: [Wenn, krank, bin, ich, bleibe, Hause, ich, zu], answer: "Wenn ich krank bin, bleibe ich zu Hause."}
+      - {words: [Wenn, regnet, es, wir, fahren, Bus, mit, dem], answer: "Wenn es regnet, fahren wir mit dem Bus."}
+
+  - id: u22-x5
+    type: match
+    instruction_uz: "Gapning ikki qismini moslang."
+    pairs:
+      - {left: "Wenn Sie Fragen haben,", right: "sagen Sie mir Bescheid."}
+      - {left: "Wenn ich die Stelle bekomme,", right: "lade ich dich zum Essen ein."}
+      - {left: "Wenn Sie zu spät kommen,", right: "rufen Sie an."}
+      - {left: "Wenn das Wetter schön ist,", right: "gehen wir in den Park."}
+
+  - id: u22-x6
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen, 3-qism (A2). Siz va hamkasbingiz bir soatlik majlis uchun vaqt
+      topishingiz kerak. Har biringizning kalendaringiz bor. Taklif qiling, javob bering.
+    cues: ["Montag: 9–12 Besprechung (A) / Zahnarzt 15 Uhr (B)", "Dienstag: Dienstreise (A) / Homeoffice (B)", "Mittwoch: frei ab 14 Uhr (A) / Kurs bis 13 Uhr (B)", "Wie wäre es mit …? – Da kann ich leider nicht."]
+    model_de: "A: Wann hätten Sie Zeit? Wie wäre es mit Montag um zehn? – B: Da kann ich leider nicht, ich habe am Nachmittag einen Termin beim Zahnarzt. Und am Dienstag? – A: Am Dienstag bin ich auf Dienstreise. Könnten Sie am Mittwoch? Ab vierzehn Uhr bin ich frei. – B: Ja, das passt. Dann vereinbaren wir: Mittwoch um vierzehn Uhr."
+    model_uz: "A: Qachon vaqtingiz boʻlardi? Dushanba soat oʻn qalay? – B: Afsuski, oʻshanda boʻlmaydi, tushdan keyin tish shifokorida qabulim bor. Seshanba-chi? – A: Seshanba kuni xizmat safaridaman. Chorshanba kuni bora olasizmi? Soat oʻn toʻrtdan keyin boʻshman. – B: Ha, toʻgʻri keladi. Unda kelishdik: chorshanba soat oʻn toʻrtda."
+    glossary:
+      - {de: "Da kann ich leider nicht.", uz: "Afsuski, oʻshanda boʻlmaydi."}
+      - {de: "Das passt.", uz: "Toʻgʻri keladi."}
+
+  - id: u22-x7
+    type: write
+    instruction_uz: >-
+      Boshligʻingizga qisqa xat yozing (30–40 soʻz): taʼtil soʻrang. Xushmuomala shakllardan
+      foydalaning (Ich würde gern …, Könnten Sie …?).
+    model_de: "Sehr geehrte Frau Hoffmann, ich würde gern vom 14. bis 18. Dezember Urlaub nehmen. Das Projekt in Hamburg ist dann erledigt. Könnten Sie bitte meinen Urlaubsantrag unterschreiben? Wenn Sie Fragen haben, sagen Sie mir bitte Bescheid. Mit freundlichen Grüßen Aziz Karimov"
+    model_uz: "Hurmatli Frau Hoffmann, 14–18-dekabr kunlari taʼtil olmoqchi edim. Gamburgdagi loyiha unda bajarilgan boʻladi. Taʼtil arizamni imzolab bera olasizmi? Savollaringiz boʻlsa, iltimos, menga xabar bering. Hurmat bilan, Aziz Karimov"
+    glossary:
+      - {de: "Sehr geehrte Frau …", uz: "Hurmatli … xonim"}
+      - {de: "vom 14. bis 18. Dezember", uz: "14-dan 18-dekabrgacha"}
+      - {de: "Mit freundlichen Grüßen", uz: "Hurmat bilan"}
+
+  - id: u22-x8
+    text: u22-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Bei Elektro Lang ist der Vertrag sofort unbefristet.", answer: false}
+      - {de: "Die Arbeitskleidung bekommt man von der Firma.", answer: true}
+      - {de: "Bei Büro Meyer beginnt man immer um 7 Uhr.", answer: false}

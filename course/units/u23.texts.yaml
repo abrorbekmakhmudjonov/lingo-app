@@ -1,0 +1,230 @@
+unit: 23
+
+intro:
+  uz: >-
+    Bu darsda kompyuter, telefon va internet haqida gapirishni, qurilmalarni tasvirlashni
+    va iltimos bilan qisqa xat yozishni oʻrganasiz. Grammatika: aniq artikldan keyin sifat
+    qoʻshimchalari: der neue Laptop, die kleine Maus, mit dem schnellen Internet.
+
+texts:
+  - id: u23-t1
+    section: texts
+    type: dialog
+    title_de: Der silberne oder der schwarze?
+    title_uz: Kumushrangimi yoki qorasimi?
+    situation_uz: Malikaning noutbuki buzilib qoldi. U elektronika doʻkoniga keldi.
+    lines:
+      - {speaker: Verkäufer, de: "Guten Tag! Kann ich Ihnen helfen?", uz: "Xayrli kun! Sizga yordam bera olamanmi?"}
+      - {speaker: Malika, de: "Ja, bitte. Mein Laptop ist kaputt, er funktioniert nicht mehr. Ich brauche einen Laptop, aber nicht zu teuer.", uz: "Ha, iltimos. Noutbukim buzildi, boshqa ishlamayapti. Menga noutbuk kerak, lekin juda qimmat boʻlmasin."}
+      - {speaker: Verkäufer, de: "Hier haben wir zwei Modelle. Der silberne Laptop kostet 450 Euro, der schwarze 699 Euro.", uz: "Mana ikkita model bor. Kumushrang noutbuk 450 yevro, qorasi 699 yevro."}
+      - {speaker: Malika, de: "Und was ist der Unterschied?", uz: "Farqi nimada?"}
+      - {speaker: Verkäufer, de: "Der schwarze Laptop ist schneller und hat den größeren Bildschirm. Und die Tastatur leuchtet im Dunkeln.", uz: "Qora noutbuk tezroq va ekrani kattaroq. Klaviaturasi ham qorongʻida yonadi."}
+      - {speaker: Malika, de: "Hmm. Ich schreibe nur E-Mails, lese im Internet und speichere Dateien.", uz: "Hmm. Men faqat xat yozaman, internetda oʻqiyman va fayllarni saqlayman."}
+      - {speaker: Verkäufer, de: "Dann ist der silberne Laptop genau richtig. Er ist leicht und praktisch.", uz: "Unda kumushrang noutbuk aynan sizbop. U yengil va qulay."}
+      - {speaker: Malika, de: "Ist das Ladegerät dabei? Und die Maus?", uz: "Quvvatlagichi ham bormi? Sichqonchasi-chi?"}
+      - {speaker: Verkäufer, de: "Das Ladegerät ja, die Maus nicht. Die kabellose Maus hier kostet 15 Euro.", uz: "Quvvatlagich bor, sichqoncha yoʻq. Mana bu simsiz sichqoncha 15 yevro."}
+      - {speaker: Malika, de: "Gut, dann nehme ich den silbernen Laptop und die kleine Maus. Haben Sie auch Drucker? Ich muss oft Dokumente drucken.", uz: "Yaxshi, unda kumushrang noutbuk bilan kichkina sichqonchani olaman. Printerlaringiz ham bormi? Hujjatlarni tez-tez chiqarishim kerak."}
+      - {speaker: Verkäufer, de: "Die Drucker stehen dort hinten. Der weiße Drucker kann auch scannen.", uz: "Printerlar ana u yerda, orqada. Oq printer skaner ham qila oladi."}
+      - {speaker: Malika, de: "Super. Und noch eine Frage: Wie schalte ich den Laptop ein?", uz: "Zoʻr. Yana bir savol: noutbukni qanday yoqaman?"}
+      - {speaker: Verkäufer, de: "(lacht) Mit dem kleinen Knopf rechts oben.", uz: "(kuladi) Oʻng tomondagi yuqoridagi kichkina tugma bilan."}
+    glossary:
+      - {de: "nicht mehr", uz: "endi … emas, boshqa …maydi"}
+      - {de: "der Unterschied", uz: "farq"}
+      - {de: "leuchten", uz: "yonmoq, nur sochmoq"}
+      - {de: "im Dunkeln", uz: "qorongʻida"}
+      - {de: "genau richtig", uz: "aynan toʻgʻri keladi"}
+      - {de: "kabellos", uz: "simsiz"}
+      - {de: "der Knopf", uz: "tugma"}
+
+  - id: u23-t2
+    section: texts
+    type: dialog
+    title_de: Hallo, Mama!
+    title_uz: Salom, oyi!
+    situation_uz: Tom Malikaga yangi noutbukda Toshkentdagi oilasi bilan videoqoʻngʻiroqni sozlashda yordam beryapti.
+    lines:
+      - {speaker: Tom, de: "Also, der neue Laptop ist super! Ganz neu und schnell. Zuerst brauchst du das WLAN-Passwort.", uz: "Xoʻsh, yangi noutbuk zoʻr! Butunlay yangi va tez. Avval senga Wi-Fi paroli kerak."}
+      - {speaker: Malika, de: "Das Passwort steht auf dem kleinen Zettel am Router.", uz: "Parol routerdagi kichkina qogʻozchada yozilgan."}
+      - {speaker: Tom, de: "Okay … fertig. Jetzt bist du online. Welche App benutzt deine Mutter?", uz: "Mayli … tayyor. Endi sen onlaynsan. Onang qaysi ilovadan foydalanadi?"}
+      - {speaker: Malika, de: "Sie hat die App auf dem Tablet. Mein Bruder hat ihr das Tablet geschenkt. Aber wie funktioniert das?", uz: "Ilova uning planshetida bor. Akam unga planshet sovgʻa qilgan. Lekin bu qanday ishlaydi?"}
+      - {speaker: Tom, de: "Dann lade die App herunter. Hier klicken … so. Und jetzt schick deiner Mutter den Link.", uz: "Unda ilovani yuklab ol. Shu yerni bosasan … mana. Endi onangga havolani yubor."}
+      - {speaker: Malika, de: "Und die Kamera? Ich sehe nichts!", uz: "Kamera-chi? Hech narsani koʻrmayapman!"}
+      - {speaker: Tom, de: "Die Kamera ist ausgeschaltet. Klick auf das kleine Symbol unten links.", uz: "Kamera oʻchiq. Pastda chap tomondagi kichkina belgini bos."}
+      - {speaker: Malika, de: "Ah, jetzt sehe ich mich! Oh nein, mein Zimmer ist so unordentlich!", uz: "Ha, endi oʻzimni koʻryapman! Voy, xonam juda betartib!"}
+      - {speaker: Tom, de: "Haha. Nimm die Kopfhörer, dann hörst du deine Mutter besser.", uz: "Ha-ha. Quloqchinni ol, onangni yaxshiroq eshitasan."}
+      - {speaker: Malika, de: "Danke, Tom! Ich bin nicht so digital. Die digitale Welt ist nicht so leicht für mich.", uz: "Rahmat, Tom! Men texnikadan uzoqman. Raqamli dunyo men uchun unchalik oson emas."}
+      - {speaker: Tom, de: "Ach, das lernst du schnell. Noch ein Tipp: Lösch die alten Fotos auf dem Handy – der Speicher ist voll!", uz: "E, tez oʻrganib olasan. Yana bir maslahat: telefondagi eski rasmlarni oʻchir – xotira toʻlib qolgan!"}
+    glossary:
+      - {de: "der Zettel", uz: "qogʻozcha"}
+      - {de: "benutzen", uz: "foydalanmoq"}
+      - {de: "das Symbol", uz: "belgi, ikonka"}
+      - {de: "unten links", uz: "pastda chap tomonda"}
+      - {de: "unordentlich", uz: "betartib"}
+      - {de: "der Speicher", uz: "xotira (qurilmada)"}
+      - {de: "voll", uz: "toʻla"}
+
+  - id: u23-t3
+    section: texts
+    type: reading
+    title_de: Medien in meinem Leben
+    title_uz: Hayotimdagi media
+    situation_uz: Kurs gazetasidagi soʻrovnoma. Savol – qaysi mediadan foydalanasiz?
+    body:
+      - {de: "Herr Braun: Ich lese jeden Morgen die Zeitung – die gedruckte Zeitung aus Papier! Im Auto höre ich Radio. Das Internet benutze ich nur für E-Mails.", uz: "Janob Braun: Har kuni ertalab gazeta oʻqiyman – qogʻozdagi bosma gazetani! Mashinada radio tinglayman. Internetdan faqat elektron pochta uchun foydalanaman."}
+      - {de: "Anna: Ich arbeite den ganzen Tag am Computer. In der Firma haben wir ein Programm für alles. Am Abend schalte ich den Computer aus und lese eine Zeitschrift.", uz: "Anna: Kun boʻyi kompyuterda ishlayman. Firmada har narsa uchun dasturimiz bor. Kechqurun kompyuterni oʻchirib, jurnal oʻqiyman."}
+      - {de: "Sardor: Einen Fernseher habe ich nicht. Filme und Serien sehe ich auf dem Handy. Das kleine Handy ist mein Kino!", uz: "Sardor: Televizorim yoʻq. Film va seriallarni telefonda koʻraman. Kichkina telefon – mening kinoteatrim!"}
+      - {de: "Lena: Ich schicke meinen Freunden oft Fotos im Anhang oder einen Link zu einem Video. Aber am Sonntag mache ich das Handy aus. Das ist meine Pause vom Internet.", uz: "Lena: Doʻstlarimga tez-tez ilovada rasm yoki videoga havola yuboraman. Lekin yakshanba kuni telefonni oʻchirib qoʻyaman. Bu – mening internetdan dam olishim."}
+    glossary:
+      - {de: "gedruckt", uz: "bosma, bosilgan"}
+      - {de: "aus Papier", uz: "qogʻozdan"}
+      - {de: "den ganzen Tag", uz: "kun boʻyi"}
+      - {de: "ausmachen", uz: "oʻchirmoq (soʻzlashuvda)"}
+
+  - id: u23-t4
+    section: extra
+    type: reading
+    title_de: Sicher im Internet
+    title_uz: Internetda xavfsizlik
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Kutubxonadagi varaqa.
+    body:
+      - {de: "Datenschutz ist wichtig! Hier sind sechs Tipps für das Smartphone und den Computer.", uz: "Shaxsiy maʼlumotlar himoyasi muhim! Mana smartfon va kompyuter uchun oltita maslahat."}
+      - {de: "Ihr Benutzername kann einfach sein, aber das Passwort nicht: Nehmen Sie zwölf Zeichen mit Zahlen und Buchstaben.", uz: "Foydalanuvchi nomingiz oddiy boʻlishi mumkin, lekin parol emas: raqam va harflardan iborat oʻn ikki belgi oling."}
+      - {de: "Machen Sie jedes Update sofort. Dann hat ein Virus keine Chance.", uz: "Har bir yangilanishni darhol oʻrnating. Shunda virusning imkoni boʻlmaydi."}
+      - {de: "Suchen Sie Apps nur im offiziellen App-Store, nicht über eine Suchmaschine. Öffnen Sie keine Webseite aus E-Mails von Fremden.", uz: "Ilovalarni faqat rasmiy ilovalar doʻkonidan qidiring, qidiruv tizimi orqali emas. Notanish xatdagi veb-saytni ochmang."}
+      - {de: "Klicken Sie nicht auf jede Werbung. Und posten Sie keine Fotos von Ihrem Ausweis!", uz: "Har bir reklamani bosavermang. Shaxsiy guvohnomangiz rasmini joylamang!"}
+      - {de: "Speichern Sie wichtige Dateien auch auf einem USB-Stick. Und achten Sie auf Ihre Bildschirmzeit – das Leben ist draußen!", uz: "Muhim fayllarni fleshkaga ham saqlang. Ekran oldidagi vaqtingizga ham eʼtibor bering – hayot tashqarida!"}
+    glossary:
+      - {de: "das Zeichen", uz: "belgi"}
+      - {de: "sofort", uz: "darhol"}
+      - {de: "die Chance", uz: "imkoniyat"}
+      - {de: "offiziell", uz: "rasmiy"}
+      - {de: "von Fremden", uz: "notanish odamlardan"}
+      - {de: "wichtige Dateien", uz: "muhim fayllar"}
+      - {de: "achten auf", uz: "eʼtibor bermoq"}
+
+  - id: u23-t5
+    section: extra
+    type: dialog
+    title_de: Musik in der Küche
+    title_uz: Oshxonada musiqa
+    situation_uz: Qoʻshimcha dialog. Aziz yangi kvartirasida doʻstlarini kutyapti.
+    lines:
+      - {speaker: Tom, de: "Aziz, was hörst du da? Ist das Musik?", uz: "Aziz, nima tinglayapsan? Musiqami?"}
+      - {speaker: Aziz, de: "Nein, ein Podcast für Deutschlerner. Ich streame ihn jeden Tag beim Kochen.", uz: "Yoʻq, nemis tilini oʻrganuvchilar uchun podkast. Har kuni ovqat pishirayotganda onlayn tinglayman."}
+      - {speaker: Tom, de: "Und der Lautsprecher? Der ist ja toll!", uz: "Kolonka-chi? Juda zoʻr ekan-ku!"}
+      - {speaker: Aziz, de: "Ein Geschenk von Malika. Aber das Ladekabel ist weg. Hast du eins?", uz: "Malikaning sovgʻasi. Lekin quvvatlash simi yoʻqolib qoldi. Senda bormi?"}
+      - {speaker: Tom, de: "Ja, im Rucksack. Hier, bitte!", uz: "Ha, ryukzakda. Mana, ol!"}
+    glossary:
+      - {de: "der Deutschlerner", uz: "nemis tilini oʻrganuvchi"}
+      - {de: "beim Kochen", uz: "ovqat pishirayotganda"}
+      - {de: "weg", uz: "yoʻq, yoʻqolgan"}
+      - {de: "eins", uz: "bittasi (bitta narsa)"}
+
+grammar:
+  - title_uz: "Aniq artikldan keyin sifat qoʻshimchalari"
+    explanation_uz: >-
+      Sifat ot oldida kelsa, qoʻshimcha oladi. der, die, das (va dieser, welcher) dan keyin
+      faqat ikkita qoʻshimcha bor: -e yoki -en. -e: Nominativda (birlikda) va Akkusativda
+      die/das bilan. Qolgan hamma joyda: -en (Akkusativ der → den, butun Dativ va koʻplik).
+    table:
+      header: ["", "der (m)", "die (f)", "das (n)", "die (koʻplik)"]
+      rows:
+        - [Nominativ, der neue Laptop, die kleine Maus, das alte Handy, die neuen Apps]
+        - [Akkusativ, den neuen Laptop, die kleine Maus, das alte Handy, die neuen Apps]
+        - [Dativ, dem neuen Laptop, der kleinen Maus, dem alten Handy, den neuen Apps]
+  - title_uz: "Qachon sifat qoʻshimcha oladi?"
+    explanation_uz: >-
+      Sifat feʼldan keyin kelsa (sein, werden, finden), qoʻshimcha olmaydi: Der Laptop ist
+      neu. Sifat otdan oldin kelsa, qoʻshimcha oladi: der neue Laptop. Qiyosiy daraja ham
+      shunday: Der Bildschirm ist größer. → der größere Bildschirm.
+    table:
+      header: [qoʻshimchasiz, qoʻshimcha bilan]
+      rows:
+        - [Der Laptop ist neu., Der neue Laptop ist super.]
+        - [Die Maus ist klein., Ich nehme die kleine Maus.]
+        - [Das Handy ist alt., Lösch die Fotos auf dem alten Handy!]
+        - [Die Fotos sind alt., Lösch die alten Fotos!]
+
+exercises:
+  - id: u23-x1
+    text: u23-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Der schwarze Laptop ist billiger.", answer: false}
+      - {de: "Malika nimmt den silbernen Laptop.", answer: true}
+      - {de: "Die Maus ist beim Laptop dabei.", answer: false}
+      - {de: "Der weiße Drucker kann auch scannen.", answer: true}
+
+  - id: u23-x2
+    text: u23-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Wo steht das WLAN-Passwort?", options: [auf dem kleinen Zettel, im Laptop, auf dem Tablet], answer: auf dem kleinen Zettel}
+      - {de: "Warum sieht Malika nichts?", options: [Die Kamera ist ausgeschaltet., Das Internet ist kaputt., Der Laptop ist aus.], answer: Die Kamera ist ausgeschaltet.}
+      - {de: "Was soll Malika löschen?", options: [die alten Fotos, die neue App, den Link], answer: die alten Fotos}
+
+  - id: u23-x3
+    type: gap
+    instruction_uz: "Sifat qoʻshimchasini yozing: -e yoki -en?"
+    items:
+      - {de: "Der neu___ Laptop ist schnell.", answer: e}
+      - {de: "Ich nehme den schwarz___ Drucker.", answer: en}
+      - {de: "Die klein___ Maus kostet 15 Euro.", answer: e}
+      - {de: "Mit dem alt___ Handy mache ich keine Fotos.", answer: en}
+      - {de: "Das teur___ Tablet ist toll.", answer: e}
+      - {de: "Lösch die alt___ Dateien!", answer: en}
+
+  - id: u23-x4
+    type: match
+    instruction_uz: "Feʼl va maʼnoni moslang."
+    pairs:
+      - {left: herunterladen, right: yuklab olmoq}
+      - {left: speichern, right: saqlamoq}
+      - {left: löschen, right: oʻchirmoq (faylni)}
+      - {left: einschalten, right: yoqmoq}
+      - {left: drucken, right: chop etmoq}
+
+  - id: u23-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing."
+    items:
+      - {words: [neue, Laptop, Der, schnell, ist], answer: "Der neue Laptop ist schnell."}
+      - {words: [nehme, kleine, die, Ich, Maus], answer: "Ich nehme die kleine Maus."}
+      - {words: [Lösch, alten, Fotos, die], answer: "Lösch die alten Fotos!"}
+
+  - id: u23-x6
+    section: telc
+    type: write
+    instruction_uz: >-
+      telc Schreiben (A2). Printeringiz ishlamayapti, ertaga esa kursga hujjat chiqarishingiz
+      kerak. Qoʻshningiz janob Langga xat yozing (30–40 soʻz): muammoni ayting, iltimos
+      qiling, rahmat ayting.
+    model_de: "Lieber Herr Lang, mein Drucker ist kaputt, und ich muss morgen ein Dokument für den Kurs drucken. Könnten Sie mir helfen? Ich schicke Ihnen die Datei im Anhang. Wenn das geht, hole ich das Blatt heute Abend ab. Vielen Dank! Viele Grüße Malika Yusupova"
+    model_uz: "Hurmatli janob Lang, printerim buzilib qoldi, ertaga esa kurs uchun bitta hujjatni chiqarishim kerak. Menga yordam bera olasizmi? Faylni ilovada yuboryapman. Agar iloji boʻlsa, varaqni bugun kechqurun olib ketaman. Katta rahmat! Hurmat bilan, Malika Yusupova"
+    glossary:
+      - {de: "das Blatt", uz: "varaq"}
+      - {de: "Viele Grüße", uz: "Salom bilan, hurmat bilan (xat oxirida)"}
+
+  - id: u23-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen (A2). Mediadan qanday foydalanishingiz haqida gapiring. Sherigingiz
+      savol beradi.
+    cues: ["Handy – wie oft?", "Zeitung oder Internet?", "Fernseher?", "Lieblings-App?"]
+    model_de: "Ich benutze das Handy jeden Tag, für Nachrichten und für die Familie in Usbekistan. Die Zeitung lese ich nicht, ich lese die Nachrichten im Internet. Einen Fernseher habe ich, aber er ist meistens aus. Meine Lieblings-App ist die Deutsch-App – damit lerne ich die neuen Wörter."
+    model_uz: "Telefondan har kuni foydalanaman – xabarlar uchun va Oʻzbekistondagi oilam uchun. Gazeta oʻqimayman, yangiliklarni internetda oʻqiyman. Televizorim bor, lekin koʻpincha oʻchiq turadi. Eng yoqtirgan ilovam – nemis tili ilovasi, u bilan yangi soʻzlarni oʻrganaman."
+    glossary:
+      - {de: "damit", uz: "u bilan"}
+
+  - id: u23-x8
+    text: u23-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Das Passwort soll ganz einfach sein.", answer: false}
+      - {de: "Man soll jedes Update sofort machen.", answer: true}
+      - {de: "Fotos vom Ausweis kann man posten.", answer: false}
