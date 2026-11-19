@@ -1,0 +1,57 @@
+unit: 30
+core:
+  - {id: u30-c01, de: "werde – wirst – wird (Futur)", pos: phrase, uz: "…aman – …asan – …adi (kelasi zamon)", ex_de: "Ich werde Fachärztin. Du wirst die Prüfung bestehen. Es wird alles gut.", ex_uz: "Men mutaxassis shifokor boʻlaman. Sen imtihondan oʻtasan. Hammasi yaxshi boʻladi.", note: "werden + infinitiv (oxirida). Kelajak uchun koʻpincha Präsens ham yetadi: Morgen fahre ich nach Berlin."}
+  - {id: u30-c02, de: "Zukunft", pos: noun, article: die, plural: null, uz: "kelajak", ex_de: "Was planst du für die Zukunft?", ex_uz: "Kelajak uchun nimani rejalashtiryapsan?"}
+  - {id: u30-c03, de: "Ziel", pos: noun, article: das, plural: Ziele, uz: "maqsad", ex_de: "Mein Ziel ist das Zertifikat B1.", ex_uz: "Maqsadim – B1 sertifikati."}
+  - {id: u30-c04, de: "Traum", pos: noun, article: der, plural: Träume, uz: "orzu; tush", ex_de: "Mein Traum ist ein Haus mit Garten.", ex_uz: "Orzuim – bogʻli uy."}
+  - {id: u30-c05, de: "Wunsch", pos: noun, article: der, plural: Wünsche, uz: "istak, tilak", ex_de: "Mein größter Wunsch ist Gesundheit für meine Familie.", ex_uz: "Eng katta tilagim – oilamning sogʻligʻi."}
+  - {id: u30-c06, de: "Vorsatz", pos: noun, article: der, plural: Vorsätze, uz: "niyat, ahd (yangi yil uchun)", ex_de: "Mein Vorsatz für das neue Jahr: mehr Sport.", ex_uz: "Yangi yil uchun ahdim: koʻproq sport."}
+  - {id: u30-c07, de: "Karriere", pos: noun, article: die, plural: Karrieren, uz: "martaba, karyera", ex_de: "Aziz denkt an seine Karriere.", ex_uz: "Aziz martabasi haqida oʻylaydi."}
+  - {id: u30-c08, de: "Weiterbildung", pos: noun, article: die, plural: Weiterbildungen, uz: "malaka oshirish", ex_de: "Die Firma bezahlt die Weiterbildung.", ex_uz: "Malaka oshirish uchun firma toʻlaydi."}
+  - {id: u30-c09, de: "Fortschritt", pos: noun, article: der, plural: Fortschritte, uz: "yutuq, oldinga siljish", ex_de: "Du hast große Fortschritte gemacht!", ex_uz: "Katta yutuqlarga erishding!"}
+  - {id: u30-c10, de: "Chance", pos: noun, article: die, plural: Chancen, uz: "imkoniyat, imkon", ex_de: "Das ist eine gute Chance für dich.", ex_uz: "Bu sen uchun yaxshi imkoniyat."}
+  - {id: u30-c11, de: "Möglichkeit", pos: noun, article: die, plural: Möglichkeiten, uz: "imkoniyat, yoʻl", ex_de: "Es gibt viele Möglichkeiten.", ex_uz: "Imkoniyatlar koʻp."}
+  - {id: u30-c12, de: "Entscheidung", pos: noun, article: die, plural: Entscheidungen, uz: "qaror", ex_de: "Das war eine schwere Entscheidung.", ex_uz: "Bu ogʻir qaror edi."}
+  - {id: u30-c13, de: "Ergebnis", pos: noun, article: das, plural: Ergebnisse, uz: "natija", ex_de: "Das Ergebnis der Prüfung kommt in vier Wochen.", ex_uz: "Imtihon natijasi toʻrt haftadan keyin chiqadi."}
+  - {id: u30-c14, de: "eine Familie gründen", pos: phrase, uz: "oila qurmoq", ex_de: "Irgendwann möchten wir eine Familie gründen.", ex_uz: "Qachondir oila qurmoqchimiz."}
+  - {id: u30-c15, de: "planen", pos: verb, forms: "plant, hat geplant", uz: "rejalashtirmoq", ex_de: "Wir planen eine Reise.", ex_uz: "Sayohatni rejalashtiryapmiz."}
+  - {id: u30-c16, de: "vorhaben", pos: verb, forms: "hat vor, hat vorgehabt", uz: "niyat qilmoq, rejasi boʻlmoq", ex_de: "Was habt ihr am Wochenende vor?", ex_uz: "Dam olish kunlari nima qilmoqchisizlar?"}
+  - {id: u30-c17, de: "erreichen", pos: verb, forms: "erreicht, hat erreicht", uz: "erishmoq", ex_de: "Ich habe mein Ziel erreicht!", ex_uz: "Maqsadimga erishdim!"}
+  - {id: u30-c18, de: "sich vornehmen", pos: verb, forms: "nimmt sich vor, hat sich vorgenommen", uz: "niyat qilmoq, ahd qilmoq", ex_de: "Für 2027 nehme ich mir viel vor.", ex_uz: "2027-yil uchun koʻp narsani niyat qildim.", note: "Oʻzlik olmoshi Dativda: ich nehme mir vor, du nimmst dir vor."}
+  - {id: u30-c19, de: "schaffen", pos: verb, forms: "schafft, hat geschafft", uz: "uddalamoq, eplamoq", ex_de: "Wir haben es geschafft!", ex_uz: "Uddaladik!"}
+  - {id: u30-c20, de: "sich verbessern", pos: verb, forms: "verbessert sich, hat sich verbessert", uz: "yaxshilanmoq", ex_de: "Mein Deutsch hat sich sehr verbessert.", ex_uz: "Nemis tilim ancha yaxshilandi."}
+  - {id: u30-c21, de: "zurückkehren", pos: verb, forms: "kehrt zurück, ist zurückgekehrt", uz: "qaytmoq", ex_de: "Irgendwann kehre ich nach Usbekistan zurück.", ex_uz: "Qachondir Oʻzbekistonga qaytaman."}
+  - {id: u30-c22, de: "aufgeben", pos: verb, forms: "gibt auf, hat aufgegeben", uz: "taslim boʻlmoq, voz kechmoq", ex_de: "Gib nicht auf!", ex_uz: "Taslim boʻlma!"}
+  - {id: u30-c23, de: "wahrscheinlich", pos: adv, uz: "ehtimol, katta ehtimol bilan", ex_de: "Wahrscheinlich regnet es morgen.", ex_uz: "Ertaga katta ehtimol bilan yomgʻir yogʻadi."}
+  - {id: u30-c24, de: "irgendwann", pos: adv, uz: "qachondir", ex_de: "Irgendwann mache ich eine Weltreise.", ex_uz: "Qachondir dunyo boʻylab sayohat qilaman."}
+  - {id: u30-c25, de: "nächstes Jahr", pos: phrase, uz: "kelasi yil", ex_de: "Nächstes Jahr mache ich den B1-Kurs.", ex_uz: "Kelasi yil B1 kursiga boraman."}
+  - {id: u30-c26, de: "sicher", pos: adj, uz: "ishonchli; aniq, ishonchim komil", ex_de: "Ich bin sicher, dass du es schaffst.", ex_uz: "Uddalashingga ishonchim komil."}
+  - {id: u30-c27, de: "optimistisch", pos: adj, uz: "nekbin, optimist", ex_de: "Ich bin optimistisch.", ex_uz: "Men nekbinman."}
+  - {id: u30-c28, de: "erfolgreich", pos: adj, uz: "muvaffaqiyatli", ex_de: "Du wirst erfolgreich sein.", ex_uz: "Muvaffaqiyatga erishasan."}
+  - {id: u30-c29, de: "selbstbewusst", pos: adj, uz: "oʻziga ishongan", ex_de: "Malika ist jetzt viel selbstbewusster.", ex_uz: "Malika endi oʻziga ancha ishonadi."}
+  - {id: u30-c30, de: "denn", pos: conj, uz: "chunki (feʼl oʻrni oʻzgarmaydi)", ex_de: "Ich lerne Deutsch, denn ich arbeite hier.", ex_uz: "Nemis tilini oʻrganyapman, chunki shu yerda ishlayman.", note: "weil – feʼl oxirida; denn – oddiy tartib."}
+  - {id: u30-c31, de: "sondern", pos: conj, uz: "balki", ex_de: "Nicht Geld ist wichtig, sondern Gesundheit.", ex_uz: "Pul emas, balki sogʻliq muhim.", note: "Inkordan keyin keladi: nicht …, sondern …"}
+  - {id: u30-c32, de: "außerdem", pos: adv, uz: "bundan tashqari", ex_de: "Außerdem möchte ich Auto fahren lernen.", ex_uz: "Bundan tashqari, mashina haydashni oʻrganmoqchiman.", note: "außerdem dan keyin feʼl keladi."}
+  - {id: u30-c33, de: "Ich hoffe, dass …", pos: phrase, uz: "Umid qilamanki, …", ex_de: "Ich hoffe, dass wir uns bald wiedersehen.", ex_uz: "Umid qilamanki, tez orada yana koʻrishamiz."}
+  - {id: u30-c34, de: "Viel Glück!", pos: phrase, uz: "Omad!", ex_de: "Morgen ist die Prüfung? Viel Glück!", ex_uz: "Ertaga imtihonmi? Omad!"}
+  - {id: u30-c35, de: "Ich drücke dir die Daumen!", pos: phrase, uz: "Omad tilayman! (sen uchun qoʻllab turaman)", ex_de: "Du hast morgen ein Vorstellungsgespräch? Ich drücke dir die Daumen!", ex_uz: "Ertaga ishga suhbating bormi? Omad tilayman!", note: "Soʻzma-soʻz: bosh barmogʻimni siqaman."}
+  - {id: u30-c36, de: "Was hast du vor?", pos: phrase, uz: "Nima qilmoqchisan? Rejang nima?", ex_de: "Was hast du nach dem Kurs vor?", ex_uz: "Kursdan keyin nima qilmoqchisan?"}
+  - {id: u30-c37, de: "Das schaffst du!", pos: phrase, uz: "Uddalaysan!", ex_de: "Keine Angst – das schaffst du!", ex_uz: "Qoʻrqma – uddalaysan!"}
+
+extra:
+  - {id: u30-e01, de: "Einbürgerung", pos: noun, article: die, plural: Einbürgerungen, uz: "fuqarolikka qabul qilish", ex_de: "Für die Einbürgerung braucht man B1.", ex_uz: "Fuqarolikka qabul qilish uchun B1 kerak."}
+  - {id: u30-e02, de: "Staatsbürgerschaft", pos: noun, article: die, plural: Staatsbürgerschaften, uz: "fuqarolik", ex_de: "Er hat die deutsche Staatsbürgerschaft.", ex_uz: "Uning Germaniya fuqaroligi bor."}
+  - {id: u30-e03, de: "Weltreise", pos: noun, article: die, plural: Weltreisen, uz: "dunyo boʻylab sayohat", ex_de: "Anna und Tom planen eine Weltreise.", ex_uz: "Anna va Tom dunyo boʻylab sayohatni rejalashtirmoqda."}
+  - {id: u30-e04, de: "Fachkraft", pos: noun, article: die, plural: Fachkräfte, uz: "malakali mutaxassis", ex_de: "Deutschland sucht Fachkräfte.", ex_uz: "Germaniya malakali mutaxassislarni qidirmoqda."}
+  - {id: u30-e05, de: "Aufstieg", pos: noun, article: der, plural: Aufstiege, uz: "lavozimda koʻtarilish", ex_de: "Mit der Weiterbildung ist ein Aufstieg möglich.", ex_uz: "Malaka oshirish bilan lavozimda koʻtarilish mumkin."}
+  - {id: u30-e06, de: "Meisterprüfung", pos: noun, article: die, plural: Meisterprüfungen, uz: "usta (master) imtihoni", ex_de: "Sardor macht die Meisterprüfung.", ex_uz: "Sardor usta imtihonini topshiradi."}
+  - {id: u30-e07, de: "Berufsschule", pos: noun, article: die, plural: Berufsschulen, uz: "kasb-hunar maktabi", ex_de: "Azubis gehen auch in die Berufsschule.", ex_uz: "Shogirdlar kasb-hunar maktabiga ham boradi."}
+  - {id: u30-e08, de: "Facharzt", pos: noun, article: der, plural: Fachärzte, female: Fachärztin, female_plural: Fachärztinnen, uz: "mutaxassis shifokor", ex_de: "Malika wird Fachärztin für Kinder.", ex_uz: "Malika bolalar shifokori boʻladi."}
+  - {id: u30-e09, de: "Sprachniveau", pos: noun, article: das, plural: Sprachniveaus, uz: "til darajasi", ex_de: "Mein Sprachniveau ist jetzt A2.", ex_uz: "Til darajam hozir A2."}
+  - {id: u30-e10, de: "Urkunde", pos: noun, article: die, plural: Urkunden, uz: "guvohnoma, diplom (rasmiy hujjat)", ex_de: "Die Urkunde hängt an der Wand.", ex_uz: "Diplom devorda osigʻliq."}
+  - {id: u30-e11, de: "Eigentumswohnung", pos: noun, article: die, plural: Eigentumswohnungen, uz: "shaxsiy (sotib olingan) kvartira", ex_de: "Irgendwann kaufen wir eine Eigentumswohnung.", ex_uz: "Qachondir oʻz kvartiramizni sotib olamiz."}
+  - {id: u30-e12, de: "Horoskop", pos: noun, article: das, plural: Horoskope, uz: "munajjimlar bashorati", ex_de: "Liest du dein Horoskop?", ex_uz: "Munajjimlar bashoratini oʻqiysanmi?"}
+  - {id: u30-e13, de: "Glückskeks", pos: noun, article: der, plural: Glückskekse, uz: "ichida bashorat yozilgan pechenye", ex_de: "Im Glückskeks steht: Du wirst reich.", ex_uz: "Pechenye ichida yozilgan: boy boʻlasan."}
+  - {id: u30-e14, de: "Prognose", pos: noun, article: die, plural: Prognosen, uz: "bashorat, prognoz", ex_de: "Die Prognose für morgen ist gut.", ex_uz: "Ertangi prognoz yaxshi."}
+  - {id: u30-e15, de: "Bauernhof", pos: noun, article: der, plural: Bauernhöfe, uz: "dehqon xoʻjaligi, ferma", ex_de: "Mit 60 möchte ich auf einem Bauernhof leben.", ex_uz: "60 yoshimda fermada yashamoqchiman."}
+  - {id: u30-e16, de: "Abschlussprüfung", pos: noun, article: die, plural: Abschlussprüfungen, uz: "bitiruv imtihoni", ex_de: "Die Abschlussprüfung ist im Juni.", ex_uz: "Bitiruv imtihoni iyunda."}

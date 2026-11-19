@@ -1,0 +1,228 @@
+unit: 26
+
+intro:
+  uz: >-
+    Bu darsda sport va sogʻlom turmush haqida gapirishni, nimaga qiziqishingizni va nimani
+    kutayotganingizni aytishni oʻrganasiz. Grammatika: predlogli feʼllar (sich freuen auf,
+    träumen von, sich kümmern um) va savol/javob soʻzlari: Worauf? – Darauf.
+
+texts:
+  - id: u26-t1
+    section: texts
+    type: dialog
+    title_de: Worauf freust du dich?
+    title_uz: Nimani intiqlik bilan kutyapsan?
+    situation_uz: Sardor futbol klubida oʻynaydi. Shanba kuni muhim oʻyin bor. Aziz uni koʻchada uchratdi.
+    lines:
+      - {speaker: Aziz, de: "Sardor, du siehst müde aus!", uz: "Sardor, charchagan koʻrinasan!"}
+      - {speaker: Sardor, de: "Ja, ich komme gerade vom Training. Am Samstag haben wir ein wichtiges Spiel. Wir bereiten uns seit zwei Wochen darauf vor.", uz: "Ha, hozirgina mashgʻulotdan kelyapman. Shanba kuni muhim oʻyinimiz bor. Ikki haftadan beri unga tayyorlanyapmiz."}
+      - {speaker: Aziz, de: "Gegen wen spielt ihr?", uz: "Kimga qarshi oʻynaysizlar?"}
+      - {speaker: Sardor, de: "Gegen den FC Lindenau. Ihre Spieler sind sehr stark. Ehrlich gesagt: Ich habe Angst vor dem Spiel.", uz: "„Lindenau“ klubiga qarshi. Ularning oʻyinchilari juda kuchli. Rostini aytsam, oʻyindan qoʻrqyapman."}
+      - {speaker: Aziz, de: "Ach was! Du bist der beste Spieler im Verein.", uz: "Qoʻysang-chi! Sen klubdagi eng yaxshi oʻyinchisan."}
+      - {speaker: Sardor, de: "Der Trainer sagt immer: Konzentriert euch auf den Ball, nicht auf die Fans! Und er achtet auf jeden Fehler.", uz: "Murabbiy doim aytadi: diqqatingizni toʻpga qarating, muxlislarga emas! U har bir xatoga eʼtibor beradi."}
+      - {speaker: Aziz, de: "Und worauf freust du dich am meisten?", uz: "Eng koʻp nimani kutyapsan?"}
+      - {speaker: Sardor, de: "Auf mein Tor! Ich träume von einem Tor in der letzten Minute.", uz: "Golimni! Soʻnggi daqiqada gol urishni orzu qilaman."}
+      - {speaker: Aziz, de: "Wir hoffen alle auf einen Sieg. Ich komme mit Malika und Tom ins Stadion.", uz: "Hammamiz gʻalabaga umid qilyapmiz. Malika va Tom bilan stadionga boraman."}
+      - {speaker: Sardor, de: "Super! Aber Tom hat sich letzte Woche beim Fußball verletzt. Kann er laufen?", uz: "Zoʻr! Lekin Tom oʻtgan hafta futbolda jarohatlangan edi. Yura oladimi?"}
+      - {speaker: Aziz, de: "Ja, es geht schon wieder. Ich freue mich auf Samstag! Gewinnt ihr?", uz: "Ha, yana yaxshi. Shanbani intiqlik bilan kutyapman! Yutasizlarmi?"}
+      - {speaker: Sardor, de: "Wir gewinnen bestimmt – wenn ihr laut seid!", uz: "Albatta yutamiz – agar sizlar baland ovozda qoʻllab-quvvatlasangiz!"}
+    glossary:
+      - {de: "Du siehst müde aus.", uz: "Charchagan koʻrinasan."}
+      - {de: "gerade", uz: "hozirgina"}
+      - {de: "gegen wen?", uz: "kimga qarshi?"}
+      - {de: "stark", uz: "kuchli"}
+      - {de: "ehrlich gesagt", uz: "rostini aytsam"}
+      - {de: "Ach was!", uz: "Qoʻysang-chi!"}
+      - {de: "der beste Spieler", uz: "eng yaxshi oʻyinchi"}
+      - {de: "der Sieg", uz: "gʻalaba"}
+
+  - id: u26-t2
+    section: texts
+    type: dialog
+    title_de: Im Fitnessstudio
+    title_uz: Fitnes zalida
+    situation_uz: Malika fitnes zaliga yozildi. U yerda Annani uchratib qoldi.
+    lines:
+      - {speaker: Anna, de: "Malika! Was machst du denn hier?", uz: "Malika! Bu yerda nima qilyapsan?"}
+      - {speaker: Malika, de: "Als Ärztin sage ich immer: Bewegen Sie sich mehr! Jetzt bewege ich mich auch.", uz: "Shifokor sifatida doim aytaman: koʻproq harakat qiling! Endi oʻzim ham harakat qilyapman."}
+      - {speaker: Anna, de: "Super! Und wie ist es?", uz: "Zoʻr! Xoʻsh, qalay?"}
+      - {speaker: Malika, de: "Am Anfang war es schwer, aber ich gewöhne mich langsam daran. Nur meine Muskeln tun weh!", uz: "Boshida qiyin edi, lekin asta-sekin koʻnikyapman. Faqat muskullarim ogʻriyapti!"}
+      - {speaker: Anna, de: "Das ist normal. Ich trainiere dreimal pro Woche, und am Sonntag gehe ich ins Schwimmbad.", uz: "Bu tabiiy. Men haftasiga uch marta shugʻullanaman, yakshanba kuni esa basseynga boraman."}
+      - {speaker: Malika, de: "Du bist so sportlich! Woher hast du so viel Kraft?", uz: "Sen juda sportchisan! Shuncha kuchni qayerdan olasan?"}
+      - {speaker: Anna, de: "Vor zwei Jahren war ich gar nicht fit. Ich habe geraucht und war nie aktiv. Dann habe ich mit dem Rauchen aufgehört.", uz: "Ikki yil oldin umuman chiniqqan emas edim. Chekardim va hech harakat qilmasdim. Keyin chekishni tashladim."}
+      - {speaker: Malika, de: "Toll! Und woran denkst du, wenn du keine Lust hast?", uz: "Ajoyib! Xohishing boʻlmaganda nimani oʻylaysan?"}
+      - {speaker: Anna, de: "Daran, dass ich mich um meine Gesundheit kümmern muss.", uz: "Sogʻligʻimga gʻamxoʻrlik qilishim kerakligini."}
+      - {speaker: Malika, de: "Und wofür trainierst du gerade?", uz: "Hozir nimaga tayyorlanyapsan?"}
+      - {speaker: Anna, de: "Für einen Lauf im Mai – zehn Kilometer! Dafür trainiere ich jeden Tag. Komm doch am Mittwoch zum Yoga in die Sporthalle!", uz: "Maydagi yugurish musobaqasiga – oʻn kilometr! Buning uchun har kuni mashq qilaman. Chorshanba kuni sport zaliga yogaga kel!"}
+    glossary:
+      - {de: "Woher hast du …?", uz: "…ni qayerdan olasan?"}
+      - {de: "gar nicht", uz: "umuman … emas"}
+      - {de: "rauchen", uz: "chekmoq"}
+      - {de: "das Rauchen", uz: "chekish"}
+      - {de: "der Lauf", uz: "yugurish (musobaqasi)"}
+
+  - id: u26-t3
+    section: texts
+    type: reading
+    title_de: Sport im Verein
+    title_uz: Klubda sport
+    situation_uz: Leyptsig shahar gazetasidagi sport klublari eʼlonlari.
+    body:
+      - {de: "A) SV Lindenau – Fußball für alle! Wir suchen Spieler ab 18 Jahren für unsere zweite Mannschaft. Training: Dienstag und Donnerstag um 19 Uhr. Der Mitgliedsbeitrag ist 15 Euro im Monat.", uz: "A) „Lindenau“ – hamma uchun futbol! Ikkinchi jamoamiz uchun 18 yoshdan katta oʻyinchilar qidiryapmiz. Mashgʻulot: seshanba va payshanba soat 19 da. Aʼzolik badali oyiga 15 yevro."}
+      - {de: "B) Schwimmverein Delfin: Kurse für Kinder und Erwachsene. Haben Sie Angst vor dem Wasser? Wir helfen Ihnen! Im Juli gibt es einen Wettkampf für alle Mitglieder.", uz: "B) „Delfin“ suzish klubi: bolalar va kattalar uchun kurslar. Suvdan qoʻrqasizmi? Biz yordam beramiz! Iyulda barcha aʼzolar uchun musobaqa boʻladi."}
+      - {de: "C) Yoga im Park – kostenlos! Jeden Samstag um 9 Uhr. Sie müssen kein Mitglied werden, kommen Sie einfach! Bitte bringen Sie eine Matte mit.", uz: "C) Parkda yoga – bepul! Har shanba soat 9 da. Aʼzo boʻlishingiz shart emas, shunchaki keling! Iltimos, gilamcha olib keling."}
+      - {de: "D) TuS Leipzig: Gymnastik und Tischtennis für Menschen ab 60. Und nach dem Sport? Kaffee und Kuchen! Worüber sprechen unsere Mitglieder dann? Über alles! Frau Krause (78) sagt: „Ich erinnere mich gern an meine erste Stunde. Ich bedanke mich bei allen für die schöne Zeit!“", uz: "D) „TuS Leipzig“: 60 yoshdan oshganlar uchun gimnastika va stol tennisi. Sportdan keyin-chi? Qahva va pirog! Aʼzolarimiz nima haqida gaplashadi? Hamma narsa haqida! Frau Krause (78 yosh) aytadi: „Birinchi darsimni maroq bilan eslayman. Bu yoqimli vaqt uchun hammaga rahmat!“"}
+    glossary:
+      - {de: "Erwachsene", uz: "kattalar"}
+      - {de: "kostenlos", uz: "bepul"}
+      - {de: "die Matte", uz: "gilamcha (sport uchun)"}
+      - {de: "Menschen ab 60", uz: "60 yoshdan oshgan odamlar"}
+
+  - id: u26-t4
+    section: extra
+    type: reading
+    title_de: Sport in Usbekistan
+    title_uz: Oʻzbekistonda sport
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "In Usbekistan ist Fußball sehr beliebt. 2026 hat Usbekistan zum ersten Mal bei der Weltmeisterschaft gespielt. Die Fans waren sehr stolz!", uz: "Oʻzbekistonda futbol juda mashhur. 2026-yilda Oʻzbekiston birinchi marta jahon chempionatida oʻynadi. Muxlislar juda faxrlanishdi!"}
+      - {de: "Auch Boxen ist sehr beliebt. Usbekische Boxer haben schon viele Medaillen gewonnen.", uz: "Boks ham juda mashhur. Oʻzbek bokschilari allaqachon koʻp medal yutishgan."}
+      - {de: "Und Kurasch? Das ist ein Kampfsport aus Usbekistan. Heute macht man ihn in vielen Ländern. Vielleicht gibt es bald einen neuen Rekord bei den Kindern: Immer mehr Kinder trainieren Kurasch!", uz: "Kurash-chi? Bu – Oʻzbekistondan chiqqan yakkakurash turi. Bugun u koʻp mamlakatlarda bor. Balki tez orada bolalar orasida yangi rekord boʻlar: kurash bilan shugʻullanadigan bolalar tobora koʻpaymoqda!"}
+    glossary:
+      - {de: "beliebt", uz: "mashhur, sevimli"}
+      - {de: "zum ersten Mal", uz: "birinchi marta"}
+      - {de: "stolz", uz: "faxrlangan"}
+      - {de: "usbekische Boxer", uz: "oʻzbek bokschilari"}
+      - {de: "immer mehr", uz: "tobora koʻproq"}
+
+  - id: u26-t5
+    section: extra
+    type: dialog
+    title_de: Nach dem Spiel
+    title_uz: Oʻyindan keyin
+    situation_uz: Qoʻshimcha dialog. Shanba kungi oʻyin tugadi.
+    lines:
+      - {speaker: Tom, de: "Und? Wie ist es ausgegangen? Wir mussten in der Halbzeit gehen.", uz: "Xoʻsh? Qanday tugadi? Biz tanaffusda ketishimizga toʻgʻri keldi."}
+      - {speaker: Sardor, de: "Unentschieden, 2:2. Und der Schiedsrichter hat mein drittes Tor nicht gegeben!", uz: "Durang, 2:2. Hakam esa uchinchi golimni hisoblamadi!"}
+      - {speaker: Tom, de: "Oh nein! Aber zwei Tore – toll! Bleibt ihr in der Liga?", uz: "Voy! Lekin ikkita gol – zoʻr! Ligada qolasizlarmi?"}
+      - {speaker: Sardor, de: "Ja. Aber jetzt habe ich Muskelkater, und meine Turnschuhe sind kaputt. Den Pokal gewinnen wir nächstes Jahr!", uz: "Ha. Lekin endi muskullarim zirqirayapti, krossovkalarim ham yirtildi. Kubokni kelasi yili yutamiz!"}
+    glossary:
+      - {de: "Wie ist es ausgegangen?", uz: "Qanday tugadi?"}
+      - {de: "ein Tor geben", uz: "golni hisoblamoq (hakam)"}
+
+grammar:
+  - title_uz: "Predlogli feʼllar"
+    explanation_uz: >-
+      Koʻp feʼllar maʼlum bir predlog bilan keladi. Predlog va kelishikni feʼl bilan birga
+      yodlang! auf, über, an – koʻpincha Akkusativ bilan; von, mit, vor, bei – doim Dativ bilan.
+    table:
+      header: [feʼl + predlog, kelishik, misol]
+      rows:
+        - [sich freuen auf, Akk., Ich freue mich auf das Spiel.]
+        - [sich vorbereiten auf, Akk., Wir bereiten uns auf das Spiel vor.]
+        - [warten auf, Akk., Ich warte auf den Bus.]
+        - [sich interessieren für, Akk., Ich interessiere mich für Sport.]
+        - [sich kümmern um, Akk., Sie kümmert sich um ihre Gesundheit.]
+        - [denken an / sich erinnern an, Akk., Ich denke an dich.]
+        - [sprechen über, Akk., Wir sprechen über das Training.]
+        - [träumen von, Dat., Er träumt von einem Tor.]
+        - [aufhören mit, Dat., Sie hat mit dem Rauchen aufgehört.]
+        - [Angst haben vor, Dat., Ich habe Angst vor dem Wasser.]
+  - title_uz: "Worauf? – Darauf."
+    explanation_uz: >-
+      Narsa haqida soʻrasak: wo + predlog (unli harf bilan boshlansa: wor-): wofür, womit,
+      worauf, woran, worüber. Javobda yoki takrorlamaslik uchun: da(r) + predlog: dafür, damit,
+      darauf, daran, darüber. Odam haqida esa: Auf wen wartest du? – Auf ihn.
+    table:
+      header: [predlog, savol (narsa), javob, savol (odam)]
+      rows:
+        - [auf, "worauf?", darauf, "auf wen?"]
+        - [für, "wofür?", dafür, "für wen?"]
+        - [an, "woran?", daran, "an wen?"]
+        - [über, "worüber?", darüber, "über wen?"]
+        - [mit, "womit?", damit, "mit wem?"]
+        - [von, "wovon?", davon, "von wem?"]
+
+exercises:
+  - id: u26-x1
+    text: u26-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Sardor bereitet sich auf ein wichtiges Spiel vor.", answer: true}
+      - {de: "Sardor hat keine Angst vor dem Spiel.", answer: false}
+      - {de: "Sardor träumt von einem Tor.", answer: true}
+      - {de: "Tom kann nicht ins Stadion kommen.", answer: false}
+
+  - id: u26-x2
+    text: u26-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Was tut Malika weh?", options: [die Muskeln, der Kopf, der Rücken], answer: die Muskeln}
+      - {de: "Womit hat Anna aufgehört?", options: [mit dem Rauchen, mit dem Schwimmen, mit dem Yoga], answer: mit dem Rauchen}
+      - {de: "Wofür trainiert Anna?", options: [für einen Lauf, für ein Fußballspiel, für eine Prüfung], answer: für einen Lauf}
+
+  - id: u26-x3
+    type: gap
+    instruction_uz: "Predlogni yozing: auf, für, um, an, von, mit."
+    items:
+      - {de: "Ich freue mich ___ das Wochenende.", answer: auf}
+      - {de: "Interessierst du dich ___ Fußball?", answer: für}
+      - {de: "Malika kümmert sich ___ ihre Gesundheit.", answer: um}
+      - {de: "Ich denke oft ___ meine Familie.", answer: an}
+      - {de: "Sardor träumt ___ einem Pokal.", answer: von}
+      - {de: "Anna hat ___ dem Rauchen aufgehört.", answer: mit}
+
+  - id: u26-x4
+    type: choice
+    instruction_uz: "Toʻgʻri soʻzni tanlang."
+    items:
+      - {de: "___ wartest du? – Auf den Bus.", options: [Worauf, Auf wen], answer: Worauf}
+      - {de: "___ wartest du? – Auf Anna.", options: [Auf wen, Worauf], answer: Auf wen}
+      - {de: "Freust du dich auf die Ferien? – Ja, ich freue mich sehr ___.", options: [darauf, auf sie], answer: darauf}
+      - {de: "___ sprecht ihr? – Über das Spiel.", options: [Worüber, Über wen], answer: Worüber}
+
+  - id: u26-x5
+    type: match
+    instruction_uz: "Feʼl va predlogni moslang."
+    pairs:
+      - {left: sich vorbereiten, right: auf + Akk.}
+      - {left: träumen, right: von + Dat.}
+      - {left: sich kümmern, right: um + Akk.}
+      - {left: sich erinnern, right: an + Akk.}
+      - {left: sich bedanken, right: für + Akk.}
+
+  - id: u26-x6
+    section: telc
+    type: match
+    text: u26-t3
+    instruction_uz: >-
+      telc Lesen (A2). Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A–D) toʻgʻri keladi?
+    pairs:
+      - {left: "Herr Braun ist 65 und möchte nach dem Sport Leute treffen.", right: D}
+      - {left: "Laylo möchte Sport machen, aber sie hat wenig Geld.", right: C}
+      - {left: "Paul kann nicht schwimmen und möchte es lernen.", right: B}
+      - {left: "Tom möchte am Abend in einer Mannschaft spielen.", right: A}
+
+  - id: u26-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen (A2). Sport haqida gapiring: nimaga qiziqasiz, nimadan qoʻrqasiz, nimani
+      kutyapsiz. Predlogli feʼllardan foydalaning.
+    cues: ["Wofür interessierst du dich?", "Wie oft trainierst du?", "Wovon träumst du?", "Worauf freust du dich?"]
+    model_de: "Ich interessiere mich für Fußball und Schwimmen. Ich trainiere zweimal pro Woche im Verein. Ich träume von einer Reise zur Weltmeisterschaft. Im Moment freue ich mich auf den Sommer, denn dann kann ich jeden Tag im See schwimmen."
+    model_uz: "Futbol va suzishga qiziqaman. Haftasiga ikki marta klubda mashq qilaman. Jahon chempionatiga borishni orzu qilaman. Hozir yozni intiqlik bilan kutyapman, chunki unda har kuni koʻlda suzishim mumkin."
+    glossary:
+      - {de: "denn", uz: "chunki (feʼl oʻrnini oʻzgartirmaydi)"}
+
+  - id: u26-x8
+    text: u26-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Usbekistan hat 2026 bei der Weltmeisterschaft gespielt.", answer: true}
+      - {de: "Kurasch kommt aus Deutschland.", answer: false}
+      - {de: "Immer mehr Kinder machen Kurasch.", answer: true}

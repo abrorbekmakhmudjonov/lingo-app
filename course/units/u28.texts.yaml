@@ -1,0 +1,224 @@
+unit: 28
+
+intro:
+  uz: >-
+    Bu darsda idora, bank va pochtada murojaat qilishni va blanka toʻldirishni oʻrganasiz.
+    Grammatika: nisbiy ergash gaplar – otni aniqlab beruvchi gaplar: das Formular, das Sie
+    ausfüllen müssen. Nisbiy olmosh (der, die, das, den) ergash gap boshida, feʼl esa oxirida.
+
+texts:
+  - id: u28-t1
+    section: texts
+    type: dialog
+    title_de: In der Ausländerbehörde
+    title_uz: Migratsiya idorasida
+    situation_uz: Malikaning yashash ruxsatnomasi muddati tugayapti. U migratsiya idorasiga keldi.
+    lines:
+      - {speaker: Malika, de: "Guten Morgen. Ist das hier die Ausländerbehörde?", uz: "Xayrli tong. Migratsiya idorasi shu yerdami?"}
+      - {speaker: Mitarbeiterin, de: "Ja. Bitte ziehen Sie eine Nummer und warten Sie dort.", uz: "Ha. Iltimos, navbat raqamini oling va ana u yerda kuting."}
+      - {speaker: Sachbearbeiterin, de: "(Später) Wartenummer 47, bitte! … Guten Tag. Was kann ich für Sie tun?", uz: "(Keyinroq) 47-raqam, marhamat! … Xayrli kun. Sizga qanday yordam bera olaman?"}
+      - {speaker: Malika, de: "Ich möchte meinen Aufenthaltstitel verlängern. Er ist nur noch bis Januar gültig.", uz: "Yashash ruxsatnomamni uzaytirmoqchiman. U faqat yanvargacha amal qiladi."}
+      - {speaker: Sachbearbeiterin, de: "Haben Sie den Antrag dabei? Das ist das Formular, das wir Ihnen geschickt haben.", uz: "Arizangiz yoningizdami? Bu – biz sizga yuborgan blanka."}
+      - {speaker: Malika, de: "Ja, hier. Ich habe alles ausgefüllt. Nur bei „Familienstand“ war ich nicht sicher.", uz: "Ha, mana. Hammasini toʻldirdim. Faqat „Oilaviy holat“da ikkilandim."}
+      - {speaker: Sachbearbeiterin, de: "Sind Sie verheiratet? – Nein? Dann schreiben Sie „ledig“. Und hier fehlt noch Ihre Unterschrift.", uz: "Turmush qurganmisiz? – Yoʻqmi? Unda „ledig“ deb yozing. Bu yerda esa imzongiz yetishmayapti."}
+      - {speaker: Malika, de: "Oh, Entschuldigung … So.", uz: "Voy, kechirasiz … Mana."}
+      - {speaker: Sachbearbeiterin, de: "Ich brauche noch eine Bescheinigung von Ihrem Arbeitgeber. Das ist ein Papier, das zeigt: Sie arbeiten als Ärztin.", uz: "Yana ish beruvchingizdan maʼlumotnoma kerak. Bu – siz shifokor boʻlib ishlayotganingizni koʻrsatadigan qogʻoz."}
+      - {speaker: Malika, de: "Hier ist sie. Und eine Kopie von meinem Pass.", uz: "Mana u. Pasportimning nusxasi ham."}
+      - {speaker: Sachbearbeiterin, de: "Sehr gut. Die Gebühr ist 100 Euro. Sie bezahlen an dem Automaten, der dort an der Wand steht.", uz: "Juda yaxshi. Yigʻim 100 yevro. Ana u devordagi avtomatda toʻlaysiz."}
+      - {speaker: Malika, de: "Und wann bekomme ich die Karte?", uz: "Kartani qachon olaman?"}
+      - {speaker: Sachbearbeiterin, de: "In ungefähr sechs Wochen. Wir schicken Ihnen einen Brief. Den Brief, den Sie bekommen, bringen Sie bitte mit. Die Karte holen Sie persönlich ab.", uz: "Taxminan olti haftadan keyin. Sizga xat yuboramiz. Oladigan xatingizni iltimos olib keling. Kartani shaxsan kelib olasiz."}
+      - {speaker: Malika, de: "Danke! Ich hätte eine Frage: Ich bin umgezogen. Sind Sie auch für die Anmeldung zuständig?", uz: "Rahmat! Bir savolim bor edi: men boshqa uyga koʻchdim. Roʻyxatdan oʻtish uchun ham sizlar masʼulmisiz?"}
+      - {speaker: Sachbearbeiterin, de: "Nein, dafür ist das Bürgeramt zuständig. Das ist das Amt, das im Rathaus ist.", uz: "Yoʻq, buning uchun fuqarolarga xizmat markazi masʼul. Bu – hokimiyat binosidagi idora."}
+    glossary:
+      - {de: "nur noch bis Januar", uz: "faqat yanvargacha"}
+      - {de: "Ich war nicht sicher.", uz: "Ishonchim komil emas edi."}
+      - {de: "fehlen", uz: "yetishmaslik"}
+      - {de: "der Automat", uz: "avtomat"}
+      - {de: "die Anmeldung", uz: "roʻyxatdan oʻtish (yashash joyi boʻyicha)"}
+
+  - id: u28-t2
+    section: texts
+    type: dialog
+    title_de: Auf der Post
+    title_uz: Pochtada
+    situation_uz: Aziz Toshkentdagi oilasiga xat va kichik posilka yubormoqchi.
+    lines:
+      - {speaker: Aziz, de: "Guten Tag. Ich möchte diesen Brief als Einschreiben schicken. Er geht nach Usbekistan.", uz: "Xayrli kun. Bu xatni buyurtma xat qilib yubormoqchiman. U Oʻzbekistonga ketadi."}
+      - {speaker: Mitarbeiterin, de: "Gern. Haben Sie den Absender auf den Umschlag geschrieben?", uz: "Mamnuniyat bilan. Konvertga joʻnatuvchini yozdingizmi?"}
+      - {speaker: Aziz, de: "Ja, oben links. Die Empfängerin ist meine Mutter, die in Taschkent wohnt.", uz: "Ha, chap tomonda yuqorida. Qabul qiluvchi – Toshkentda yashaydigan onam."}
+      - {speaker: Mitarbeiterin, de: "Gut. Mit Einschreiben kostet das 7,35 Euro. Noch etwas?", uz: "Yaxshi. Buyurtma xat bilan 7,35 yevro. Yana nimadir kerakmi?"}
+      - {speaker: Aziz, de: "Ja, das Päckchen hier. Darin ist ein Schal, den ich für meine Oma gekauft habe.", uz: "Ha, mana bu kichik posilka. Ichida buvim uchun olgan sharfim bor."}
+      - {speaker: Mitarbeiterin, de: "Für Päckchen ins Ausland brauchen Sie eine Zollerklärung. Das ist das grüne Formular, das dort liegt.", uz: "Chet elga posilka uchun bojxona deklaratsiyasi kerak. Bu – ana u yerda turgan yashil blanka."}
+      - {speaker: Aziz, de: "Und wo bekomme ich Briefmarken für Postkarten?", uz: "Otkritkalar uchun markani qayerdan olsam boʻladi?"}
+      - {speaker: Mitarbeiterin, de: "Hier bei mir oder am Automaten, der draußen steht.", uz: "Shu yerda, mendan, yoki tashqaridagi avtomatdan."}
+      - {speaker: Aziz, de: "Danke. Und die Postkarten – kann ich die hier abgeben?", uz: "Rahmat. Otkritkalarni shu yerga topshirsam boʻladimi?"}
+      - {speaker: Mitarbeiterin, de: "Ja, oder Sie werfen sie in den Briefkasten ein, der direkt vor der Tür steht.", uz: "Ha, yoki eshik oldidagi pochta qutisiga tashlab qoʻyishingiz mumkin."}
+    glossary:
+      - {de: "der Umschlag", uz: "konvert"}
+      - {de: "oben links", uz: "chap tomonda yuqorida"}
+      - {de: "darin", uz: "ichida"}
+      - {de: "die Zollerklärung", uz: "bojxona deklaratsiyasi"}
+
+  - id: u28-t3
+    section: texts
+    type: reading
+    title_de: Neu in Leipzig? Ämter und Banken
+    title_uz: Leyptsigda yangimisiz? Idoralar va banklar
+    situation_uz: Shahar hokimiyatining yangi kelganlar uchun risolasi.
+    body:
+      - {de: "Das Bürgeramt ist die Behörde, die Ihre Adresse registriert. Nach dem Umzug haben Sie zwei Wochen Zeit für die Anmeldung.", uz: "Fuqarolarga xizmat markazi – manzilingizni roʻyxatga oladigan idora. Koʻchib oʻtgandan keyin roʻyxatdan oʻtish uchun ikki hafta vaqtingiz bor."}
+      - {de: "Bei vielen Ämtern brauchen Sie einen Termin, den Sie online buchen. Ein Sachbearbeiter oder eine Sachbearbeiterin hilft Ihnen. Im Formular schreiben Sie Ihr Geburtsdatum so: 21.03.1998.", uz: "Koʻp idoralarda onlayn bron qilinadigan qabul vaqti kerak. Sizga idora xodimi yordam beradi. Blankada tugʻilgan sanangizni shunday yozasiz: 21.03.1998."}
+      - {de: "Sie brauchen ein Konto, denn Ihr Arbeitgeber überweist das Gehalt. Ein Konto eröffnen Sie bei einer Bank. Bringen Sie einen Pass mit, der noch gültig ist.", uz: "Sizga bank hisobi kerak, chunki ish beruvchi maoshni oʻtkazib beradi. Hisobni bankda ochasiz. Hali amal qiladigan pasportingizni olib keling."}
+      - {de: "Bargeld bekommen Sie am Geldautomaten. Dort können Sie mit Ihrer Karte Geld abheben. Eine Überweisung machen Sie online.", uz: "Naqd pulni bankomatdan olasiz. U yerda kartangiz bilan pul yechib olishingiz mumkin. Pul oʻtkazmasini internet orqali qilasiz."}
+      - {de: "Sie haben Kinder? Dann können Sie Kindergeld beantragen. Dafür ist die Familienkasse zuständig.", uz: "Farzandlaringiz bormi? Unda bolalar nafaqasiga ariza berishingiz mumkin. Buning uchun oilaviy nafaqalar kassasi masʼul."}
+    glossary:
+      - {de: "registrieren", uz: "roʻyxatga olmoq"}
+      - {de: "denn", uz: "chunki (feʼl oʻrnini oʻzgartirmaydi)"}
+      - {de: "das Bargeld", uz: "naqd pul"}
+      - {de: "die Familienkasse", uz: "oilaviy nafaqalar kassasi"}
+
+  - id: u28-t4
+    section: extra
+    type: reading
+    title_de: Tipps von Dilnoza, die Dolmetscherin ist
+    title_uz: Tarjimon Dilnozadan maslahatlar
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Dilnoza idoralarda tarjimonlik qiladi.
+    body:
+      - {de: "Ich bin Dolmetscherin für Usbekisch und Russisch. Viele Menschen, die neu in Deutschland sind, haben Angst vor den Ämtern. Mein Tipp: Bringen Sie immer alle Papiere mit – auch ein Passfoto und eine Meldebescheinigung.", uz: "Men oʻzbek va rus tillari tarjimoniman. Germaniyaga yangi kelgan koʻp odamlar idoralardan qoʻrqadi. Maslahatim: doim barcha hujjatlarni olib keling – hujjat uchun surat va roʻyxatdan oʻtganlik maʼlumotnomasini ham."}
+      - {de: "Für Zeugnisse aus Usbekistan brauchen Sie oft eine Beglaubigung und eine Übersetzung. Die Bearbeitungszeit ist manchmal lang. Haben Sie Geduld!", uz: "Oʻzbekistondan kelgan shahodatnomalar uchun koʻpincha notarial tasdiq va tarjima kerak. Koʻrib chiqish muddati baʼzan uzoq. Sabrli boʻling!"}
+      - {de: "Wichtige Nummern: Ihre Steuernummer braucht der Arbeitgeber. Das Jobcenter hilft, wenn Sie Arbeit suchen. Und für Ihren Wohnsitz bezahlen Sie den Rundfunkbeitrag – auch ohne Fernseher!", uz: "Muhim raqamlar: soliq raqamingiz ish beruvchiga kerak. Ish qidirsangiz, bandlik markazi yordam beradi. Doimiy yashash joyingiz uchun esa radio-televideniye toʻlovini toʻlaysiz – televizoringiz boʻlmasa ham!"}
+    glossary:
+      - {de: "die Übersetzung", uz: "tarjima"}
+
+  - id: u28-t5
+    section: extra
+    type: dialog
+    title_de: Die neue Karte
+    title_uz: Yangi karta
+    situation_uz: Qoʻshimcha dialog. Aziz bankda.
+    lines:
+      - {speaker: Bankberater, de: "Herr Karimov, hier ist Ihre Girokarte. Die PIN kommt in ein paar Tagen per Post.", uz: "Janob Karimov, mana bank kartangiz. PIN-kod bir necha kundan keyin pochta orqali keladi."}
+      - {speaker: Aziz, de: "Danke. Und wo sehe ich den Kontoauszug?", uz: "Rahmat. Hisobdan koʻchirmani qayerda koʻraman?"}
+      - {speaker: Bankberater, de: "Online, in der App. Oder am Automaten, der im Eingang steht.", uz: "Internetda, ilovada. Yoki kirish joyidagi avtomatda."}
+      - {speaker: Aziz, de: "Super. Ach, und mein Paket vom Zoll – das liegt jetzt in der Packstation. Wissen Sie, wo die ist?", uz: "Zoʻr. Aytgancha, bojxonadan kelgan posilkam endi posilka avtomatida. Uning qayerdaligini bilasizmi?"}
+      - {speaker: Bankberater, de: "Direkt neben dem Supermarkt, gegenüber der Bank.", uz: "Supermarketning yonida, bankning qarshisida."}
+    glossary:
+      - {de: "in ein paar Tagen", uz: "bir necha kundan keyin"}
+      - {de: "der Eingang", uz: "kirish joyi"}
+
+grammar:
+  - title_uz: "Nisbiy ergash gaplar (Relativsätze)"
+    explanation_uz: >-
+      Nisbiy gap otni aniqlaydi va undan keyin, vergul bilan keladi. Nisbiy olmosh otning
+      jinsi va sonini oladi: der Automat, der …; die Mutter, die …; das Formular, das … .
+      Kelishik esa nisbiy gapdagi vazifasiga bogʻliq: ega boʻlsa – Nominativ, toʻldiruvchi
+      boʻlsa – Akkusativ. Faqat erkak jinsida farq bor: der → den. Feʼl gap oxirida.
+    table:
+      header: ["", "Nominativ (ega)", "Akkusativ (toʻldiruvchi)"]
+      rows:
+        - [der (m), "der Automat, der dort steht", "der Schal, den ich gekauft habe"]
+        - [die (f), "meine Mutter, die in Taschkent wohnt", "die Karte, die Sie bekommen"]
+        - [das (n), "das Formular, das dort liegt", "das Formular, das Sie ausfüllen"]
+        - [die (koʻplik), "die Briefe, die hier liegen", "die Papiere, die Sie mitbringen"]
+  - title_uz: "Ikki gapdan bitta gap"
+    explanation_uz: >-
+      Ikkita gapni nisbiy olmosh bilan birlashtirish mumkin. Ikkinchi gapdagi olmosh (er, ihn,
+      sie, es) nisbiy olmoshga aylanadi va gap boshiga oʻtadi, feʼl esa oxiriga.
+    table:
+      header: [ikki gap, bitta gap]
+      rows:
+        - ["Das ist der Automat. Er steht an der Wand.", "Das ist der Automat, der an der Wand steht."]
+        - ["Das ist der Schal. Ich habe ihn gekauft.", "Das ist der Schal, den ich gekauft habe."]
+        - ["Hier ist das Formular. Sie müssen es ausfüllen.", "Hier ist das Formular, das Sie ausfüllen müssen."]
+
+exercises:
+  - id: u28-x1
+    text: u28-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Malikas Aufenthaltstitel ist noch bis Januar gültig.", answer: true}
+      - {de: "Malika hat das Formular nicht ausgefüllt.", answer: false}
+      - {de: "Die Gebühr ist 100 Euro.", answer: true}
+      - {de: "Die Ausländerbehörde ist auch für die Anmeldung zuständig.", answer: false}
+
+  - id: u28-x2
+    text: u28-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Wer ist die Empfängerin?", options: [Azizs Mutter, Azizs Oma, Malika], answer: Azizs Mutter}
+      - {de: "Was ist im Päckchen?", options: [ein Schal, ein Buch, Briefmarken], answer: ein Schal}
+      - {de: "Was braucht Aziz für das Päckchen?", options: [eine Zollerklärung, eine Briefmarke, einen Pass], answer: eine Zollerklärung}
+
+  - id: u28-x3
+    type: gap
+    instruction_uz: "Nisbiy olmoshni yozing: der, die, das, den."
+    items:
+      - {de: "Das ist der Automat, ___ an der Wand steht.", answer: der}
+      - {de: "Das ist der Schal, ___ ich gekauft habe.", answer: den}
+      - {de: "Hier ist das Formular, ___ Sie ausfüllen müssen.", answer: das}
+      - {de: "Meine Mutter, ___ in Taschkent wohnt, bekommt den Brief.", answer: die}
+      - {de: "Das sind die Papiere, ___ Sie mitbringen müssen.", answer: die}
+      - {de: "Der Brief, ___ Sie bekommen, ist wichtig.", answer: den}
+
+  - id: u28-x4
+    type: order
+    instruction_uz: "Nisbiy gapni toʻgʻri tartibda yozing."
+    items:
+      - {words: [der, steht, draußen], answer: "der draußen steht"}
+      - {words: [den, gekauft, ich, habe], answer: "den ich gekauft habe"}
+      - {words: [das, ausfüllen, Sie, müssen], answer: "das Sie ausfüllen müssen"}
+
+  - id: u28-x5
+    type: match
+    instruction_uz: "Qayerda nima qilinadi? Moslang."
+    pairs:
+      - {left: Bürgeramt, right: die Adresse anmelden}
+      - {left: Ausländerbehörde, right: den Aufenthaltstitel verlängern}
+      - {left: Bank, right: ein Konto eröffnen}
+      - {left: Post, right: ein Päckchen schicken}
+      - {left: Geldautomat, right: Geld abheben}
+
+  - id: u28-x6
+    section: telc
+    type: form
+    instruction_uz: >-
+      telc Schreiben, 1-qism (A2). Matnni oʻqing va bankdagi anketani toʻldiring.
+    source_de: >-
+      Sardor Tursunov möchte bei der Stadtbank in Leipzig ein Konto eröffnen. Er ist am
+      5. Mai 2006 in Samarkand geboren und ist ledig. Seit einem Jahr wohnt er in der
+      Karl-Liebknecht-Straße 24, 04107 Leipzig. Er arbeitet als Mechaniker bei der Firma
+      Autoteile Sachsen. Sein Handy hat die Nummer 0176 4458 2391.
+    glossary:
+      - {de: "geboren", uz: "tugʻilgan"}
+    fields:
+      - {label: Familienname, value: Tursunov, given: true}
+      - {label: Vorname, value: Sardor, given: true}
+      - {label: Geburtsdatum, value: "05.05.2006"}
+      - {label: Geburtsort, value: Samarkand}
+      - {label: Familienstand, value: ledig}
+      - {label: "Straße, Hausnummer", value: Karl-Liebknecht-Straße 24}
+      - {label: "PLZ, Wohnort", value: "04107 Leipzig"}
+      - {label: Beruf, value: Mechaniker}
+      - {label: Telefon, value: "0176 4458 2391"}
+
+  - id: u28-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      telc Sprechen (A2). Rolli oʻyin: siz idoradasiz, sherigingiz – xodim. Nima kerakligini
+      ayting, savol bering (Wo bekomme ich …? Wer ist zuständig?).
+    cues: ["Was möchten Sie? (Anmeldung, Konto, Visum …)", "Welche Papiere?", "Gebühr?", "Wann fertig?"]
+    model_de: "Guten Tag, ich hätte eine Frage. Ich möchte meine neue Adresse anmelden. Wer ist dafür zuständig? – Das sind wir. Haben Sie den Mietvertrag und Ihren Pass dabei? – Ja, hier. Wo bekomme ich das Formular? – Das Formular, das Sie brauchen, liegt dort. – Muss ich etwas bezahlen? – Nein, die Anmeldung ist kostenlos."
+    model_uz: "Xayrli kun, bir savolim bor edi. Yangi manzilimni roʻyxatdan oʻtkazmoqchiman. Buning uchun kim masʼul? – Biz. Ijara shartnomasi va pasportingiz yoningizdami? – Ha, mana. Blankani qayerdan olsam boʻladi? – Sizga kerakli blanka ana u yerda. – Biror narsa toʻlashim kerakmi? – Yoʻq, roʻyxatdan oʻtish bepul."
+
+  - id: u28-x8
+    text: u28-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Man sollte immer alle Papiere mitbringen.", answer: true}
+      - {de: "Für Zeugnisse braucht man keine Übersetzung.", answer: false}
+      - {de: "Den Rundfunkbeitrag bezahlt man nur mit Fernseher.", answer: false}

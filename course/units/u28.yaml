@@ -1,0 +1,57 @@
+unit: 28
+core:
+  - {id: u28-c01, de: "der – die – das – den", pos: pron, uz: "…gan (nisbiy olmosh: qaysiki)", ex_de: "Das ist das Formular, das Sie ausfüllen müssen.", ex_uz: "Bu – siz toʻldirishingiz kerak boʻlgan blanka.", note: "Nisbiy olmosh otning jinsi va sonini oladi; kelishik esa ergash gapdagi vazifasiga qarab: Nominativ – der, Akkusativ – den."}
+  - {id: u28-c02, de: "Amt", pos: noun, article: das, plural: Ämter, uz: "idora, mahkama", ex_de: "Das Amt ist am Montag geschlossen.", ex_uz: "Idora dushanba kuni yopiq."}
+  - {id: u28-c03, de: "Behörde", pos: noun, article: die, plural: Behörden, uz: "davlat idorasi", ex_de: "Die Behörde schickt Ihnen einen Brief.", ex_uz: "Idora sizga xat yuboradi."}
+  - {id: u28-c04, de: "Ausländerbehörde", pos: noun, article: die, plural: Ausländerbehörden, uz: "migratsiya idorasi", ex_de: "Ich habe einen Termin bei der Ausländerbehörde.", ex_uz: "Migratsiya idorasida qabulim bor."}
+  - {id: u28-c05, de: "Bürgeramt", pos: noun, article: das, plural: Bürgerämter, uz: "fuqarolarga xizmat koʻrsatish markazi", ex_de: "Nach dem Umzug gehe ich zum Bürgeramt.", ex_uz: "Koʻchib oʻtgandan keyin xizmat markaziga boraman."}
+  - {id: u28-c06, de: "Antrag", pos: noun, article: der, plural: Anträge, uz: "ariza", ex_de: "Haben Sie den Antrag dabei?", ex_uz: "Arizangiz yoningizdami?"}
+  - {id: u28-c07, de: "Formular", pos: noun, article: das, plural: Formulare, uz: "blanka, anketa", ex_de: "Bitte füllen Sie das Formular aus.", ex_uz: "Iltimos, blankani toʻldiring."}
+  - {id: u28-c08, de: "Aufenthaltstitel", pos: noun, article: der, plural: Aufenthaltstitel, uz: "yashash ruxsatnomasi", ex_de: "Mein Aufenthaltstitel ist bis Januar gültig.", ex_uz: "Yashash ruxsatnomam yanvargacha amal qiladi."}
+  - {id: u28-c09, de: "Wartenummer", pos: noun, article: die, plural: Wartenummern, uz: "navbat raqami", ex_de: "Meine Wartenummer ist die 47.", ex_uz: "Navbat raqamim – 47."}
+  - {id: u28-c10, de: "Unterschrift", pos: noun, article: die, plural: Unterschriften, uz: "imzo", ex_de: "Hier fehlt Ihre Unterschrift.", ex_uz: "Bu yerda imzongiz yetishmayapti."}
+  - {id: u28-c11, de: "Gebühr", pos: noun, article: die, plural: Gebühren, uz: "yigʻim, toʻlov", ex_de: "Die Gebühr ist 100 Euro.", ex_uz: "Yigʻim 100 yevro."}
+  - {id: u28-c12, de: "Konto", pos: noun, article: das, plural: Konten, uz: "bank hisobi", ex_de: "Ich möchte ein Konto eröffnen.", ex_uz: "Bank hisobi ochmoqchiman."}
+  - {id: u28-c13, de: "Überweisung", pos: noun, article: die, plural: Überweisungen, uz: "pul oʻtkazmasi", ex_de: "Die Überweisung dauert einen Tag.", ex_uz: "Pul oʻtkazmasi bir kun davom etadi."}
+  - {id: u28-c14, de: "Geldautomat", pos: noun, article: der, plural: Geldautomaten, uz: "bankomat", ex_de: "Der Geldautomat ist im Bahnhof.", ex_uz: "Bankomat vokzalda."}
+  - {id: u28-c15, de: "Briefmarke", pos: noun, article: die, plural: Briefmarken, uz: "pochta markasi", ex_de: "Ich brauche zwei Briefmarken.", ex_uz: "Menga ikkita marka kerak."}
+  - {id: u28-c16, de: "Einschreiben", pos: noun, article: das, plural: Einschreiben, uz: "buyurtma xat (qayd etiladigan)", ex_de: "Ich schicke den Brief als Einschreiben.", ex_uz: "Xatni buyurtma xat qilib yuboraman."}
+  - {id: u28-c17, de: "Absender", pos: noun, article: der, plural: Absender, uz: "joʻnatuvchi", ex_de: "Der Absender steht oben links.", ex_uz: "Joʻnatuvchi chap tomonda yuqorida yoziladi."}
+  - {id: u28-c18, de: "Empfänger", pos: noun, article: der, plural: Empfänger, female: Empfängerin, female_plural: Empfängerinnen, uz: "qabul qiluvchi", ex_de: "Der Empfänger wohnt in Taschkent.", ex_uz: "Qabul qiluvchi Toshkentda yashaydi."}
+  - {id: u28-c19, de: "Sachbearbeiter", pos: noun, article: der, plural: Sachbearbeiter, female: Sachbearbeiterin, female_plural: Sachbearbeiterinnen, uz: "idora xodimi (ishni koʻrib chiquvchi)", ex_de: "Die Sachbearbeiterin ist sehr freundlich.", ex_uz: "Idora xodimasi juda xushmuomala."}
+  - {id: u28-c20, de: "Bescheinigung", pos: noun, article: die, plural: Bescheinigungen, uz: "maʼlumotnoma", ex_de: "Ich brauche eine Bescheinigung vom Arbeitgeber.", ex_uz: "Menga ish beruvchidan maʼlumotnoma kerak."}
+  - {id: u28-c21, de: "Kopie", pos: noun, article: die, plural: Kopien, uz: "nusxa", ex_de: "Bringen Sie eine Kopie vom Pass mit.", ex_uz: "Pasport nusxasini olib keling."}
+  - {id: u28-c22, de: "Geburtsdatum", pos: noun, article: das, plural: Geburtsdaten, uz: "tugʻilgan sana", ex_de: "Schreiben Sie hier Ihr Geburtsdatum.", ex_uz: "Bu yerga tugʻilgan sanangizni yozing."}
+  - {id: u28-c23, de: "Familienstand", pos: noun, article: der, plural: null, uz: "oilaviy holat", ex_de: "Familienstand: ledig.", ex_uz: "Oilaviy holati: turmush qurmagan."}
+  - {id: u28-c24, de: "ausfüllen", pos: verb, forms: "füllt aus, hat ausgefüllt", uz: "toʻldirmoq (blankani)", ex_de: "Ich habe alles ausgefüllt.", ex_uz: "Hammasini toʻldirdim."}
+  - {id: u28-c25, de: "beantragen", pos: verb, forms: "beantragt, hat beantragt", uz: "ariza bilan soʻramoq", ex_de: "Ich möchte Kindergeld beantragen.", ex_uz: "Bolalar nafaqasi uchun ariza bermoqchiman."}
+  - {id: u28-c26, de: "abgeben", pos: verb, forms: "gibt ab, hat abgegeben", uz: "topshirmoq", ex_de: "Den Brief geben Sie hier ab.", ex_uz: "Xatni shu yerga topshirasiz."}
+  - {id: u28-c27, de: "eröffnen", pos: verb, forms: "eröffnet, hat eröffnet", uz: "ochmoq (hisob, doʻkon)", ex_de: "Wo kann ich ein Konto eröffnen?", ex_uz: "Qayerda bank hisobi ochsam boʻladi?"}
+  - {id: u28-c28, de: "überweisen", pos: verb, forms: "überweist, hat überwiesen", uz: "(pul) oʻtkazmoq", ex_de: "Ich überweise die Miete am Ersten.", ex_uz: "Ijara haqini oyning birinchi kuni oʻtkazaman."}
+  - {id: u28-c29, de: "abheben", pos: verb, forms: "hebt ab, hat abgehoben", uz: "(pul) yechib olmoq", ex_de: "Ich hebe 50 Euro ab.", ex_uz: "50 yevro yechib olaman."}
+  - {id: u28-c30, de: "verlängern", pos: verb, forms: "verlängert, hat verlängert", uz: "uzaytirmoq", ex_de: "Ich muss mein Visum verlängern.", ex_uz: "Vizamni uzaytirishim kerak."}
+  - {id: u28-c31, de: "einwerfen", pos: verb, forms: "wirft ein, hat eingeworfen", uz: "(pochta qutisiga) tashlamoq", ex_de: "Ich werfe den Brief in den Briefkasten ein.", ex_uz: "Xatni pochta qutisiga tashlayman."}
+  - {id: u28-c32, de: "gültig", pos: adj, uz: "amal qiladigan, haqiqiy", ex_de: "Ist Ihr Pass noch gültig?", ex_uz: "Pasportingiz hali amal qiladimi?"}
+  - {id: u28-c33, de: "zuständig", pos: adj, uz: "masʼul, vakolatli", ex_de: "Wer ist dafür zuständig?", ex_uz: "Buning uchun kim masʼul?"}
+  - {id: u28-c34, de: "persönlich", pos: adj, uz: "shaxsan", ex_de: "Sie müssen persönlich kommen.", ex_uz: "Shaxsan kelishingiz kerak."}
+  - {id: u28-c35, de: "Ich hätte eine Frage.", pos: phrase, uz: "Bir savolim bor edi.", ex_de: "Entschuldigung, ich hätte eine Frage.", ex_uz: "Kechirasiz, bir savolim bor edi."}
+  - {id: u28-c36, de: "Wo bekomme ich …?", pos: phrase, uz: "…ni qayerdan olsam boʻladi?", ex_de: "Wo bekomme ich das Formular?", ex_uz: "Blankani qayerdan olsam boʻladi?"}
+  - {id: u28-c37, de: "Bitte ziehen Sie eine Nummer.", pos: phrase, uz: "Iltimos, navbat raqamini oling.", ex_de: "Bitte ziehen Sie eine Nummer und warten Sie.", ex_uz: "Iltimos, navbat raqamini oling va kuting."}
+
+extra:
+  - {id: u28-e01, de: "Girokarte", pos: noun, article: die, plural: Girokarten, uz: "bank kartasi", ex_de: "Mit der Girokarte kann man überall bezahlen.", ex_uz: "Bank kartasi bilan hamma joyda toʻlash mumkin."}
+  - {id: u28-e02, de: "Kontoauszug", pos: noun, article: der, plural: Kontoauszüge, uz: "hisobdan koʻchirma", ex_de: "Den Kontoauszug sehe ich online.", ex_uz: "Hisobdan koʻchirmani internetda koʻraman."}
+  - {id: u28-e03, de: "PIN", pos: noun, article: die, plural: PINs, uz: "PIN-kod", ex_de: "Die PIN bekommen Sie per Post.", ex_uz: "PIN-kodni pochta orqali olasiz."}
+  - {id: u28-e04, de: "Päckchen", pos: noun, article: das, plural: Päckchen, uz: "kichik posilka", ex_de: "Das Päckchen geht nach Usbekistan.", ex_uz: "Kichik posilka Oʻzbekistonga ketadi."}
+  - {id: u28-e05, de: "Packstation", pos: noun, article: die, plural: Packstationen, uz: "posilka avtomati", ex_de: "Mein Paket liegt in der Packstation.", ex_uz: "Posilkam avtomatda turibdi."}
+  - {id: u28-e06, de: "Zoll", pos: noun, article: der, plural: null, uz: "bojxona", ex_de: "Das Paket ist beim Zoll.", ex_uz: "Posilka bojxonada."}
+  - {id: u28-e07, de: "Steuernummer", pos: noun, article: die, plural: Steuernummern, uz: "soliq raqami", ex_de: "Der Arbeitgeber braucht Ihre Steuernummer.", ex_uz: "Ish beruvchiga soliq raqamingiz kerak."}
+  - {id: u28-e08, de: "Rundfunkbeitrag", pos: noun, article: der, plural: Rundfunkbeiträge, uz: "radio-televideniye toʻlovi", ex_de: "Den Rundfunkbeitrag bezahlt jede Wohnung.", ex_uz: "Radio-televideniye toʻlovini har bir xonadon toʻlaydi."}
+  - {id: u28-e09, de: "Jobcenter", pos: noun, article: das, plural: Jobcenter, uz: "bandlik markazi", ex_de: "Das Jobcenter hilft bei der Arbeitssuche.", ex_uz: "Bandlik markazi ish qidirishda yordam beradi."}
+  - {id: u28-e10, de: "Kindergeld", pos: noun, article: das, plural: null, uz: "bolalar nafaqasi", ex_de: "Für Kinder gibt es Kindergeld.", ex_uz: "Bolalar uchun nafaqa beriladi."}
+  - {id: u28-e11, de: "Wohnsitz", pos: noun, article: der, plural: Wohnsitze, uz: "doimiy yashash joyi", ex_de: "Mein Wohnsitz ist in Leipzig.", ex_uz: "Doimiy yashash joyim – Leyptsig."}
+  - {id: u28-e12, de: "Meldebescheinigung", pos: noun, article: die, plural: Meldebescheinigungen, uz: "roʻyxatdan oʻtganlik haqida maʼlumotnoma", ex_de: "Die Bank möchte eine Meldebescheinigung sehen.", ex_uz: "Bank roʻyxatdan oʻtganlik maʼlumotnomasini koʻrmoqchi."}
+  - {id: u28-e13, de: "Bearbeitungszeit", pos: noun, article: die, plural: Bearbeitungszeiten, uz: "koʻrib chiqish muddati", ex_de: "Die Bearbeitungszeit ist sechs Wochen.", ex_uz: "Koʻrib chiqish muddati olti hafta."}
+  - {id: u28-e14, de: "Passfoto", pos: noun, article: das, plural: Passfotos, uz: "hujjat uchun surat", ex_de: "Bringen Sie ein Passfoto mit.", ex_uz: "Hujjat uchun surat olib keling."}
+  - {id: u28-e15, de: "Dolmetscher", pos: noun, article: der, plural: Dolmetscher, female: Dolmetscherin, female_plural: Dolmetscherinnen, uz: "ogʻzaki tarjimon", ex_de: "Brauchen Sie einen Dolmetscher?", ex_uz: "Sizga tarjimon kerakmi?"}
+  - {id: u28-e16, de: "Beglaubigung", pos: noun, article: die, plural: Beglaubigungen, uz: "notarial tasdiqlash", ex_de: "Für die Kopie brauchen Sie eine Beglaubigung.", ex_uz: "Nusxa uchun notarial tasdiq kerak."}

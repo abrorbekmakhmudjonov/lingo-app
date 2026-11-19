@@ -1,0 +1,220 @@
+unit: 30
+
+intro:
+  uz: >-
+    Oxirgi dars! Bu darsda kelajak rejalaringiz haqida gapirishni oʻrganasiz va telc Deutsch
+    A2 imtihoniga tayyorgarlik koʻrasiz. Grammatika: werden bilan kelasi zamon (Ich werde
+    Fachärztin.) va kursdagi barcha bogʻlovchilarni takrorlash: weil, dass, wenn, als, ob,
+    deshalb, trotzdem, denn, sondern.
+
+texts:
+  - id: u30-t1
+    section: texts
+    type: dialog
+    title_de: Die letzte Stunde
+    title_uz: Oxirgi dars
+    situation_uz: Kursning oxirgi darsi. Kelasi hafta telc imtihoni. Frau Weber kursantlardan rejalari haqida soʻrayapti.
+    lines:
+      - {speaker: Frau Weber, de: "So, liebe Kursteilnehmer, das war unsere letzte Stunde. Nächste Woche ist die Prüfung. Was habt ihr nach dem Kurs vor?", uz: "Xoʻsh, aziz kursantlar, bu bizning oxirgi darsimiz edi. Kelasi hafta imtihon. Kursdan keyin nima qilmoqchisizlar?"}
+      - {speaker: Malika, de: "Ich werde eine Weiterbildung machen. In drei Jahren werde ich Fachärztin für Kinder sein – das ist mein Ziel.", uz: "Malaka oshirishga boraman. Uch yildan keyin bolalar shifokori boʻlaman – bu mening maqsadim."}
+      - {speaker: Frau Weber, de: "Toll! Und Sie, Aziz?", uz: "Ajoyib! Siz-chi, Aziz?"}
+      - {speaker: Aziz, de: "Meine Firma gibt mir eine Chance: Wahrscheinlich werde ich nächstes Jahr Teamleiter. Das ist sehr wichtig für meine Karriere.", uz: "Firmam menga imkoniyat beryapti: katta ehtimol bilan kelasi yil jamoa rahbari boʻlaman. Bu martabam uchun juda muhim."}
+      - {speaker: Tom, de: "Ich werde zuerst mein Studium beenden. Dann planen Anna und ich eine Weltreise. Und irgendwann werden wir eine Familie gründen.", uz: "Avval oʻqishimni tugataman. Keyin Anna bilan dunyo boʻylab sayohatni rejalashtiryapmiz. Qachondir esa oila quramiz."}
+      - {speaker: Anna, de: "Tom! Das ist doch ein Geheimnis!", uz: "Tom! Bu axir sir-ku!"}
+      - {speaker: Aziz, de: "Haha! Und du, Sardor? Was hast du vor?", uz: "Ha-ha! Sen-chi, Sardor? Nima qilmoqchisan?"}
+      - {speaker: Sardor, de: "Ich mache die Meisterprüfung. Das ist schwer, aber ich gebe nicht auf.", uz: "Usta imtihonini topshiraman. Bu qiyin, lekin taslim boʻlmayman."}
+      - {speaker: Malika, de: "Das schaffst du! Ich drücke dir die Daumen.", uz: "Uddalaysan! Omad tilayman."}
+      - {speaker: Frau Weber, de: "Und ich? Ich werde euch vermissen! Ihr habt so viele Fortschritte gemacht. Ich bin sicher, dass ihr alle die Prüfung schafft. Viel Glück!", uz: "Men-chi? Sizlarni sogʻinaman! Shuncha yutuqlarga erishdingizlar. Hammangiz imtihondan oʻtishingizga ishonchim komil. Omad!"}
+    glossary:
+      - {de: "beenden", uz: "tugatmoq"}
+      - {de: "Fachärztin für Kinder", uz: "bolalar shifokori (pediatr)"}
+      - {de: "die Meisterprüfung", uz: "usta (master) imtihoni"}
+
+  - id: u30-t2
+    section: texts
+    type: reading
+    title_de: Meine Vorsätze für 2027
+    title_uz: 2027-yil uchun ahdlarim
+    situation_uz: Lena Yangi yil arafasida blogiga yozdi.
+    body:
+      - {de: "Jedes Jahr nehme ich mir viel vor, und jedes Jahr gebe ich im Februar auf. Aber 2027 wird alles anders!", uz: "Har yili koʻp narsani niyat qilaman va har yili fevralda taslim boʻlaman. Lekin 2027-yilda hammasi boshqacha boʻladi!"}
+      - {de: "Mein erster Vorsatz: Ich werde mehr Sport machen. Ich gehe schon mit Malika zum Yoga – das ist ein Anfang.", uz: "Birinchi ahdim: koʻproq sport bilan shugʻullanaman. Malika bilan allaqachon yogaga boryapman – bu boshlanish."}
+      - {de: "Mein zweiter Vorsatz: Ich werde Usbekisch lernen, denn ich möchte mit Malikas Familie sprechen. Ich werde nicht perfekt sein, aber ich werde mich jeden Monat verbessern.", uz: "Ikkinchi ahdim: oʻzbek tilini oʻrganaman, chunki Malikaning oilasi bilan gaplashmoqchiman. Mukammal boʻlmayman, lekin har oy yaxshilanib boraman."}
+      - {de: "Mein dritter Vorsatz: weniger Handy. Wahrscheinlich ist das der schwerste Vorsatz!", uz: "Uchinchi ahdim: telefonga kamroq qarash. Ehtimol, bu eng qiyin ahd!"}
+      - {de: "Und mein größter Wunsch für 2027? Mehr Zeit mit meinen Freunden. Was sind Ihre Vorsätze?", uz: "2027-yil uchun eng katta tilagim-chi? Doʻstlarim bilan koʻproq vaqt. Sizning ahdlaringiz qanday?"}
+    glossary:
+      - {de: "anders", uz: "boshqacha"}
+      - {de: "der Anfang", uz: "boshlanish"}
+      - {de: "perfekt", uz: "mukammal"}
+      - {de: "der schwerste Vorsatz", uz: "eng qiyin ahd"}
+      - {de: "mein größter Wunsch", uz: "eng katta tilagim"}
+
+  - id: u30-t3
+    section: texts
+    type: reading
+    title_de: Ein Brief an mich
+    title_uz: Oʻzimga xat
+    situation_uz: Kursning oxirgi kuni Frau Weber topshiriq berdi – besh yildan keyingi oʻzingizga xat yozing. Bu – Azizning xati.
+    body:
+      - {de: "Lieber Aziz, heute ist mein letzter Tag im Deutschkurs. Ich schreibe dir aus der Vergangenheit in die Zukunft. Wenn du diesen Brief liest, bist du fünf Jahre älter.", uz: "Qadrli Aziz, bugun nemis tili kursidagi oxirgi kunim. Senga oʻtmishdan kelajakka yozyapman. Bu xatni oʻqiganingda, besh yosh katta boʻlasan."}
+      - {de: "Wo wirst du dann wohnen? Ich hoffe, dass du noch in Leipzig bist. Oder bist du nach Taschkent zurückgekehrt? Diese Entscheidung ist nicht leicht.", uz: "Unda qayerda yashaysan? Umid qilamanki, hali Leyptsigdasan. Yoki Toshkentga qaytdingmi? Bu qaror oson emas."}
+      - {de: "Ich habe viele Träume: ein Haus mit Garten, eine Reise nach Japan, vielleicht Kinder. Hast du sie erreicht? Wenn nicht – kein Problem. Es gibt immer neue Möglichkeiten.", uz: "Orzularim koʻp: bogʻli uy, Yaponiyaga sayohat, balki farzandlar. Ularga erishdingmi? Agar yoʻq boʻlsa – muammo yoʻq. Doim yangi imkoniyatlar bor."}
+      - {de: "Vergiss nicht: Nicht nur die Arbeit ist wichtig, sondern auch Zeit für Familie und Freunde. Außerdem: Ruf Mama jeden Sonntag an!", uz: "Unutma: faqat ish emas, balki oila va doʻstlar uchun vaqt ham muhim. Bundan tashqari: har yakshanba onamga qoʻngʻiroq qil!"}
+      - {de: "Bleib optimistisch und selbstbewusst. Das Ergebnis der Prüfung kennst du schon – ich noch nicht. Aber ich bin sicher: Du wirst erfolgreich sein. Dein Aziz", uz: "Nekbin va oʻzingga ishongan boʻlib qol. Imtihon natijasini sen allaqachon bilasan – men esa hali yoʻq. Lekin ishonchim komil: sen muvaffaqiyatga erishasan. Sening Aziz"}
+    glossary:
+      - {de: "fünf Jahre älter", uz: "besh yosh katta"}
+      - {de: "Vergiss nicht!", uz: "Unutma!"}
+      - {de: "Bleib …!", uz: "… boʻlib qol!"}
+
+  - id: u30-t4
+    section: extra
+    type: reading
+    title_de: Wege in Deutschland
+    title_uz: Germaniyadagi yoʻllar
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. A2 dan keyin nima qilish mumkin?
+    body:
+      - {de: "Mit A2 haben Sie schon viel erreicht! Ihr Sprachniveau ist gut für den Alltag. Für viele Berufe brauchen Sie aber B1 oder B2.", uz: "A2 bilan allaqachon koʻp narsaga erishdingiz! Til darajangiz kundalik hayot uchun yaxshi. Lekin koʻp kasblar uchun B1 yoki B2 kerak."}
+      - {de: "Deutschland sucht Fachkräfte. Junge Leute machen eine Ausbildung: Sie arbeiten in einer Firma und gehen in die Berufsschule. Am Ende gibt es eine Abschlussprüfung und eine Urkunde.", uz: "Germaniya malakali mutaxassislarni qidirmoqda. Yoshlar kasb oʻrganadi: firmada ishlaydi va kasb-hunar maktabiga boradi. Oxirida bitiruv imtihoni va guvohnoma beriladi."}
+      - {de: "Handwerker können später die Meisterprüfung machen. Ärzte werden nach einer Weiterbildung Facharzt. Das bedeutet oft einen Aufstieg.", uz: "Hunarmandlar keyinchalik usta imtihonini topshirishi mumkin. Shifokorlar malaka oshirgandan keyin mutaxassis shifokor boʻladi. Bu koʻpincha lavozimda koʻtarilish demakdir."}
+      - {de: "Und die Einbürgerung? Für die deutsche Staatsbürgerschaft brauchen Sie unter anderem B1. Viele träumen auch von einer Eigentumswohnung – aber die ist in den Städten sehr teuer.", uz: "Fuqarolik-chi? Germaniya fuqaroligi uchun boshqa narsalar qatori B1 kerak. Koʻpchilik oʻz kvartirasini ham orzu qiladi – lekin shaharlarda u juda qimmat."}
+    glossary:
+      - {de: "der Alltag", uz: "kundalik hayot"}
+      - {de: "junge Leute", uz: "yoshlar"}
+      - {de: "unter anderem", uz: "boshqa narsalar qatori"}
+
+  - id: u30-t5
+    section: extra
+    type: dialog
+    title_de: Was sagt das Horoskop?
+    title_uz: Munajjimlar nima deydi?
+    situation_uz: Qoʻshimcha dialog. Anna va Lena Xitoy restoranida.
+    lines:
+      - {speaker: Lena, de: "Lies mal deinen Glückskeks vor!", uz: "Pechenyengdagi bashoratni oʻqib ber-chi!"}
+      - {speaker: Anna, de: "„Du wirst eine lange Reise machen.“ – Stimmt! Die Weltreise mit Tom!", uz: "„Uzoq safarga chiqasan.“ – Toʻgʻri! Tom bilan dunyo boʻylab sayohat!"}
+      - {speaker: Lena, de: "Und mein Horoskop sagt: „Im Mai lernst du einen Mann vom Bauernhof kennen.“", uz: "Mening munajjimlar bashoratim esa deydi: „Mayda fermer yigit bilan tanishasan.“"}
+      - {speaker: Anna, de: "Haha! Das ist keine Prognose, das ist ein Witz!", uz: "Ha-ha! Bu bashorat emas, hazil-ku!"}
+    glossary:
+      - {de: "vorlesen", uz: "ovoz chiqarib oʻqib bermoq"}
+      - {de: "der Witz", uz: "hazil, latifa"}
+
+grammar:
+  - title_uz: "Kelasi zamon: werden + infinitiv"
+    explanation_uz: >-
+      Kelajak haqida reja, vaʼda yoki taxmin aytish uchun werden + infinitiv (gap oxirida).
+      Kundalik nutqda kelajak uchun koʻpincha hozirgi zamon ham ishlatiladi, ayniqsa vaqt
+      soʻzi bilan: Nächstes Jahr mache ich den B1-Kurs.
+    table:
+      header: [shaxs, werden, misol]
+      rows:
+        - [ich, werde, Ich werde Fachärztin.]
+        - [du, wirst, Du wirst die Prüfung bestehen.]
+        - [er/sie/es, wird, Es wird alles gut.]
+        - [wir, werden, Wir werden eine Familie gründen.]
+        - [ihr, werdet, Ihr werdet es schaffen.]
+        - [sie/Sie, werden, Sie werden erfolgreich sein.]
+  - title_uz: "Bogʻlovchilarni takrorlash"
+    explanation_uz: >-
+      Kursda oʻrgangan bogʻlovchilar feʼlning oʻrniga qarab uch guruhga boʻlinadi. 1) und,
+      aber, oder, denn, sondern – feʼl oʻrni oʻzgarmaydi. 2) deshalb, trotzdem, außerdem, dann
+      – darhol feʼl keladi. 3) weil, dass, wenn, als, ob va nisbiy olmoshlar – feʼl oxirida.
+    table:
+      header: [guruh, bogʻlovchi, misol]
+      rows:
+        - ["1 – oddiy tartib", "und, aber, oder, denn, sondern", "Ich lerne Deutsch, denn ich arbeite hier."]
+        - ["2 – feʼl darhol keyin", "deshalb, trotzdem, außerdem", "Ich arbeite hier. Deshalb lerne ich Deutsch."]
+        - ["3 – feʼl oxirida", "weil, dass, wenn, als, ob", "Ich lerne Deutsch, weil ich hier arbeite."]
+
+exercises:
+  - id: u30-x1
+    section: telc
+    type: choice
+    text: u30-t1
+    instruction_uz: >-
+      Modelltest – Hören (A2). Suhbatni tinglang. Har bir savolga toʻgʻri javobni tanlang.
+    items:
+      - {de: "Wann ist die Prüfung?", options: [nächste Woche, morgen, nächstes Jahr], answer: nächste Woche}
+      - {de: "Was wird Malika?", options: [Fachärztin für Kinder, Teamleiterin, Lehrerin], answer: Fachärztin für Kinder}
+      - {de: "Was plant Tom mit Anna?", options: [eine Weltreise, eine Hochzeit, ein Studium], answer: eine Weltreise}
+      - {de: "Was macht Sardor?", options: [die Meisterprüfung, eine Weiterbildung, eine Reise], answer: die Meisterprüfung}
+
+  - id: u30-x2
+    section: telc
+    type: true_false
+    text: u30-t3
+    instruction_uz: "Modelltest – Lesen (A2). Xatni oʻqing. Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Aziz schreibt den Brief an seine Mutter.", answer: false}
+      - {de: "Aziz weiß nicht, wo er in fünf Jahren wohnt.", answer: true}
+      - {de: "Für Aziz ist nur die Arbeit wichtig.", answer: false}
+      - {de: "Aziz kennt das Ergebnis der Prüfung noch nicht.", answer: true}
+
+  - id: u30-x3
+    type: gap
+    instruction_uz: "werden toʻgʻri shaklini yozing."
+    items:
+      - {de: "Ich ___ nächstes Jahr den B1-Kurs machen.", answer: werde}
+      - {de: "Du ___ die Prüfung bestimmt bestehen.", answer: wirst}
+      - {de: "Malika ___ Fachärztin.", answer: wird}
+      - {de: "Wir ___ eine Weltreise machen.", answer: werden}
+      - {de: "Ihr ___ es schaffen!", answer: werdet}
+
+  - id: u30-x4
+    type: choice
+    instruction_uz: "Toʻgʻri bogʻlovchini tanlang."
+    items:
+      - {de: "Ich lerne Deutsch, ___ ich in Leipzig arbeite.", options: [weil, denn, deshalb], answer: weil}
+      - {de: "Ich arbeite in Leipzig. ___ lerne ich Deutsch.", options: [Deshalb, Weil, Denn], answer: Deshalb}
+      - {de: "Nicht das Geld ist wichtig, ___ die Familie.", options: [sondern, aber, oder], answer: sondern}
+      - {de: "___ ich klein war, wohnten wir in Taschkent.", options: [Als, Wenn, Ob], answer: Als}
+      - {de: "Weißt du, ___ die Prüfung schwer ist?", options: [ob, dass, wenn], answer: ob}
+      - {de: "Es regnet. ___ gehen wir spazieren.", options: [Trotzdem, Deshalb, Weil], answer: Trotzdem}
+
+  - id: u30-x5
+    type: order
+    instruction_uz: "Soʻzlarni toʻgʻri tartibda yozing (Futur)."
+    items:
+      - {words: [werde, Ich, Fachärztin, sein], answer: "Ich werde Fachärztin sein."}
+      - {words: [wird, Aziz, Teamleiter, wahrscheinlich, werden], answer: "Aziz wird wahrscheinlich Teamleiter werden."}
+      - {words: [werden, Wir, eine, gründen, Familie], answer: "Wir werden eine Familie gründen."}
+
+  - id: u30-x6
+    section: telc
+    type: write
+    instruction_uz: >-
+      Modelltest – Schreiben (A2). Doʻstingiz Laylo sizni shanba kuni tugʻilgan kuniga taklif
+      qildi, lekin siz bora olmaysiz. Unga javob yozing (30–40 soʻz): rahmat ayting, nega bora
+      olmasligingizni tushuntiring, boshqa uchrashuv taklif qiling.
+    model_de: "Liebe Laylo, vielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, weil ich an diesem Tag die telc-Prüfung habe. Das tut mir sehr leid! Wollen wir uns am Sonntag im Café treffen? Ich bringe dir ein Geschenk mit. Viele Grüße, Malika"
+    model_uz: "Aziz Laylo, taklifing uchun katta rahmat! Afsuski, shanba kuni kela olmayman, chunki oʻsha kuni telc imtihonim bor. Juda afsusdaman! Yakshanba kuni kafeda uchrashamizmi? Senga sovgʻa olib kelaman. Salom bilan, Malika"
+    glossary:
+      - {de: "an diesem Tag", uz: "oʻsha kuni"}
+
+  - id: u30-x7
+    section: telc
+    type: speak
+    instruction_uz: >-
+      Modelltest – Sprechen, 1-qism (A2). Kartochkadagi mavzu boʻyicha sherigingizga savol
+      bering va uning savoliga javob bering.
+    cues: ["Name?", "Geburtstag?", "Wohnort?", "Beruf?", "Sprachen?", "Hobby?"]
+    model_de: "A: Wie heißt du? – B: Ich heiße Sardor. – A: Wann hast du Geburtstag? – B: Am fünften Mai. – A: Wo wohnst du? – B: In Leipzig, im Zentrum. – A: Was bist du von Beruf? – B: Ich bin Mechaniker. – A: Welche Sprachen sprichst du? – B: Usbekisch, Russisch und jetzt auch Deutsch. – A: Was ist dein Hobby? – B: Fußball! Ich spiele im Verein."
+    model_uz: "A: Isming nima? – B: Ismim Sardor. – A: Tugʻilgan kuning qachon? – B: Beshinchi mayda. – A: Qayerda yashaysan? – B: Leyptsigda, markazda. – A: Kasbing nima? – B: Mexanikman. – A: Qaysi tillarda gaplashasan? – B: Oʻzbek, rus va endi nemis tilida ham. – A: Sevimli mashgʻuloting nima? – B: Futbol! Klubda oʻynayman."
+
+  - id: u30-x8
+    section: telc
+    type: speak
+    instruction_uz: >-
+      Modelltest – Sprechen, 3-qism (A2). Siz va sherigingiz kurs uchun xayrlashuv kechasini
+      tashkil qilyapsiz. Birgalikda rejalashtiring: qachon, qayerda, ovqat, musiqa, kim nima qiladi.
+    cues: ["Wann?", "Wo? (Kursraum, Restaurant, Park?)", "Essen und Getränke?", "Musik?", "Wer macht was?"]
+    model_de: "A: Wann machen wir die Party? Ich schlage Freitag nach der Prüfung vor. – B: Gute Idee! Wo? Im Kursraum oder im Restaurant? – A: Im Restaurant ist es teuer. Wie wäre es mit dem Kursraum? – B: Okay. Jeder bringt etwas zu essen mit. Ich mache Plov. – A: Super! Und ich kümmere mich um die Musik. – B: Dann schreibe ich allen eine Einladung. Das wird toll!"
+    model_uz: "A: Kechani qachon oʻtkazamiz? Imtihondan keyingi jumani taklif qilaman. – B: Yaxshi fikr! Qayerda? Sinfdami yoki restorandami? – A: Restoranda qimmat. Sinf xonasi-chi? – B: Mayli. Har kim ovqat olib keladi. Men palov qilaman. – A: Zoʻr! Musiqani men hal qilaman. – B: Unda hammaga taklifnoma yozaman. Ajoyib boʻladi!"
+
+  - id: u30-x9
+    text: u30-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Für viele Berufe braucht man B1 oder B2.", answer: true}
+      - {de: "Azubis gehen nicht in die Schule.", answer: false}
+      - {de: "Eine Eigentumswohnung ist in den Städten billig.", answer: false}

@@ -1,0 +1,57 @@
+unit: 29
+core:
+  - {id: u29-c01, de: "als … (Zeit)", pos: conj, uz: "…ganda (oʻtmishda bir marta)", ex_de: "Als ich sechs war, kam ich in die Schule.", ex_uz: "Olti yoshga toʻlganimda maktabga bordim.", note: "als – oʻtmishda bir marta boʻlgan voqea. Feʼl oxirida."}
+  - {id: u29-c02, de: "wenn … (immer wieder)", pos: conj, uz: "…ganda (har safar)", ex_de: "Wenn wir bei Oma waren, gab es immer Plov.", ex_uz: "Buvimnikida boʻlganimizda, har doim palov boʻlardi.", note: "Oʻtmishda koʻp marta takrorlangan voqea uchun – wenn (koʻpincha immer bilan)."}
+  - {id: u29-c03, de: "ging – kam – fuhr", pos: phrase, uz: "bordi – keldi – (transportda) bordi", ex_de: "Ich ging zur Schule, mein Bruder fuhr mit dem Bus, und am Abend kamen wir zusammen nach Hause.", ex_uz: "Men maktabga piyoda borardim, akam avtobusda borardi, kechqurun birga uyga kelardik.", note: "gehen – ging, kommen – kam, fahren – fuhr"}
+  - {id: u29-c04, de: "gab – nahm – fand", pos: phrase, uz: "berdi; bor edi – oldi – topdi", ex_de: "Es gab kein Internet. Ich nahm das Wörterbuch und fand das Wort.", ex_uz: "Internet yoʻq edi. Lugʻatni olib, soʻzni topdim.", note: "geben – gab, nehmen – nahm, finden – fand"}
+  - {id: u29-c05, de: "sah – sprach – schrieb", pos: phrase, uz: "koʻrdi – gapirdi – yozdi", ex_de: "Ich sah meine Familie selten, aber ich schrieb jede Woche und sprach am Telefon mit ihnen.", ex_uz: "Oilamni kam koʻrardim, lekin har hafta xat yozardim va telefonda ular bilan gaplashardim.", note: "sehen – sah, sprechen – sprach, schreiben – schrieb"}
+  - {id: u29-c06, de: "wurde – wusste – dachte", pos: phrase, uz: "boʻldi – bilardi – oʻyladi", ex_de: "Ich wurde Ärztin. Ich wusste: Das ist mein Beruf. Ich dachte nie an etwas anderes.", ex_uz: "Shifokor boʻldim. Bilardim: bu – mening kasbim. Boshqa narsani hech oʻylamaganman.", note: "werden – wurde, wissen – wusste, denken – dachte"}
+  - {id: u29-c07, de: "Kindheit", pos: noun, article: die, plural: null, uz: "bolalik", ex_de: "Meine Kindheit war schön.", ex_uz: "Bolaligim chiroyli oʻtgan."}
+  - {id: u29-c08, de: "Jugend", pos: noun, article: die, plural: null, uz: "yoshlik", ex_de: "In meiner Jugend spielte ich Fußball.", ex_uz: "Yoshligimda futbol oʻynardim."}
+  - {id: u29-c09, de: "Leben", pos: noun, article: das, plural: Leben, uz: "hayot", ex_de: "Das Leben in Deutschland ist anders.", ex_uz: "Germaniyadagi hayot boshqacha."}
+  - {id: u29-c10, de: "Geburt", pos: noun, article: die, plural: Geburten, uz: "tugʻilish", ex_de: "Die Geburt meiner Tochter war der schönste Tag.", ex_uz: "Qizimning tugʻilishi eng goʻzal kun edi."}
+  - {id: u29-c11, de: "Abschied", pos: noun, article: der, plural: Abschiede, uz: "xayrlashuv", ex_de: "Der Abschied am Flughafen war schwer.", ex_uz: "Aeroportdagi xayrlashuv ogʻir boʻldi."}
+  - {id: u29-c12, de: "Heimat", pos: noun, article: die, plural: null, uz: "vatan, ona yurt", ex_de: "Usbekistan ist meine Heimat.", ex_uz: "Oʻzbekiston – mening vatanim."}
+  - {id: u29-c13, de: "Dorf", pos: noun, article: das, plural: Dörfer, uz: "qishloq", ex_de: "Meine Oma wohnte in einem Dorf.", ex_uz: "Buvim qishloqda yashardi."}
+  - {id: u29-c14, de: "Ereignis", pos: noun, article: das, plural: Ereignisse, uz: "voqea", ex_de: "Das war ein wichtiges Ereignis.", ex_uz: "Bu muhim voqea edi."}
+  - {id: u29-c15, de: "Schulzeit", pos: noun, article: die, plural: null, uz: "maktab yillari", ex_de: "In meiner Schulzeit hatte ich viele Freunde.", ex_uz: "Maktab yillarimda doʻstlarim koʻp edi."}
+  - {id: u29-c16, de: "Abschluss", pos: noun, article: der, plural: Abschlüsse, uz: "bitiruv; diplom", ex_de: "Nach dem Abschluss arbeitete ich im Krankenhaus.", ex_uz: "Oʻqishni bitirgandan keyin kasalxonada ishladim."}
+  - {id: u29-c17, de: "Rente", pos: noun, article: die, plural: Renten, uz: "nafaqa (pensiya)", ex_de: "Mein Vater ist seit zwei Jahren in Rente.", ex_uz: "Otam ikki yildan beri nafaqada."}
+  - {id: u29-c18, de: "sterben", pos: verb, forms: "stirbt, ist gestorben", uz: "vafot etmoq, oʻlmoq", ex_de: "Mein Opa ist 2015 gestorben.", ex_uz: "Bobom 2015-yilda vafot etgan."}
+  - {id: u29-c19, de: "geboren", pos: adj, uz: "tugʻilgan", ex_de: "Ich bin 1996 in Taschkent geboren.", ex_uz: "Men 1996-yilda Toshkentda tugʻilganman.", note: "Ich bin … geboren (tirik odam haqida). Er wurde 1940 geboren (vafot etgan odam haqida)."}
+  - {id: u29-c20, de: "aufwachsen", pos: verb, forms: "wächst auf, ist aufgewachsen", uz: "oʻsib-ulgʻaymoq", ex_de: "Ich bin in Taschkent aufgewachsen.", ex_uz: "Toshkentda oʻsib-ulgʻayganman."}
+  - {id: u29-c21, de: "heiraten", pos: verb, forms: "heiratet, hat geheiratet", uz: "uylanmoq, turmushga chiqmoq", ex_de: "Meine Eltern heirateten 1990.", ex_uz: "Ota-onam 1990-yilda turmush qurishgan."}
+  - {id: u29-c22, de: "auswandern", pos: verb, forms: "wandert aus, ist ausgewandert", uz: "boshqa mamlakatga koʻchib ketmoq", ex_de: "Viele Freunde wanderten nach Amerika aus.", ex_uz: "Koʻp doʻstlar Amerikaga koʻchib ketishdi."}
+  - {id: u29-c23, de: "sich verändern", pos: verb, forms: "verändert sich, hat sich verändert", uz: "oʻzgarmoq", ex_de: "Die Stadt hat sich sehr verändert.", ex_uz: "Shahar juda oʻzgarib ketdi."}
+  - {id: u29-c24, de: "erleben", pos: verb, forms: "erlebt, hat erlebt", uz: "boshdan kechirmoq, koʻrmoq", ex_de: "Ich habe viel erlebt.", ex_uz: "Koʻp narsani boshimdan kechirganman."}
+  - {id: u29-c25, de: "gründen", pos: verb, forms: "gründet, hat gegründet", uz: "asos solmoq, ochmoq (firma)", ex_de: "Er gründete eine Firma.", ex_uz: "U firma ochdi."}
+  - {id: u29-c26, de: "verlassen", pos: verb, forms: "verlässt, hat verlassen", uz: "tark etmoq", ex_de: "Mit 25 verließ ich meine Heimat.", ex_uz: "25 yoshimda vatanimni tark etdim."}
+  - {id: u29-c27, de: "Mut", pos: noun, article: der, plural: null, uz: "jasorat", ex_de: "Dafür braucht man Mut.", ex_uz: "Buning uchun jasorat kerak."}
+  - {id: u29-c28, de: "damals", pos: adv, uz: "oʻshanda, u paytlarda", ex_de: "Damals gab es kein Handy.", ex_uz: "U paytlarda mobil telefon yoʻq edi."}
+  - {id: u29-c29, de: "plötzlich", pos: adv, uz: "birdan, toʻsatdan", ex_de: "Plötzlich klingelte das Telefon.", ex_uz: "Birdan telefon jiringladi."}
+  - {id: u29-c30, de: "zum ersten Mal", pos: phrase, uz: "birinchi marta", ex_de: "1990 sah ich zum ersten Mal das Meer.", ex_uz: "1990-yilda birinchi marta dengizni koʻrdim."}
+  - {id: u29-c31, de: "schwierig", pos: adj, uz: "qiyin, murakkab", ex_de: "Das erste Jahr war schwierig.", ex_uz: "Birinchi yil qiyin boʻldi."}
+  - {id: u29-c32, de: "stolz", pos: adj, uz: "faxrlangan, gʻururli", ex_de: "Meine Eltern sind stolz auf mich.", ex_uz: "Ota-onam men bilan faxrlanadi.", note: "stolz auf + Akk."}
+  - {id: u29-c33, de: "dankbar", pos: adj, uz: "minnatdor", ex_de: "Ich bin meinen Eltern sehr dankbar.", ex_uz: "Ota-onamdan juda minnatdorman."}
+  - {id: u29-c34, de: "einsam", pos: adj, uz: "yolgʻiz, tanho", ex_de: "Am Anfang war ich oft einsam.", ex_uz: "Boshida koʻpincha oʻzimni yolgʻiz his qilardim."}
+  - {id: u29-c35, de: "mutig", pos: adj, uz: "jasur", ex_de: "Das war mutig von dir!", ex_uz: "Bu sening jasoratingdan edi!"}
+  - {id: u29-c36, de: "Es war einmal …", pos: phrase, uz: "Bir bor ekan, bir yoʻq ekan …", ex_de: "Es war einmal ein König …", ex_uz: "Bir bor ekan, bir yoʻq ekan, bir podshoh boʻlgan ekan …"}
+  - {id: u29-c37, de: "Als ich klein war, …", pos: phrase, uz: "Kichkinaligimda, …", ex_de: "Als ich klein war, wohnten wir bei meiner Oma.", ex_uz: "Kichkinaligimda buvimnikida yashardik."}
+
+extra:
+  - {id: u29-e01, de: "Sowjetunion", pos: name, uz: "Sovet Ittifoqi", ex_de: "Mein Opa wurde in der Sowjetunion geboren.", ex_uz: "Bobom Sovet Ittifoqi davrida tugʻilgan."}
+  - {id: u29-e02, de: "Unabhängigkeit", pos: noun, article: die, plural: null, uz: "mustaqillik", ex_de: "Usbekistan feiert seine Unabhängigkeit am 1. September.", ex_uz: "Oʻzbekiston mustaqilligini 1-sentabrda nishonlaydi."}
+  - {id: u29-e03, de: "Mahalla", pos: noun, article: die, plural: Mahallas, uz: "mahalla", ex_de: "In unserer Mahalla kannte jeder jeden.", ex_uz: "Mahallamizda hamma bir-birini tanirdi."}
+  - {id: u29-e04, de: "Hof", pos: noun, article: der, plural: Höfe, uz: "hovli", ex_de: "Im Hof stand ein großer Baum.", ex_uz: "Hovlida katta daraxt bor edi."}
+  - {id: u29-e05, de: "Militärdienst", pos: noun, article: der, plural: null, uz: "harbiy xizmat", ex_de: "Nach der Schule machte mein Bruder Militärdienst.", ex_uz: "Maktabdan keyin akam harbiy xizmatni oʻtadi."}
+  - {id: u29-e06, de: "Abschlussfeier", pos: noun, article: die, plural: Abschlussfeiern, uz: "bitiruv kechasi", ex_de: "Auf der Abschlussfeier tanzten wir die ganze Nacht.", ex_uz: "Bitiruv kechasida tun boʻyi raqsga tushdik."}
+  - {id: u29-e07, de: "Silberhochzeit", pos: noun, article: die, plural: Silberhochzeiten, uz: "kumush toʻy (25 yillik)", ex_de: "Meine Eltern feiern bald Silberhochzeit.", ex_uz: "Ota-onam yaqinda kumush toʻy nishonlaydi."}
+  - {id: u29-e08, de: "Fotoalbum", pos: noun, article: das, plural: Fotoalben, uz: "fotoalbom", ex_de: "Im Fotoalbum sind alte Bilder.", ex_uz: "Fotoalbomda eski rasmlar bor."}
+  - {id: u29-e09, de: "Tagebuch", pos: noun, article: das, plural: Tagebücher, uz: "kundalik", ex_de: "Als Kind schrieb ich ein Tagebuch.", ex_uz: "Bolaligimda kundalik yozardim."}
+  - {id: u29-e10, de: "Märchen", pos: noun, article: das, plural: Märchen, uz: "ertak", ex_de: "Oma erzählte uns jeden Abend ein Märchen.", ex_uz: "Buvim har kecha bizga ertak aytib berardi."}
+  - {id: u29-e11, de: "Witwe", pos: noun, article: die, plural: Witwen, uz: "beva ayol", ex_de: "Meine Oma ist seit zehn Jahren Witwe.", ex_uz: "Buvim oʻn yildan beri beva."}
+  - {id: u29-e12, de: "Großfamilie", pos: noun, article: die, plural: Großfamilien, uz: "katta oila", ex_de: "Wir lebten in einer Großfamilie.", ex_uz: "Katta oilada yashardik."}
+  - {id: u29-e13, de: "Lebensgeschichte", pos: noun, article: die, plural: Lebensgeschichten, uz: "hayot hikoyasi", ex_de: "Seine Lebensgeschichte ist spannend.", ex_uz: "Uning hayot hikoyasi qiziqarli."}
+  - {id: u29-e14, de: "Neuanfang", pos: noun, article: der, plural: Neuanfänge, uz: "yangi boshlanish", ex_de: "Deutschland war für mich ein Neuanfang.", ex_uz: "Germaniya men uchun yangi boshlanish boʻldi."}
+  - {id: u29-e15, de: "Sehnsucht", pos: noun, article: die, plural: Sehnsüchte, uz: "sogʻinch", ex_de: "Ich habe Sehnsucht nach meiner Familie.", ex_uz: "Oilamni qattiq sogʻinaman."}
+  - {id: u29-e16, de: "Vergangenheit", pos: noun, article: die, plural: null, uz: "oʻtmish", ex_de: "Das ist Vergangenheit.", ex_uz: "Bu – oʻtmish."}

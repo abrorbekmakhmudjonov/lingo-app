@@ -1,0 +1,57 @@
+unit: 26
+core:
+  - {id: u26-c01, de: "sich kümmern", pos: verb, forms: "kümmert sich, hat sich gekümmert", uz: "gʻamxoʻrlik qilmoq, qaramoq", ex_de: "Malika kümmert sich um ihre Gesundheit.", ex_uz: "Malika sogʻligʻiga eʼtibor beradi.", note: "sich kümmern um + Akk."}
+  - {id: u26-c02, de: "sich erinnern", pos: verb, forms: "erinnert sich, hat sich erinnert", uz: "eslamoq", ex_de: "Ich erinnere mich gern an mein erstes Spiel.", ex_uz: "Birinchi oʻyinimni maroq bilan eslayman.", note: "sich erinnern an + Akk."}
+  - {id: u26-c03, de: "sich gewöhnen", pos: verb, forms: "gewöhnt sich, hat sich gewöhnt", uz: "oʻrganib qolmoq, koʻnikmoq", ex_de: "Ich gewöhne mich langsam an das Training.", ex_uz: "Mashgʻulotlarga asta-sekin koʻnikyapman.", note: "sich gewöhnen an + Akk."}
+  - {id: u26-c04, de: "sich konzentrieren", pos: verb, forms: "konzentriert sich, hat sich konzentriert", uz: "diqqatni jamlamoq", ex_de: "Konzentriert euch auf den Ball!", ex_uz: "Diqqatingizni toʻpga qarating!", note: "sich konzentrieren auf + Akk."}
+  - {id: u26-c05, de: "sich vorbereiten", pos: verb, forms: "bereitet sich vor, hat sich vorbereitet", uz: "tayyorlanmoq", ex_de: "Die Mannschaft bereitet sich auf das Spiel vor.", ex_uz: "Jamoa oʻyinga tayyorlanyapti.", note: "sich vorbereiten auf + Akk."}
+  - {id: u26-c06, de: "träumen", pos: verb, forms: "träumt, hat geträumt", uz: "orzu qilmoq; tush koʻrmoq", ex_de: "Sardor träumt von einem Pokal.", ex_uz: "Sardor kubok haqida orzu qiladi.", note: "träumen von + Dativ."}
+  - {id: u26-c07, de: "hoffen", pos: verb, forms: "hofft, hat gehofft", uz: "umid qilmoq", ex_de: "Ich hoffe auf eine Antwort.", ex_uz: "Javob kelishiga umid qilaman.", note: "hoffen auf + Akk."}
+  - {id: u26-c08, de: "achten", pos: verb, forms: "achtet, hat geachtet", uz: "eʼtibor bermoq", ex_de: "Achte auf deinen Rücken!", ex_uz: "Belingga ehtiyot boʻl!", note: "achten auf + Akk."}
+  - {id: u26-c09, de: "aufhören", pos: verb, forms: "hört auf, hat aufgehört", uz: "toʻxtatmoq, tashlamoq", ex_de: "Anna hat mit dem Rauchen aufgehört.", ex_uz: "Anna chekishni tashladi.", note: "aufhören mit + Dativ."}
+  - {id: u26-c10, de: "sich bedanken", pos: verb, forms: "bedankt sich, hat sich bedankt", uz: "minnatdorchilik bildirmoq", ex_de: "Ich bedanke mich für Ihre Hilfe.", ex_uz: "Yordamingiz uchun minnatdorman.", note: "sich bedanken für + Akk. / bei + Dativ."}
+  - {id: u26-c11, de: "sich bewegen", pos: verb, forms: "bewegt sich, hat sich bewegt", uz: "harakat qilmoq", ex_de: "Ich bewege mich zu wenig.", ex_uz: "Juda kam harakat qilaman."}
+  - {id: u26-c12, de: "trainieren", pos: verb, forms: "trainiert, hat trainiert", uz: "mashq qilmoq (sportda)", ex_de: "Wir trainieren zweimal pro Woche.", ex_uz: "Haftasiga ikki marta mashq qilamiz."}
+  - {id: u26-c13, de: "gewinnen", pos: verb, forms: "gewinnt, hat gewonnen", uz: "yutmoq, gʻalaba qozonmoq", ex_de: "Unsere Mannschaft hat gewonnen!", ex_uz: "Jamoamiz yutdi!"}
+  - {id: u26-c14, de: "sich verletzen", pos: verb, forms: "verletzt sich, hat sich verletzt", uz: "jarohatlanmoq", ex_de: "Tom hat sich beim Fußball verletzt.", ex_uz: "Tom futbolda jarohatlandi."}
+  - {id: u26-c15, de: "worauf? – darauf", pos: pron, uz: "nimaga? – bunga", ex_de: "Worauf freust du dich? – Auf das Spiel. Ich freue mich schon lange darauf.", ex_uz: "Nimadan xursandsan? – Oʻyindan. Uni ancha vaqtdan beri kutyapman.", note: "Narsa uchun: wo(r)- + predlog / da(r)- + predlog. Odam uchun: Auf wen? – Auf ihn."}
+  - {id: u26-c16, de: "wofür? – dafür", pos: pron, uz: "nimaga? – bunga (für bilan)", ex_de: "Wofür interessierst du dich? – Für Sport. Dafür habe ich immer Zeit.", ex_uz: "Nimaga qiziqasan? – Sportga. Unga doim vaqtim bor."}
+  - {id: u26-c17, de: "worüber? – darüber", pos: pron, uz: "nima haqida? – bu haqda", ex_de: "Worüber sprecht ihr? – Über das Spiel. Darüber sprechen wir jeden Tag.", ex_uz: "Nima haqida gaplashyapsizlar? – Oʻyin haqida. Bu haqda har kuni gaplashamiz."}
+  - {id: u26-c18, de: "woran? – daran", pos: pron, uz: "nimani? nima haqida? – buni (an bilan)", ex_de: "Woran denkst du? – An die Prüfung. Ich denke immer daran.", ex_uz: "Nimani oʻylayapsan? – Imtihonni. Doim shuni oʻylayman."}
+  - {id: u26-c19, de: "Spiel", pos: noun, article: das, plural: Spiele, uz: "oʻyin, oʻyin uchrashuvi", ex_de: "Das Spiel beginnt um drei.", ex_uz: "Oʻyin soat uchda boshlanadi."}
+  - {id: u26-c20, de: "Training", pos: noun, article: das, plural: Trainings, uz: "mashgʻulot (sport)", ex_de: "Das Training ist am Dienstag.", ex_uz: "Mashgʻulot seshanba kuni."}
+  - {id: u26-c21, de: "Trainer", pos: noun, article: der, plural: Trainer, female: Trainerin, female_plural: Trainerinnen, uz: "murabbiy", ex_de: "Unser Trainer ist streng.", ex_uz: "Murabbiyimiz qattiqqoʻl."}
+  - {id: u26-c22, de: "Spieler", pos: noun, article: der, plural: Spieler, female: Spielerin, female_plural: Spielerinnen, uz: "oʻyinchi", ex_de: "Sardor ist ein guter Spieler.", ex_uz: "Sardor yaxshi oʻyinchi."}
+  - {id: u26-c23, de: "Tor", pos: noun, article: das, plural: Tore, uz: "darvoza; gol", ex_de: "Sardor hat zwei Tore geschossen.", ex_uz: "Sardor ikkita gol urdi."}
+  - {id: u26-c24, de: "Ball", pos: noun, article: der, plural: Bälle, uz: "toʻp", ex_de: "Gib mir den Ball!", ex_uz: "Toʻpni menga ber!"}
+  - {id: u26-c25, de: "Wettkampf", pos: noun, article: der, plural: Wettkämpfe, uz: "musobaqa", ex_de: "Am Sonntag ist ein Wettkampf.", ex_uz: "Yakshanba kuni musobaqa bor."}
+  - {id: u26-c26, de: "Mitglied", pos: noun, article: das, plural: Mitglieder, uz: "aʼzo", ex_de: "Ich bin Mitglied im Sportverein.", ex_uz: "Sport klubi aʼzosiman."}
+  - {id: u26-c27, de: "Mitgliedsbeitrag", pos: noun, article: der, plural: Mitgliedsbeiträge, uz: "aʼzolik badali", ex_de: "Der Mitgliedsbeitrag ist 15 Euro im Monat.", ex_uz: "Aʼzolik badali oyiga 15 yevro."}
+  - {id: u26-c28, de: "Yoga", pos: noun, article: das, plural: null, uz: "yoga", ex_de: "Yoga ist gut für den Rücken.", ex_uz: "Yoga bel uchun foydali."}
+  - {id: u26-c29, de: "Sporthalle", pos: noun, article: die, plural: Sporthallen, uz: "sport zali", ex_de: "Im Winter trainieren wir in der Sporthalle.", ex_uz: "Qishda sport zalida mashq qilamiz."}
+  - {id: u26-c30, de: "Schwimmbad", pos: noun, article: das, plural: Schwimmbäder, uz: "basseyn", ex_de: "Das Schwimmbad ist am Montag geschlossen.", ex_uz: "Basseyn dushanba kuni yopiq."}
+  - {id: u26-c31, de: "Muskel", pos: noun, article: der, plural: Muskeln, uz: "muskul", ex_de: "Nach dem Training tun mir die Muskeln weh.", ex_uz: "Mashgʻulotdan keyin muskullarim ogʻriydi."}
+  - {id: u26-c32, de: "Kraft", pos: noun, article: die, plural: Kräfte, uz: "kuch", ex_de: "Für Ringen braucht man viel Kraft.", ex_uz: "Kurash uchun koʻp kuch kerak."}
+  - {id: u26-c33, de: "fit", pos: adj, uz: "baquvvat, chiniqqan (sogʻlom)", ex_de: "Ich möchte fit bleiben.", ex_uz: "Sogʻlom va baquvvat boʻlib qolmoqchiman."}
+  - {id: u26-c34, de: "sportlich", pos: adj, uz: "sportchi, sportga oid", ex_de: "Anna ist sehr sportlich.", ex_uz: "Anna sportni juda yaxshi koʻradi."}
+  - {id: u26-c35, de: "aktiv", pos: adj, uz: "faol", ex_de: "Meine Oma ist mit 70 noch sehr aktiv.", ex_uz: "Buvim 70 yoshda ham juda faol."}
+  - {id: u26-c36, de: "Ich habe Angst vor …", pos: phrase, uz: "…dan qoʻrqaman", ex_de: "Ich habe Angst vor dem Wasser.", ex_uz: "Suvdan qoʻrqaman.", note: "Angst haben vor + Dativ."}
+  - {id: u26-c37, de: "Ich freue mich auf …", pos: phrase, uz: "…ni intiqlik bilan kutyapman", ex_de: "Ich freue mich auf das Wochenende.", ex_uz: "Dam olish kunlarini intiqlik bilan kutyapman.", note: "sich freuen auf – kelajakdagi; sich freuen über – boʻlgan narsa."}
+
+extra:
+  - {id: u26-e01, de: "Schiedsrichter", pos: noun, article: der, plural: Schiedsrichter, female: Schiedsrichterin, female_plural: Schiedsrichterinnen, uz: "hakam", ex_de: "Der Schiedsrichter pfeift.", ex_uz: "Hakam hushtak chaladi."}
+  - {id: u26-e02, de: "Fan", pos: noun, article: der, plural: Fans, uz: "muxlis", ex_de: "Die Fans singen im Stadion.", ex_uz: "Muxlislar stadionda qoʻshiq aytadi."}
+  - {id: u26-e03, de: "Stadion", pos: noun, article: das, plural: Stadien, uz: "stadion", ex_de: "Das Stadion ist voll.", ex_uz: "Stadion toʻla."}
+  - {id: u26-e04, de: "Weltmeisterschaft", pos: noun, article: die, plural: Weltmeisterschaften, uz: "jahon chempionati", ex_de: "Usbekistan spielt bei der Weltmeisterschaft.", ex_uz: "Oʻzbekiston jahon chempionatida oʻynaydi."}
+  - {id: u26-e05, de: "Medaille", pos: noun, article: die, plural: Medaillen, uz: "medal", ex_de: "Sie hat eine Medaille gewonnen.", ex_uz: "U medal yutdi."}
+  - {id: u26-e06, de: "Pokal", pos: noun, article: der, plural: Pokale, uz: "kubok", ex_de: "Der Pokal steht im Vereinsheim.", ex_uz: "Kubok klub binosida turibdi."}
+  - {id: u26-e07, de: "Rekord", pos: noun, article: der, plural: Rekorde, uz: "rekord", ex_de: "Das ist ein neuer Rekord!", ex_uz: "Bu yangi rekord!"}
+  - {id: u26-e08, de: "Tischtennis", pos: noun, article: das, plural: null, uz: "stol tennisi", ex_de: "Wir spielen Tischtennis.", ex_uz: "Stol tennisi oʻynaymiz."}
+  - {id: u26-e09, de: "Boxen", pos: noun, article: das, plural: null, uz: "boks", ex_de: "Boxen ist in Usbekistan sehr beliebt.", ex_uz: "Oʻzbekistonda boks juda mashhur."}
+  - {id: u26-e10, de: "Gymnastik", pos: noun, article: die, plural: null, uz: "gimnastika", ex_de: "Jeden Morgen mache ich Gymnastik.", ex_uz: "Har kuni ertalab gimnastika qilaman."}
+  - {id: u26-e11, de: "Kampfsport", pos: noun, article: der, plural: Kampfsportarten, uz: "yakkakurash sporti", ex_de: "Kurasch ist ein Kampfsport aus Usbekistan.", ex_uz: "Kurash – Oʻzbekistondan chiqqan yakkakurash turi."}
+  - {id: u26-e12, de: "Turnschuh", pos: noun, article: der, plural: Turnschuhe, uz: "krossovka", ex_de: "Bring deine Turnschuhe mit!", ex_uz: "Krossovkangni olib kel!"}
+  - {id: u26-e13, de: "Liga", pos: noun, article: die, plural: Ligen, uz: "liga", ex_de: "Der Verein spielt in der dritten Liga.", ex_uz: "Klub uchinchi ligada oʻynaydi."}
+  - {id: u26-e14, de: "Halbzeit", pos: noun, article: die, plural: Halbzeiten, uz: "taym (oʻyin yarmi)", ex_de: "Nach der ersten Halbzeit steht es 1:0.", ex_uz: "Birinchi taymdan keyin hisob 1:0."}
+  - {id: u26-e15, de: "unentschieden", pos: adj, uz: "durang", ex_de: "Das Spiel endet unentschieden.", ex_uz: "Oʻyin durang bilan tugaydi."}
+  - {id: u26-e16, de: "Muskelkater", pos: noun, article: der, plural: null, uz: "mashqdan keyingi muskul ogʻrigʻi", ex_de: "Nach dem Yoga habe ich Muskelkater.", ex_uz: "Yogadan keyin muskullarim zirqirayapti."}

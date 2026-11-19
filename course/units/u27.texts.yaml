@@ -1,0 +1,214 @@
+unit: 27
+
+intro:
+  uz: >-
+    Bu darsda tabiat va atrof-muhit haqida fikr bildirishni, maslahat berishni va
+    rozilik yoki qarshilikni aytishni oʻrganasiz. Grammatika: deshalb (shuning uchun) va
+    trotzdem (shunga qaramay) – ulardan keyin feʼl keladi; maslahat uchun sollte:
+    Du solltest den Müll trennen.
+
+texts:
+  - id: u27-t1
+    section: texts
+    type: dialog
+    title_de: Müll ist nicht gleich Müll
+    title_uz: Axlat ham axlatdan farq qiladi
+    situation_uz: Malika Azizning yangi kvartirasiga keldi. Aziz axlatni chiqarmoqchi.
+    lines:
+      - {speaker: Malika, de: "Aziz, was machst du da? Alles in eine Mülltonne?", uz: "Aziz, nima qilyapsan? Hammasini bitta axlat qutisigami?"}
+      - {speaker: Aziz, de: "Ja, und? Müll ist Müll.", uz: "Ha, nima boʻpti? Axlat – axlat-da."}
+      - {speaker: Malika, de: "Nein! In Deutschland muss man den Müll trennen. Du solltest das wirklich lernen.", uz: "Yoʻq! Germaniyada axlatni saralash kerak. Buni albatta oʻrganishing kerak."}
+      - {speaker: Aziz, de: "Aber das ist so kompliziert! Es gibt vier Tonnen.", uz: "Lekin bu juda murakkab! Toʻrtta konteyner bor."}
+      - {speaker: Malika, de: "Pass auf: Plastik und Verpackungen kommen in die gelbe Tonne, Papier in die blaue Tonne. Essensreste sind Biomüll – die braune Tonne.", uz: "Qara: plastik va qadoqlar sariq konteynerga, qogʻoz koʻk konteynerga. Ovqat qoldiqlari – organik chiqindi, jigarrang konteyner."}
+      - {speaker: Aziz, de: "Und die Flaschen?", uz: "Shishalar-chi?"}
+      - {speaker: Malika, de: "Flaschen mit Pfand bringst du in den Supermarkt. Altglas kommt in den Container an der Ecke. Man darf Glas nicht einfach wegwerfen.", uz: "Garov pulli shishalarni supermarketga olib borasan. Eski shisha burchakdagi konteynerga tashlanadi. Shishani shunchaki tashlab yuborish mumkin emas."}
+      - {speaker: Aziz, de: "Und dann?", uz: "Keyin-chi?"}
+      - {speaker: Malika, de: "Papier, Glas und Plastik kann man recyceln. Deshalb ist das so wichtig für die Umwelt.", uz: "Qogʻoz, shisha va plastikni qayta ishlash mumkin. Shuning uchun bu atrof-muhit uchun juda muhim."}
+      - {speaker: Aziz, de: "Ich verstehe. Trotzdem finde ich es kompliziert!", uz: "Tushundim. Shunga qaramay, bu menga murakkab tuyuladi!"}
+      - {speaker: Malika, de: "Am Anfang schon. Aber du solltest es probieren. Sonst ärgert sich der Hausmeister – und die Straße bleibt nicht sauber.", uz: "Boshida, ha. Lekin urinib koʻrishing kerak. Aks holda uy boshqaruvchisining jahli chiqadi – koʻcha ham toza boʻlmaydi."}
+    glossary:
+      - {de: "kompliziert", uz: "murakkab"}
+      - {de: "die Tonne", uz: "(axlat) konteyner"}
+      - {de: "Pass auf!", uz: "Qara! Diqqat qil!"}
+      - {de: "die Essensreste", uz: "ovqat qoldiqlari"}
+      - {de: "der Container", uz: "konteyner"}
+      - {de: "sonst", uz: "aks holda"}
+
+  - id: u27-t2
+    section: texts
+    type: dialog
+    title_de: Die Luft in Taschkent
+    title_uz: Toshkentning havosi
+    situation_uz: Malika Toshkentdagi akasi Jasur bilan videoqoʻngʻiroqda gaplashyapti.
+    lines:
+      - {speaker: Jasur, de: "Hallo Malika! Hörst du mich? Hier ist so viel Verkehr!", uz: "Salom, Malika! Eshityapsanmi? Bu yerda mashina juda koʻp!"}
+      - {speaker: Malika, de: "Ja, ich höre dich. Wie ist die Luft in Taschkent heute?", uz: "Ha, eshityapman. Bugun Toshkentda havo qanday?"}
+      - {speaker: Jasur, de: "Schlecht. Es gibt Smog, die Luft ist schmutzig. Man sollte heute nicht joggen.", uz: "Yomon. Smog bor, havo iflos. Bugun yugurmagan maʼqul."}
+      - {speaker: Malika, de: "Das ist gefährlich für die Gesundheit! Als Ärztin sage ich: Du solltest eine Maske tragen.", uz: "Bu sogʻliq uchun xavfli! Shifokor sifatida aytaman: niqob taqib yursang yaxshi boʻlardi."}
+      - {speaker: Jasur, de: "Ich weiß. Die vielen Autos verschmutzen die Luft, und es gibt immer weniger Bäume.", uz: "Bilaman. Koʻp mashinalar havoni ifloslantiradi, daraxtlar esa tobora kamaymoqda."}
+      - {speaker: Malika, de: "Und der Klimawandel? Im Sommer waren es über vierzig Grad, oder?", uz: "Iqlim oʻzgarishi-chi? Yozda harorat qirq darajadan oshgan edi, shundaymi?"}
+      - {speaker: Jasur, de: "Ja, eine schreckliche Hitze. Auf dem Land gibt es eine Dürre. Die Bauern haben kein Wasser für die Felder.", uz: "Ha, dahshatli issiq. Qishloqlarda qurgʻoqchilik. Dehqonlarning dalalar uchun suvi yoʻq."}
+      - {speaker: Malika, de: "Wie am Aralsee … Was meinst du dazu? Gibt es eine Lösung?", uz: "Xuddi Orol dengizidagidek … Bu haqda nima deysan? Yechimi bormi?"}
+      - {speaker: Jasur, de: "Meiner Meinung nach brauchen wir mehr Bäume und mehr Busse. Die Stadt pflanzt jetzt viele Bäume. Ich bin dafür!", uz: "Mening fikrimcha, bizga koʻproq daraxt va koʻproq avtobus kerak. Shahar hozir koʻp daraxt ekyapti. Men buning tarafdoriman!"}
+      - {speaker: Malika, de: "Ich auch. Aber man sollte auch weniger Auto fahren.", uz: "Men ham. Lekin mashinada ham kamroq yurish kerak."}
+      - {speaker: Jasur, de: "Da bin ich dagegen – ohne Auto geht es in Taschkent nicht! Haha.", uz: "Bunga men qarshiman – Toshkentda mashinasiz boʻlmaydi! Ha-ha."}
+    glossary:
+      - {de: "die Maske", uz: "niqob"}
+      - {de: "die vielen Autos", uz: "koʻp mashinalar"}
+      - {de: "immer weniger", uz: "tobora kamroq"}
+      - {de: "auf dem Land", uz: "qishloqda"}
+      - {de: "der Bauer, die Bauern", uz: "dehqon"}
+      - {de: "pflanzen", uz: "ekmoq"}
+
+  - id: u27-t3
+    section: texts
+    type: reading
+    title_de: Was tun Sie für die Umwelt?
+    title_uz: Atrof-muhit uchun nima qilasiz?
+    situation_uz: Kurs gazetasidagi soʻrovnoma. Kursantlar oʻz fikrini yozdi.
+    body:
+      - {de: "Anna: Ich fahre jeden Tag mit dem Fahrrad zur Arbeit, auch im Winter. Deshalb brauche ich kein Auto. Ich spare Geld und schütze die Umwelt. Leider gibt es nicht genug Fahrradwege.", uz: "Anna: Har kuni ishga velosipedda boraman, qishda ham. Shuning uchun menga mashina kerak emas. Pul tejayman va atrof-muhitni asrayman. Afsuski, velosiped yoʻlkalari yetarli emas."}
+      - {de: "Herr Braun: Ich kaufe regional ein – Obst und Gemüse vom Wochenmarkt. Das ist frisch und nachhaltig. Plastiktüten vermeide ich, ich habe immer eine Tasche aus Stoff dabei.", uz: "Janob Braun: Mahalliy mahsulot sotib olaman – meva va sabzavotni haftalik bozordan. Bu yangi va tabiatga foydali. Plastik paketlardan qochaman, yonimda doim mato sumka boʻladi."}
+      - {de: "Lena: Ich verbrauche zu viel Energie, das weiß ich. Ich dusche gern lange und heiß. Trotzdem dusche ich jetzt nur fünf Minuten – mit Musik!", uz: "Lena: Juda koʻp energiya sarflayman, buni bilaman. Uzoq va issiq dush qabul qilishni yaxshi koʻraman. Shunga qaramay, endi faqat besh daqiqa yuvinaman – musiqa bilan!"}
+      - {de: "Sardor: Umweltschutz ist wichtig. Aber ein Elektroauto ist mir zu teuer. Und ich bin dagegen, dass die Politik alles verbietet.", uz: "Sardor: Atrof-muhit muhofazasi muhim. Lekin elektromobil men uchun juda qimmat. Siyosatchilar hamma narsani taqiqlashiga ham qarshiman."}
+      - {de: "Tom: Ich denke an die Tiere. Viele Vögel und Insekten finden keinen Platz mehr. Die Bienen sind besonders wichtig für die Erde. Deshalb habe ich auf meinem Balkon Blumen für Bienen. Das ist einfach und umweltfreundlich.", uz: "Tom: Men hayvonlarni oʻylayman. Koʻp qushlar va hasharotlar endi joy topa olmaydi. Asalarilar Yer uchun ayniqsa muhim. Shuning uchun balkonimda asalarilar uchun gullar oʻstiraman. Bu oson va tabiatga zararsiz."}
+    glossary:
+      - {de: "genug", uz: "yetarli"}
+      - {de: "der Stoff", uz: "mato"}
+      - {de: "die Politik", uz: "siyosat, siyosatchilar"}
+      - {de: "verbieten", uz: "taqiqlamoq"}
+      - {de: "besonders", uz: "ayniqsa"}
+
+  - id: u27-t4
+    section: extra
+    type: reading
+    title_de: Energie und Klima in Deutschland
+    title_uz: Germaniyada energiya va iqlim
+    situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
+    body:
+      - {de: "Immer mehr Häuser in Deutschland haben eine Solaranlage auf dem Dach. Im Norden und auf dem Meer stehen viele Windräder.", uz: "Germaniyada tobora koʻp uylarning tomida quyosh paneli bor. Shimolda va dengizda koʻp shamol generatorlari turibdi."}
+      - {de: "Der Klimawandel bringt nicht nur Hitze, sondern auch Überschwemmungen. Viele Städte pflanzen deshalb mehr Bäume.", uz: "Iqlim oʻzgarishi faqat issiqlik emas, suv toshqinlarini ham olib keladi. Shuning uchun koʻp shaharlar koʻproq daraxt ekmoqda."}
+      - {de: "Tipps für zu Hause: Machen Sie beim Zähneputzen den Wasserhahn zu. Biomüll können Sie im Garten auf den Kompost legen.", uz: "Uy uchun maslahatlar: tish yuvayotganda jumrakni yoping. Organik chiqindini bogʻdagi kompostga tashlashingiz mumkin."}
+      - {de: "Und am Wochenende? Besuchen Sie einen Nationalpark. Dort gibt es keinen Lärm, nur Vögel und Wind.", uz: "Dam olish kunlari-chi? Milliy bogʻga boring. U yerda shovqin yoʻq, faqat qushlar va shamol."}
+    glossary:
+      - {de: "das Dach", uz: "tom"}
+      - {de: "nicht nur …, sondern auch …", uz: "faqat … emas, balki … ham"}
+      - {de: "beim Zähneputzen", uz: "tish yuvayotganda"}
+
+  - id: u27-t5
+    section: extra
+    type: dialog
+    title_de: Aziz trennt jetzt Müll
+    title_uz: Aziz endi axlatni saralaydi
+    situation_uz: Qoʻshimcha dialog. Bir haftadan keyin Malika yana Azizning uyida.
+    lines:
+      - {speaker: Malika, de: "Aziz! Vier Tonnen in der Küche?", uz: "Aziz! Oshxonada toʻrtta chelakmi?"}
+      - {speaker: Aziz, de: "Ja! Gelb, blau, braun und eine für den Rest. Und hier: Altglas.", uz: "Ha! Sariq, koʻk, jigarrang va qolgani uchun bittasi. Mana bu esa – eski shisha."}
+      - {speaker: Malika, de: "Und was sagt der Hausmeister?", uz: "Uy boshqaruvchisi nima deydi?"}
+      - {speaker: Aziz, de: "Er sagt: „Herr Karimov, Sie sind ein Vorbild!“ Deshalb trenne ich jetzt alles. Sogar den Lärm von den Nachbarn!", uz: "U aytadi: „Janob Karimov, siz namunasiz!“ Shuning uchun endi hammasini saralayman. Hatto qoʻshnilarning shovqinini ham!"}
+    glossary:
+      - {de: "der Rest", uz: "qolgan (narsa)"}
+      - {de: "das Vorbild", uz: "namuna, ibrat"}
+      - {de: "sogar", uz: "hatto"}
+
+grammar:
+  - title_uz: "deshalb va trotzdem"
+    explanation_uz: >-
+      deshalb – „shuning uchun“ (natija), trotzdem – „shunga qaramay“ (kutilmagan natija).
+      Ular gapning birinchi oʻrnida tursa, darhol feʼl keladi, keyin ega: Deshalb nehme ich
+      den Bus. Taqqoslang: weil-gapda feʼl oxirida: …, weil es regnet.
+    table:
+      header: [sabab, deshalb / trotzdem + feʼl + ega]
+      rows:
+        - ["Es regnet.", "Deshalb nehme ich den Bus."]
+        - ["Es regnet.", "Trotzdem fahre ich mit dem Fahrrad."]
+        - ["Glas kann man recyceln.", "Deshalb trennen wir den Müll."]
+        - ["Mülltrennung ist kompliziert.", "Trotzdem mache ich es."]
+  - title_uz: "Maslahat: sollte"
+    explanation_uz: >-
+      Maslahat yoki tavsiya uchun sollte ishlatiladi. Ikkinchi feʼl (infinitiv) gap oxirida:
+      Du solltest mehr Wasser trinken. Umumiy maslahat: Man sollte … .
+    table:
+      header: [shaxs, sollte, misol]
+      rows:
+        - [ich, sollte, Ich sollte mehr Sport machen.]
+        - [du, solltest, Du solltest den Müll trennen.]
+        - [er/sie/es/man, sollte, Man sollte Energie sparen.]
+        - [wir, sollten, Wir sollten weniger Auto fahren.]
+        - [ihr, solltet, Ihr solltet das Licht ausmachen.]
+        - [sie/Sie, sollten, Sie sollten eine Maske tragen.]
+
+exercises:
+  - id: u27-x1
+    text: u27-t1
+    type: true_false
+    instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Papier kommt in die gelbe Tonne.", answer: false}
+      - {de: "Flaschen mit Pfand bringt man in den Supermarkt.", answer: true}
+      - {de: "Aziz findet Mülltrennung einfach.", answer: false}
+      - {de: "Glas kann man recyceln.", answer: true}
+
+  - id: u27-x2
+    text: u27-t2
+    type: choice
+    instruction_uz: "Toʻgʻri javobni tanlang."
+    items:
+      - {de: "Wie ist die Luft in Taschkent heute?", options: [schmutzig, sauber, kalt], answer: schmutzig}
+      - {de: "Was ist Jasurs Lösung?", options: [mehr Bäume und Busse, mehr Autos, weniger Wasser], answer: mehr Bäume und Busse}
+      - {de: "Wogegen ist Jasur?", options: [gegen weniger Autofahren, gegen mehr Bäume, gegen Busse], answer: gegen weniger Autofahren}
+
+  - id: u27-x3
+    type: choice
+    instruction_uz: "deshalb yoki trotzdem?"
+    items:
+      - {de: "Ich habe kein Auto. ___ fahre ich mit dem Fahrrad.", options: [Deshalb, Trotzdem], answer: Deshalb}
+      - {de: "Es ist sehr kalt. ___ fährt Anna mit dem Fahrrad.", options: [Trotzdem, Deshalb], answer: Trotzdem}
+      - {de: "Die Luft ist schmutzig. ___ joggt Jasur heute nicht.", options: [Deshalb, Trotzdem], answer: Deshalb}
+      - {de: "Mülltrennung ist kompliziert. ___ macht Aziz es jetzt.", options: [Trotzdem, Deshalb], answer: Trotzdem}
+
+  - id: u27-x4
+    type: order
+    instruction_uz: "Gapni deshalb yoki trotzdem bilan boshlang."
+    items:
+      - {words: [Deshalb, ich, Bus, nehme, den], answer: "Deshalb nehme ich den Bus."}
+      - {words: [Trotzdem, wir, spazieren, gehen], answer: "Trotzdem gehen wir spazieren."}
+      - {words: [Deshalb, wir, Müll, trennen, den], answer: "Deshalb trennen wir den Müll."}
+
+  - id: u27-x5
+    type: gap
+    instruction_uz: "sollte toʻgʻri shaklini yozing."
+    items:
+      - {de: "Du ___ mehr Wasser trinken.", answer: solltest}
+      - {de: "Man ___ Energie sparen.", answer: sollte}
+      - {de: "Wir ___ weniger Auto fahren.", answer: sollten}
+      - {de: "Ihr ___ den Müll trennen.", answer: solltet}
+
+  - id: u27-x6
+    section: telc
+    type: write
+    instruction_uz: >-
+      telc Schreiben (A2). Shahar forumida savol: „Markazga mashinalar kirishini taqiqlash
+      kerakmi?“ Fikringizni yozing (30–40 soʻz): tarafdormisiz yoki qarshimisiz, nega,
+      maslahatingiz.
+    model_de: "Hallo zusammen! Ich bin dafür. Meiner Meinung nach ist die Luft im Zentrum zu schmutzig, und es gibt zu viel Lärm. Deshalb sollte man mit dem Bus oder mit dem Fahrrad fahren. Für Senioren ist das schwer. Trotzdem ist es gut für alle. Viele Grüße, Malika"
+    model_uz: "Hammaga salom! Men tarafdorman. Mening fikrimcha, markazda havo juda iflos va shovqin juda koʻp. Shuning uchun avtobusda yoki velosipedda yurish kerak. Keksalar uchun bu qiyin. Shunga qaramay, bu hamma uchun foydali. Hurmat bilan, Malika"
+
+  - id: u27-x7
+    type: match
+    instruction_uz: "Muammo va maslahatni moslang."
+    pairs:
+      - {left: "Die Luft ist schmutzig.", right: "Du solltest heute nicht joggen."}
+      - {left: "Der Kühlschrank verbraucht viel Strom.", right: "Du solltest einen neuen kaufen."}
+      - {left: "Ich habe zu viel Plastik.", right: "Du solltest eine Tasche aus Stoff mitnehmen."}
+      - {left: "Ich bin immer müde.", right: "Du solltest früher ins Bett gehen."}
+
+  - id: u27-x8
+    text: u27-t4
+    section: extra
+    type: true_false
+    instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
+    items:
+      - {de: "Viele Häuser haben eine Solaranlage.", answer: true}
+      - {de: "Der Klimawandel bringt nur Hitze.", answer: false}
+      - {de: "Im Nationalpark gibt es viel Lärm.", answer: false}
