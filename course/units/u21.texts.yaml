@@ -20,7 +20,7 @@ texts:
       - {speaker: Malika, de: "Ich glaube, dass du den Test bestehst. Du bist doch fleißig.", uz: "Menimcha, testdan oʻtasan. Axir sen tirishqoqsan-ku."}
       - {speaker: Tom, de: "Na ja … Gestern habe ich nicht geübt, weil ich mit Anna im Kino war.", uz: "Hmm … Kecha mashq qilmadim, chunki Anna bilan kinoda edim."}
       - {speaker: Frau Weber, de: "Guten Morgen! Bitte legen Sie die Hefte und die Wörterbücher in die Tasche. Sie haben dreißig Minuten.", uz: "Xayrli tong! Iltimos, daftar va lugʻatlarni sumkaga solib qoʻying. Sizda oʻttiz daqiqa bor."}
-      - {speaker: Tom, de: "Frau Weber, was bedeutet das Wort in der dritten Aufgabe?", uz: "Frau Weber, uchinchi topshiriqdagi soʻz nimani anglatadi?"}
+      - {speaker: Tom, de: "Frau Weber, was bedeutet das Wort in der dritten Aufgabe?", uz: "Veber xonim, uchinchi topshiriqdagi soʻz nimani anglatadi?"}
       - {speaker: Frau Weber, de: "Das Wort steht doch an der Tafel. Aber ich erkläre es heute nicht – das ist ein Test!", uz: "Bu soʻz doskada yozilgan-ku. Lekin bugun tushuntirmayman – bu test!"}
       - {speaker: Frau Weber, de: "(Am nächsten Tag) So, hier sind die Tests. Malika, sehr gut – eine Eins! Tom, Sie haben viele Fehler gemacht. Warum?", uz: "(Ertasi kuni) Xoʻsh, mana testlar. Malika, juda yaxshi – 1 baho! Tom, siz koʻp xato qilibsiz. Nega?"}
       - {speaker: Tom, de: "Weil ich nicht gelernt habe. Ich weiß, ich weiß …", uz: "Chunki oʻqimagan edim. Bilaman, bilaman …"}
@@ -197,7 +197,7 @@ exercises:
       telc Lesen (A2). Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A–D) toʻgʻri keladi?
     pairs:
       - {left: "Laylo braucht schnell ein Zertifikat A2 für das Visum.", right: A}
-      - {left: "Frau Petrova sucht Hilfe in Mathe für ihren Sohn. Er ist in der siebten Klasse.", right: B}
+      - {left: "Frau Petrova sucht Hilfe in Mathe für ihren Enkel. Er ist in der zehnten Klasse.", right: B}
       - {left: "Paul möchte am Abend Englisch lernen – ohne Stress und ohne Prüfung.", right: D}
       - {left: "Olga möchte an der Universität studieren. Sie spricht schon gut Deutsch.", right: C}
 

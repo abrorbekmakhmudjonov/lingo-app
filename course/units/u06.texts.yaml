@@ -23,7 +23,7 @@ texts:
       - {speaker: Malika, de: "Ein Kännchen, bitte. Ich trinke sehr gern Tee!", uz: "Choynakda, iltimos. Men choyni juda yaxshi koʻraman!"}
       - {speaker: Kellner, de: "Möchten Sie auch etwas essen? Der Kuchen ist heute sehr lecker.", uz: "Biror narsa yeysizlarmi? Bugun pirog juda mazali."}
       - {speaker: Anna, de: "Ja, ich habe Hunger. Ich nehme den Apfelkuchen.", uz: "Ha, qornim och. Olma pirogini olaman."}
-      - {speaker: Malika, de: "Und ich möchte einen Saft. Haben Sie Orangensaft?", uz: "Men sharbat ham xohlayman. Apelsin sharbatingiz bormi?"}
+      - {speaker: Malika, de: "Nein, danke. Aber ich möchte noch einen Saft. Haben Sie Orangensaft?", uz: "Yoʻq, rahmat. Lekin yana sharbat xohlayman. Apelsin sharbatingiz bormi?"}
       - {speaker: Kellner, de: "Ja, natürlich.", uz: "Ha, albatta."}
       - {speaker: Anna, de: "Entschuldigung! Zahlen, bitte!", uz: "Kechirasiz! Hisobni keltiring, iltimos!"}
       - {speaker: Kellner, de: "Zusammen oder getrennt?", uz: "Birga toʻlaysizlarmi yoki alohida?"}
@@ -34,6 +34,7 @@ texts:
       - {de: "mit Milch", uz: "sutli (mit – bilan, 12-darsda)"}
       - {de: "das Kännchen", uz: "kichik choynak"}
       - {de: "etwas", uz: "biror narsa"}
+      - {de: "noch", uz: "yana"}
       - {de: "heute", uz: "bugun"}
       - {de: "der Apfelkuchen / der Orangensaft", uz: "olma pirogi / apelsin sharbati"}
       - {de: "natürlich", uz: "albatta"}
@@ -55,7 +56,7 @@ texts:
       - {speaker: Tom, de: "Ich mag Fisch und Hähnchen. Ich esse auch gern Kartoffeln und Salat. Aber ich esse nicht so gern Fleisch.", uz: "Men baliq va tovuqni yaxshi koʻraman. Kartoshka va salatni ham yoqtiraman. Lekin goʻshtni unchalik yoqtirmayman."}
       - {speaker: Aziz, de: "Wirklich? In Usbekistan essen wir sehr viel Fleisch. Plov – das ist Reis, Fleisch, Möhren und Zwiebeln.", uz: "Rostdanmi? Oʻzbekistonda biz juda koʻp goʻsht yeymiz. Palov – bu guruch, goʻsht, sabzi va piyoz."}
       - {speaker: Tom, de: "Lecker! Und Gemüse? Esst ihr auch Gemüse?", uz: "Mazali! Sabzavot-chi? Sabzavot ham yeysizlarmi?"}
-      - {speaker: Aziz, de: "Ja, sehr gern. Das Mittagessen ist oft Suppe und Salat. Und das Abendessen ist groß – die Familie isst zusammen.", uz: "Ha, juda yaxshi koʻramiz. Tushlikda koʻpincha shoʻrva va salat boʻladi. Kechki ovqat esa mazmunli – butun oila birga ovqatlanadi."}
+      - {speaker: Aziz, de: "Ja, sehr gern. Das Mittagessen ist oft Suppe und Salat. Und das Abendessen ist groß – die Familie isst zusammen.", uz: "Ha, juda yaxshi koʻramiz. Tushlikda koʻpincha shoʻrva va salat boʻladi. Kechki ovqat esa toʻkin – butun oila birga ovqatlanadi."}
       - {speaker: Tom, de: "Und Obst?", uz: "Meva-chi?"}
       - {speaker: Aziz, de: "Oh, das Obst aus Usbekistan ist super! Die Äpfel, die Melonen … Magst du Melonen?", uz: "Oh, Oʻzbekiston mevalari zoʻr! Olmalar, qovunlar … Qovunni yoqtirasanmi?"}
       - {speaker: Tom, de: "Ja, sehr!", uz: "Ha, juda!"}
@@ -74,7 +75,7 @@ texts:
     type: dialog
     title_de: Im Restaurant Samarkand
     title_uz: „Samarqand“ restoranida
-    situation_uz: Karimovlar oilasi restoranda. Avval menyuni oʻqing.
+    situation_uz: Azizning amakisi Bahodir oilasi bilan Leyptsigga mehmon boʻlib keldi. Ular restoranda. Avval menyuni oʻqing.
     form:
       title: Restaurant Samarkand – Speisekarte
       fields:
@@ -115,7 +116,7 @@ texts:
     body:
       - {de: "In Usbekistan ist Tee sehr wichtig. Man trinkt Tee ohne Zucker. In Deutschland trinken viele Menschen Kaffee.", uz: "Oʻzbekistonda choy juda muhim. Choyni shakarsiz ichishadi. Germaniyada esa koʻp odamlar qahva ichadi."}
       - {de: "Das Brot in Deutschland ist oft dunkel. In Usbekistan isst man Non – es ist rund und hell.", uz: "Germaniyada non koʻpincha qora boʻladi. Oʻzbekistonda esa non yumaloq va oq boʻladi."}
-      - {de: "Plov ist mit Rindfleisch oder Lammfleisch. Lagman ist eine Suppe mit Nudeln, Tomaten und Fleisch. Sie ist oft ein bisschen scharf.", uz: "Palov mol yoki qoʻy goʻshtidan tayyorlanadi. Lagʻmon – makaron, pomidor va goʻshtli shoʻrva. U koʻpincha biroz achchiq boʻladi."}
+      - {de: "Im Plov ist Rindfleisch oder Lammfleisch. Lagman ist eine Suppe mit Nudeln, Tomaten und Fleisch. Sie ist oft ein bisschen scharf.", uz: "Palov mol yoki qoʻy goʻshtidan tayyorlanadi. Lagʻmon – makaron, pomidor va goʻshtli shoʻrva. U koʻpincha biroz achchiq boʻladi."}
       - {de: "In Deutschland essen viele Menschen Schweinefleisch. Muslime essen kein Schweinefleisch. Sie fragen: „Ist das Fleisch halal?“", uz: "Germaniyada koʻp odamlar choʻchqa goʻshti yeydi. Musulmonlar choʻchqa goʻshti yemaydi. Ular soʻrashadi: „Bu goʻsht halolmi?“"}
       - {de: "Die Kinder in Deutschland und in Usbekistan mögen Eis und Schokolade. Süß ist super!", uz: "Germaniyada ham, Oʻzbekistonda ham bolalar muzqaymoq va shokoladni yaxshi koʻradi. Shirinlik – zoʻr!"}
       - {de: "Im Restaurant sagt man zum Kellner oder zur Kellnerin: „Zahlen, bitte!“ Und man gibt oft fünf oder zehn Prozent Trinkgeld.", uz: "Restoranda ofitsiantga „Hisob, iltimos!“ deyishadi. Odatda besh yoki oʻn foiz choychaqa beriladi."}
@@ -197,7 +198,7 @@ exercises:
     type: sort
     instruction_uz: "Kim nimani yaxshi koʻradi? Aziz yoki Tom?"
     groups:
-      Aziz: [Tee, Plov, Fleisch, Melonen]
+      Aziz: [Tee, Plov, Fleisch, Käse]
       Tom: [Fisch, Hähnchen, Kartoffeln]
 
   - id: u06-x3

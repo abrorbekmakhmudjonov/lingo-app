@@ -108,16 +108,16 @@ texts:
     type: dialog
     title_de: Auf dem Basar in Taschkent
     title_uz: Toshkent bozorida
-    situation_uz: Qoʻshimcha dialog. Tom Toshkentda, Chorsu bozorida. Aziz unga yordam bermoqda.
+    situation_uz: Qoʻshimcha dialog. Paul taʼtilda Toshkentda, Chorsu bozorida. Azizning akasi Akmal unga yordam bermoqda.
     lines:
       - {speaker: Verkäuferin, de: "Kommen Sie, kommen Sie! Gurken, Paprika, Kirschen – alles frisch!", uz: "Keling, keling! Bodring, bulgʻor qalampiri, gilos – hammasi yangi!"}
-      - {speaker: Tom, de: "Was kostet ein Kilo Kirschen?", uz: "Bir kilo gilos qancha turadi?"}
+      - {speaker: Paul, de: "Was kostet ein Kilo Kirschen?", uz: "Bir kilo gilos qancha turadi?"}
       - {speaker: Verkäuferin, de: "Für Sie – vierzigtausend Sum.", uz: "Siz uchun – qirq ming soʻm."}
-      - {speaker: Aziz, de: "Tom, das ist zu teuer. Auf dem Basar handelt man! Dreißigtausend?", uz: "Tom, bu juda qimmat. Bozorda savdolashiladi! Oʻttiz ming?"}
+      - {speaker: Akmal, de: "Paul, das ist zu teuer. Auf dem Basar handelt man! Dreißigtausend?", uz: "Paul, bu juda qimmat. Bozorda savdolashiladi! Oʻttiz ming?"}
       - {speaker: Verkäuferin, de: "Fünfunddreißig. Die Kirschen sind sehr süß!", uz: "Oʻttiz besh. Gilos juda shirin!"}
-      - {speaker: Tom, de: "Gut, ich nehme ein Kilo. Haben Sie auch Honig?", uz: "Yaxshi, bir kilo olaman. Asalingiz ham bormi?"}
+      - {speaker: Paul, de: "Gut, ich nehme ein Kilo. Haben Sie auch Honig?", uz: "Yaxshi, bir kilo olaman. Asalingiz ham bormi?"}
       - {speaker: Verkäuferin, de: "Nein, Honig habe ich nicht. Aber Marmelade – Aprikose!", uz: "Yoʻq, asalim yoʻq. Lekin murabbo bor – oʻrikdan!"}
-      - {speaker: Tom, de: "Super! Der Basar ist toll. Ich bin ein guter Kunde, oder?", uz: "Zoʻr! Bozor ajoyib ekan. Men yaxshi xaridorman, toʻgʻrimi?"}
+      - {speaker: Paul, de: "Super! Der Basar ist toll. Ich bin ein guter Kunde, oder?", uz: "Zoʻr! Bozor ajoyib ekan. Men yaxshi xaridorman, toʻgʻrimi?"}
     glossary:
       - {de: "der Sum", uz: "soʻm"}
       - {de: "zu teuer", uz: "haddan tashqari qimmat"}

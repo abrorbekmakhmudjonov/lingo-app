@@ -7,8 +7,8 @@ core:
   - {id: u02-c05, de: "lernen", pos: verb, forms: "lernt, hat gelernt", uz: "oʻrganmoq", ex_de: "Ich lerne Deutsch.", ex_uz: "Men nemis tilini oʻrganyapman."}
   - {id: u02-c06, de: "woher", pos: adv, uz: "qayerdan", ex_de: "Woher kommst du?", ex_uz: "Sen qayerdansan?"}
   - {id: u02-c07, de: "wo", pos: adv, uz: "qayerda", ex_de: "Wo wohnen Sie?", ex_uz: "Siz qayerda yashaysiz?"}
-  - {id: u02-c08, de: "aus", pos: prep, uz: "…dan (qayerdan)", ex_de: "Anna kommt aus Österreich.", ex_uz: "Anna Avstriyadan."}
-  - {id: u02-c09, de: "in", pos: prep, uz: "…da (qayerda)", ex_de: "Jasur wohnt in Buchara.", ex_uz: "Jasur Buxoroda yashaydi."}
+  - {id: u02-c08, de: "aus", pos: prep, uz: "…dan (qayerdan)", ex_de: "Frau Weber kommt aus Österreich.", ex_uz: "Veber xonim Avstriyadan."}
+  - {id: u02-c09, de: "in", pos: prep, uz: "…da (qayerda)", ex_de: "Bahodir wohnt in Buchara.", ex_uz: "Bahodir Buxoroda yashaydi."}
   - {id: u02-c10, de: "Land", pos: noun, article: das, plural: Länder, uz: "mamlakat", ex_de: "Usbekistan ist ein Land in Asien.", ex_uz: "Oʻzbekiston – Osiyodagi mamlakat."}
   - {id: u02-c11, de: "Stadt", pos: noun, article: die, plural: Städte, uz: "shahar", ex_de: "Samarkand ist eine Stadt in Usbekistan.", ex_uz: "Samarqand – Oʻzbekistondagi shahar."}
   - {id: u02-c12, de: "Hauptstadt", pos: noun, article: die, plural: Hauptstädte, uz: "poytaxt", ex_de: "Taschkent ist die Hauptstadt von Usbekistan.", ex_uz: "Toshkent – Oʻzbekistonning poytaxti."}
@@ -18,9 +18,9 @@ core:
   - {id: u02-c16, de: "Deutschland", pos: name, uz: "Germaniya", ex_de: "Lena wohnt in Deutschland.", ex_uz: "Lena Germaniyada yashaydi."}
   - {id: u02-c17, de: "Österreich", pos: name, uz: "Avstriya", ex_de: "Wien ist in Österreich.", ex_uz: "Vena Avstriyada."}
   - {id: u02-c18, de: "die Schweiz", pos: name, uz: "Shveytsariya", ex_de: "Paul kommt aus der Schweiz.", ex_uz: "Paul Shveytsariyadan.", note: "Artikl bilan: aus der Schweiz, in der Schweiz."}
-  - {id: u02-c19, de: "die Türkei", pos: name, uz: "Turkiya", ex_de: "Ayşe wohnt in der Türkei.", ex_uz: "Oysha Turkiyada yashaydi.", note: "Artikl bilan: aus der Türkei, in der Türkei."}
+  - {id: u02-c19, de: "die Türkei", pos: name, uz: "Turkiya", ex_de: "Ayşe kommt aus der Türkei.", ex_uz: "Oysha Turkiyadan.", note: "Artikl bilan: aus der Türkei, in der Türkei."}
   - {id: u02-c20, de: "Russland", pos: name, uz: "Rossiya", ex_de: "Olga kommt aus Russland.", ex_uz: "Olga Rossiyadan."}
-  - {id: u02-c21, de: "Kasachstan", pos: name, uz: "Qozogʻiston", ex_de: "Aigerim lebt in Kasachstan.", ex_uz: "Aygerim Qozogʻistonda yashaydi."}
+  - {id: u02-c21, de: "Kasachstan", pos: name, uz: "Qozogʻiston", ex_de: "Aigerim kommt aus Kasachstan.", ex_uz: "Aygerim Qozogʻistondan."}
   - {id: u02-c22, de: "Usbekisch", pos: name, uz: "oʻzbek tili", ex_de: "Sprichst du Usbekisch?", ex_uz: "Sen oʻzbekcha gapirasanmi?", note: "Tillar bosh harf bilan, artiklsiz yoziladi."}
   - {id: u02-c23, de: "Deutsch", pos: name, uz: "nemis tili", ex_de: "Ich lerne Deutsch.", ex_uz: "Men nemis tilini oʻrganyapman."}
   - {id: u02-c24, de: "Englisch", pos: name, uz: "ingliz tili", ex_de: "Sprechen Sie Englisch?", ex_uz: "Siz inglizcha gapirasizmi?"}

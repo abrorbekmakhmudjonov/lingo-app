@@ -1,0 +1,25 @@
+# Settings for the printed book (tools/book_html.py).
+
+# Where a QR code in the book leads. {id} becomes a text id (u01-t1 = Audio 1.1),
+# a listening task (u03-x07) or a unit's word list (u01-words).
+# TODO: put the real Telegram bot username here before printing.
+app_link: "https://t.me/BOT_NAME?start={id}"
+
+# Picture at the top of each unit's first page (files in course/art/openers).
+# A unit without an entry opens with its title only.
+openers:
+  1: u01-b.png
+  2: u02-a.png
+  3: u03-b.png
+  4: u04-a.png
+  5: u05-b.png
+  6: u06-b.png
+  7: u07-b.png
+  8: u08-a.png
+  9: u09-a.png
+  10: u10-d.png
+  11: u11-b.png
+  12: u12-d.png
+  13: u13-d.png
+  14: u14-a.png
+  15: u15-a.png

@@ -27,7 +27,7 @@ import lameenc
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
-from course import COURSE, Text, load_texts
+from course import COURSE, Text, book_order, load_texts
 
 API = "https://texttospeech.googleapis.com/v1"
 OUT = COURSE / "build" / "audio"
@@ -222,10 +222,11 @@ def run(first: int, last: int, build: bool) -> int:
                 )
             )
         # telc listening tasks whose text lives in the exercise (source_de)
+        numbers = book_order(texts)  # the exercise number printed in the book
         for x in texts.exercises:
             source = (x.model_extra or {}).get("source_de")
             if source and "Hören" in x.instruction_uz:
-                n = int(x.id.rsplit("-x", 1)[1])
+                n = numbers[x.id]
                 intro = f"Lektion {NUMBERS[unit]}, Übung {NUMBERS[n]}."
                 jobs.append(
                     (

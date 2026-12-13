@@ -1,0 +1,9 @@
+<request>
+target_language: {{target_language}}
+learner_language: {{learner_language}}
+level: {{level}}
+topic: {{interpreted_as}}
+situation: {{situation_or_empty}}
+count: {{count}}
+exclude: {{json_list_of_terms}}
+</request>

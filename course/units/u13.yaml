@@ -16,7 +16,7 @@ core:
   - {id: u13-c14, de: "Programmierer", pos: noun, article: der, plural: Programmierer, female: Programmiererin, female_plural: Programmiererinnen, uz: "dasturchi", ex_de: "Tom möchte Programmierer werden.", ex_uz: "Tom dasturchi boʻlmoqchi."}
   - {id: u13-c15, de: "Polizist", pos: noun, article: der, plural: Polizisten, female: Polizistin, female_plural: Polizistinnen, uz: "politsiyachi", ex_de: "Mein Onkel ist Polizist.", ex_uz: "Amakim politsiyachi."}
   - {id: u13-c16, de: "Elektriker", pos: noun, article: der, plural: Elektriker, female: Elektrikerin, female_plural: Elektrikerinnen, uz: "elektrik (usta)", ex_de: "Wir brauchen einen Elektriker.", ex_uz: "Bizga elektrik kerak."}
-  - {id: u13-c17, de: "Erzieher", pos: noun, article: der, plural: Erzieher, female: Erzieherin, female_plural: Erzieherinnen, uz: "tarbiyachi", ex_de: "Die Erzieherin heißt Frau Lang.", ex_uz: "Tarbiyachining ismi Lang xonim."}
+  - {id: u13-c17, de: "Erzieher", pos: noun, article: der, plural: Erzieher, female: Erzieherin, female_plural: Erzieherinnen, uz: "tarbiyachi", ex_de: "Die Erzieherin heißt Frau Neumann.", ex_uz: "Tarbiyachining ismi Noyman xonim."}
   - {id: u13-c18, de: "Stelle", pos: noun, article: die, plural: Stellen, uz: "ish oʻrni, lavozim", ex_de: "Ich suche eine Stelle als Ingenieur.", ex_uz: "Muhandis lavozimini qidiryapman."}
   - {id: u13-c19, de: "Stellenanzeige", pos: noun, article: die, plural: Stellenanzeigen, uz: "ish eʼloni", ex_de: "Ich lese die Stellenanzeigen.", ex_uz: "Ish eʼlonlarini oʻqiyapman."}
   - {id: u13-c20, de: "Bewerbung", pos: noun, article: die, plural: Bewerbungen, uz: "ishga ariza", ex_de: "Ich schreibe eine Bewerbung.", ex_uz: "Ishga ariza yozyapman."}
@@ -50,7 +50,7 @@ extra:
   - {id: u13-e09, de: "Altenpfleger", pos: noun, article: der, plural: Altenpfleger, female: Altenpflegerin, female_plural: Altenpflegerinnen, uz: "qariyalarga qarovchi", ex_de: "Sie ist Altenpflegerin.", ex_uz: "U qariyalarga qarovchi boʻlib ishlaydi."}
   - {id: u13-e10, de: "Taxifahrer", pos: noun, article: der, plural: Taxifahrer, female: Taxifahrerin, female_plural: Taxifahrerinnen, uz: "taksi haydovchisi", ex_de: "Mein Onkel ist Taxifahrer.", ex_uz: "Amakim taksi haydovchisi."}
   - {id: u13-e11, de: "Landwirt", pos: noun, article: der, plural: Landwirte, female: Landwirtin, female_plural: Landwirtinnen, uz: "fermer, dehqon", ex_de: "Mein Großvater war Landwirt.", ex_uz: "Bobom dehqon edi."}
-  - {id: u13-e12, de: "selbstständig", pos: adj, uz: "oʻzini oʻzi ish bilan taʼminlagan (tadbirkor)", ex_de: "Frau Lang ist selbstständig.", ex_uz: "Lang xonim tadbirkor."}
+  - {id: u13-e12, de: "selbstständig", pos: adj, uz: "oʻzini oʻzi ish bilan taʼminlagan (tadbirkor)", ex_de: "Herr Schulz ist selbstständig.", ex_uz: "Janob Shuls tadbirkor."}
   - {id: u13-e13, de: "Lohn", pos: noun, article: der, plural: Löhne, uz: "ish haqi (soatbay, haftabay)", ex_de: "Der Lohn ist fünfzehn Euro pro Stunde.", ex_uz: "Ish haqi soatiga oʻn besh yevro."}
   - {id: u13-e14, de: "Integrationskurs", pos: noun, article: der, plural: Integrationskurse, uz: "integratsiya kursi", ex_de: "Der Integrationskurs hat sechshundert Stunden Deutsch.", ex_uz: "Integratsiya kursida olti yuz soat nemis tili bor."}
   - {id: u13-e15, de: "Anerkennung", pos: noun, article: die, plural: Anerkennungen, uz: "(diplomni) tan olish", ex_de: "Die Anerkennung dauert oft lange.", ex_uz: "Diplomni tan oldirish koʻpincha uzoq davom etadi."}

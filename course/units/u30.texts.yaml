@@ -13,7 +13,7 @@ texts:
     type: dialog
     title_de: Die letzte Stunde
     title_uz: Oxirgi dars
-    situation_uz: Kursning oxirgi darsi. Kelasi hafta telc imtihoni. Frau Weber kursantlardan rejalari haqida soʻrayapti.
+    situation_uz: Kursning oxirgi darsi. Kelasi hafta telc imtihoni. Veber xonim kursantlardan rejalari haqida soʻrayapti.
     lines:
       - {speaker: Frau Weber, de: "So, liebe Kursteilnehmer, das war unsere letzte Stunde. Nächste Woche ist die Prüfung. Was habt ihr nach dem Kurs vor?", uz: "Xoʻsh, aziz kursantlar, bu bizning oxirgi darsimiz edi. Kelasi hafta imtihon. Kursdan keyin nima qilmoqchisizlar?"}
       - {speaker: Malika, de: "Ich werde eine Weiterbildung machen. In drei Jahren werde ich Fachärztin für Kinder sein – das ist mein Ziel.", uz: "Malaka oshirishga boraman. Uch yildan keyin bolalar shifokori boʻlaman – bu mening maqsadim."}
@@ -54,7 +54,7 @@ texts:
     type: reading
     title_de: Ein Brief an mich
     title_uz: Oʻzimga xat
-    situation_uz: Kursning oxirgi kuni Frau Weber topshiriq berdi – besh yildan keyingi oʻzingizga xat yozing. Bu – Azizning xati.
+    situation_uz: Kursning oxirgi kuni Veber xonim topshiriq berdi – besh yildan keyingi oʻzingizga xat yozing. Bu – Azizning xati.
     body:
       - {de: "Lieber Aziz, heute ist mein letzter Tag im Deutschkurs. Ich schreibe dir aus der Vergangenheit in die Zukunft. Wenn du diesen Brief liest, bist du fünf Jahre älter.", uz: "Qadrli Aziz, bugun nemis tili kursidagi oxirgi kunim. Senga oʻtmishdan kelajakka yozyapman. Bu xatni oʻqiganingda, besh yosh katta boʻlasan."}
       - {de: "Wo wirst du dann wohnen? Ich hoffe, dass du noch in Leipzig bist. Oder bist du nach Taschkent zurückgekehrt? Diese Entscheidung ist nicht leicht.", uz: "Unda qayerda yashaysan? Umid qilamanki, hali Leyptsigdasan. Yoki Toshkentga qaytdingmi? Bu qaror oson emas."}

@@ -105,14 +105,14 @@ texts:
     type: dialog
     title_de: Sardor fährt Auto
     title_uz: Sardor mashina haydayapti
-    situation_uz: Qoʻshimcha dialog. Sardor shaharda mashina haydayapti, Anna yoʻl koʻrsatmoqda.
+    situation_uz: Qoʻshimcha dialog. Sardor doʻstining mashinasini haydayapti, Anna yoʻl koʻrsatmoqda.
     lines:
       - {speaker: Sardor, de: "Anna, wo ist hier ein Parkplatz?", uz: "Anna, bu yerda avtoturargoh qayerda?"}
       - {speaker: Anna, de: "Fahr geradeaus. Am Kreisverkehr fährst du rechts. Der Parkplatz ist hinter der Feuerwehr.", uz: "Toʻgʻriga haydagin. Aylanmada oʻngga burilasan. Avtoturargoh yongʻin xizmati binosi orqasida."}
       - {speaker: Sardor, de: "Achtung, ein Zebrastreifen! Da überqueren Kinder die Straße.", uz: "Ehtiyot boʻl, piyodalar yoʻlagi! U yerda bolalar koʻchani kesib oʻtyapti."}
       - {speaker: Anna, de: "Ja, da ist ein Spielplatz. Fahr langsam!", uz: "Ha, u yerda bolalar maydonchasi bor. Sekin hayda!"}
       - {speaker: Sardor, de: "Und das da? Ist das die Polizei?", uz: "Anavi nima? Politsiyami?"}
-      - {speaker: Anna, de: "Ja. Und da ist der Stadtteil Linden – da wohne ich.", uz: "Ha. Mana bu Linden mavzesi – men shu yerda yashayman."}
+      - {speaker: Anna, de: "Ja. Und da ist der Stadtteil Lindenau – da wohnen Malika und ich.", uz: "Ha. Mana bu Lindenau mavzesi – Malika ikkalamiz shu yerda yashaymiz."}
     glossary:
       - {de: "Fahr! / Fahr langsam!", uz: "Hayda! / Sekin hayda!"}
       - {de: "Achtung!", uz: "Ehtiyot boʻl! Diqqat!"}

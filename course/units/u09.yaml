@@ -2,7 +2,7 @@ unit: 9
 core:
   - {id: u09-c01, de: "lesen", pos: verb, forms: "liest, hat gelesen", uz: "oʻqimoq", ex_de: "Malika liest gern.", ex_uz: "Malika kitob oʻqishni yaxshi koʻradi.", note: "e → ie: du liest, er liest."}
   - {id: u09-c02, de: "fahren", pos: verb, forms: "fährt, ist gefahren", uz: "(transportda) bormoq, haydamoq", ex_de: "Tom fährt Fahrrad.", ex_uz: "Tom velosiped haydaydi.", note: "a → ä: du fährst, er fährt."}
-  - {id: u09-c03, de: "laufen", pos: verb, forms: "läuft, ist gelaufen", uz: "yugurmoq; piyoda yurmoq", ex_de: "Jasur läuft jeden Samstag.", ex_uz: "Jasur har shanba yuguradi.", note: "au → äu: du läufst, er läuft."}
+  - {id: u09-c03, de: "laufen", pos: verb, forms: "läuft, ist gelaufen", uz: "yugurmoq; piyoda yurmoq", ex_de: "Bekzod läuft jeden Samstag.", ex_uz: "Bekzod har shanba yuguradi.", note: "au → äu: du läufst, er läuft."}
   - {id: u09-c04, de: "treffen", pos: verb, forms: "trifft, hat getroffen", uz: "uchrashmoq", ex_de: "Ich treffe Tom um acht.", ex_uz: "Tom bilan soat sakkizda uchrashaman.", note: "e → i: du triffst, er trifft. Akkusativ bilan: Ich treffe meinen Freund."}
   - {id: u09-c05, de: "sehen", pos: verb, forms: "sieht, hat gesehen", uz: "koʻrmoq", ex_de: "Wir sehen einen Film.", ex_uz: "Biz film koʻramiz.", note: "e → ie: du siehst, er sieht."}
   - {id: u09-c06, de: "schwimmen", pos: verb, forms: "schwimmt, ist geschwommen", uz: "suzmoq", ex_de: "Am Wochenende schwimme ich.", ex_uz: "Dam olish kunlari suzaman."}

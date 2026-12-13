@@ -106,7 +106,7 @@ texts:
       - {speaker: Tom, de: "Am Morgen Nebel, dann ein Sturm am Nachmittag. Und die Straßen – Vorsicht, Glatteis!", uz: "Ertalab tuman, tushdan keyin boʻron. Koʻchalar esa – ehtiyot boʻl, yaxmalak!"}
       - {speaker: Sardor, de: "Oh nein. Ich friere schon jetzt.", uz: "Voy. Hozirdanoq sovqotyapman."}
       - {speaker: Tom, de: "Zieh einen Mantel an, eine Mütze und Handschuhe!", uz: "Palto, shapka va qoʻlqop kiy!"}
-      - {speaker: Sardor, de: "Im Sommer in Taschkent schwitze ich, im Winter in Leipzig friere ich. Wann ist das Wetter endlich gut?", uz: "Yozda Toshkentda terlayman, qishda Leyptsigda sovqotaman. Qachon ob-havo nihoyat yaxshi boʻladi?"}
+      - {speaker: Sardor, de: "Im Sommer in Usbekistan schwitze ich, im Winter in Leipzig friere ich. Wann ist das Wetter endlich gut?", uz: "Yozda Oʻzbekistonda terlayman, qishda Leyptsigda sovqotaman. Qachon ob-havo nihoyat yaxshi boʻladi?"}
       - {speaker: Tom, de: "Im Mai! Dann ist es feucht, aber warm – und manchmal gibt es einen Regenbogen.", uz: "Mayda! Unda havo nam, lekin iliq – baʼzan kamalak ham chiqadi."}
     glossary:
       - {de: "der Fernseher", uz: "televizor"}

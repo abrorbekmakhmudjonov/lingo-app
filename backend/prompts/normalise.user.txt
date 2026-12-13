@@ -1,0 +1,4 @@
+<request>
+topic: {{topic}}
+situation: {{situation_or_empty}}
+</request>

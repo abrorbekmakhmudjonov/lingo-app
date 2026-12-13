@@ -10,26 +10,27 @@ texts:
   - id: u05-t1
     section: texts
     type: dialog
-    title_de: Meine neue Wohnung
-    title_uz: Yangi kvartiram
-    situation_uz: Malika video qoʻngʻiroqda Annaga yangi kvartirasini koʻrsatmoqda.
+    title_de: Unsere neue Wohnung
+    title_uz: Yangi kvartiramiz
+    situation_uz: Malika va Anna birga yashamoqchi. Malika video qoʻngʻiroqda Annaga yangi kvartirani koʻrsatmoqda.
     lines:
-      - {speaker: Malika, de: "Hallo, Anna! Hier ist meine Wohnung!", uz: "Salom, Anna! Mana mening kvartiram!"}
+      - {speaker: Malika, de: "Hallo, Anna! Hier ist unsere Wohnung!", uz: "Salom, Anna! Mana bizning kvartiramiz!"}
       - {speaker: Anna, de: "Hallo! Wie ist die Wohnung?", uz: "Salom! Kvartira qanday?"}
       - {speaker: Malika, de: "Sie ist klein, aber gemütlich. Hier ist der Flur, und da ist die Küche.", uz: "Kichik, lekin shinam. Mana bu dahliz, u yerda esa oshxona."}
       - {speaker: Anna, de: "Die Küche ist schön! Ist sie hell?", uz: "Oshxona chiroyli ekan! Yorugʻmi?"}
-      - {speaker: Malika, de: "Ja, es gibt ein Fenster. Die Wohnung hat zwei Zimmer: Hier ist das Wohnzimmer und da ist mein Schlafzimmer.", uz: "Ha, derazasi bor. Kvartira ikki xonali: mana bu mehmonxona, u yerda esa yotoqxonam."}
-      - {speaker: Anna, de: "Das Schlafzimmer ist ein bisschen dunkel, oder?", uz: "Yotoqxona biroz qorongʻi, shunday emasmi?"}
+      - {speaker: Malika, de: "Ja, es gibt ein Fenster. Die Wohnung hat drei Zimmer: Hier ist das Wohnzimmer, da ist mein Schlafzimmer – und das ist dein Zimmer.", uz: "Ha, derazasi bor. Kvartira uch xonali: mana bu mehmonxona, u yerda mening yotoqxonam – bu esa sening xonang."}
+      - {speaker: Anna, de: "Mein Zimmer ist ein bisschen dunkel, oder?", uz: "Mening xonam biroz qorongʻi, shunday emasmi?"}
       - {speaker: Malika, de: "Ja, ein bisschen. Und hier ist die Tür – das ist das Bad.", uz: "Ha, biroz. Mana bu eshik – bu vannaxona."}
       - {speaker: Anna, de: "Ist da auch ein Balkon?", uz: "Balkon ham bormi?"}
       - {speaker: Malika, de: "Ja! Der Balkon ist klein, aber schön.", uz: "Ha! Balkon kichik, lekin chiroyli."}
       - {speaker: Anna, de: "Wie groß ist die Wohnung?", uz: "Kvartira qanchalik katta?"}
-      - {speaker: Malika, de: "Vierzig Quadratmeter. Sie ist im dritten Stock.", uz: "Qirq kvadrat metr. U toʻrtinchi qavatda."}
+      - {speaker: Malika, de: "Sechzig Quadratmeter. Sie ist im dritten Stock.", uz: "Oltmish kvadrat metr. U toʻrtinchi qavatda."}
       - {speaker: Anna, de: "Und die Miete?", uz: "Ijara haqi-chi?"}
-      - {speaker: Malika, de: "Fünfhundert Euro. Das ist nicht so teuer.", uz: "Besh yuz yevro. Unchalik qimmat emas."}
+      - {speaker: Malika, de: "Achthundert Euro. Für uns zwei ist das nicht so teuer.", uz: "Sakkiz yuz yevro. Ikkalamiz uchun unchalik qimmat emas."}
     glossary:
       - {de: "im dritten Stock", uz: "3-qavatda (Germaniyada; oʻzbekcha 4-qavat)"}
       - {de: "oder?", uz: "shunday emasmi?"}
+      - {de: "für uns zwei", uz: "ikkalamiz uchun"}
 
   - id: u05-t2
     section: texts
@@ -78,7 +79,7 @@ texts:
     title_uz: Germaniyada yashash
     situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
     body:
-      - {de: "Viele Menschen in Deutschland wohnen in einer Wohnung. Das Haus ist oft ein Hochhaus.", uz: "Germaniyada koʻp odamlar kvartirada yashaydi. Uy koʻpincha koʻp qavatli boʻladi."}
+      - {de: "Viele Menschen in Deutschland wohnen in einer Wohnung. Das Haus hat oft drei oder vier Stockwerke. Es gibt auch Hochhäuser, aber nicht so viele.", uz: "Germaniyada koʻp odamlar kvartirada yashaydi. Uy koʻpincha uch-toʻrt qavatli boʻladi. Koʻp qavatli uylar ham bor, lekin unchalik koʻp emas."}
       - {de: "Unten ist das Erdgeschoss, dann kommt der erste Stock. Ganz unten ist der Keller.", uz: "Eng pastki qavat – „Erdgeschoss“, undan keyin „erster Stock“ keladi. Eng pastda esa yertoʻla."}
       - {de: "Ist da ein Aufzug? Nicht immer!", uz: "Lift bormi? Har doim ham emas!"}
       - {de: "Die Miete ist oft teuer. Und die Nebenkosten – Wasser, Strom, Heizung – sind extra.", uz: "Ijara haqi koʻpincha qimmat. Kommunal xarajatlar – suv, elektr, isitish – alohida toʻlanadi."}
@@ -142,8 +143,8 @@ exercises:
     items:
       - {de: "Die Wohnung ist groß.", answer: false}
       - {de: "Die Küche hat ein Fenster.", answer: true}
-      - {de: "Die Miete ist fünfhundert Euro.", answer: true}
-      - {de: "Das Schlafzimmer ist hell.", answer: false}
+      - {de: "Die Miete ist achthundert Euro.", answer: true}
+      - {de: "Annas Zimmer ist hell.", answer: false}
 
   - id: u05-x2
     text: u05-t2
@@ -203,7 +204,7 @@ exercises:
       telc Lesen, 1-qism. Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A, B, C) toʻgʻri keladi?
     pairs:
       - {left: "Familie Braun: zwei Kinder und ein Hund – der Garten ist wichtig.", right: B}
-      - {left: "Sardor ist Student. Er hat nicht viel Geld.", right: C}
+      - {left: "Lukas ist Student. Er hat nicht viel Geld.", right: C}
       - {left: "Anna und Tom: zwei Zimmer, der Balkon ist wichtig.", right: A}
     glossary:
       - {de: "wichtig", uz: "muhim"}

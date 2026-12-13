@@ -1,0 +1,15 @@
+<request>
+target_language: {{target_language}}
+learner_language: {{learner_language}}
+level: {{level}}
+topic: {{interpreted_as}}
+length_words: {{length_words}}
+items: {{json_list_of_id_and_term}}
+</request>
+
+<checklist>
+- There are {{item_count}} items. Use all {{item_count}}, including the last ones in the list; idioms and long phrases count too.
+- Wrap every use in a marker, [[id|form as it appears]]. A whole phrase or idiom goes inside one marker. An item without a marker is invisible to the learner and counts as missing.
+- Story text between {{min_words}} and {{max_words}} words in total (about {{words_per_paragraph}} words per paragraph over {{paragraphs}} paragraphs).
+- In the check line, list in used_ids only ids that appear in a marker.
+</checklist>

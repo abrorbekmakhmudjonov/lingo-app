@@ -36,7 +36,7 @@ core:
   - {id: u24-c34, de: "wunderschön", pos: adj, uz: "juda goʻzal", ex_de: "Die Gegend ist wunderschön.", ex_uz: "Atrof juda goʻzal."}
   - {id: u24-c35, de: "berühmt", pos: adj, uz: "mashhur", ex_de: "Samarkand ist berühmt für den Registan.", ex_uz: "Samarqand Registoni bilan mashhur."}
   - {id: u24-c36, de: "Haben Sie noch ein Zimmer frei?", pos: phrase, uz: "Boʻsh xonangiz bormi?", ex_de: "Guten Tag! Haben Sie noch ein Zimmer frei?", ex_uz: "Xayrli kun! Boʻsh xonangiz bormi?"}
-  - {id: u24-c37, de: "Gute Reise!", pos: phrase, uz: "Oq yoʻl!", ex_de: "Tschüs und gute Reise!", ex_uz: "Xayr, oq yoʻl!"}
+  - {id: u24-c37, de: "Gute Reise!", pos: phrase, uz: "Oq yoʻl!", ex_de: "Tschüss und gute Reise!", ex_uz: "Xayr, oq yoʻl!"}
 
 extra:
   - {id: u24-e01, de: "Vollpension", pos: noun, article: die, plural: null, uz: "uch mahal ovqat bilan", ex_de: "Das Hotel bietet Vollpension.", ex_uz: "Mehmonxonada uch mahal ovqat beriladi."}

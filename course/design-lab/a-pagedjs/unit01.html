@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>1-dars · Paged.js variant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Inter:wght@400;500;700&family=Caveat:wght@600&family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<style>
+/* Variant A — Paged.js (HTML + CSS print)
+   Fonts: Fraunces = titles · Literata = German · Inter = Uzbek/UI · Caveat = hand notes · JetBrains Mono = letters */
+@page { size: A4; margin: 13mm 14mm 14mm; background: #fbf7f0;
+  @bottom-left { content: "Nemis tili A1 · 1-dars"; font: 7.5pt Inter, "Segoe UI"; color: #8a8378; }
+  @bottom-right { content: counter(page); font: 700 8pt Inter, "Segoe UI"; color: #e2624b; } }
+:root {
+  --paper:#fbf7f0; --ink:#1f2a2e; --muted:#6d6a63; --teal:#0f5c63; --teal-l:#dcebea;
+  --coral:#e2624b; --coral-l:#fbe3dc; --amber:#f2b33d; --plum:#6b4c8a; --night:#1d2b4f; --line:#e3dccf;
+  --de: "Literata", Georgia, serif; --uz: "Inter", "Segoe UI", sans-serif;
+  --disp: "Fraunces", Georgia, serif; --hand: "Caveat", "Ink Free", cursive; --mono: "JetBrains Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--paper); }
+body { font: 8.6pt/1.42 var(--uz); color: var(--ink); }
+.de { font-family: var(--de); }
+h2 { font: 700 10.5pt/1.1 var(--disp); color: var(--teal); margin-bottom: 2.2mm; display:flex; gap:2mm; align-items:baseline; }
+h2 small { font: 500 7.2pt var(--uz); color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.card { background:#fff; border:1px solid var(--line); border-radius: 3mm; padding: 2.6mm 3.4mm; }
+
+/* header */
+.head { display:grid; grid-template-columns: 30mm 1fr auto; gap: 4mm; align-items:end; border-bottom: 2px solid var(--ink); padding-bottom: 3mm; }
+.num { font: 900 60pt/0.8 var(--disp); color: var(--coral); letter-spacing:-.04em; }
+.kicker { font: 700 7.5pt var(--uz); letter-spacing:.14em; text-transform:uppercase; color: var(--teal); }
+.title { font: 900 40pt/0.95 var(--disp); letter-spacing:-.02em; }
+.sub { font: 500 12pt var(--uz); color: var(--muted); margin-top: 1mm; }
+.chips { display:flex; flex-direction:column; gap:1.5mm; align-items:flex-end; }
+.chip { font: 700 7.5pt var(--uz); padding: 1mm 2.6mm; border-radius: 99px; background: var(--ink); color:#fff; }
+.chip.o { background: var(--coral); }
+.road { display:flex; gap:0; margin: 3mm 0 3mm; }
+.road div { flex:1; font: 500 7pt var(--uz); color: var(--muted); padding-top: 3mm; position:relative; text-align:center; }
+.road div::before { content:""; position:absolute; top:0; left:0; right:0; height:1.4mm; background: var(--line); }
+.road div::after { content: attr(data-n); position:absolute; top:-1.6mm; left:50%; transform:translateX(-50%); width:4.4mm; height:4.4mm; border-radius:50%; background: var(--paper); border:1.4px solid var(--line); font: 700 6pt/4mm var(--uz); color: var(--muted); }
+.road div.on { color: var(--coral); font-weight:700; }
+.road div.on::before { background: var(--coral); }
+.road div.on::after { background: var(--coral); border-color: var(--coral); color:#fff; }
+.road div { padding-top: 4mm; }
+
+.row { display:grid; gap: 3.5mm; margin-bottom: 3.2mm; }
+.r2 { grid-template-columns: 1.35fr 1fr; }
+.r3 { grid-template-columns: 1fr 1fr; }
+
+.intro p { font-size: 9pt; }
+.intro p:first-child:first-letter { font: 900 26pt/0.8 var(--disp); float:left; color: var(--teal); margin: 1mm 1.6mm 0 0; }
+.hand { font: 600 13pt/1 var(--hand); color: var(--coral); }
+.cando { background: var(--teal); color: #fff; border:none; }
+.cando h2 { color:#fff; } .cando h2 small { color: #b8d8d6; }
+.cando li { list-style:none; display:grid; grid-template-columns: 7mm 1fr 4mm; align-items:center; gap:2mm; padding: 1.9mm 0; border-top: 1px solid rgba(255,255,255,.18); font-weight:500; }
+.cando svg { width:7mm; height:7mm; }
+.box { width:3.6mm; height:3.6mm; border:1.4px solid #fff; border-radius:1mm; }
+
+/* timeline */
+.tl svg { width:100%; height:auto; display:block; }
+
+/* Sie / du */
+.pair { display:grid; grid-template-columns: 1fr 8mm 1fr; align-items:center; margin: .8mm 0; }
+.pair .s, .pair .d { font: 400 8.6pt var(--de); padding: 1.2mm 2.2mm; border-radius: 1.6mm; }
+.pair .s { background: var(--teal-l); color: var(--teal); text-align:right; }
+.pair .d { background: var(--coral-l); color: #a23a24; }
+.pair i { height:1px; background: var(--muted); position:relative; margin: 0 1mm; }
+.pair i::before, .pair i::after { content:""; position:absolute; top:-2px; width:5px; height:5px; border-radius:50%; background: var(--muted); }
+.pair i::before { left:-2px } .pair i::after { right:-2px }
+.legend { display:grid; grid-template-columns: 1fr 8mm 1fr; font: 700 7.5pt var(--uz); margin-bottom:1.5mm; }
+.legend span:first-child { text-align:right; color: var(--teal); } .legend span:last-child { color: var(--coral); }
+.who { display:grid; grid-template-columns:1fr 8mm 1fr; font-size:7pt; color:var(--muted); margin-top:1.6mm; }
+.who span:first-child { text-align:right; }
+
+/* regions */
+.reg { display:grid; grid-template-columns: 9mm 1fr; gap: 2.5mm; }
+.reg .band { display:grid; grid-template-columns: 1fr; gap: 1.6mm; }
+.reg .b { border-radius: 1.6mm; padding: 1.6mm 2.4mm; display:flex; justify-content:space-between; align-items:center; }
+.reg .b b { font: 600 10pt var(--de); }
+.reg .b span { font-size: 7.2pt; color: rgba(0,0,0,.6); }
+.b1 { background:#dbe7f3 } .b2 { background:#f1ece2 } .b3 { background:#f6e1c8 }
+
+/* grammar */
+table { border-collapse: collapse; width:100%; font-size: 8.5pt; }
+th { font: 700 7pt var(--uz); letter-spacing:.06em; color: var(--muted); text-align:left; padding: 0 0 1mm; border-bottom: 1.4px solid var(--ink); }
+td { padding: .55mm 0; border-bottom: 1px solid var(--line); font-family: var(--de); }
+td:first-child { font-family: var(--uz); color: var(--muted); }
+td em { font-style:normal; color: var(--coral); font-weight:600; }
+td.irr { color: var(--plum); font-weight:600; }
+.note { font-size: 7.2pt; color: var(--muted); margin-top: 1.4mm; }
+.wo { display:grid; grid-template-columns: 1fr 1fr 1.3fr; gap: 1.2mm; margin-bottom: 1.2mm; }
+.wo div { font: 400 9pt var(--de); background: var(--paper); border:1px solid var(--line); border-radius:1.4mm; padding: 1.3mm 2mm; }
+.wo .v { background: var(--coral); color:#fff; border-color: var(--coral); font-weight:600; }
+.wo.h div { background:none; border:none; font: 700 6.8pt var(--uz); color: var(--muted); padding: 0 2mm; text-transform: uppercase; letter-spacing:.06em; }
+.wo.h .v { color: var(--coral); }
+.qw { display:flex; gap:2mm; margin-top: 2mm; }
+.qw span { flex:1; text-align:center; background: var(--teal-l); border-radius:1.4mm; padding:1.2mm; font-size: 7.5pt; }
+.qw b { display:block; font: 600 10pt var(--de); color: var(--teal); }
+
+/* vocab bar */
+.vocab { margin-top: 3.5mm; border-top: 1px solid var(--line); padding-top: 2.5mm; }
+.stack { display:flex; height: 7mm; border-radius: 1.6mm; overflow:hidden; margin: 1.5mm 0 1.4mm; }
+.stack div { display:flex; align-items:center; justify-content:center; font: 700 7.5pt var(--uz); color:#fff; }
+.keys { display:flex; flex-wrap:wrap; gap: 1mm 3.5mm; font-size: 7.2pt; color: var(--muted); }
+.keys span::before { content:""; display:inline-block; width:2.4mm; height:2.4mm; border-radius:.6mm; margin-right:1mm; background: var(--c); vertical-align:-.2mm; }
+.spell { font: 700 10pt var(--mono); letter-spacing: .3em; color: var(--teal); }
+</style>
+<script>
+  window.PagedConfig = { auto: true };
+</script>
+<script src="https://unpkg.com/pagedjs@0.4.3/dist/paged.polyfill.js"></script>
+</head>
+<body>
+
+<header class="head">
+  <div class="num">01</div>
+  <div>
+    <div class="kicker">1-dars · Mavzuga kirish</div>
+    <div class="title de">Hallo!</div>
+    <div class="sub">Salomlashish va tanishuv</div>
+  </div>
+  <div class="chips"><span class="chip">A1</span><span class="chip o">telc · Sprechen 1</span></div>
+</header>
+
+<nav class="road">
+  <div class="on" data-n="1">Kirish</div><div data-n="2">Matnlar</div><div data-n="3">Grammatika</div>
+  <div data-n="4">telc</div><div data-n="5">Qoʻshimcha</div><div data-n="6">Takrorlash</div>
+</nav>
+
+<section class="row r2">
+  <div class="intro">
+    <p>Bu darsda nemischa salomlashish, xayrlashish va oʻzingizni tanishtirishni oʻrganasiz. Nemis tilida rasmiy <b class="de">Sie</b> va norasmiy <b class="de">du</b> murojaat bor: notanish va katta yoshdagi odamlarga <b class="de">Sie</b>, doʻstlar va oilaga <b class="de">du</b> deyiladi.</p>
+    <p style="margin-top:2.4mm"><span class="hand">Harflab ayting →</span>&nbsp; <span class="spell">K-A-R-I-M-O-V</span></p>
+<div class="vocab">
+  <h2>Lugʻat <small>54 ta soʻz va ibora</small></h2>
+  <div class="stack">
+    <div style="flex:22;background:#0f5c63">22 ibora</div>
+    <div style="flex:5;background:#3a8a8f">5</div>
+    <div style="flex:4;background:#7fb3b0">4</div>
+    <div style="flex:3;background:#6b4c8a">3</div>
+    <div style="flex:3;background:#9a86b3">3</div>
+    <div style="flex:17;background:#e2624b">17 qoʻshimcha</div>
+  </div>
+  <div class="keys">
+    <span style="--c:#0f5c63">iboralar</span><span style="--c:#3a8a8f">otlar</span><span style="--c:#7fb3b0">ravishlar</span>
+    <span style="--c:#6b4c8a">feʼllar</span><span style="--c:#9a86b3">olmosh + bogʻlovchi</span><span style="--c:#e2624b">qoʻshimcha soʻzlar (mustaqil)</span>
+    <span style="color:var(--ink)"><b>37</b> asosiy · <b>17</b> qoʻshimcha</span>
+  </div>
+</div>
+
+  </div>
+  <div class="card cando">
+    <h2>Bu darsda <small>men … qila olaman</small></h2>
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M7 13V6.5a1.5 1.5 0 0 1 3 0V12M10 11V4.5a1.5 1.5 0 0 1 3 0V11M13 11V5.5a1.5 1.5 0 0 1 3 0V12M16 12V8.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L4 14.5a1.5 1.5 0 0 1 2.5-1.6L7 13.6"/></svg>Salomlasha va xayrlasha olaman<span class="box"></span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16.5c.8-1.8 2-2.6 3.5-2.6s2.7.8 3.5 2.6M14.5 10h4M14.5 13.5h3"/></svg>Oʻzimni tanishtira olaman<span class="box"></span></li>
+      <li><svg viewBox="0 0 24 24" fill="#fff"><text x="1" y="17" font-family="Consolas" font-weight="700" font-size="11">A·B</text></svg>Ismimni harflab ayta olaman<span class="box"></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="row">
+  <div class="card tl">
+    <h2>Kun davomida salomlashish <small>qachon nima deyiladi</small></h2>
+    <svg viewBox="0 6 640 108" font-family="Inter, Segoe UI">
+      <defs>
+        <linearGradient id="sky" x1="0" x2="1">
+          <stop offset="0" stop-color="#1d2b4f"/><stop offset=".19" stop-color="#1d2b4f"/>
+          <stop offset=".24" stop-color="#f2b33d"/><stop offset=".45" stop-color="#ffd977"/>
+          <stop offset=".72" stop-color="#f2b33d"/><stop offset=".8" stop-color="#6b4c8a"/>
+          <stop offset=".92" stop-color="#1d2b4f"/>
+        </linearGradient>
+      </defs>
+      <!-- sun arc -->
+      <path d="M133 62 Q320 -30 507 62" fill="none" stroke="#e3dccf" stroke-width="1.4" stroke-dasharray="3 4"/>
+      <circle cx="320" cy="17" r="8" fill="#f2b33d"/>
+      <path d="M598 18a8 8 0 1 0 8 11 6.5 6.5 0 0 1-8-11z" fill="#1d2b4f"/>
+      <path d="M40 22a8 8 0 1 0 8 11 6.5 6.5 0 0 1-8-11z" fill="#1d2b4f"/>
+      <rect x="0" y="58" width="640" height="10" rx="5" fill="url(#sky)"/>
+      <!-- hours -->
+      <g font-size="8" fill="#6d6a63" text-anchor="middle">
+        <text x="0" y="80" text-anchor="start">0</text><text x="133" y="80">5</text><text x="293" y="80">11</text><text x="480" y="80">18</text><text x="587" y="80">22</text><text x="640" y="80" text-anchor="end">24</text>
+      </g>
+      <!-- segments -->
+      <g font-family="Literata, Georgia" font-weight="600" font-size="12.5">
+        <line x1="133" y1="86" x2="293" y2="86" stroke="#f2b33d" stroke-width="2.5"/><text x="213" y="102" text-anchor="middle" fill="#b9801a">Guten Morgen!</text>
+        <line x1="293" y1="86" x2="480" y2="86" stroke="#e8c04f" stroke-width="2.5"/><text x="386" y="102" text-anchor="middle" fill="#9a7a10">Guten Tag!</text>
+        <line x1="480" y1="86" x2="587" y2="86" stroke="#6b4c8a" stroke-width="2.5"/><text x="533" y="102" text-anchor="middle" fill="#6b4c8a">Guten Abend!</text>
+        <line x1="587" y1="86" x2="640" y2="86" stroke="#1d2b4f" stroke-width="2.5"/><line x1="0" y1="86" x2="60" y2="86" stroke="#1d2b4f" stroke-width="2.5"/><text x="4" y="102" fill="#1d2b4f">Gute Nacht!</text>
+      </g>
+      <g font-size="8" fill="#6d6a63">
+        <text x="213" y="111" text-anchor="middle">Xayrli tong</text><text x="386" y="111" text-anchor="middle">Xayrli kun</text><text x="533" y="111" text-anchor="middle">Xayrli kech</text><text x="4" y="111">Xayrli tun · uxlashdan oldin</text>
+      </g>
+      <!-- informal all day -->
+      <g font-family="Caveat, Ink Free" font-size="17" fill="#e2624b">
+        <text x="190" y="44">Hallo! … Tschüs!</text>
+      </g>
+      <text x="300" y="44" font-size="8" fill="#6d6a63">← norasmiy, kun boʻyi</text>
+    </svg>
+  </div>
+</section>
+
+<section class="row r3">
+  <div class="card">
+    <h2>Sie yoki du? <small>bitta maʼno, ikki shakl</small></h2>
+    <div class="legend"><span>Sie · rasmiy</span><span></span><span>du · norasmiy</span></div>
+    <div class="pair"><span class="s">Guten Tag!</span><i></i><span class="d">Hallo!</span></div>
+    <div class="pair"><span class="s">Wie heißen Sie?</span><i></i><span class="d">Wie heißt du?</span></div>
+    <div class="pair"><span class="s">Wie geht es Ihnen?</span><i></i><span class="d">Wie geht's?</span></div>
+    <div class="pair"><span class="s">Und Ihnen?</span><i></i><span class="d">Und dir?</span></div>
+    <div class="pair"><span class="s">Auf Wiedersehen!</span><i></i><span class="d">Tschüs!</span></div>
+    <div class="who"><span>notanish, katta yoshdagi, ofisda</span><span></span><span>doʻstlar, oila, kursdoshlar</span></div>
+  </div>
+  <div class="card">
+    <h2>Qayerda nima deyiladi? <small>shimoldan janubga</small></h2>
+    <div class="reg">
+      <svg viewBox="0 0 30 150" style="width:9mm;height:auto">
+        <path d="M15 4 L22 18 H8 Z" fill="#0f5c63"/><text x="15" y="30" font-size="9" font-weight="700" text-anchor="middle" fill="#0f5c63" font-family="Inter">N</text>
+        <line x1="15" y1="36" x2="15" y2="128" stroke="#0f5c63" stroke-width="1.4" stroke-dasharray="2 3"/>
+        <text x="15" y="144" font-size="9" font-weight="700" text-anchor="middle" fill="#e2624b" font-family="Inter">S</text>
+      </svg>
+      <div class="band">
+        <div class="b b1"><b>Moin!</b><span>Shimol · ertalab ham, kechqurun ham</span></div>
+        <div class="b b2"><b>Hallo! · Guten Tag!</b><span>Hamma joyda</span></div>
+        <div class="b b3"><b>Grüß Gott! · Servus!</b><span>Janub va Avstriya</span></div>
+        <div class="b" style="background:#fff;border:1px dashed #e3dccf"><b style="font-size:8.8pt">Hallo zusammen!</b><span>Kursda, guruhga</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="row r3">
+  <div class="card">
+    <h2>sein va heißen <small>feʼl shaxsga qarab oʻzgaradi</small></h2>
+    <table>
+      <tr><th>olmosh</th><th>sein · boʻlmoq</th><th>heißen · nomlanmoq</th></tr>
+      <tr><td>ich</td><td class="irr">bin</td><td>heiß<em>e</em></td></tr>
+      <tr><td>du</td><td class="irr">bist</td><td>heiß<em>t</em></td></tr>
+      <tr><td>er / sie / es</td><td class="irr">ist</td><td>heiß<em>t</em></td></tr>
+      <tr><td>wir</td><td class="irr">sind</td><td>heiß<em>en</em></td></tr>
+      <tr><td>ihr</td><td class="irr">seid</td><td>heiß<em>t</em></td></tr>
+      <tr><td>sie / Sie</td><td class="irr">sind</td><td>heiß<em>en</em></td></tr>
+    </table>
+    <p class="note"><b style="color:var(--plum)">■</b> notoʻgʻri — yodlang &nbsp; <b style="color:var(--coral)">■</b> qoʻshimcha · <i>Men Azizman</i> → <span class="de">Ich <b>bin</b> Aziz.</span></p>
+  </div>
+  <div class="card">
+    <h2>Soʻroq gapi <small>feʼl — 2-oʻrinda</small></h2>
+    <div class="wo h"><div>1</div><div class="v">2 · feʼl</div><div>…</div></div>
+    <div class="wo"><div>Wie</div><div class="v">heißen</div><div>Sie?</div></div>
+    <div class="wo"><div>Wer</div><div class="v">ist</div><div>das?</div></div>
+    <div class="wo"><div>Wie</div><div class="v">geht</div><div>es Ihnen?</div></div>
+    <div class="qw"><span><b>wie</b>qanday / qalay</span><span><b>wer</b>kim</span><span><b>was</b>nima</span></div>
+  </div>
+</section>
+
+
+</body>
+</html>

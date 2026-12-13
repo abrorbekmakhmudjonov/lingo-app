@@ -8,7 +8,7 @@ core:
   - {id: u01-c03, de: "Guten Tag!", pos: phrase, uz: "Xayrli kun!", ex_de: "Guten Tag, Herr Karimov!", ex_uz: "Xayrli kun, janob Karimov!"}
   - {id: u01-c04, de: "Guten Abend!", pos: phrase, uz: "Xayrli kech!", ex_de: "Guten Abend! Wie geht es Ihnen?", ex_uz: "Xayrli kech! Ahvolingiz qanday?"}
   - {id: u01-c05, de: "Gute Nacht!", pos: phrase, uz: "Xayrli tun!", ex_de: "Gute Nacht, Mama!", ex_uz: "Xayrli tun, oyijon!"}
-  - {id: u01-c06, de: "Tschüs!", pos: phrase, uz: "Xayr! (norasmiy)", ex_de: "Tschüs, Tom! Bis morgen!", ex_uz: "Xayr, Tom! Ertagacha!"}
+  - {id: u01-c06, de: "Tschüss!", pos: phrase, uz: "Xayr! (norasmiy)", ex_de: "Tschüss, Tom! Bis morgen!", ex_uz: "Xayr, Tom! Ertagacha!"}
   - {id: u01-c07, de: "Auf Wiedersehen!", pos: phrase, uz: "Xayr, koʻrishguncha! (rasmiy)", ex_de: "Auf Wiedersehen, Herr Braun!", ex_uz: "Xayr, koʻrishguncha, janob Braun!"}
   - {id: u01-c08, de: "Bis morgen!", pos: phrase, uz: "Ertagacha!", ex_de: "Danke, Anna. Bis morgen!", ex_uz: "Rahmat, Anna. Ertagacha!"}
   - {id: u01-c09, de: "Herzlich willkommen!", pos: phrase, uz: "Xush kelibsiz!", ex_de: "Herzlich willkommen im Deutschkurs!", ex_uz: "Nemis tili kursiga xush kelibsiz!"}
@@ -46,7 +46,7 @@ extra:
   - {id: u01-e02, de: "Servus!", pos: phrase, uz: "Salom! / Xayr!", ex_de: "Servus, Paul!", ex_uz: "Salom, Paul!", note: "Janubiy Germaniya va Avstriyada."}
   - {id: u01-e03, de: "Grüß Gott!", pos: phrase, uz: "Xayrli kun! / Salom!", ex_de: "Grüß Gott, Frau Huber!", ex_uz: "Xayrli kun, Xuber xonim!", note: "Janubiy Germaniya va Avstriyada."}
   - {id: u01-e04, de: "Moin!", pos: phrase, uz: "Salom!", ex_de: "Moin, Jan!", ex_uz: "Salom, Yan!", note: "Shimoliy Germaniyada, kunning istalgan vaqtida."}
-  - {id: u01-e05, de: "Bis später!", pos: phrase, uz: "Keyinroq koʻrishamiz!", ex_de: "Tschüs, bis später!", ex_uz: "Xayr, keyinroq koʻrishamiz!"}
+  - {id: u01-e05, de: "Bis später!", pos: phrase, uz: "Keyinroq koʻrishamiz!", ex_de: "Tschüss, bis später!", ex_uz: "Xayr, keyinroq koʻrishamiz!"}
   - {id: u01-e06, de: "Bis bald!", pos: phrase, uz: "Tez orada koʻrishguncha!", ex_de: "Auf Wiedersehen und bis bald!", ex_uz: "Xayr, tez orada koʻrishguncha!"}
   - {id: u01-e07, de: "Schönen Tag noch!", pos: phrase, uz: "Kuningiz yaxshi oʻtsin!", ex_de: "Danke und schönen Tag noch!", ex_uz: "Rahmat, kuningiz yaxshi oʻtsin!"}
   - {id: u01-e08, de: "Danke, gleichfalls!", pos: phrase, uz: "Rahmat, sizga ham!", ex_de: "Schönen Abend! – Danke, gleichfalls!", ex_uz: "Kechingiz yaxshi oʻtsin! – Rahmat, sizga ham!"}

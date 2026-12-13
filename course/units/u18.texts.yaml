@@ -13,7 +13,7 @@ texts:
     type: dialog
     title_de: Was schenken wir ihr?
     title_uz: Unga nima sovgʻa qilamiz?
-    situation_uz: Frau Veberning tugʻilgan kuni yaqin. Malika, Aziz va Tom kurs nomidan sovgʻa tanlamoqda.
+    situation_uz: Veber xonimning tugʻilgan kuni yaqin. Malika, Aziz va Tom kurs nomidan sovgʻa tanlamoqda.
     lines:
       - {speaker: Malika, de: "Am Freitag hat Frau Weber Geburtstag. Was schenken wir ihr?", uz: "Juma kuni Veber xonimning tugʻilgan kuni. Unga nima sovgʻa qilamiz?"}
       - {speaker: Tom, de: "Wir geben ihr Blumen. Blumen gefallen allen Frauen.", uz: "Unga gul beramiz. Gul hamma ayollarga yoqadi."}
@@ -66,7 +66,7 @@ texts:
       - {de: "Liebe Lena,", uz: "Aziz Lena,"}
       - {de: "vielen Dank für die Einladung! Ich komme sehr gern.", uz: "taklifing uchun katta rahmat! Juda mamnuniyat bilan kelaman."}
       - {de: "Kann ich dir helfen? Ich bringe dir gern einen Salat mit. Oder soll ich dir einen Plov kochen?", uz: "Senga yordam bersam boʻladimi? Mamnuniyat bilan salat olib kelaman. Yoki senga palov pishirib beraymi?"}
-      - {de: "Aziz kommt auch. Er bringt seine Gitarre mit – die Stimmung wird bestimmt toll!", uz: "Aziz ham keladi. U gitarasini olib keladi – kayfiyat albatta ajoyib boʻladi!"}
+      - {de: "Tom kommt auch. Er bringt seine Gitarre mit – die Stimmung wird bestimmt toll!", uz: "Tom ham keladi. U gitarasini olib keladi – kayfiyat albatta ajoyib boʻladi!"}
       - {de: "Meine Mutter schickt dir Grüße aus Taschkent. Ich gratuliere dir schon jetzt und wünsche dir alles Gute zum Geburtstag!", uz: "Onam senga Toshkentdan salom yuboryapti. Seni hozirdanoq tabriklayman va tugʻilgan kuning muborak boʻlsin!"}
       - {de: "Viele Grüße, Malika", uz: "Salom bilan, Malika"}
     glossary:

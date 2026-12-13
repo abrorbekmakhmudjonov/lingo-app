@@ -25,7 +25,7 @@ texts:
       - {speaker: Rezeption, de: "Natürlich! Die Gegend ist wunderschön. Nach dem Frühstück gehen Sie direkt vom Hotel in den Wald. Und in der Nähe gibt es einen kleinen See.", uz: "Albatta! Atrof juda goʻzal. Nonushtadan keyin toʻgʻri mehmonxonadan oʻrmonga chiqasiz. Yaqin atrofda kichkina koʻl ham bor."}
       - {speaker: Aziz, de: "Super. Dann buche ich das Zimmer.", uz: "Zoʻr. Unda xonani bron qilaman."}
       - {speaker: Rezeption, de: "Gern. Die Buchung bekommen Sie per E-Mail. Sie sprechen sehr gut Deutsch, Herr Karimov! Seit wann sind Sie in Deutschland?", uz: "Mamnuniyat bilan. Bron tasdigʻini elektron pochta orqali olasiz. Nemischani juda yaxshi gapirar ekansiz, janob Karimov! Germaniyada qachondan beri yashaysiz?"}
-      - {speaker: Aziz, de: "Danke! Seit einem Jahr. Vor einem Jahr habe ich kein Wort verstanden!", uz: "Rahmat! Bir yildan beri. Bir yil oldin birorta soʻzni tushunmas edim!"}
+      - {speaker: Aziz, de: "Danke! Seit fast zwei Jahren. Vor zwei Jahren habe ich kein Wort verstanden!", uz: "Rahmat! Qariyb ikki yildan beri. Ikki yil oldin birorta soʻzni tushunmas edim!"}
       - {speaker: Rezeption, de: "Toll! Dann bis Dezember – und gute Reise!", uz: "Ajoyib! Unda dekabrgacha – oq yoʻl!"}
     glossary:
       - {de: "Was kann ich für Sie tun?", uz: "Sizga qanday yordam bera olaman?"}
@@ -42,7 +42,7 @@ texts:
     situation_uz: Lena va Malika yozgi taʼtilni rejalashtirmoqda.
     lines:
       - {speaker: Lena, de: "Malika, im Sommer habe ich zwei Wochen Urlaub. Wollen wir zusammen verreisen?", uz: "Malika, yozda ikki hafta taʼtilim bor. Birga safarga chiqamizmi?"}
-      - {speaker: Malika, de: "Ja, gern! Ich bin seit einem Jahr in Deutschland und habe noch nicht viel gesehen.", uz: "Ha, jon deb! Bir yildan beri Germaniyadaman, lekin hali koʻp narsani koʻrmadim."}
+      - {speaker: Malika, de: "Ja, gern! Ich bin seit fast zwei Jahren in Deutschland und habe noch nicht viel gesehen.", uz: "Ha, jon deb! Qariyb ikki yildan beri Germaniyadaman, lekin hali koʻp narsani koʻrmadim."}
       - {speaker: Lena, de: "Was ist dein Reiseziel? Das Meer oder die Berge?", uz: "Qayerga borishni xohlaysan? Dengizgami yoki togʻlargami?"}
       - {speaker: Malika, de: "Das Meer! In Usbekistan gibt es kein Meer. Ich möchte an einem langen Strand liegen und mich erholen.", uz: "Dengizga! Oʻzbekistonda dengiz yoʻq. Uzun plyajda yotib, hordiq chiqarmoqchiman."}
       - {speaker: Lena, de: "Dann die Ostsee! Ich kenne eine kleine Ferienwohnung auf der Insel Rügen. Sie ist nicht teuer.", uz: "Unda Boltiq dengizi! Ryugen orolida kichkina dam olish kvartirasini bilaman. U qimmat emas."}
@@ -145,7 +145,7 @@ exercises:
     items:
       - {de: "Aziz bucht …", options: [ein Doppelzimmer, ein Einzelzimmer, eine Ferienwohnung], answer: ein Doppelzimmer}
       - {de: "Mit Halbpension kostet das Zimmer …", options: ["170 Euro", "140 Euro", "30 Euro"], answer: "170 Euro"}
-      - {de: "Seit wann ist Aziz in Deutschland?", options: [seit einem Jahr, seit einem Monat, seit Dezember], answer: seit einem Jahr}
+      - {de: "Seit wann ist Aziz in Deutschland?", options: [seit fast zwei Jahren, seit einem Monat, seit Dezember], answer: seit fast zwei Jahren}
 
   - id: u24-x2
     text: u24-t2

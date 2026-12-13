@@ -1,0 +1,58 @@
+# Illustrations for the book, made with the Gemini image API ("Nano Banana").
+# images.py reads this file. Character sheets are drawn once and then passed as
+# reference images to every scene, so the characters look the same in all units.
+#
+# Model: check what your key can use with `images.py models` and put the id here.
+model: gemini-3.1-flash-image
+aspect_ratio: "3:2"
+usd_per_image: 0.07   # rough planning figure for the estimate in `images.py plan`; check Google's price list
+
+style: >-
+  Flat editorial illustration for a language textbook. Simple shapes, clean outlines,
+  soft flat colours with a calm palette of deep teal (#116468), warm coral (#df6a4f),
+  sand and off-white, plain light background, gentle daylight. Friendly, adult,
+  not childish, no gradients, no photo realism. Absolutely no text, letters, logos
+  or speech bubbles in the image.
+
+# Main characters. Edit the looks freely: a change redraws that character's sheet
+# (delete the old sheet in course/art/characters/ to make a new one).
+characters:
+  Aziz: >-
+    Uzbek man, about 25, short black hair, light stubble, warm brown eyes,
+    navy jacket over a white shirt, dark trousers.
+  Malika: >-
+    Uzbek woman, about 29, long dark hair in one braid, mustard-yellow cardigan
+    over a white blouse, small gold earrings.
+  Sardor: >-
+    Uzbek young man, about 20, curly black hair, green hoodie, backpack.
+  Frau Weber: >-
+    German teacher, about 50, short grey bob, round glasses, teal scarf,
+    light grey blazer.
+  Herr Braun: >-
+    German office manager, about 60, bald with a short white beard,
+    brown suit, no tie.
+  Tom: >-
+    English man from London, about 21, messy sandy-blond hair, denim jacket, grey t-shirt.
+  Anna: >-
+    Woman, about 30, red-brown hair in a ponytail, blue-and-white striped shirt.
+  Lena: >-
+    German woman, about 30, short black hair, round glasses, yellow raincoat.
+
+# Optional per-text overrides. Without one, the scene is described from the text's
+# title, situation and speakers. Write in English for the most control.
+scenes:
+  u01-t1: >-
+    First morning of a German course in a bright classroom. The teacher Frau Weber stands
+    at the front and welcomes the students; Aziz and Malika sit at desks and smile.
+  u01-t2: >-
+    A small language-school office. Frau Weber introduces Aziz to Herr Braun; the two men
+    shake hands. A desk with papers and a plant.
+  u01-t3: >-
+    Evening in a cosy café with warm lights. Malika sits with her friends Tom and Anna;
+    Aziz arrives and waves.
+  u01-t4: >-
+    A simple map-like picture of German-speaking countries: Germany and Austria as
+    soft coloured shapes, a few tiny people waving in the north and in the south. No text.
+  u01-t5: >-
+    The classroom again. Sardor, new in the course, with a backpack, greets the group;
+    Frau Weber and Tom welcome him.

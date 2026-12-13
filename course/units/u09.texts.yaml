@@ -47,7 +47,7 @@ texts:
       - {speaker: Lena, de: "Okay, ich komme! Um wie viel Uhr?", uz: "Mayli, boraman! Soat nechada?"}
       - {speaker: Aziz, de: "Der Film fängt um acht an. Ich treffe Tom um halb acht. Kommst du auch um halb acht?", uz: "Film soat sakkizda boshlanadi. Tom bilan yetti yarimda uchrashaman. Sen ham yetti yarimda kelasanmi?"}
       - {speaker: Lena, de: "Ja, gern. Und am Sonntag? Am Sonntag ist ein Konzert. Hast du Lust?", uz: "Ha, mamnuniyat bilan. Yakshanba kuni-chi? Yakshanba kuni konsert bor. Xohlaysanmi?"}
-      - {speaker: Aziz, de: "Leider nicht. Am Sonntag spiele ich Schach. Ich spiele jeden Sonntag – mit Timur.", uz: "Afsuski, yoʻq. Yakshanba kuni shaxmat oʻynayman. Har yakshanba oʻynayman – Timur bilan."}
+      - {speaker: Aziz, de: "Leider nicht. Am Sonntag spiele ich Schach. Ich spiele jeden Sonntag – mit Sardor.", uz: "Afsuski, yoʻq. Yakshanba kuni shaxmat oʻynayman. Har yakshanba oʻynayman – Sardor bilan."}
       - {speaker: Lena, de: "Schach? Das ist langweilig!", uz: "Shaxmatmi? Bu zerikarli-ku!"}
       - {speaker: Aziz, de: "Nein! Schach macht Spaß!", uz: "Yoʻq! Shaxmat – qiziqarli!"}
     glossary:
@@ -55,16 +55,16 @@ texts:
       - {de: "Was läuft?", uz: "Nima (film) qoʻyilyapti?"}
       - {de: "aus Frankreich / aus Amerika", uz: "Fransiyadan / Amerikadan"}
       - {de: "Um wie viel Uhr?", uz: "Soat nechada?"}
-      - {de: "mit Timur", uz: "Timur bilan"}
+      - {de: "mit Sardor", uz: "Sardor bilan"}
 
   - id: u09-t3
     section: texts
     type: reading
     title_de: Meine Freizeit
     title_uz: Mening boʻsh vaqtim
-    situation_uz: Jasur internet forumida oʻzi haqida yozdi.
+    situation_uz: Bekzod internet forumida oʻzi haqida yozdi.
     body:
-      - {de: "Hallo! Ich heiße Jasur, ich bin 23 und wohne in Hamburg. Meine Freizeit? Sport, Sport, Sport!", uz: "Salom! Ismim Jasur, 23 yoshdaman va Gamburgda yashayman. Boʻsh vaqtim? Sport, sport, sport!"}
+      - {de: "Hallo! Ich heiße Bekzod, ich bin 23 und wohne in Hamburg. Meine Freizeit? Sport, Sport, Sport!", uz: "Salom! Ismim Bekzod, 23 yoshdaman va Gamburgda yashayman. Boʻsh vaqtim? Sport, sport, sport!"}
       - {de: "Am Samstag laufe ich – zehn Kilometer im Park. Der Park ist sehr schön.", uz: "Shanba kuni yuguraman – parkda oʻn kilometr. Park juda chiroyli."}
       - {de: "Am Sonntag spiele ich Fußball. Fußball macht Spaß! Am liebsten sehe ich Fußball live.", uz: "Yakshanba kuni futbol oʻynayman. Futbol – zavq! Eng yoqtirganim – futbolni jonli tomosha qilish."}
       - {de: "Ich reise auch gern. Manchmal fahre ich nach Berlin oder nach München.", uz: "Sayohat qilishni ham yaxshi koʻraman. Baʼzan Berlinga yoki Myunxenga boraman."}
@@ -84,7 +84,7 @@ texts:
     situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
     body:
       - {de: "In Usbekistan ist Fußball sehr populär. Die Mannschaft „Pakhtakor“ aus Taschkent ist sehr bekannt.", uz: "Oʻzbekistonda futbol juda mashhur. Toshkentning „Paxtakor“ jamoasi juda taniqli."}
-      - {de: "Ringen – auf Usbekisch „Kurash“ – ist ein Sport aus Usbekistan. Viele Jungen und Mädchen machen Kurash in einem Verein.", uz: "Kurash – oʻzbek milliy sporti. Koʻp oʻgʻil va qiz bolalar klubda kurash bilan shugʻullanadi."}
+      - {de: "Kurasch – das ist Ringen auf Usbekisch – ist ein Sport aus Usbekistan. Viele Jungen und Mädchen machen Kurasch in einem Verein.", uz: "Kurash – oʻzbek milliy sporti. Koʻp oʻgʻil va qiz bolalar klubda kurash bilan shugʻullanadi."}
       - {de: "Auch Schach, Volleyball und Tennis sind populär.", uz: "Shaxmat, voleybol va tennis ham mashhur."}
       - {de: "Am Wochenende machen viele Familien einen Ausflug in die Berge – zum Beispiel nach Chimgan. Sie wandern, machen ein Picknick und sehen die Natur.", uz: "Dam olish kunlari koʻp oilalar togʻlarga sayohatga boradi – masalan, Chimyonga. Ular piyoda sayr qiladi, piknik qiladi va tabiatni tomosha qiladi."}
     glossary:
@@ -98,9 +98,9 @@ texts:
     type: dialog
     title_de: Im Fitnessstudio
     title_uz: Sport zalida
-    situation_uz: Qoʻshimcha dialog. Sardor va Anna sport zalida tanishmoqda.
+    situation_uz: Qoʻshimcha dialog. Sardor va Anna sport zalida tasodifan uchrashib qolishdi.
     lines:
-      - {speaker: Sardor, de: "Hallo! Bist du oft im Fitnessstudio?", uz: "Salom! Sport zaliga tez-tez kelasanmi?"}
+      - {speaker: Sardor, de: "Hallo Anna! Bist du oft im Fitnessstudio?", uz: "Salom, Anna! Sport zaliga tez-tez kelasanmi?"}
       - {speaker: Anna, de: "Nein, nur manchmal. Ich jogge lieber – am Morgen im Park.", uz: "Yoʻq, faqat baʼzan. Men yugurishni koʻproq yoqtiraman – ertalab parkda."}
       - {speaker: Sardor, de: "Und was machst du am Abend?", uz: "Kechqurun nima qilasan?"}
       - {speaker: Anna, de: "Ich spiele Gitarre. Und ich sehe gern Serien. Und du?", uz: "Gitara chalaman. Serial koʻrishni ham yoqtiraman. Sen-chi?"}
@@ -167,8 +167,8 @@ exercises:
     items:
       - {de: "Malika ___ gern Bücher. (lesen)", answer: liest}
       - {de: "___ du oft Fahrrad? (fahren)", answer: Fährst}
-      - {de: "Tom ___ Aziz um acht. (treffen)", answer: trifft}
-      - {de: "Am Samstag ___ Jasur zehn Kilometer. (laufen)", answer: läuft}
+      - {de: "Tom ___ Aziz um halb acht. (treffen)", answer: trifft}
+      - {de: "Am Samstag ___ Bekzod zehn Kilometer. (laufen)", answer: läuft}
       - {de: "___ du gern Filme? (sehen)", answer: Siehst}
       - {de: "Lena ___ ein bisschen Russisch. (sprechen)", answer: spricht}
 
@@ -221,6 +221,6 @@ exercises:
     type: true_false
     instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
     items:
-      - {de: "Kurash ist ein Sport aus Usbekistan.", answer: true}
+      - {de: "Kurasch ist ein Sport aus Usbekistan.", answer: true}
       - {de: "In Usbekistan ist Fußball nicht populär.", answer: false}
       - {de: "Am Wochenende machen viele Familien einen Ausflug.", answer: true}

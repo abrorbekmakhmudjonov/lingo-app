@@ -48,10 +48,10 @@ texts:
     situation_uz: Tanaffusda Malika va Tom gaplashmoqda.
     lines:
       - {speaker: Tom, de: "Malika, wie alt bist du?", uz: "Malika, necha yoshdasan?"}
-      - {speaker: Malika, de: "Ich bin sechzehn. Und du?", uz: "Oʻn olti yoshdaman. Sen-chi?"}
+      - {speaker: Malika, de: "Ich bin neunundzwanzig. Und du?", uz: "Yigirma toʻqqiz yoshdaman. Sen-chi?"}
       - {speaker: Tom, de: "Ich bin einundzwanzig. Sardor ist zwanzig, und Anna ist dreißig.", uz: "Men yigirma bir yoshdaman. Sardor yigirmada, Anna esa oʻttiz yoshda."}
-      - {speaker: Malika, de: "Dreißig? Das ist falsch! Anna ist jung.", uz: "Oʻttiz? Notoʻgʻri! Anna yosh-ku."}
-      - {speaker: Tom, de: "Nein, das ist richtig. Anna ist dreißig – und jung!", uz: "Yoʻq, toʻgʻri. Anna oʻttiz yoshda – va yosh!"}
+      - {speaker: Malika, de: "Dreißig? Das ist falsch! Anna ist zwanzig, oder?", uz: "Oʻttiz? Notoʻgʻri! Anna yigirma yoshda-ku, shundaymi?"}
+      - {speaker: Tom, de: "Nein, das ist richtig. Anna ist dreißig – aber sie ist jung!", uz: "Yoʻq, toʻgʻri. Anna oʻttiz yoshda – va yosh!"}
       - {speaker: Malika, de: "Und Frau Weber? Wie alt ist sie?", uz: "Veber xonim-chi? U necha yoshda?"}
       - {speaker: Tom, de: "Vielleicht vierzig?", uz: "Balki qirqdadir?"}
       - {speaker: Malika, de: "Hast du ein Handy?", uz: "Telefoning bormi?"}
@@ -68,21 +68,21 @@ texts:
     title_uz: Bu qancha turadi?
     situation_uz: Aziz telefon doʻkonida sotuvchi bilan gaplashmoqda.
     lines:
-      - {speaker: Aziz, de: "Entschuldigung, wie viel kostet das Handy?", uz: "Kechirasiz, bu telefon qancha turadi?"}
+      - {speaker: Aziz, de: "Entschuldigung, mein Handy ist alt. Wie viel kostet das Handy hier?", uz: "Kechirasiz, telefonim eski. Mana bu telefon qancha turadi?"}
       - {speaker: Verkäuferin, de: "Das Handy hier? Das kostet tausend Euro. Es ist neu.", uz: "Mana bu telefonmi? U ming yevro turadi. Yangi."}
       - {speaker: Aziz, de: "Tausend Euro! Das ist zu viel. Und das Handy da?", uz: "Ming yevro! Bu juda qimmat. Anavi telefon-chi?"}
       - {speaker: Verkäuferin, de: "Das kostet hundert Euro.", uz: "U yuz yevro turadi."}
       - {speaker: Aziz, de: "Hundert Euro – gut! Und wie viel kostet eine Handykarte?", uz: "Yuz yevro – yaxshi! SIM-karta qancha turadi?"}
       - {speaker: Verkäuferin, de: "Zehn Euro und fünfzig Cent.", uz: "Oʻn yevro ellik sent."}
-      - {speaker: Aziz, de: "Und ein Kaffee?", uz: "Bitta qahva-chi?"}
+      - {speaker: Aziz, de: "Und ein Ladekabel?", uz: "Quvvatlash kabeli-chi?"}
       - {speaker: Verkäuferin, de: "Neunzig Cent.", uz: "Toʻqson sent."}
-      - {speaker: Aziz, de: "Gut. Das Handy, die Handykarte und ein Kaffee, bitte.", uz: "Yaxshi. Telefon, SIM-karta va bitta qahva, iltimos."}
+      - {speaker: Aziz, de: "Gut. Das Handy, die Handykarte und das Ladekabel, bitte.", uz: "Yaxshi. Telefon, SIM-karta va kabel, iltimos."}
     glossary:
       - {de: "die Verkäuferin", uz: "sotuvchi (ayol)"}
       - {de: "hier / da", uz: "mana bu / anavi (5-darsda)"}
       - {de: "zu viel", uz: "juda koʻp, juda qimmat"}
       - {de: "die Handykarte", uz: "SIM-karta"}
-      - {de: "der Kaffee", uz: "qahva (6-darsda)"}
+      - {de: "das Ladekabel", uz: "quvvatlash kabeli"}
 
   - id: u03-t4
     section: extra
@@ -92,13 +92,16 @@ texts:
     situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun.
     body:
       - {de: "Im Deutschkurs sind zwölf Teilnehmer.", uz: "Nemis tili kursida oʻn ikki ishtirokchi bor."}
-      - {de: "Sardor ist Student. Er ist zwanzig. Malika ist Schülerin, sie ist sechzehn – sie ist noch nicht erwachsen.", uz: "Sardor talaba. U yigirma yoshda. Malika maktab oʻquvchisi, u oʻn olti yoshda – u hali voyaga yetmagan."}
+      - {de: "Sardor ist zwanzig. Er ist schon erwachsen. Tom ist Student, er ist einundzwanzig.", uz: "Sardor yigirma yoshda. U allaqachon voyaga yetgan. Tom talaba, u yigirma bir yoshda."}
       - {de: "Frau Petrova ist Rentnerin. Sie ist siebenundsechzig. Ihre Familie lebt in Taschkent. Taschkent hat ungefähr drei Millionen Menschen.", uz: "Petrova xonim nafaqaxoʻr. U oltmish yetti yoshda. Uning oilasi Toshkentda yashaydi. Toshkentda taxminan uch million odam bor."}
+      - {de: "Der Enkel von Frau Petrova ist Schüler. Er ist sechzehn – er ist noch nicht erwachsen.", uz: "Petrova xonimning nevarasi maktab oʻquvchisi. U oʻn olti yoshda – u hali voyaga yetmagan."}
       - {de: "Frau Weber hat ein Baby. Das Baby ist ein Jahr alt.", uz: "Veber xonimning chaqalogʻi bor. Chaqaloq bir yoshda."}
       - {de: "Die Lieblingszahl von Sardor ist sieben. Das ist auch seine Glückszahl.", uz: "Sardorning sevimli soni – yetti. Bu uning omadli soni ham."}
       - {de: "Im Kurs zählen wir auf Deutsch: eins, zwei, drei … Wir rechnen auch: Zwölf plus acht ist zwanzig. Zwanzig minus elf ist neun.", uz: "Kursda nemischa sanaymiz: bir, ikki, uch … Hisoblaymiz ham: oʻn ikkiga sakkizni qoʻshsa – yigirma. Yigirmadan oʻn birni ayirsa – toʻqqiz."}
     glossary:
+      - {de: "schon", uz: "allaqachon"}
       - {de: "noch nicht", uz: "hali … emas"}
+      - {de: "der Enkel", uz: "nevara"}
       - {de: "Ihre / seine", uz: "uning (ayol) / uning (erkak) (4-darsda)"}
       - {de: "die Menschen", uz: "odamlar"}
 
@@ -110,10 +113,11 @@ texts:
     situation_uz: Qoʻshimcha matn. Paul Braunlar oilasiga qoʻngʻiroq qiladi, lekin hech kim javob bermaydi.
     lines:
       - {speaker: Anrufbeantworter, de: "Hier ist der Anrufbeantworter von Familie Braun. Bitte sprechen Sie nach dem Ton.", uz: "Bu Braunlar oilasining ovozli pochtasi. Iltimos, signaldan keyin gapiring."}
-      - {speaker: Paul, de: "Hallo, hier ist Paul. Ich habe eine Nachricht für Herrn Braun: Der Kurs kostet genau dreihundert Euro.", uz: "Salom, bu Paul. Janob Braun uchun xabarim bor: kurs aniq uch yuz yevro turadi."}
-      - {speaker: Paul, de: "Meine Nummer: Die Vorwahl ist null – drei – null, und dann vier – fünf – sechs – sieben. Tschüs!", uz: "Raqamim: kodi nol – uch – nol, keyin toʻrt – besh – olti – yetti. Xayr!"}
+      - {speaker: Paul, de: "Hallo, hier ist Paul. Ich habe eine Nachricht für Herrn Braun: Das Fahrrad kostet genau dreihundert Euro.", uz: "Salom, bu Paul. Janob Braun uchun xabarim bor: velosiped aniq uch yuz yevro turadi."}
+      - {speaker: Paul, de: "Meine Nummer: Die Vorwahl ist null – drei – null, und dann vier – fünf – sechs – sieben. Tschüss!", uz: "Raqamim: kodi nol – uch – nol, keyin toʻrt – besh – olti – yetti. Xayr!"}
     glossary:
       - {de: "nach dem Ton", uz: "signaldan keyin"}
+      - {de: "das Fahrrad", uz: "velosiped"}
       - {de: "für Herrn Braun", uz: "janob Braun uchun"}
       - {de: "und dann", uz: "keyin esa"}
 
@@ -162,7 +166,7 @@ exercises:
     type: true_false
     instruction_uz: "Toʻgʻri (R) yoki notoʻgʻri (F)?"
     items:
-      - {de: "Malika ist sechzehn.", answer: true}
+      - {de: "Malika ist neunundzwanzig.", answer: true}
       - {de: "Tom ist zwanzig.", answer: false}
       - {de: "Anna ist dreißig.", answer: true}
       - {de: "Tom hat ein Handy.", answer: true}
@@ -175,7 +179,7 @@ exercises:
       - {left: "das Handy (neu)", right: "1000 €"}
       - {left: "das Handy da", right: "100 €"}
       - {left: "die Handykarte", right: "10,50 €"}
-      - {left: "ein Kaffee", right: "0,90 €"}
+      - {left: "das Ladekabel", right: "9,90 €"}
 
   - id: u03-x4
     type: gap
@@ -216,7 +220,7 @@ exercises:
     source_de: >-
       Hallo, hier ist Olga. Ich bin im Deutschkurs. Meine Handynummer ist null – eins – fünf –
       zwei, drei – acht – sieben – vier – sechs – neun. Der Kurs kostet dreihundertzwanzig Euro.
-      Tschüs!
+      Tschüss!
     items:
       - {de: "Die Handynummer von Olga ist …", options: ["0152 387469", "0125 387469", "0152 378469"], answer: "0152 387469"}
       - {de: "Der Kurs kostet …", options: ["320 €", "230 €", "302 €"], answer: "320 €"}

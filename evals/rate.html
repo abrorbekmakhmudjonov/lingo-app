@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate word packs</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --text: #1c1f24; --muted: #646b75; --line: #e1e4e8;
+    --accent: #2f6fdf; --accent-text: #fff; --warn: #b4540a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1f2226; --text: #e8eaed; --muted: #9aa1ab; --line: #33373d;
+            --accent: #5b8ff0; --accent-text: #0d1117; --warn: #f0a35b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { position: sticky; top: 0; z-index: 2; background: var(--card);
+           border-bottom: 1px solid var(--line); padding: 12px 16px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 17px; margin: 0 12px 0 0; }
+  main { max-width: 980px; margin: 0 auto; padding: 16px; }
+  input[type=text], select { font: inherit; padding: 6px 8px; border: 1px solid var(--line);
+         border-radius: 6px; background: var(--bg); color: var(--text); }
+  button, label.btn { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line);
+         background: var(--bg); color: var(--text); cursor: pointer; }
+  button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  .progress { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .pack { margin: 24px 0 8px; }
+  .pack h2 { font-size: 16px; margin: 0; }
+  .pack .sub { color: var(--muted); font-size: 13px; }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+          padding: 14px; margin: 10px 0; display: grid; grid-template-columns: 1fr 300px; gap: 16px; }
+  .item.done { border-left: 4px solid var(--accent); }
+  @media (max-width: 720px) { .item { grid-template-columns: 1fr; } }
+  .term { font-size: 18px; font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 10px;
+         border: 1px solid var(--line); color: var(--muted); margin-left: 6px; vertical-align: 2px; }
+  .field { margin-top: 4px; }
+  .field b { color: var(--muted); font-weight: 500; font-size: 13px; margin-right: 4px; }
+  .ex { margin-top: 8px; padding-left: 10px; border-left: 3px solid var(--line); }
+  .ex .tr { color: var(--muted); }
+  .crit { display: flex; align-items: center; justify-content: space-between; margin: 4px 0; gap: 8px; }
+  .crit span { font-size: 13px; }
+  .scale { display: flex; gap: 4px; }
+  .scale button { width: 34px; padding: 4px 0; }
+  .scale button.on { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  textarea { width: 100%; margin-top: 6px; font: inherit; font-size: 13px; min-height: 34px;
+             border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); padding: 6px; }
+  .empty { color: var(--muted); padding: 48px 0; text-align: center; }
+  .notice { color: var(--warn); font-size: 13px; }
+  .hidden { display: none; }
+  .legend { color: var(--muted); font-size: 13px; margin-top: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>Rate word packs</h1>
+    <label class="btn">Load results.json<input id="file" type="file" accept=".json" hidden></label>
+    <label class="btn">Import ratings<input id="import" type="file" accept=".json" hidden></label>
+    <input id="rater" type="text" placeholder="Your name" size="12">
+    <select id="filter"><option value="">All packs</option></select>
+    <label><input id="unrated" type="checkbox"> Unrated only</label>
+    <span class="progress" id="progress"></span>
+    <button class="primary" id="save">Save ratings JSON</button>
+  </div>
+  <div class="bar legend">1 = wrong / unusable · 3 = acceptable · 5 = what a native speaker would write.
+    Level fit: is the item and its example right for this level?</div>
+</header>
+<main id="main"><div class="empty">Load a <code>results.json</code> from <code>evals/runs/&lt;run&gt;/</code> to start.</div></main>
+
+<script>
+const CRITERIA = [["translation", "Translation"], ["level_fit", "Level fit"], ["naturalness", "Naturalness"]];
+let run = null, ratings = {};
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const storeKey = () => run && `lingo-ratings:${run.run_id}`;
+
+function persist() {
+  try { localStorage.setItem(storeKey(), JSON.stringify({ rater: $("rater").value, ratings })); } catch {}
+}
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storeKey()) || "null");
+    if (saved) { ratings = saved.ratings || {}; if (saved.rater) $("rater").value = saved.rater; }
+  } catch {}
+}
+const complete = (r) => r && CRITERIA.every(([c]) => Number.isInteger(r[c]));
+
+function updateProgress() {
+  const keys = run.jobs.flatMap((j) => j.pack.items.map((i) => `${j.key}#${i.id}`));
+  const done = keys.filter((k) => complete(ratings[k])).length;
+  $("progress").textContent = `${done} / ${keys.length} rated`;
+}
+
+function render() {
+  const main = $("main"), filter = $("filter").value, unratedOnly = $("unrated").checked;
+  main.innerHTML = "";
+  if (run.mock) main.insertAdjacentHTML("beforeend", `<p class="notice">This is a mock run: the items are placeholders, so ratings here only test the tool.</p>`);
+  for (const job of run.jobs) {
+    if (filter && job.key !== filter) continue;
+    const items = job.pack.items.filter((i) => !unratedOnly || !complete(ratings[`${job.key}#${i.id}`]));
+    if (!items.length) continue;
+    const sec = document.createElement("section");
+    sec.className = "pack";
+    sec.innerHTML = `<h2>${esc(job.interpreted_as)} · ${esc(job.level)}</h2>
+      <div class="sub">${esc(job.pair.target)} → ${esc(job.pair.learner)} · model ${esc(job.pack.model)} · typed: “${esc(job.topic)}${job.situation ? " / " + esc(job.situation) : ""}”</div>`;
+    for (const it of items) sec.appendChild(itemCard(job, it));
+    main.appendChild(sec);
+  }
+  if (!main.children.length) main.innerHTML = `<div class="empty">Nothing to show with these filters.</div>`;
+  updateProgress();
+}
+
+function itemCard(job, it) {
+  const key = `${job.key}#${it.id}`, r = ratings[key] || {};
+  const el = document.createElement("div");
+  el.className = "item" + (complete(r) ? " done" : "");
+  el.innerHTML = `
+    <div>
+      <div><span class="term">${esc(it.term)}</span><span class="tag">${esc(it.kind.replace("_", " "))}</span><span class="tag">${esc(it.register)}</span></div>
+      ${it.translit ? `<div class="field"><b>Translit</b>${esc(it.translit)}</div>` : ""}
+      <div class="field"><b>Grammar</b>${esc(it.grammar)}</div>
+      <div class="field"><b>Translation</b>${esc(it.translation)}</div>
+      <div class="field"><b>Meaning</b>${esc(it.meaning)}</div>
+      <div class="ex"><div>${esc(it.example)}</div><div class="tr">${esc(it.example_translation)}</div></div>
+    </div>
+    <div class="rating"></div>`;
+  const box = el.querySelector(".rating");
+  for (const [c, label] of CRITERIA) {
+    const row = document.createElement("div");
+    row.className = "crit";
+    row.innerHTML = `<span>${label}</span><div class="scale">${[1,2,3,4,5].map((n) => `<button data-n="${n}" class="${r[c] === n ? "on" : ""}" aria-label="${label} ${n}">${n}</button>`).join("")}</div>`;
+    row.querySelectorAll("button").forEach((b) => b.onclick = () => {
+      ratings[key] = { ...(ratings[key] || {}), [c]: Number(b.dataset.n) };
+      row.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+      el.classList.toggle("done", complete(ratings[key]));
+      persist(); updateProgress();
+    });
+    box.appendChild(row);
+  }
+  const ta = document.createElement("textarea");
+  ta.placeholder = "Comment (optional): what is wrong, better wording…";
+  ta.value = r.comment || "";
+  ta.oninput = () => { ratings[key] = { ...(ratings[key] || {}), comment: ta.value }; persist(); };
+  box.appendChild(ta);
+  return el;
+}
+
+function loadRun(text) {
+  try { run = JSON.parse(text); } catch { alert("That file is not valid JSON."); return; }
+  if (!run.jobs) { alert("That is not a results.json from evals/run.py."); run = null; return; }
+  ratings = {}; restore();
+  $("filter").innerHTML = `<option value="">All packs</option>` + run.jobs.filter((j) => j.pack.items.length)
+    .map((j) => `<option value="${esc(j.key)}">${esc(j.interpreted_as)} · ${esc(j.level)} · ${esc(j.pair.target)}→${esc(j.pair.learner)}</option>`).join("");
+  render();
+}
+$("file").onchange = async (e) => { const f = e.target.files[0]; if (f) loadRun(await f.text()); };
+// When served over http (python -m http.server, from evals/): rate.html?results=runs/<run>/results.json
+const auto = new URLSearchParams(location.search).get("results");
+if (auto && /^[\w\-./]+\.json$/.test(auto) && !auto.includes("..")) {
+  fetch(auto).then((r) => r.ok ? r.text() : Promise.reject(r.status)).then(loadRun)
+    .catch((e) => alert(`Could not load ${auto} (${e}).`));
+}
+$("import").onchange = async (e) => {
+  const f = e.target.files[0]; if (!f || !run) { if (!run) alert("Load results.json first."); return; }
+  try {
+    const data = JSON.parse(await f.text());
+    if (data.run_id && data.run_id !== run.run_id && !confirm("These ratings are for another run. Import anyway?")) return;
+    ratings = { ...ratings, ...(data.ratings || {}) };
+    if (data.rater) $("rater").value = data.rater;
+    persist(); render();
+  } catch { alert("That file is not valid JSON."); }
+};
+$("filter").onchange = render;
+$("unrated").onchange = render;
+$("rater").oninput = () => run && persist();
+$("save").onclick = () => {
+  if (!run) return alert("Load results.json first.");
+  const rater = $("rater").value.trim() || "anonymous";
+  const blob = new Blob([JSON.stringify({ run_id: run.run_id, rater, saved: new Date().toISOString(), ratings }, null, 2)], { type: "application/json" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: `ratings-${run.run_id}-${rater.replace(/\W+/g, "_")}.json` });
+  a.click(); URL.revokeObjectURL(a.href);
+};
+</script>
+</body>
+</html>

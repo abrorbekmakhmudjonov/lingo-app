@@ -17,7 +17,7 @@ texts:
       - {speaker: Aziz, de: "Sardor, du siehst müde aus!", uz: "Sardor, charchagan koʻrinasan!"}
       - {speaker: Sardor, de: "Ja, ich komme gerade vom Training. Am Samstag haben wir ein wichtiges Spiel. Wir bereiten uns seit zwei Wochen darauf vor.", uz: "Ha, hozirgina mashgʻulotdan kelyapman. Shanba kuni muhim oʻyinimiz bor. Ikki haftadan beri unga tayyorlanyapmiz."}
       - {speaker: Aziz, de: "Gegen wen spielt ihr?", uz: "Kimga qarshi oʻynaysizlar?"}
-      - {speaker: Sardor, de: "Gegen den FC Lindenau. Ihre Spieler sind sehr stark. Ehrlich gesagt: Ich habe Angst vor dem Spiel.", uz: "„Lindenau“ klubiga qarshi. Ularning oʻyinchilari juda kuchli. Rostini aytsam, oʻyindan qoʻrqyapman."}
+      - {speaker: Sardor, de: "Gegen den SV Lindenau. Ihre Spieler sind sehr stark. Ehrlich gesagt: Ich habe Angst vor dem Spiel.", uz: "„Lindenau“ klubiga qarshi. Ularning oʻyinchilari juda kuchli. Rostini aytsam, oʻyindan qoʻrqyapman."}
       - {speaker: Aziz, de: "Ach was! Du bist der beste Spieler im Verein.", uz: "Qoʻysang-chi! Sen klubdagi eng yaxshi oʻyinchisan."}
       - {speaker: Sardor, de: "Der Trainer sagt immer: Konzentriert euch auf den Ball, nicht auf die Fans! Und er achtet auf jeden Fehler.", uz: "Murabbiy doim aytadi: diqqatingizni toʻpga qarating, muxlislarga emas! U har bir xatoga eʼtibor beradi."}
       - {speaker: Aziz, de: "Und worauf freust du dich am meisten?", uz: "Eng koʻp nimani kutyapsan?"}
@@ -49,11 +49,11 @@ texts:
       - {speaker: Malika, de: "Am Anfang war es schwer, aber ich gewöhne mich langsam daran. Nur meine Muskeln tun weh!", uz: "Boshida qiyin edi, lekin asta-sekin koʻnikyapman. Faqat muskullarim ogʻriyapti!"}
       - {speaker: Anna, de: "Das ist normal. Ich trainiere dreimal pro Woche, und am Sonntag gehe ich ins Schwimmbad.", uz: "Bu tabiiy. Men haftasiga uch marta shugʻullanaman, yakshanba kuni esa basseynga boraman."}
       - {speaker: Malika, de: "Du bist so sportlich! Woher hast du so viel Kraft?", uz: "Sen juda sportchisan! Shuncha kuchni qayerdan olasan?"}
-      - {speaker: Anna, de: "Vor zwei Jahren war ich gar nicht fit. Ich habe geraucht und war nie aktiv. Dann habe ich mit dem Rauchen aufgehört.", uz: "Ikki yil oldin umuman chiniqqan emas edim. Chekardim va hech harakat qilmasdim. Keyin chekishni tashladim."}
+      - {speaker: Anna, de: "Vor fünf Jahren war ich gar nicht fit. Ich habe geraucht und war nie aktiv. Dann habe ich mit dem Rauchen aufgehört.", uz: "Besh yil oldin umuman chiniqqan emas edim. Chekardim va hech harakat qilmasdim. Keyin chekishni tashladim."}
       - {speaker: Malika, de: "Toll! Und woran denkst du, wenn du keine Lust hast?", uz: "Ajoyib! Xohishing boʻlmaganda nimani oʻylaysan?"}
       - {speaker: Anna, de: "Daran, dass ich mich um meine Gesundheit kümmern muss.", uz: "Sogʻligʻimga gʻamxoʻrlik qilishim kerakligini."}
       - {speaker: Malika, de: "Und wofür trainierst du gerade?", uz: "Hozir nimaga tayyorlanyapsan?"}
-      - {speaker: Anna, de: "Für einen Lauf im Mai – zehn Kilometer! Dafür trainiere ich jeden Tag. Komm doch am Mittwoch zum Yoga in die Sporthalle!", uz: "Maydagi yugurish musobaqasiga – oʻn kilometr! Buning uchun har kuni mashq qilaman. Chorshanba kuni sport zaliga yogaga kel!"}
+      - {speaker: Anna, de: "Für einen Lauf im Mai – zehn Kilometer! Dafür laufe ich jetzt jeden Morgen. Komm doch am Mittwoch zum Yoga in die Sporthalle!", uz: "Maydagi yugurish musobaqasiga – oʻn kilometr! Buning uchun endi har kuni ertalab yuguraman. Chorshanba kuni sport zaliga yogaga kel!"}
     glossary:
       - {de: "Woher hast du …?", uz: "…ni qayerdan olasan?"}
       - {de: "gar nicht", uz: "umuman … emas"}
@@ -71,7 +71,7 @@ texts:
       - {de: "A) SV Lindenau – Fußball für alle! Wir suchen Spieler ab 18 Jahren für unsere zweite Mannschaft. Training: Dienstag und Donnerstag um 19 Uhr. Der Mitgliedsbeitrag ist 15 Euro im Monat.", uz: "A) „Lindenau“ – hamma uchun futbol! Ikkinchi jamoamiz uchun 18 yoshdan katta oʻyinchilar qidiryapmiz. Mashgʻulot: seshanba va payshanba soat 19 da. Aʼzolik badali oyiga 15 yevro."}
       - {de: "B) Schwimmverein Delfin: Kurse für Kinder und Erwachsene. Haben Sie Angst vor dem Wasser? Wir helfen Ihnen! Im Juli gibt es einen Wettkampf für alle Mitglieder.", uz: "B) „Delfin“ suzish klubi: bolalar va kattalar uchun kurslar. Suvdan qoʻrqasizmi? Biz yordam beramiz! Iyulda barcha aʼzolar uchun musobaqa boʻladi."}
       - {de: "C) Yoga im Park – kostenlos! Jeden Samstag um 9 Uhr. Sie müssen kein Mitglied werden, kommen Sie einfach! Bitte bringen Sie eine Matte mit.", uz: "C) Parkda yoga – bepul! Har shanba soat 9 da. Aʼzo boʻlishingiz shart emas, shunchaki keling! Iltimos, gilamcha olib keling."}
-      - {de: "D) TuS Leipzig: Gymnastik und Tischtennis für Menschen ab 60. Und nach dem Sport? Kaffee und Kuchen! Worüber sprechen unsere Mitglieder dann? Über alles! Frau Krause (78) sagt: „Ich erinnere mich gern an meine erste Stunde. Ich bedanke mich bei allen für die schöne Zeit!“", uz: "D) „TuS Leipzig“: 60 yoshdan oshganlar uchun gimnastika va stol tennisi. Sportdan keyin-chi? Qahva va pirog! Aʼzolarimiz nima haqida gaplashadi? Hamma narsa haqida! Frau Krause (78 yosh) aytadi: „Birinchi darsimni maroq bilan eslayman. Bu yoqimli vaqt uchun hammaga rahmat!“"}
+      - {de: "D) TuS Leipzig: Gymnastik und Tischtennis für Menschen ab 60. Und nach dem Sport? Kaffee und Kuchen! Worüber sprechen unsere Mitglieder dann? Über alles! Frau Krause (78) sagt: „Ich erinnere mich gern an meine erste Stunde. Ich bedanke mich bei allen für die schöne Zeit!“", uz: "D) „TuS Leipzig“: 60 yoshdan oshganlar uchun gimnastika va stol tennisi. Sportdan keyin-chi? Qahva va pirog! Aʼzolarimiz nima haqida gaplashadi? Hamma narsa haqida! Krauze xonim (78 yosh) aytadi: „Birinchi darsimni maroq bilan eslayman. Bu yoqimli vaqt uchun hammaga rahmat!“"}
     glossary:
       - {de: "Erwachsene", uz: "kattalar"}
       - {de: "kostenlos", uz: "bepul"}
@@ -200,7 +200,7 @@ exercises:
     instruction_uz: >-
       telc Lesen (A2). Eʼlonlarni oʻqing. Kimga qaysi eʼlon (A–D) toʻgʻri keladi?
     pairs:
-      - {left: "Herr Braun ist 65 und möchte nach dem Sport Leute treffen.", right: D}
+      - {left: "Herr Schmidt ist 65 und möchte nach dem Sport Leute treffen.", right: D}
       - {left: "Laylo möchte Sport machen, aber sie hat wenig Geld.", right: C}
       - {left: "Paul kann nicht schwimmen und möchte es lernen.", right: B}
       - {left: "Tom möchte am Abend in einer Mannschaft spielen.", right: A}

@@ -13,19 +13,19 @@ texts:
     type: dialog
     title_de: Die Besichtigung
     title_uz: Kvartirani koʻrish
-    situation_uz: Aziz yangi ishga yaqinroq kvartira qidiryapti. Rieltor Frau Lang unga kvartirani koʻrsatmoqda.
+    situation_uz: Aziz yangi ishga yaqinroq kvartira qidiryapti. Rieltor Fisher xonim unga kvartirani koʻrsatmoqda.
     lines:
-      - {speaker: Frau Lang, de: "Guten Tag, Herr Karimov! Kommen Sie rein. Die Wohnung ist im Altbau – sehen Sie, die Decke ist sehr hoch.", uz: "Xayrli kun, janob Karimov! Kiring. Kvartira eski binoda – qarang, shifti juda baland."}
+      - {speaker: Frau Fischer, de: "Guten Tag, Herr Karimov! Kommen Sie rein. Die Wohnung ist im Altbau – sehen Sie, die Decke ist sehr hoch.", uz: "Xayrli kun, janob Karimov! Kiring. Kvartira eski binoda – qarang, shifti juda baland."}
       - {speaker: Aziz, de: "Schön! Und die Lage ist super – sehr zentral.", uz: "Chiroyli! Joylashuvi ham zoʻr – juda markazda."}
-      - {speaker: Frau Lang, de: "Ja. Hier ist das Wohnzimmer. Der Boden ist neu, und die Küche ist renoviert.", uz: "Ha. Mana mehmonxona. Poli yangi, oshxona esa taʼmirlangan."}
+      - {speaker: Frau Fischer, de: "Ja. Hier ist das Wohnzimmer. Der Boden ist neu, und die Küche ist renoviert.", uz: "Ha. Mana mehmonxona. Poli yangi, oshxona esa taʼmirlangan."}
       - {speaker: Aziz, de: "Wie hoch ist die Miete?", uz: "Ijara haqi qancha?"}
-      - {speaker: Frau Lang, de: "Die Kaltmiete ist 520 Euro. Mit Heizung und Wasser ist die Warmmiete 640 Euro. Der Strom kostet extra.", uz: "Kommunal xizmatlarsiz ijara 520 yevro. Isitish va suv bilan – 640 yevro. Elektr alohida toʻlanadi."}
+      - {speaker: Frau Fischer, de: "Die Kaltmiete ist 520 Euro. Mit Heizung und Wasser ist die Warmmiete 640 Euro. Der Strom kostet extra.", uz: "Kommunal xizmatlarsiz ijara 520 yevro. Isitish va suv bilan – 640 yevro. Elektr alohida toʻlanadi."}
       - {speaker: Aziz, de: "Und die Kaution?", uz: "Garov puli-chi?"}
-      - {speaker: Frau Lang, de: "Zwei Kaltmieten, also 1040 Euro.", uz: "Ikki oylik ijara, yaʼni 1040 yevro."}
+      - {speaker: Frau Fischer, de: "Zwei Kaltmieten, also 1040 Euro.", uz: "Ikki oylik ijara, yaʼni 1040 yevro."}
       - {speaker: Aziz, de: "Wer wohnt über der Wohnung und unter der Wohnung?", uz: "Kvartiraning tepasida va pastida kim yashaydi?"}
-      - {speaker: Frau Lang, de: "Über Ihnen wohnt eine Familie mit Kind. Unter Ihnen ist ein Café.", uz: "Tepangizda bolali oila yashaydi. Pastingizda kafe bor."}
+      - {speaker: Frau Fischer, de: "Über Ihnen wohnt eine Familie mit Kind. Unter Ihnen ist ein Café.", uz: "Tepangizda bolali oila yashaydi. Pastingizda kafe bor."}
       - {speaker: Aziz, de: "Ab wann ist die Wohnung frei?", uz: "Kvartira qachondan boʻsh?"}
-      - {speaker: Frau Lang, de: "Sie ist frei ab 1. Januar. Möchten Sie den Mietvertrag gleich unterschreiben?", uz: "1-yanvardan boʻsh. Ijara shartnomasini hoziroq imzolaysizmi?"}
+      - {speaker: Frau Fischer, de: "Sie ist frei ab 1. Januar. Möchten Sie den Mietvertrag gleich unterschreiben?", uz: "1-yanvardan boʻsh. Ijara shartnomasini hoziroq imzolaysizmi?"}
       - {speaker: Aziz, de: "Ja, sehr gern! Ich ziehe am zweiten Januar ein.", uz: "Ha, juda mamnuniyat bilan! Ikkinchi yanvarda koʻchib kiraman."}
     glossary:
       - {de: "Kommen Sie rein!", uz: "Kiring!"}
@@ -109,7 +109,7 @@ texts:
       - {speaker: Sardor, de: "Mein Mitbewohner zieht aus. Wir suchen einen Nachmieter! Das Zimmer ist im Dachgeschoss.", uz: "Uydoshim koʻchib ketyapti. Keyingi ijarachini qidiryapmiz! Xona mansardada."}
       - {speaker: Tom, de: "Toll! Ist die Treppe nicht anstrengend?", uz: "Zoʻr! Zinapoya charchatmaydimi?"}
       - {speaker: Sardor, de: "Doch, fünf Stockwerke ohne Aufzug! Aber du hast viele Umzugskartons, oder? Das ist gut für deine Beine.", uz: "Charchatadi, liftsiz beshta qavat! Lekin senda koʻp quti bor-ku? Bu oyoqlaring uchun foydali."}
-      - {speaker: Tom, de: "Ha ha. Ist das Untermiete?", uz: "Ha-ha. Bu ijarachidan ijaramni?"}
+      - {speaker: Tom, de: "Ha ha. Ist das Untermiete?", uz: "Ha-ha. Bu ijarachidan qayta ijaraga olishmi?"}
       - {speaker: Sardor, de: "Nein, du bekommst einen Mietvertrag.", uz: "Yoʻq, senga ijara shartnomasi beriladi."}
     glossary:
       - {de: "etwas Neues", uz: "yangi narsa"}

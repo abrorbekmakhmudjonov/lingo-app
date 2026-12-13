@@ -17,7 +17,7 @@ texts:
       - {speaker: Kellnerin, de: "Guten Abend! Haben Sie eine Reservierung?", uz: "Xayrli kech! Stol bron qilganmisiz?"}
       - {speaker: Malika, de: "Ja, auf den Namen Yusupova, für zwei Personen.", uz: "Ha, Yusupova nomiga, ikki kishilik."}
       - {speaker: Kellnerin, de: "Hier ist Ihr Tisch, bitte schön. Was möchten Sie trinken?", uz: "Mana stolingiz, marhamat. Nima ichasiz?"}
-      - {speaker: Anna, de: "Für mich ein Wasser, bitte. Malika, warum lädst du mich eigentlich ein?", uz: "Menga suv, iltimos. Malika, aslida meni nega taklif qilyapsan?"}
+      - {speaker: Anna, de: "Für mich ein Wasser, bitte. Malika, was feiern wir eigentlich?", uz: "Menga suv, iltimos. Malika, aslida nimani nishonlayapmiz?"}
       - {speaker: Malika, de: "Ich habe die Stelle als Ärztin bekommen! Du musstest so viel für mich lesen. Ich wollte dich unbedingt zum Essen einladen.", uz: "Shifokorlik ishiga qabul qilindim! Sen men uchun shuncha narsa oʻqib chiqishing kerak boʻldi. Seni albatta ovqatga taklif qilmoqchi edim."}
       - {speaker: Anna, de: "Herzlichen Glückwunsch! Das ist ja toll!", uz: "Tabriklayman! Bu juda zoʻr-ku!"}
       - {speaker: Kellnerin, de: "So, Ihre Getränke. Möchten Sie schon bestellen?", uz: "Mana ichimliklaringiz. Buyurtma berasizlarmi?"}
@@ -47,7 +47,7 @@ texts:
   - id: u25-t2
     section: texts
     type: reading
-    title_de: Azizs Plov
+    title_de: Aziz' Plov
     title_uz: Azizning palovi
     situation_uz: Aziz kurs gazetasi uchun palov retseptini yozdi.
     body:

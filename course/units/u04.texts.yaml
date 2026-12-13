@@ -16,7 +16,7 @@ texts:
     lines:
       - {speaker: Tom, de: "Ein Foto! Ist das deine Familie?", uz: "Surat! Bu sening oilangmi?"}
       - {speaker: Malika, de: "Ja, das ist meine Familie. Das ist mein Vater und das ist meine Mutter.", uz: "Ha, bu mening oilam. Bu otam, bu esa onam."}
-      - {speaker: Malika, de: "Meine Eltern wohnen in Samarkand.", uz: "Ota-onam Samarqandda yashaydi."}
+      - {speaker: Malika, de: "Meine Eltern wohnen in Taschkent.", uz: "Ota-onam Toshkentda yashaydi."}
       - {speaker: Tom, de: "Hast du Geschwister?", uz: "Aka-uka, opa-singillaring bormi?"}
       - {speaker: Malika, de: "Ja, zwei. Das ist mein Bruder Jasur. Er ist zwanzig. Und das ist meine Schwester Nigora. Sie ist zwölf.", uz: "Ha, ikkita. Bu akam Jasur. U yigirma yoshda. Bu esa singlim Nigora. U oʻn ikki yoshda."}
       - {speaker: Tom, de: "Und der Hund? Ist das dein Hund?", uz: "It-chi? Bu sening itingmi?"}
@@ -51,7 +51,7 @@ texts:
       - {speaker: Frau Weber, de: "Ja. Mein Mann heißt Peter. Und Sie?", uz: "Ha. Erimning ismi Peter. Siz-chi?"}
       - {speaker: Herr Braun, de: "Ich bin geschieden.", uz: "Men ajrashganman."}
       - {speaker: Frau Weber, de: "Wie viele Kinder haben Sie?", uz: "Nechta farzandingiz bor?"}
-      - {speaker: Herr Braun, de: "Zwei. Mein Sohn ist dreizehn und meine Tochter ist neun. Und Sie?", uz: "Ikkita. Oʻgʻlim oʻn uch yoshda, qizim toʻqqiz yoshda. Siz-chi?"}
+      - {speaker: Herr Braun, de: "Zwei. Mein Sohn ist dreiundzwanzig und meine Tochter ist neunzehn. Und Sie?", uz: "Ikkita. Oʻgʻlim yigirma uch yoshda, qizim oʻn toʻqqiz yoshda. Siz-chi?"}
       - {speaker: Frau Weber, de: "Wir haben ein Baby. Unser Baby ist ein Mädchen. Es ist ein Jahr alt.", uz: "Bizning chaqalogʻimiz bor. U qiz bola. Bir yoshda."}
       - {speaker: Herr Braun, de: "Und Frau Lang? Ist sie verheiratet?", uz: "Lang xonim-chi? U turmush qurganmi?"}
       - {speaker: Frau Weber, de: "Nein, sie ist ledig. Ihr Freund heißt Max.", uz: "Yoʻq, u turmush qurmagan. Uning yigitining ismi Maks."}
@@ -82,21 +82,21 @@ texts:
   - id: u04-t5
     section: extra
     type: dialog
-    title_de: Auf der Hochzeit
-    title_uz: Toʻyda
-    situation_uz: Qoʻshimcha dialog. Tom Azizning opasi toʻyida.
+    title_de: Die Hochzeit in Taschkent
+    title_uz: Toshkentdagi toʻy
+    situation_uz: Qoʻshimcha dialog. Aziz Tomga opasining toʻyidan suratlar koʻrsatmoqda.
     lines:
       - {speaker: Tom, de: "Aziz, wer ist das?", uz: "Aziz, bu kim?"}
-      - {speaker: Aziz, de: "Das ist meine Schwester Dilnoza. Heute ist ihre Hochzeit. Ihr Ehemann heißt Sherzod.", uz: "Bu opam Dilnoza. Bugun uning toʻyi. Erining ismi Sherzod."}
+      - {speaker: Aziz, de: "Das ist meine Schwester Shahnoza. Das Foto ist von ihrer Hochzeit. Ihr Ehemann heißt Sherzod.", uz: "Bu opam Shahnoza. Surat uning toʻyidan. Erining ismi Sherzod."}
       - {speaker: Tom, de: "Und die Frau da?", uz: "Anavi ayol-chi?"}
-      - {speaker: Aziz, de: "Das ist seine Mutter – jetzt ist sie die Schwiegermutter von Dilnoza. Und Sherzod ist jetzt mein Schwager.", uz: "Bu uning onasi – endi u Dilnozaning qaynonasi. Sherzod esa endi mening pochcham."}
+      - {speaker: Aziz, de: "Das ist seine Mutter – jetzt ist sie die Schwiegermutter von Shahnoza. Und Sherzod ist jetzt mein Schwager.", uz: "Bu uning onasi – endi u Shahnozaning qaynonasi. Sherzod esa endi mening pochcham."}
       - {speaker: Tom, de: "Und die Kinder?", uz: "Bolalar-chi?"}
-      - {speaker: Aziz, de: "Das sind mein Neffe Timur und meine Nichte Sevara.", uz: "Bular jiyanlarim – Timur va Sevara."}
-      - {speaker: Tom, de: "Ist das dein Onkel? Wo ist seine Frau?", uz: "Bu amakingmi? Uning xotini qani?"}
-      - {speaker: Aziz, de: "Mein Onkel und seine Frau leben getrennt. Das ist seine Partnerin Lola.", uz: "Amakim va uning xotini alohida yashaydi. Bu uning hayot sherigi Lola."}
-      - {speaker: Tom, de: "Und Dilnoza ist jetzt Ehefrau!", uz: "Dilnoza esa endi turmush qurgan ayol!"}
+      - {speaker: Aziz, de: "Das sind mein Neffe Otabek und meine Nichte Sevara. Ihr Vater ist mein Bruder Akmal.", uz: "Bular jiyanlarim – Otabek va Sevara. Ularning otasi – akam Akmal."}
+      - {speaker: Tom, de: "Und der Mann da? Ist das dein Onkel Bahodir?", uz: "Anavi erkak-chi? Bu amaking Bahodirmi?"}
+      - {speaker: Aziz, de: "Nein, das ist mein Onkel Jamshid. Er und seine Frau leben getrennt. Das ist seine Partnerin Nodira.", uz: "Yoʻq, bu amakim Jamshid. U va xotini alohida yashaydi. Bu uning hayot sherigi Nodira."}
+      - {speaker: Tom, de: "Und Shahnoza ist jetzt Ehefrau!", uz: "Shahnoza esa endi turmush qurgan ayol!"}
     glossary:
-      - {de: "heute", uz: "bugun"}
+      - {de: "von ihrer Hochzeit", uz: "uning toʻyidan"}
       - {de: "jetzt", uz: "endi, hozir"}
       - {de: "da", uz: "anavi, u yerda"}
 
@@ -217,7 +217,7 @@ exercises:
     instruction_uz: >-
       telc Sprechen, 2-qism. Mavzu: Familie. Kartadagi soʻz bilan savol bering va javob bering.
     cues: ["Geschwister?", "Kinder?", "verheiratet?", "Eltern?"]
-    model_de: "Hast du Geschwister? – Ja, ich habe eine Schwester. Hast du Kinder? – Nein. Bist du verheiratet? – Nein, ich bin ledig. Wo wohnen deine Eltern? – Meine Eltern wohnen in Andijan."
+    model_de: "Hast du Geschwister? – Ja, ich habe eine Schwester. Hast du Kinder? – Nein. Bist du verheiratet? – Nein, ich bin ledig. Wo wohnen deine Eltern? – Meine Eltern wohnen in Andischan."
     model_uz: "Aka-uka, opa-singillaring bormi? – Ha, bitta opam bor. Farzandlaring bormi? – Yoʻq. Uylanganmisan? – Yoʻq, uylanmaganman. Ota-onang qayerda yashaydi? – Ota-onam Andijonda yashaydi."
 
   - id: u04-x9
@@ -226,6 +226,7 @@ exercises:
     instruction_uz: "Qoʻshimcha mashq: Aziz uchun kim kim?"
     pairs:
       - {left: Sherzod, right: der Schwager}
-      - {left: Timur, right: der Neffe}
+      - {left: Otabek, right: der Neffe}
       - {left: Sevara, right: die Nichte}
-      - {left: Lola, right: "die Partnerin (Onkel)"}
+      - {left: Akmal, right: der Bruder}
+      - {left: Nodira, right: "die Partnerin (Onkel)"}

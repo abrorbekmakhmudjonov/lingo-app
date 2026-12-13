@@ -618,12 +618,14 @@ def build_vocab(first: int, last: int) -> Path:
     state: dict[str, str] = {}
     chosen = [u for u in units if first <= u.unit <= last]
     total = sum(len(u.core) + len(u.extra) for u in chosen)
+    levels = sorted({by_id[u.unit].level for u in chosen})
+    level = "–".join(levels)
     doc = make_doc(path, f"Lugʻat banki · {first}–{last}-darslar", state)
     story: list[Flowable] = [
         Spacer(1, 60 * mm),
         p("Lugʻat banki", "cover"),
         Spacer(1, 6),
-        p(f"Nemis tili A1 · {first}–{last}-darslar", "coversub"),
+        p(f"Nemis tili {level} · {first}–{last}-darslar", "coversub"),
         Spacer(1, 4),
         p(f"{total} ta soʻz va ibora, har biri misol bilan", "coversub"),
         Spacer(1, 25 * mm),

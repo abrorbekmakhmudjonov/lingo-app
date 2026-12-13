@@ -12,10 +12,10 @@ texts:
     type: dialog
     title_de: Hätten Sie Zeit, Herr Karimov?
     title_uz: Vaqtingiz bormidi, janob Karimov?
-    situation_uz: Aziz firmada muhandis boʻlib ishlayapti. Ertalab boʻlim rahbari Frau Hoffmann uning oldiga keldi.
+    situation_uz: Aziz firmada muhandis boʻlib ishlayapti. Ertalab boʻlim rahbari Xoffman xonim uning oldiga keldi.
     lines:
       - {speaker: Frau Hoffmann, de: "Guten Morgen, Herr Karimov. Hätten Sie Zeit? Nur fünf Minuten.", uz: "Xayrli tong, janob Karimov. Vaqtingiz bormidi? Faqat besh daqiqa."}
-      - {speaker: Aziz, de: "Natürlich, Frau Hoffmann. Worum geht es?", uz: "Albatta, Frau Hoffmann. Gap nima haqida?"}
+      - {speaker: Aziz, de: "Natürlich, Frau Hoffmann. Worum geht es?", uz: "Albatta, Xoffman xonim. Gap nima haqida?"}
       - {speaker: Frau Hoffmann, de: "Um das Projekt in Hamburg. Der Kunde möchte den Vertrag bis Freitag haben.", uz: "Gamburgdagi loyiha haqida. Mijoz shartnomani jumagacha olmoqchi."}
       - {speaker: Aziz, de: "Bis Freitag? Das ist knapp. Ich muss noch viele Unterlagen kontrollieren.", uz: "Jumagacha? Vaqt juda oz. Hali koʻp hujjatlarni tekshirishim kerak."}
       - {speaker: Frau Hoffmann, de: "Ich weiß. Könnten Sie bitte heute die Unterlagen kontrollieren? Dann unterschreibe ich den Vertrag morgen.", uz: "Bilaman. Iltimos, hujjatlarni bugun tekshira olasizmi? Unda men ertaga shartnomani imzolayman."}
@@ -62,16 +62,16 @@ texts:
     title_uz: Germaniyada ishlash – savol va javoblar
     situation_uz: Aziz ishlaydigan firmaning yangi xodimlar uchun varaqasi.
     body:
-      - {de: "Frau Hoffmann leitet die Abteilung Technik. Viele Mitarbeiter kommen aus dem Ausland. Hier sind ihre Antworten auf fünf Fragen.", uz: "Frau Hoffmann texnika boʻlimiga rahbarlik qiladi. Koʻp xodimlar chet eldan kelgan. Mana uning beshta savolga javoblari."}
+      - {de: "Frau Hoffmann leitet die Abteilung Technik. Viele Mitarbeiter kommen aus dem Ausland. Hier sind ihre Antworten auf fünf Fragen.", uz: "Xoffman xonim texnika boʻlimiga rahbarlik qiladi. Koʻp xodimlar chet eldan kelgan. Mana uning beshta savolga javoblari."}
       - {de: "Muss ich immer pünktlich sein? – Ja! Und wenn Sie zu spät kommen, rufen Sie an. Das ist höflich.", uz: "Doim oʻz vaqtida kelishim shartmi? – Ha! Kechiksangiz, qoʻngʻiroq qiling. Bu odobdan."}
-      - {de: "Was mache ich, wenn ich krank bin? – Rufen Sie am Morgen Ihren Arbeitgeber an. Ab dem dritten Tag brauchen Sie eine Krankmeldung vom Arzt.", uz: "Kasal boʻlsam, nima qilaman? – Ertalab ish beruvchingizga qoʻngʻiroq qiling. Uchinchi kundan boshlab shifokordan kasallik varaqasi kerak."}
+      - {de: "Was mache ich, wenn ich krank bin? – Rufen Sie am Morgen Ihren Arbeitgeber an. Spätestens am vierten Tag brauchen Sie eine Krankmeldung vom Arzt.", uz: "Kasal boʻlsam, nima qilaman? – Ertalab ish beruvchingizga qoʻngʻiroq qiling. Eng kechi toʻrtinchi kuni shifokordan kasallik varaqasi kerak."}
       - {de: "Muss ich an jeder Besprechung teilnehmen? – Ja, wenn Ihr Chef Sie einlädt. Bringen Sie immer Ihren Kalender mit!", uz: "Har bir majlisda qatnashishim kerakmi? – Ha, agar boshligʻingiz sizni taklif qilsa. Kalendaringizni doim olib keling!"}
       - {de: "Wie kündige ich? – Die Kündigung muss man schriftlich machen, mit Unterschrift. Und es gibt eine Frist: meistens vier Wochen.", uz: "Ishdan qanday boʻshayman? – Ariza yozma boʻlishi va imzolangan boʻlishi kerak. Muddat ham bor: odatda toʻrt hafta."}
       - {de: "Und noch ein Tipp: Ihr Schreibtisch ist kein Esstisch! Und erledigen Sie jeden Auftrag pünktlich. Dann haben Sie Erfolg.", uz: "Yana bir maslahat: ish stolingiz ovqat stoli emas! Har bir topshiriqni oʻz vaqtida bajaring. Shunda muvaffaqiyatga erishasiz."}
     glossary:
       - {de: "ihre Antworten", uz: "uning (ayolning) javoblari"}
       - {de: "zu spät", uz: "kech, kechikib"}
-      - {de: "ab dem dritten Tag", uz: "uchinchi kundan boshlab"}
+      - {de: "spätestens am vierten Tag", uz: "eng kechi toʻrtinchi kuni"}
       - {de: "jeder, jede, jedes", uz: "har bir"}
       - {de: "schriftlich", uz: "yozma"}
       - {de: "die Unterschrift", uz: "imzo"}
@@ -207,7 +207,7 @@ exercises:
       Boshligʻingizga qisqa xat yozing (30–40 soʻz): taʼtil soʻrang. Xushmuomala shakllardan
       foydalaning (Ich würde gern …, Könnten Sie …?).
     model_de: "Sehr geehrte Frau Hoffmann, ich würde gern vom 14. bis 18. Dezember Urlaub nehmen. Das Projekt in Hamburg ist dann erledigt. Könnten Sie bitte meinen Urlaubsantrag unterschreiben? Wenn Sie Fragen haben, sagen Sie mir bitte Bescheid. Mit freundlichen Grüßen Aziz Karimov"
-    model_uz: "Hurmatli Frau Hoffmann, 14–18-dekabr kunlari taʼtil olmoqchi edim. Gamburgdagi loyiha unda bajarilgan boʻladi. Taʼtil arizamni imzolab bera olasizmi? Savollaringiz boʻlsa, iltimos, menga xabar bering. Hurmat bilan, Aziz Karimov"
+    model_uz: "Hurmatli Xoffman xonim, 14–18-dekabr kunlari taʼtil olmoqchi edim. Gamburgdagi loyiha unda bajarilgan boʻladi. Taʼtil arizamni imzolab bera olasizmi? Savollaringiz boʻlsa, iltimos, menga xabar bering. Hurmat bilan, Aziz Karimov"
     glossary:
       - {de: "Sehr geehrte Frau …", uz: "Hurmatli … xonim"}
       - {de: "vom 14. bis 18. Dezember", uz: "14-dan 18-dekabrgacha"}

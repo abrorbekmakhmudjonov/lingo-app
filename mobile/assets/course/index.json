@@ -1,0 +1,242 @@
+[
+ {
+  "unit": 1,
+  "level": "A1",
+  "title_de": "Hallo!",
+  "title_uz": "Salomlashish va tanishuv",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 2,
+  "level": "A1",
+  "title_de": "Woher kommen Sie?",
+  "title_uz": "Mamlakatlar va tillar",
+  "words": 38,
+  "texts": 5
+ },
+ {
+  "unit": 3,
+  "level": "A1",
+  "title_de": "Zahlen und Kontakte",
+  "title_uz": "Raqamlar va aloqa maʼlumotlari",
+  "words": 41,
+  "texts": 5
+ },
+ {
+  "unit": 4,
+  "level": "A1",
+  "title_de": "Meine Familie",
+  "title_uz": "Oila",
+  "words": 36,
+  "texts": 5
+ },
+ {
+  "unit": 5,
+  "level": "A1",
+  "title_de": "Wohnen",
+  "title_uz": "Uy va jihozlar",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 6,
+  "level": "A1",
+  "title_de": "Essen und Trinken",
+  "title_uz": "Ovqat va ichimliklar",
+  "words": 41,
+  "texts": 5
+ },
+ {
+  "unit": 7,
+  "level": "A1",
+  "title_de": "Einkaufen",
+  "title_uz": "Xarid qilish",
+  "words": 39,
+  "texts": 5
+ },
+ {
+  "unit": 8,
+  "level": "A1",
+  "title_de": "Mein Tag",
+  "title_uz": "Kun tartibi",
+  "words": 40,
+  "texts": 5
+ },
+ {
+  "unit": 9,
+  "level": "A1",
+  "title_de": "Freizeit",
+  "title_uz": "Boʻsh vaqt va qiziqishlar",
+  "words": 36,
+  "texts": 5
+ },
+ {
+  "unit": 10,
+  "level": "A1",
+  "title_de": "Termine",
+  "title_uz": "Uchrashuvlar va rejalar",
+  "words": 36,
+  "texts": 5
+ },
+ {
+  "unit": 11,
+  "level": "A1",
+  "title_de": "In der Stadt",
+  "title_uz": "Shaharda",
+  "words": 38,
+  "texts": 5
+ },
+ {
+  "unit": 12,
+  "level": "A1",
+  "title_de": "Unterwegs",
+  "title_uz": "Transport va yoʻl",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 13,
+  "level": "A1",
+  "title_de": "Arbeit und Beruf",
+  "title_uz": "Ish va kasblar",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 14,
+  "level": "A1",
+  "title_de": "Gesundheit",
+  "title_uz": "Tana va salomatlik",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 15,
+  "level": "A1",
+  "title_de": "Mein Wochenende",
+  "title_uz": "Hafta oxiri",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 16,
+  "level": "A2",
+  "title_de": "Kleidung",
+  "title_uz": "Kiyim-kechak",
+  "words": 39,
+  "texts": 5
+ },
+ {
+  "unit": 17,
+  "level": "A2",
+  "title_de": "Wetter und Jahreszeiten",
+  "title_uz": "Ob-havo va fasllar",
+  "words": 36,
+  "texts": 5
+ },
+ {
+  "unit": 18,
+  "level": "A2",
+  "title_de": "Feste und Geschenke",
+  "title_uz": "Bayramlar va sovgʻalar",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 19,
+  "level": "A2",
+  "title_de": "Wohnungssuche",
+  "title_uz": "Uy-joy qidirish",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 20,
+  "level": "A2",
+  "title_de": "Freunde und Beziehungen",
+  "title_uz": "Doʻstlar va munosabatlar",
+  "words": 36,
+  "texts": 5
+ },
+ {
+  "unit": 21,
+  "level": "A2",
+  "title_de": "Schule und Lernen",
+  "title_uz": "Maktab va oʻqish",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 22,
+  "level": "A2",
+  "title_de": "Arbeitswelt",
+  "title_uz": "Ish hayoti",
+  "words": 38,
+  "texts": 5
+ },
+ {
+  "unit": 23,
+  "level": "A2",
+  "title_de": "Medien und Technik",
+  "title_uz": "Media va texnologiya",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 24,
+  "level": "A2",
+  "title_de": "Reisen",
+  "title_uz": "Sayohat",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 25,
+  "level": "A2",
+  "title_de": "Restaurant und Küche",
+  "title_uz": "Restoran va oshxona",
+  "words": 38,
+  "texts": 5
+ },
+ {
+  "unit": 26,
+  "level": "A2",
+  "title_de": "Sport und Fitness",
+  "title_uz": "Sport va sogʻlom turmush",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 27,
+  "level": "A2",
+  "title_de": "Natur und Umwelt",
+  "title_uz": "Tabiat va atrof-muhit",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 28,
+  "level": "A2",
+  "title_de": "Ämter und Dienstleistungen",
+  "title_uz": "Idoralar va xizmatlar",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 29,
+  "level": "A2",
+  "title_de": "Mein Leben",
+  "title_uz": "Hayot yoʻlim",
+  "words": 37,
+  "texts": 5
+ },
+ {
+  "unit": 30,
+  "level": "A2",
+  "title_de": "Pläne und Zukunft",
+  "title_uz": "Rejalar va kelajak",
+  "words": 37,
+  "texts": 5
+ }
+]

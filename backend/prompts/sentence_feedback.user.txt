@@ -1,0 +1,8 @@
+<request>
+target_language: {{target_language}}
+learner_language: {{learner_language}}
+level: {{level}}
+item: {{term}}
+item_meaning: {{meaning}}
+learner_sentence: {{sentence}}
+</request>

@@ -58,14 +58,14 @@ texts:
       - {speaker: Aziz, de: "Hallo, Malika! Es geht mir nicht so gut. Und dir?", uz: "Salom, Malika! Ahvolim unchalik yaxshi emas. Oʻzing-chi?"}
       - {speaker: Malika, de: "Danke, gut.", uz: "Rahmat, yaxshi."}
       - {speaker: Aziz, de: "Wer ist das?", uz: "Bular kim?"}
-      - {speaker: Malika, de: "Das ist Tom und das ist Anna. Er ist aus Berlin. Sie ist auch im Kurs.", uz: "Bu Tom, bu esa Anna. U Berlindan. Anna ham kursda."}
+      - {speaker: Malika, de: "Das ist Tom und das ist Anna. Er ist aus London. Sie ist auch im Kurs.", uz: "Bu Tom, bu esa Anna. U Londondan. Anna ham kursda."}
       - {speaker: Tom, de: "Hallo! Wie heißt du?", uz: "Salom! Isming nima?"}
       - {speaker: Aziz, de: "Ich heiße Aziz. Ihr seid Tom und Anna, ja?", uz: "Mening ismim Aziz. Sizlar Tom va Annasizlar, toʻgʻrimi?"}
       - {speaker: Anna, de: "Ja! Wir sind Tom und Anna. Freut mich!", uz: "Ha! Biz Tom va Annamiz. Tanishganimdan xursandman!"}
-      - {speaker: Malika, de: "So, Tschüs! Bis morgen!", uz: "Xoʻp, xayr! Ertagacha!"}
-      - {speaker: Aziz, de: "Tschüs! Gute Nacht!", uz: "Xayr! Xayrli tun!"}
+      - {speaker: Malika, de: "So, Tschüss! Bis morgen!", uz: "Xoʻp, xayr! Ertagacha!"}
+      - {speaker: Aziz, de: "Tschüss! Gute Nacht!", uz: "Xayr! Xayrli tun!"}
     glossary:
-      - {de: "aus Berlin", uz: "Berlindan (2-darsda)"}
+      - {de: "aus London", uz: "Londondan (2-darsda)"}
       - {de: auch, uz: "ham (2-darsda)"}
       - {de: im Kurs, uz: kursda}
       - {de: so, uz: "xoʻp, xullas"}
@@ -81,7 +81,7 @@ texts:
       - {de: "Im Norden sagt man oft „Moin!“ – am Morgen und am Abend.", uz: "Shimolda koʻpincha „Moin!“ deyishadi – ertalab ham, kechqurun ham."}
       - {de: "Im Süden und in Österreich sagt man „Grüß Gott!“ oder „Servus!“.", uz: "Janubda va Avstriyada „Grüß Gott!“ yoki „Servus!“ deyishadi."}
       - {de: "Im Kurs sagt man „Hallo zusammen!“.", uz: "Kursda „Hallo zusammen!“ deyishadi."}
-      - {de: "Und am Ende? „Tschüs!“, „Bis später!“ oder „Bis bald!“ – und „Schönen Tag noch!“", uz: "Oxirida-chi? „Tschüs!“, „Bis später!“ yoki „Bis bald!“ – va „Schönen Tag noch!“"}
+      - {de: "Und am Ende? „Tschüss!“, „Bis später!“ oder „Bis bald!“ – und „Schönen Tag noch!“", uz: "Oxirida-chi? „Tschüss!“, „Bis später!“ yoki „Bis bald!“ – va „Schönen Tag noch!“"}
     glossary:
       - {de: man sagt, uz: deyishadi}
       - {de: der Norden, uz: shimol}
@@ -162,7 +162,7 @@ exercises:
     instruction_uz: "Rasmiy (Sie) yoki norasmiy (du)? Ikki guruhga ajrating."
     groups:
       Sie: ["Wie geht es Ihnen?", "Wie heißen Sie?", "Auf Wiedersehen!", "Und Ihnen?"]
-      du: ["Wie geht's?", "Wie heißt du?", "Tschüs!", "Und dir?"]
+      du: ["Wie geht's?", "Wie heißt du?", "Tschüss!", "Und dir?"]
 
   - id: u01-x4
     text: u01-t2
@@ -170,7 +170,7 @@ exercises:
     instruction_uz: Dialogni toʻldiring.
     items:
       - {de: "Guten Tag! Wie ___ Sie?", answer: heißen}
-      - {de: "Mein ___ ist Rahimova.", answer: Name}
+      - {de: "Mein ___ ist Dilnoza Rahimova.", answer: Name}
       - {de: "___ bitte?", answer: Wie}
       - {de: "Können Sie das bitte ___?", answer: buchstabieren}
       - {de: "Danke! ___ mich!", answer: Freut}
@@ -190,7 +190,7 @@ exercises:
     type: choice
     instruction_uz: Toʻgʻri olmoshni tanlang.
     items:
-      - {de: "Das ist Tom. ___ ist aus Berlin.", options: [Er, Sie, Es], answer: Er}
+      - {de: "Das ist Tom. ___ ist aus London.", options: [Er, Sie, Es], answer: Er}
       - {de: "Das ist Frau Weber. ___ ist im Kurs.", options: [Er, Sie, Wir], answer: Sie}
       - {de: "Malika und ich – ___ sind im Kurs.", options: [ihr, wir, sie], answer: wir}
       - {de: "Tom und Anna, ___ seid im Kurs, ja?", options: [ihr, wir, du], answer: ihr}

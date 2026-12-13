@@ -16,7 +16,7 @@ texts:
     situation_uz: Dushanba kuni ertalab. Tom va Malika kurs oldidan gaplashmoqda.
     lines:
       - {speaker: Tom, de: "Hallo Malika! Wie war dein Wochenende?", uz: "Salom, Malika! Dam olish kunlaring qanday oʻtdi?"}
-      - {speaker: Malika, de: "Super! Am Samstag bin ich mit Anna nach Hamburg gefahren.", uz: "Zoʻr! Shanba kuni Anna bilan Gamburgga bordim."}
+      - {speaker: Malika, de: "Super! Am Freitag bin ich mit Anna nach Hamburg gefahren.", uz: "Zoʻr! Juma kuni Anna bilan Gamburgga bordim."}
       - {speaker: Tom, de: "Toll! Was habt ihr gemacht?", uz: "Ajoyib! Nima qildinglar?"}
       - {speaker: Malika, de: "Zuerst haben wir den Hafen besichtigt. Danach sind wir spazieren gegangen. Und am Abend haben wir Fisch gegessen.", uz: "Avval portni tomosha qildik. Undan keyin sayr qildik. Kechqurun esa baliq yedik."}
       - {speaker: Tom, de: "Habt ihr in Hamburg übernachtet?", uz: "Gamburgda tunadinglarmi?"}
@@ -36,11 +36,11 @@ texts:
     type: reading
     title_de: Eine E-Mail an Lena
     title_uz: Lenaga elektron xat
-    situation_uz: Aziz Venadagi dugonasi Lenaga elektron xat yozdi.
+    situation_uz: Aziz Venaga sayohatga ketgan doʻsti Lenaga elektron xat yozdi.
     body:
       - {de: "Liebe Lena,", uz: "Aziz Lena,"}
       - {de: "danke für deine Postkarte aus Wien! Ich habe sie gestern bekommen.", uz: "Venadan yuborgan otkritkang uchun rahmat! Uni kecha oldim."}
-      - {de: "Letztes Wochenende war mein Geburtstag. Meine Freunde haben ein Buch und ein Bild geschenkt. Und sie haben Plov gekocht – wunderbar!", uz: "Oʻtgan dam olish kunlari tugʻilgan kunim edi. Doʻstlarim kitob va rasm sovgʻa qilishdi. Palov ham pishirishdi – ajoyib!"}
+      - {de: "Letztes Wochenende haben wir meine neue Stelle gefeiert. Meine Freunde haben mir ein Buch und ein Bild geschenkt. Und sie haben Plov gekocht – wunderbar!", uz: "Oʻtgan dam olish kunlari yangi ishimni nishonladik. Doʻstlarim menga kitob va rasm sovgʻa qilishdi. Palov ham pishirishdi – ajoyib!"}
       - {de: "Am Sonntag waren wir im Zoo. Danach haben wir eine Ausstellung im Museum besucht.", uz: "Yakshanba kuni hayvonot bogʻida boʻldik. Undan keyin muzeydagi koʻrgazmaga bordik."}
       - {de: "Und vorgestern ist etwas passiert: Ich habe mein Handy verloren! Das war schrecklich. Aber später hat ein Mann das Handy gefunden. Endlich!", uz: "Oʻtgan kuni esa bir voqea boʻldi: telefonimni yoʻqotib qoʻydim! Bu dahshatli edi. Lekin keyinroq bir kishi telefonni topib berdi. Nihoyat!"}
       - {de: "Warst du schon einmal im Zoo in Leipzig? Er ist toll! Ich erzähle bald mehr.", uz: "Leyptsig hayvonot bogʻida hech boʻlganmisan? U ajoyib! Tez orada koʻproq aytib beraman."}
@@ -48,6 +48,7 @@ texts:
       - {de: "Aziz", uz: "Aziz"}
     glossary:
       - {de: "danke für …", uz: "… uchun rahmat"}
+      - {de: "mir", uz: "menga (16-darsda)"}
       - {de: "etwas", uz: "biror narsa"}
       - {de: "bald", uz: "tez orada"}
       - {de: "mehr", uz: "koʻproq"}
@@ -60,13 +61,13 @@ texts:
     situation_uz: Malikaning onasi Toshkentdan qoʻngʻiroq qilmoqda. Ular nemischa gaplashib koʻrishmoqda.
     lines:
       - {speaker: Mama, de: "Malika, hast du meinen Brief bekommen?", uz: "Malika, xatimni oldingmi?"}
-      - {speaker: Malika, de: "Ja, gestern! Danke, Mama. Und das Bild von Laylo ist so schön!", uz: "Ha, kecha! Rahmat, oyi. Layloning rasmi juda chiroyli!"}
+      - {speaker: Malika, de: "Ja, gestern! Danke, Mama. Und das Bild von Nigora ist so schön!", uz: "Ha, kecha! Rahmat, oyi. Nigoraning rasmi juda chiroyli!"}
       - {speaker: Mama, de: "Was hast du am Wochenende gemacht?", uz: "Dam olish kunlari nima qilding?"}
       - {speaker: Malika, de: "Ich bin nach Hamburg gefahren. Wir haben viel Fisch gegessen.", uz: "Gamburgga bordim. Koʻp baliq yedik."}
       - {speaker: Mama, de: "Dein Bruder hat gesagt, du hast eine neue Arbeit?", uz: "Akang aytdi, yangi ishing bor ekan?"}
       - {speaker: Malika, de: "Ja! Das habe ich Jasur letzte Woche erzählt. Ich arbeite jetzt im Krankenhaus.", uz: "Ha! Buni Jasurga oʻtgan hafta aytib bergandim. Hozir kasalxonada ishlayapman."}
       - {speaker: Mama, de: "Und hast du schon einmal Plov für deine Freunde gekocht?", uz: "Doʻstlaringga hech palov pishirib berganmisan?"}
-      - {speaker: Malika, de: "Ja, letztes Wochenende! Alle haben gesagt: Das ist wunderbar!", uz: "Ha, oʻtgan dam olish kunlari! Hamma aytdi: ajoyib!"}
+      - {speaker: Malika, de: "Ja, letzte Woche! Alle haben gesagt: Das ist wunderbar!", uz: "Ha, oʻtgan hafta! Hamma aytdi: ajoyib!"}
       - {speaker: Mama, de: "Gut! Viele Grüße an Anna!", uz: "Yaxshi! Annaga salom ayt!"}
       - {speaker: Malika, de: "Danke, Mama. Grüße an Papa!", uz: "Rahmat, oyi. Dadamga salom!"}
     glossary:
@@ -97,9 +98,9 @@ texts:
     type: dialog
     title_de: Was ist passiert?
     title_uz: Nima boʻldi?
-    situation_uz: Qoʻshimcha dialog. Anna Azizga qoʻngʻiroq qilmoqda – u kechikdi.
+    situation_uz: Qoʻshimcha dialog. Annaning jiyani Paulaning tugʻilgan kuni. Aziz kechikdi, Anna unga qoʻngʻiroq qilmoqda.
     lines:
-      - {speaker: Anna, de: "Aziz, wo warst du? Der Kindergeburtstag von Laylo hat um drei angefangen!", uz: "Aziz, qayerda eding? Layloning tugʻilgan kuni soat uchda boshlandi-ku!"}
+      - {speaker: Anna, de: "Aziz, wo warst du? Der Kindergeburtstag von Paula hat um drei angefangen!", uz: "Aziz, qayerda eding? Paulaning tugʻilgan kuni soat uchda boshlandi-ku!"}
       - {speaker: Aziz, de: "Tut mir leid! Ich habe den Bus verpasst. Und dann war mein Akku leer.", uz: "Kechirasan! Avtobusga ulgurmay qoldim. Keyin telefonim zaryadi tugadi."}
       - {speaker: Anna, de: "Oh nein! Und das Geschenk?", uz: "Voy! Sovgʻa-chi?"}
       - {speaker: Aziz, de: "Das habe ich nicht verloren – keine Angst! Ich komme in zehn Minuten.", uz: "Uni yoʻqotmadim – qoʻrqma! Oʻn daqiqada yetib kelaman."}

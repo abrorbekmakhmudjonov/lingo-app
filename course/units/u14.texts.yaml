@@ -13,7 +13,7 @@ texts:
     type: dialog
     title_de: Beim Arzt
     title_uz: Shifokor qabulida
-    situation_uz: Aziz kasal boʻlib qoldi. U doktor Veber qabulida.
+    situation_uz: Aziz kasal boʻlib qoldi. U doktor Klayn qabulida.
     lines:
       - {speaker: Ärztin, de: "Guten Tag, Herr Karimov. Was fehlt Ihnen?", uz: "Xayrli kun, janob Karimov. Sizni nima bezovta qilyapti?"}
       - {speaker: Aziz, de: "Ich bin krank. Mein Kopf tut weh, und mein Hals tut auch weh.", uz: "Kasal boʻlib qoldim. Boshim ogʻriyapti, tomogʻim ham ogʻriyapti."}
@@ -37,17 +37,17 @@ texts:
   - id: u14-t2
     section: texts
     type: dialog
-    title_de: Ein Termin für Laylo
-    title_uz: Laylo uchun qabul
-    situation_uz: Karimova xonim bolalar shifokori qabulxonasiga qoʻngʻiroq qilmoqda.
+    title_de: Ein Termin für Emma
+    title_uz: Emma uchun qabul
+    situation_uz: Shuls xonim bolalar shifokori qabulxonasiga qoʻngʻiroq qilmoqda.
     lines:
-      - {speaker: Praxis, de: "Praxis Doktor Weber, guten Morgen.", uz: "Doktor Veber klinikasi, xayrli tong."}
-      - {speaker: Frau Karimova, de: "Guten Morgen, hier ist Karimova. Meine Tochter Laylo ist krank. Ihr Bauch tut sehr weh.", uz: "Xayrli tong, men Karimova. Qizim Laylo kasal. Uning qorni qattiq ogʻriyapti."}
+      - {speaker: Praxis, de: "Praxis Doktor Lehmann, guten Morgen.", uz: "Doktor Leman klinikasi, xayrli tong."}
+      - {speaker: Frau Schulz, de: "Guten Morgen, hier ist Schulz. Meine Tochter Emma ist krank. Ihr Bauch tut sehr weh.", uz: "Xayrli tong, men Shuls. Qizim Emma kasal. Uning qorni qattiq ogʻriyapti."}
       - {speaker: Praxis, de: "Hat sie auch Fieber?", uz: "Isitmasi ham bormi?"}
       - {speaker: Frau Karimova, de: "Ja, ein bisschen. Und sie hat auch Schmerzen im Kopf.", uz: "Ha, ozgina. Boshi ham ogʻriyapti."}
       - {speaker: Praxis, de: "Können Sie heute um elf Uhr kommen? Die Sprechstunde ist heute von acht bis zwölf.", uz: "Bugun soat oʻn birda kela olasizmi? Bugun qabul sakkizdan oʻn ikkigacha."}
       - {speaker: Frau Karimova, de: "Ja, das geht. Was soll ich mitbringen?", uz: "Ha, boʻladi. Oʻzim bilan nima olib kelishim kerak?"}
-      - {speaker: Praxis, de: "Bringen Sie bitte die Versichertenkarte mit. Bei welcher Krankenkasse ist Laylo?", uz: "Iltimos, sugʻurta kartasini olib keling. Laylo qaysi sugʻurta kompaniyasida?"}
+      - {speaker: Praxis, de: "Bringen Sie bitte die Versichertenkarte mit. Bei welcher Krankenkasse ist Emma?", uz: "Iltimos, sugʻurta kartasini olib keling. Emma qaysi sugʻurta kompaniyasida?"}
       - {speaker: Frau Karimova, de: "Bei der AOK. Darf sie etwas essen?", uz: "AOKda. Unga biror narsa yesa boʻladimi?"}
       - {speaker: Praxis, de: "Nur ein bisschen. Sie soll viel trinken. Bis um elf!", uz: "Faqat ozgina. Koʻp suyuqlik ichishi kerak. Soat oʻn birda koʻrishamiz!"}
     glossary:
@@ -114,7 +114,7 @@ texts:
       - {speaker: Frau, de: "Und Ihr Finger? Da ist ein Pflaster.", uz: "Barmogʻingiz-chi? Unda plastir bor."}
       - {speaker: Sardor, de: "Ach, das ist nichts. Und Sie haben eine neue Brille?", uz: "E, bu arzimas narsa. Sizda yangi koʻzoynakmi?"}
       - {speaker: Frau, de: "Ja, und Tropfen für die Augen. Und eine Salbe für die Haut. Das Alter!", uz: "Ha, koʻz uchun tomchilar ham. Teri uchun malham ham. Qarilik-da!"}
-      - {speaker: Praxis, de: "Herr Aliyev, bitte! – Und Frau Lang, bitte warten Sie noch fünf Minuten im Wartezimmer.", uz: "Janob Aliyev, marhamat! – Lang xonim, iltimos, yana besh daqiqa kutish xonasida kuting."}
+      - {speaker: Praxis, de: "Herr Tursunov, bitte! – Und Frau Krüger, bitte warten Sie noch fünf Minuten im Wartezimmer.", uz: "Janob Tursunov, marhamat! – Kryuger xonim, iltimos, yana besh daqiqa kutish xonasida kuting."}
     glossary:
       - {de: "Hatschi!", uz: "(aksa urish tovushi)"}
       - {de: "nichts", uz: "hech narsa"}
@@ -185,7 +185,7 @@ exercises:
     items:
       - {de: "___ ich heute arbeiten? – Nein, Sie sind krank. (dürfen)", answer: Darf}
       - {de: "Der Arzt sagt, ich ___ viel trinken. (sollen)", answer: soll}
-      - {de: "Laylo ___ heute nicht zur Schule gehen. (dürfen)", answer: darf}
+      - {de: "Emma ___ heute nicht zur Schule gehen. (dürfen)", answer: darf}
       - {de: "Was ___ wir mitbringen? (sollen)", answer: sollen}
 
   - id: u14-x5

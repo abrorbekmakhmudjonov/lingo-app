@@ -1,0 +1,12 @@
+[
+  {"topic": "Traveling", "situation": "at the airport"},
+  {"topic": "food", "situation": "ordering at a restaurant"},
+  {"topic": "Work", "situation": "first day at a new job"},
+  {"topic": "shoping", "situation": "buying clothes"},
+  {"topic": "Health", "situation": "at the doctor's"},
+  {"topic": "Small talk", "situation": "meeting new neighbours"},
+  {"topic": "Housing", "situation": "looking for a flat"},
+  {"topic": "Public transport", "situation": "buying a train ticket"},
+  {"topic": "Making friends", "situation": "at a party"},
+  {"topic": "Job interview", "situation": ""}
+]

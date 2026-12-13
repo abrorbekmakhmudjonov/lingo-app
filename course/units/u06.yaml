@@ -28,7 +28,7 @@ core:
   - {id: u06-c26, de: "Saft", pos: noun, article: der, plural: Säfte, uz: "sharbat", ex_de: "Ich möchte einen Saft.", ex_uz: "Menga sharbat bering."}
   - {id: u06-c27, de: "Frühstück", pos: noun, article: das, plural: Frühstücke, uz: "nonushta", ex_de: "Das Frühstück ist fertig!", ex_uz: "Nonushta tayyor!"}
   - {id: u06-c28, de: "Mittagessen", pos: noun, article: das, plural: Mittagessen, uz: "tushlik", ex_de: "Das Mittagessen ist oft Suppe.", ex_uz: "Tushlikda koʻpincha shoʻrva boʻladi."}
-  - {id: u06-c29, de: "Abendessen", pos: noun, article: das, plural: Abendessen, uz: "kechki ovqat", ex_de: "Das Abendessen ist groß.", ex_uz: "Kechki ovqat mazmunli boʻladi."}
+  - {id: u06-c29, de: "Abendessen", pos: noun, article: das, plural: Abendessen, uz: "kechki ovqat", ex_de: "Das Abendessen ist groß.", ex_uz: "Kechki ovqat toʻkin boʻladi."}
   - {id: u06-c30, de: "Hunger", pos: noun, article: der, plural: null, uz: "ochlik", ex_de: "Ich habe Hunger.", ex_uz: "Qornim och."}
   - {id: u06-c31, de: "Durst", pos: noun, article: der, plural: null, uz: "chanqoq", ex_de: "Hast du Durst?", ex_uz: "Chanqadingmi?"}
   - {id: u06-c32, de: "lecker", pos: adj, uz: "mazali", ex_de: "Der Plov ist sehr lecker!", ex_uz: "Palov juda mazali!"}

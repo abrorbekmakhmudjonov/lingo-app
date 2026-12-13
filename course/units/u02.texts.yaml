@@ -18,7 +18,7 @@ texts:
       - {speaker: Paul, de: "Hallo! Ich bin Paul. Woher kommst du?", uz: "Salom! Men Paulman. Qayerdansan?"}
       - {speaker: Aziz, de: "Ich komme aus Usbekistan. Und du?", uz: "Men Oʻzbekistondanman. Sen-chi?"}
       - {speaker: Paul, de: "Ich komme aus der Schweiz, aus Zürich. Wo wohnst du?", uz: "Men Shveytsariyadanman, Syurixdan. Qayerda yashaysan?"}
-      - {speaker: Aziz, de: "Ich wohne in Berlin. Aber meine Familie lebt in Taschkent.", uz: "Men Berlinda yashayman. Lekin oilam Toshkentda yashaydi."}
+      - {speaker: Aziz, de: "Ich wohne in Leipzig. Aber meine Familie lebt in Taschkent.", uz: "Men Leyptsigda yashayman. Lekin oilam Toshkentda yashaydi."}
       - {speaker: Paul, de: "Taschkent – ist das die Hauptstadt?", uz: "Toshkent – poytaxtmi?"}
       - {speaker: Aziz, de: "Ja, Taschkent ist die Hauptstadt. Samarkand und Buchara sind auch Städte in Usbekistan.", uz: "Ha, Toshkent – poytaxt. Samarqand va Buxoro ham Oʻzbekistondagi shaharlar."}
       - {speaker: Ayşe, de: "Hallo! Ich bin Ayşe. Ich komme aus der Türkei, aber ich lebe in Deutschland.", uz: "Salom! Men Oyshaman. Men Turkiyadanman, lekin Germaniyada yashayman."}
@@ -112,18 +112,20 @@ texts:
     situation_uz: Qoʻshimcha dialog. Til kafesida turli mamlakatlardan kelgan odamlar tanishadi.
     lines:
       - {speaker: Olga, de: "Hallo! Ich bin Olga. Woher kommst du?", uz: "Salom! Men Olgaman. Sen qayerdansan?"}
-      - {speaker: Jasur, de: "Ich bin Usbeke. Ich komme aus Usbekistan.", uz: "Men oʻzbekman. Oʻzbekistondan kelganman."}
+      - {speaker: Bekzod, de: "Ich bin Usbeke. Ich komme aus Usbekistan.", uz: "Men oʻzbekman. Oʻzbekistondan kelganman."}
       - {speaker: Olga, de: "Wie bitte? Noch einmal, bitte – und langsam!", uz: "Nima dedingiz? Yana bir marta, iltimos – sekinroq!"}
-      - {speaker: Jasur, de: "Ich – komme – aus – Usbekistan.", uz: "Men – Oʻzbekiston – danman."}
+      - {speaker: Bekzod, de: "Ich – komme – aus – Usbekistan.", uz: "Men – Oʻzbekiston – danman."}
       - {speaker: Olga, de: "Ah, Usbekistan! Wie sagt man „Danke“ auf Usbekisch?", uz: "A, Oʻzbekiston! Oʻzbekcha „Danke“ qanday aytiladi?"}
-      - {speaker: Jasur, de: "„Rahmat.“", uz: "„Rahmat.“"}
-      - {speaker: Olga, de: "Rahmat? Ich verstehe das nicht. Ich übersetze: Rahmat ist „Danke“, ja?", uz: "Rahmat? Tushunmadim. Tarjima qilaman: Rahmat – bu „Danke“, shundaymi?"}
-      - {speaker: Jasur, de: "Ja, super! Ich verstehe auch ein bisschen Russisch.", uz: "Ha, zoʻr! Men ham biroz ruscha tushunaman."}
+      - {speaker: Bekzod, de: "„Rahmat.“", uz: "„Rahmat.“"}
+      - {speaker: Olga, de: "Rahmat? Ich verstehe das nicht.", uz: "Rahmat? Tushunmadim."}
+      - {speaker: Bekzod, de: "Ich übersetze: „Rahmat“ ist „Danke“.", uz: "Tarjima qilaman: „Rahmat“ – bu „Danke“."}
+      - {speaker: Olga, de: "Ah, Rahmat! Ich komme aus Russland. Verstehst du Russisch?", uz: "A, rahmat! Men Rossiyadanman. Ruschani tushunasanmi?"}
+      - {speaker: Bekzod, de: "Ja, ich verstehe ein bisschen Russisch.", uz: "Ha, ruschani biroz tushunaman."}
       - {speaker: Olga, de: "Hier im Café sind Menschen aus der ganzen Welt!", uz: "Bu kafeda butun dunyodan odamlar bor!"}
     form:
       title: Sprachcafé – Teilnehmerliste
       fields:
-        - {label: Name, value: Jasur Aliyev}
+        - {label: Name, value: Bekzod Aliyev}
         - {label: Geburtsort, value: Samarkand}
         - {label: Staatsangehörigkeit, value: usbekisch}
         - {label: Sprachen, value: "Usbekisch, Russisch, Deutsch (ein bisschen)"}
@@ -247,8 +249,8 @@ exercises:
     type: speak
     instruction_uz: telc Sprechen, 1-qism. Oʻzingizni tanishtiring.
     cues: ["Name?", "Land?", "Wohnort?", "Sprachen?"]
-    model_de: "Mein Name ist Jasur Aliyev. Ich komme aus Usbekistan, aus Samarkand. Ich wohne jetzt in Hamburg. Meine Muttersprache ist Usbekisch. Ich spreche auch Russisch und ein bisschen Deutsch."
-    model_uz: "Mening ismim Jasur Aliyev. Men Oʻzbekistondanman, Samarqanddan. Hozir Gamburgda yashayman. Ona tilim – oʻzbek tili. Ruscha va biroz nemischa ham gapiraman."
+    model_de: "Mein Name ist Bekzod Aliyev. Ich komme aus Usbekistan, aus Samarkand. Ich wohne jetzt in Hamburg. Meine Muttersprache ist Usbekisch. Ich spreche auch Russisch und ein bisschen Deutsch."
+    model_uz: "Mening ismim Bekzod Aliyev. Men Oʻzbekistondanman, Samarqanddan. Hozir Gamburgda yashayman. Ona tilim – oʻzbek tili. Ruscha va biroz nemischa ham gapiraman."
 
   - id: u02-x9
     text: u02-t4

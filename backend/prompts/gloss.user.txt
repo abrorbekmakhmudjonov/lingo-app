@@ -1,0 +1,7 @@
+<request>
+target_language: {{target_language}}
+learner_language: {{learner_language}}
+level: {{level}}
+sentence: {{sentence}}
+word: {{tapped_word}}
+</request>

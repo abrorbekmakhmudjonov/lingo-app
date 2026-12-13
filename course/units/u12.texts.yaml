@@ -45,12 +45,13 @@ texts:
     situation_uz: Kurs gazetasi soʻrovnomasi. Beshta odam javob berdi.
     body:
       - {de: "Aziz: Ich fahre mit dem Fahrrad zum Deutschkurs. Das dauert nur zehn Minuten.", uz: "Aziz: Nemis tili kursiga velosipedda boraman. Atigi oʻn daqiqa ketadi."}
-      - {de: "Anna: Ich fahre mit der U-Bahn zur Arbeit. Ich steige am Marktplatz ein und am Hauptbahnhof aus.", uz: "Anna: Ishga metroda boraman. Bozor maydonida chiqaman va Markaziy vokzalda tushaman."}
+      - {de: "Anna: Ich fahre mit der S-Bahn zur Arbeit – eine U-Bahn gibt es in Leipzig nicht. Ich steige am Marktplatz ein und am Hauptbahnhof aus.", uz: "Anna: Ishga S-Bahn poyezdida boraman – Leyptsigda metro yoʻq. Bozor maydonida chiqaman va Markaziy vokzalda tushaman."}
       - {de: "Herr Braun: Ich fahre mit dem Auto. Aber am Morgen ist oft Stau!", uz: "Janob Braun: Mashinada boraman. Lekin ertalab koʻpincha tirbandlik boʻladi!"}
       - {de: "Malika: Ich gehe zu Fuß zum Kurs. Am Wochenende fahre ich mit der Straßenbahn zu meiner Freundin Lena.", uz: "Malika: Kursga piyoda boraman. Dam olish kunlari dugonam Lenanikiga tramvayda boraman."}
       - {de: "Sardor: Ich arbeite bei einer Firma am Stadtrand. Ich nehme den Bus – die Haltestelle ist vor meinem Haus. Nach der Arbeit fahre ich nicht mit dem Taxi nach Hause, das ist zu teuer. Um sieben bin ich zu Hause.", uz: "Sardor: Shahar chetidagi bir firmada ishlayman. Avtobusga chiqaman – bekat uyim oldida. Ishdan keyin uyga taksida qaytmayman, bu juda qimmat. Soat yettida uyda boʻlaman."}
-      - {de: "Tom: Ich arbeite nicht – ich habe Urlaub! Morgen fliege ich nach Taschkent. Ich fahre mit der Bahn zum Flughafen. Das Flugzeug fliegt um zweiundzwanzig Uhr ab.", uz: "Tom: Men ishlamayman – taʼtildaman! Ertaga Toshkentga uchaman. Aeroportga poyezdda boraman. Samolyot soat yigirma ikkida uchadi."}
+      - {de: "Tom: Ich arbeite nicht – ich habe Ferien! Morgen fliege ich nach Rom. Ich fahre mit der Bahn zum Flughafen. Das Flugzeug fliegt um zweiundzwanzig Uhr ab.", uz: "Tom: Men ishlamayman – taʼtildaman! Ertaga Rimga uchaman. Aeroportga poyezdda boraman. Samolyot soat yigirma ikkida uchadi."}
     glossary:
+      - {de: "die S-Bahn", uz: "shahar elektr poyezdi"}
       - {de: "der Hauptbahnhof", uz: "markaziy vokzal"}
       - {de: "meine Freundin", uz: "dugonam, qiz doʻstim"}
       - {de: "die Firma", uz: "firma (13-darsda)"}
@@ -161,7 +162,7 @@ exercises:
     instruction_uz: "Kim qanday boradi?"
     pairs:
       - {left: Aziz, right: mit dem Fahrrad}
-      - {left: Anna, right: mit der U-Bahn}
+      - {left: Anna, right: mit der S-Bahn}
       - {left: Herr Braun, right: mit dem Auto}
       - {left: Malika, right: zu Fuß}
       - {left: Sardor, right: mit dem Bus}
@@ -181,7 +182,7 @@ exercises:
     type: choice
     instruction_uz: "nach, zu yoki bei?"
     items:
-      - {de: "Tom fliegt ___ Taschkent.", options: [nach, zu, bei], answer: nach}
+      - {de: "Tom fliegt ___ Rom.", options: [nach, zu, bei], answer: nach}
       - {de: "Ich wohne ___ meiner Tante.", options: [nach, zu, bei], answer: bei}
       - {de: "Ich gehe ___ Anna.", options: [nach, zu, bei], answer: zu}
       - {de: "Am Abend fahre ich ___ Hause.", options: [nach, zu, bei], answer: nach}

@@ -48,7 +48,7 @@ extra:
   - {id: u30-e07, de: "Berufsschule", pos: noun, article: die, plural: Berufsschulen, uz: "kasb-hunar maktabi", ex_de: "Azubis gehen auch in die Berufsschule.", ex_uz: "Shogirdlar kasb-hunar maktabiga ham boradi."}
   - {id: u30-e08, de: "Facharzt", pos: noun, article: der, plural: Fachärzte, female: Fachärztin, female_plural: Fachärztinnen, uz: "mutaxassis shifokor", ex_de: "Malika wird Fachärztin für Kinder.", ex_uz: "Malika bolalar shifokori boʻladi."}
   - {id: u30-e09, de: "Sprachniveau", pos: noun, article: das, plural: Sprachniveaus, uz: "til darajasi", ex_de: "Mein Sprachniveau ist jetzt A2.", ex_uz: "Til darajam hozir A2."}
-  - {id: u30-e10, de: "Urkunde", pos: noun, article: die, plural: Urkunden, uz: "guvohnoma, diplom (rasmiy hujjat)", ex_de: "Die Urkunde hängt an der Wand.", ex_uz: "Diplom devorda osigʻliq."}
+  - {id: u30-e10, de: "Urkunde", pos: noun, article: die, plural: Urkunden, uz: "guvohnoma, diplom (rasmiy hujjat)", ex_de: "Die Urkunde hängt an der Wand.", ex_uz: "Diplom devorda osilgan."}
   - {id: u30-e11, de: "Eigentumswohnung", pos: noun, article: die, plural: Eigentumswohnungen, uz: "shaxsiy (sotib olingan) kvartira", ex_de: "Irgendwann kaufen wir eine Eigentumswohnung.", ex_uz: "Qachondir oʻz kvartiramizni sotib olamiz."}
   - {id: u30-e12, de: "Horoskop", pos: noun, article: das, plural: Horoskope, uz: "munajjimlar bashorati", ex_de: "Liest du dein Horoskop?", ex_uz: "Munajjimlar bashoratini oʻqiysanmi?"}
   - {id: u30-e13, de: "Glückskeks", pos: noun, article: der, plural: Glückskekse, uz: "ichida bashorat yozilgan pechenye", ex_de: "Im Glückskeks steht: Du wirst reich.", ex_uz: "Pechenye ichida yozilgan: boy boʻlasan."}

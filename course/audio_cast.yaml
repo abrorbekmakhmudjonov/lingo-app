@@ -17,6 +17,7 @@ main:
 # Minor roles share a pool; a text never gives two speakers the same voice.
 minor:
   Frau Lang: f
+  Frau Fischer: f
   Frau: f
   Dilnoza: f
   Verkäuferin: f
@@ -24,6 +25,7 @@ minor:
   Mitarbeiterin: f
   Ärztin: f
   Paul: m
+  Akmal: m
   Olga: f
   Kellner: m
   Kellnerin: f
@@ -33,6 +35,7 @@ minor:
   Praxis: f
   Mama: f
   Jasur: m
+  Bekzod: m
   Frau Schulz: f
   Fahrerin: f
   Peter: m

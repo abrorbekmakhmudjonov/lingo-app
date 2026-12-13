@@ -17,7 +17,7 @@ core:
   - {id: u04-c15, de: "Oma", pos: noun, article: die, plural: Omas, uz: "buvi (norasmiy)", ex_de: "Meine Oma ist super!", ex_uz: "Buvijonim zoʻr!"}
   - {id: u04-c16, de: "Mann", pos: noun, article: der, plural: Männer, uz: "er (turmush oʻrtogʻi); erkak", ex_de: "Mein Mann heißt Peter.", ex_uz: "Erimning ismi Peter.", note: "Xotin – Frau (1-darsda): meine Frau = xotinim."}
   - {id: u04-c17, de: "Onkel", pos: noun, article: der, plural: Onkel, uz: "amaki; togʻa", ex_de: "Mein Onkel wohnt in Fergana.", ex_uz: "Amakim Fargʻonada yashaydi."}
-  - {id: u04-c18, de: "Tante", pos: noun, article: die, plural: Tanten, uz: "amma; xola", ex_de: "Meine Tante heißt Dilfuza.", ex_uz: "Xolamning ismi Dilfuza."}
+  - {id: u04-c18, de: "Tante", pos: noun, article: die, plural: Tanten, uz: "amma; xola", ex_de: "Meine Tante hat zwei Kinder.", ex_uz: "Xolamning ikki farzandi bor."}
   - {id: u04-c19, de: "Cousin", pos: noun, article: der, plural: Cousins, female: Cousine, female_plural: Cousinen, uz: "amakivachcha, xolavachcha va h.k.", ex_de: "Timur ist mein Cousin.", ex_uz: "Timur – mening amakivachcham."}
   - {id: u04-c20, de: "Enkel", pos: noun, article: der, plural: Enkel, female: Enkelin, female_plural: Enkelinnen, uz: "nevara", ex_de: "Mein Opa hat acht Enkel.", ex_uz: "Bobomning sakkizta nevarasi bor."}
   - {id: u04-c21, de: "verheiratet", pos: adj, uz: "uylangan; turmushga chiqqan", ex_de: "Sind Sie verheiratet?", ex_uz: "Turmush qurganmisiz?"}
@@ -38,18 +38,18 @@ core:
   - {id: u04-c36, de: "Mädchen", pos: noun, article: das, plural: Mädchen, uz: "qiz bola", ex_de: "Laylo ist ein Mädchen.", ex_uz: "Laylo – qiz bola.", note: "-chen bilan tugagan soʻzlar doim das."}
 
 extra:
-  - {id: u04-e01, de: "Neffe", pos: noun, article: der, plural: Neffen, uz: "jiyan (oʻgʻil)", ex_de: "Timur ist mein Neffe.", ex_uz: "Timur – mening jiyanim.", note: "n-Deklination: den Neffen."}
+  - {id: u04-e01, de: "Neffe", pos: noun, article: der, plural: Neffen, uz: "jiyan (oʻgʻil)", ex_de: "Otabek ist mein Neffe.", ex_uz: "Otabek – mening jiyanim.", note: "n-Deklination: den Neffen."}
   - {id: u04-e02, de: "Nichte", pos: noun, article: die, plural: Nichten, uz: "jiyan (qiz)", ex_de: "Meine Nichte ist fünf.", ex_uz: "Jiyanim besh yoshda."}
   - {id: u04-e03, de: "Schwager", pos: noun, article: der, plural: Schwager, female: Schwägerin, female_plural: Schwägerinnen, uz: "pochcha; qayin aka/uka", ex_de: "Sherzod ist mein Schwager.", ex_uz: "Sherzod – mening pochcham."}
   - {id: u04-e04, de: "Verwandten", pos: noun, article: die, plural: null, uz: "qarindoshlar", ex_de: "Meine Verwandten wohnen in Usbekistan.", ex_uz: "Qarindoshlarim Oʻzbekistonda yashaydi.", note: "Birlikda: der/die Verwandte (sifatdan yasalgan ot)."}
   - {id: u04-e05, de: "Zwilling", pos: noun, article: der, plural: Zwillinge, uz: "egizak", ex_de: "Zuhra und Zarina sind Zwillinge.", ex_uz: "Zuhra va Zarina – egizaklar."}
-  - {id: u04-e06, de: "Einzelkind", pos: noun, article: das, plural: Einzelkinder, uz: "yolgʻiz farzand", ex_de: "Tom ist ein Einzelkind.", ex_uz: "Tom – oiladagi yolgʻiz farzand."}
+  - {id: u04-e06, de: "Einzelkind", pos: noun, article: das, plural: Einzelkinder, uz: "yolgʻiz farzand", ex_de: "Lena ist ein Einzelkind.", ex_uz: "Lena – oiladagi yolgʻiz farzand."}
   - {id: u04-e07, de: "getrennt", pos: adj, uz: "alohida (ajralib) yashaydigan", ex_de: "Meine Eltern leben getrennt.", ex_uz: "Ota-onam alohida yashaydi."}
   - {id: u04-e08, de: "Partner", pos: noun, article: der, plural: Partner, female: Partnerin, female_plural: Partnerinnen, uz: "hayot sherigi; sherik", ex_de: "Das ist meine Partnerin Lola.", ex_uz: "Bu mening hayot sherigim Lola."}
-  - {id: u04-e09, de: "Hochzeit", pos: noun, article: die, plural: Hochzeiten, uz: "toʻy", ex_de: "Heute ist die Hochzeit von Dilnoza.", ex_uz: "Bugun Dilnozaning toʻyi."}
+  - {id: u04-e09, de: "Hochzeit", pos: noun, article: die, plural: Hochzeiten, uz: "toʻy", ex_de: "Heute ist die Hochzeit von Shahnoza.", ex_uz: "Bugun Shahnozaning toʻyi."}
   - {id: u04-e10, de: "Schwiegermutter", pos: noun, article: die, plural: Schwiegermütter, uz: "qaynona", ex_de: "Meine Schwiegermutter ist sehr nett.", ex_uz: "Qaynonam juda mehribon."}
   - {id: u04-e11, de: "Generation", pos: noun, article: die, plural: Generationen, uz: "avlod", ex_de: "Drei Generationen wohnen zusammen.", ex_uz: "Uch avlod birga yashaydi."}
   - {id: u04-e12, de: "ähnlich", pos: adj, uz: "oʻxshash", ex_de: "Die Zwillinge sind sehr ähnlich.", ex_uz: "Egizaklar bir-biriga juda oʻxshash."}
   - {id: u04-e13, de: "Familienfest", pos: noun, article: das, plural: Familienfeste, uz: "oilaviy bayram", ex_de: "Eine Hochzeit ist ein Familienfest.", ex_uz: "Toʻy – oilaviy bayram."}
   - {id: u04-e14, de: "Ehemann", pos: noun, article: der, plural: Ehemänner, uz: "er (rasmiy)", ex_de: "Ihr Ehemann heißt Sherzod.", ex_uz: "Uning erining ismi Sherzod."}
-  - {id: u04-e15, de: "Ehefrau", pos: noun, article: die, plural: Ehefrauen, uz: "xotin, rafiqa (rasmiy)", ex_de: "Dilnoza ist jetzt Ehefrau.", ex_uz: "Dilnoza endi turmush qurgan ayol."}
+  - {id: u04-e15, de: "Ehefrau", pos: noun, article: die, plural: Ehefrauen, uz: "xotin, rafiqa (rasmiy)", ex_de: "Shahnoza ist jetzt Ehefrau.", ex_uz: "Shahnoza endi turmush qurgan ayol."}

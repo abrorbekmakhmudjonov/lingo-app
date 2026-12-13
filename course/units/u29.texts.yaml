@@ -68,7 +68,7 @@ texts:
       - {de: "Es war einmal ein Mann, der hieß Afandi. Eines Tages ging er zu seinem Nachbarn und fragte: „Kannst du mir deinen Topf geben?“ Der Nachbar gab ihm den Topf.", uz: "Bir bor ekan, bir yoʻq ekan, Afandi degan odam boʻlgan ekan. Bir kuni u qoʻshnisinikiga borib soʻrabdi: „Qozoningni berib turasanmi?“ Qoʻshni unga qozonni beribdi."}
       - {de: "Nach drei Tagen brachte Afandi den Topf zurück – und dazu einen kleinen Topf. „Was ist das?“, fragte der Nachbar. „Dein Topf hat ein Kind bekommen“, sagte Afandi. Der Nachbar lachte und nahm beide Töpfe.", uz: "Uch kundan keyin Afandi qozonni qaytarib olib kelibdi – yoniga kichkina qozoncha ham. „Bu nima?“ – deb soʻrabdi qoʻshni. „Qozoning tugʻdi“, – debdi Afandi. Qoʻshni kulibdi va ikkala qozonni ham olibdi."}
       - {de: "Einen Monat später kam Afandi wieder und nahm den großen Topf mit. Diesmal kam er nicht zurück. Nach zwei Wochen ging der Nachbar zu ihm: „Wo ist mein Topf?“", uz: "Bir oydan keyin Afandi yana kelib, katta qozonni olib ketibdi. Bu safar qaytib kelmabdi. Ikki haftadan keyin qoʻshni uning oldiga boribdi: „Qozonim qani?“"}
-      - {de: "„Es tut mir leid“, sagte Afandi traurig. „Dein Topf ist gestorben.“ – „Was? Ein Topf kann doch nicht sterben!“ – „Aber an die Geburt hast du geglaubt!“", uz: "„Kechirasan“, – debdi Afandi gʻamgin ohangda. „Qozoning oʻlib qoldi.“ – „Nima? Qozon ham oʻladimi?!“ – „Tugʻishiga-ku ishonding-ku!“"}
+      - {de: "„Es tut mir leid“, sagte Afandi traurig. „Dein Topf ist gestorben.“ – „Was? Ein Topf kann doch nicht sterben!“ – „Aber an die Geburt hast du geglaubt!“", uz: "„Kechirasan“, – debdi Afandi gʻamgin ohangda. „Qozoning oʻlib qoldi.“ – „Nima? Qozon ham oʻladimi?!“ – „Tugʻishiga-ku ishonding!“"}
     glossary:
       - {de: "hieß (heißen)", uz: "atalardi, ismi … edi"}
       - {de: "eines Tages", uz: "bir kuni"}
@@ -84,9 +84,9 @@ texts:
     title_uz: Bobom hikoya qiladi
     situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Aziz bobosining hikoyasini yozib oldi.
     body:
-      - {de: "Mein Opa wurde 1948 in der Sowjetunion geboren. Er wuchs in einer Großfamilie auf – mit neun Geschwistern! Im Hof stand ein großer Baum, und die ganze Mahalla saß dort im Sommer.", uz: "Bobom 1948-yilda Sovet Ittifoqida tugʻilgan. U katta oilada – toʻqqiz aka-uka va opa-singil bilan oʻsgan! Hovlida katta daraxt bor edi, yozda butun mahalla oʻsha yerda oʻtirardi."}
+      - {de: "Mein Opa wurde 1945 in der Sowjetunion geboren. Er wuchs in einer Großfamilie auf – mit neun Geschwistern! Im Hof stand ein großer Baum, und die ganze Mahalla saß dort im Sommer.", uz: "Bobom 1945-yilda Sovet Ittifoqida tugʻilgan. U katta oilada – toʻqqiz aka-uka va opa-singil bilan oʻsgan! Hovlida katta daraxt bor edi, yozda butun mahalla oʻsha yerda oʻtirardi."}
       - {de: "Nach der Schule machte er Militärdienst. Dann wurde er Lehrer. Er schrieb jeden Tag in sein Tagebuch – dreißig Tagebücher liegen heute bei uns im Schrank.", uz: "Maktabdan keyin harbiy xizmatni oʻtadi. Keyin oʻqituvchi boʻldi. Har kuni kundaligiga yozardi – bugun uyimizdagi javonda oʻttizta kundalik turibdi."}
-      - {de: "1991 kam die Unabhängigkeit. Für Opa war das ein Neuanfang. Heute ist Oma Witwe, aber sie lacht viel. Im Fotoalbum sieht man die ganze Vergangenheit – und die Lebensgeschichte unserer Familie.", uz: "1991-yilda mustaqillik keldi. Bobom uchun bu yangi boshlanish boʻldi. Bugun buvim beva, lekin koʻp kuladi. Fotoalbomda butun oʻtmishni – oilamizning hayot hikoyasini koʻrish mumkin."}
+      - {de: "1991 kam die Unabhängigkeit. Für Opa war das ein Neuanfang. Seine Mutter wurde früh Witwe, aber sie lachte viel. Im Fotoalbum sieht man die ganze Vergangenheit – und die Lebensgeschichte unserer Familie.", uz: "1991-yilda mustaqillik keldi. Bobom uchun bu yangi boshlanish boʻldi. Uning onasi erta beva qolgan, lekin koʻp kulardi. Fotoalbomda butun oʻtmishni – oilamizning hayot hikoyasini koʻrish mumkin."}
     glossary:
       - {de: "aufwachsen – wuchs auf", uz: "oʻsmoq – oʻsdi"}
       - {de: "sitzen – saß", uz: "oʻtirmoq – oʻtirdi"}
@@ -219,6 +219,6 @@ exercises:
     type: true_false
     instruction_uz: "Qoʻshimcha mashq: toʻgʻri (R) yoki notoʻgʻri (F)?"
     items:
-      - {de: "Azizs Opa hatte neun Geschwister.", answer: true}
+      - {de: "Aziz' Opa hatte neun Geschwister.", answer: true}
       - {de: "Der Opa wurde Arzt.", answer: false}
       - {de: "Die Tagebücher liegen heute im Schrank.", answer: true}

@@ -15,14 +15,14 @@ texts:
     title_uz: Kasbingiz nima?
     situation_uz: Nemis tili kursida janob Braun kursantlardan kasblari haqida soʻramoqda.
     lines:
-      - {speaker: Herr Braun, de: "Heute sprechen wir über Berufe. Frau Rahimova, was sind Sie von Beruf?", uz: "Bugun kasblar haqida gaplashamiz. Rahimova xonim, kasbingiz nima?"}
+      - {speaker: Herr Braun, de: "Heute sprechen wir über Berufe. Frau Yusupova, was sind Sie von Beruf?", uz: "Bugun kasblar haqida gaplashamiz. Yusupova xonim, kasbingiz nima?"}
       - {speaker: Malika, de: "Ich bin Ärztin. In Taschkent war ich fünf Jahre Ärztin in einem Krankenhaus.", uz: "Men shifokorman. Toshkentda besh yil kasalxonada shifokor boʻlib ishladim."}
       - {speaker: Herr Braun, de: "Und hier in Deutschland?", uz: "Bu yerda, Germaniyada-chi?"}
       - {speaker: Malika, de: "Hier bin ich noch keine Ärztin. Ich arbeite Teilzeit als Krankenpflegerin. Aber ich will hier wieder Ärztin werden.", uz: "Bu yerda hali shifokor emasman. Yarim stavkada hamshira boʻlib ishlayapman. Lekin bu yerda yana shifokor boʻlmoqchiman."}
       - {speaker: Herr Braun, de: "Und Sie, Herr Karimov?", uz: "Siz-chi, janob Karimov?"}
       - {speaker: Aziz, de: "Ich bin Ingenieur. Früher hatte ich eine Stelle bei einer Firma in Taschkent.", uz: "Men muhandisman. Ilgari Toshkentdagi bir firmada ishim bor edi."}
       - {speaker: Herr Braun, de: "Und jetzt?", uz: "Hozir-chi?"}
-      - {speaker: Aziz, de: "Jetzt bin ich arbeitslos. Ich suche eine Stelle. Am Nachmittag arbeite ich als Kellner.", uz: "Hozir ishsizman. Ish qidiryapman. Tushdan keyin ofitsiant boʻlib ishlayman."}
+      - {speaker: Aziz, de: "Als Ingenieur bin ich jetzt arbeitslos. Ich suche eine Stelle. Am Nachmittag arbeite ich als Kellner.", uz: "Muhandis sifatida hozir ishsizman. Ish qidiryapman. Tushdan keyin ofitsiant boʻlib ishlayman."}
       - {speaker: Herr Braun, de: "Sardor, und Sie?", uz: "Sardor, siz-chi?"}
       - {speaker: Sardor, de: "Ich bin Mechaniker. Ich arbeite Vollzeit in einer Fabrik. Die Arbeit ist schwer, aber die Kollegen sind nett.", uz: "Men mexanikman. Fabrikada toʻliq stavkada ishlayman. Ish ogʻir, lekin hamkasblar yaxshi."}
       - {speaker: Herr Braun, de: "Und was war Ihr Traumberuf als Kind?", uz: "Bolaligingizda orzuyingizdagi kasb qanday edi?"}
@@ -208,10 +208,10 @@ exercises:
     instruction_uz: >-
       telc Lesen, 3-qism. Eʼlonlarni oʻqing. Qaysi eʼlon (A–E) toʻgʻri keladi?
     items:
-      - {de: "1. Laylo ist fünfzehn und möchte im Sommer Erfahrung sammeln.", options: [A, B, D, E], answer: D}
+      - {de: "1. Lisa ist fünfzehn und möchte im Sommer Erfahrung sammeln.", options: [A, B, D, E], answer: D}
       - {de: "2. Tom studiert und hat nur am Samstag und Sonntag Zeit.", options: [A, C, D, E], answer: E}
-      - {de: "3. Frau Lang hat eine Ausbildung als Erzieherin. Sie möchte nicht Vollzeit arbeiten.", options: [A, B, C, E], answer: B}
-      - {de: "4. Sardor hat zwei Jahre in einem Restaurant gekocht und sucht eine Vollzeitstelle.", options: [A, B, C, D], answer: A}
+      - {de: "3. Frau Neumann hat eine Ausbildung als Erzieherin. Sie möchte nicht Vollzeit arbeiten.", options: [A, B, C, E], answer: B}
+      - {de: "4. Herr Nazarov hat zwei Jahre in einem Restaurant gekocht und sucht eine Vollzeitstelle.", options: [A, B, C, D], answer: A}
     glossary:
       - {de: "Erfahrung sammeln", uz: "tajriba orttirmoq"}
       - {de: "hat … gekocht", uz: "ovqat pishirgan (Perfekt – 15-darsda)"}

@@ -1,0 +1,48 @@
+{
+  "default_model": "claude-haiku-5-5",
+  "strong_model": "claude-sonnet-5-5",
+  "strong_model_pairs": [],
+
+  "language_pairs": [
+    {"target": "German", "learner": "English"}
+  ],
+
+  "max_tokens": {
+    "pack": 4000,
+    "story": 2500,
+    "gloss": 300,
+    "normalise": 150,
+    "sentence_feedback": 500
+  },
+
+  "model_params": {
+    "claude-haiku-5-5": {
+      "thinking": {"type": "disabled"},
+      "output_config": {"effort": "medium"}
+    },
+    "claude-sonnet-5-5": {
+      "thinking": {"type": "between_tools"},
+      "output_config": {"effort": "medium"},
+      "betas": ["server-side-fallback-2026-07-01"],
+      "extra_body": {"fallbacks": "default"}
+    }
+  },
+
+  "pricing_per_mtok": {
+    "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "cache_write": 0.125, "cache_read": 0.01},
+    "claude-sonnet-5-5": {"input": 2.00, "output": 10.00, "cache_write": 2.50, "cache_read": 0.20}
+  },
+
+  "story_length_words": {"A1-A2": 120, "B1-B2": 220, "C1-C2": 320},
+
+  "daily_limits": {
+    "free_new_packs": 5
+  },
+
+  "voices": {
+    "German": "de-DE-Neural2-B",
+    "English": "en-US-Neural2-F"
+  },
+
+  "topic_max_chars": 80
+}

@@ -16,7 +16,7 @@ core:
   - {id: u21-c14, de: "Wörterbuch", pos: noun, article: das, plural: Wörterbücher, uz: "lugʻat", ex_de: "Das Wort suche ich im Wörterbuch.", ex_uz: "Bu soʻzni lugʻatdan qidiraman."}
   - {id: u21-c15, de: "Heft", pos: noun, article: das, plural: Hefte, uz: "daftar", ex_de: "Schreibt die Wörter ins Heft!", ex_uz: "Soʻzlarni daftarga yozinglar!"}
   - {id: u21-c16, de: "Kugelschreiber", pos: noun, article: der, plural: Kugelschreiber, uz: "ruchka", ex_de: "Hast du einen Kugelschreiber für mich?", ex_uz: "Menga ruchka bormi?", note: "Soʻzlashuvda: der Kuli."}
-  - {id: u21-c17, de: "Tafel", pos: noun, article: die, plural: Tafeln, uz: "doska", ex_de: "Frau Weber schreibt das Wort an die Tafel.", ex_uz: "Frau Weber soʻzni doskaga yozadi."}
+  - {id: u21-c17, de: "Tafel", pos: noun, article: die, plural: Tafeln, uz: "doska", ex_de: "Frau Weber schreibt das Wort an die Tafel.", ex_uz: "Veber xonim soʻzni doskaga yozadi."}
   - {id: u21-c18, de: "Fehler", pos: noun, article: der, plural: Fehler, uz: "xato", ex_de: "Ich mache noch viele Fehler.", ex_uz: "Hali koʻp xato qilaman."}
   - {id: u21-c19, de: "Aufgabe", pos: noun, article: die, plural: Aufgaben, uz: "topshiriq, vazifa", ex_de: "Die Aufgabe ist schwer.", ex_uz: "Topshiriq qiyin."}
   - {id: u21-c20, de: "Zertifikat", pos: noun, article: das, plural: Zertifikate, uz: "sertifikat", ex_de: "Für das Visum brauche ich ein Zertifikat.", ex_uz: "Viza uchun menga sertifikat kerak."}
@@ -25,7 +25,7 @@ core:
   - {id: u21-c23, de: "bestehen", pos: verb, forms: "besteht, hat bestanden", uz: "(imtihondan) oʻtmoq", ex_de: "Tom hat die Prüfung bestanden!", ex_uz: "Tom imtihondan oʻtdi!"}
   - {id: u21-c24, de: "wiederholen", pos: verb, forms: "wiederholt, hat wiederholt", uz: "takrorlamoq", ex_de: "Können Sie das bitte wiederholen?", ex_uz: "Iltimos, buni takrorlay olasizmi?"}
   - {id: u21-c25, de: "üben", pos: verb, forms: "übt, hat geübt", uz: "mashq qilmoq", ex_de: "Wir üben die Aussprache.", ex_uz: "Talaffuzni mashq qilamiz."}
-  - {id: u21-c26, de: "erklären", pos: verb, forms: "erklärt, hat erklärt", uz: "tushuntirmoq", ex_de: "Frau Weber erklärt die Grammatik sehr gut.", ex_uz: "Frau Weber grammatikani juda yaxshi tushuntiradi."}
+  - {id: u21-c26, de: "erklären", pos: verb, forms: "erklärt, hat erklärt", uz: "tushuntirmoq", ex_de: "Frau Weber erklärt die Grammatik sehr gut.", ex_uz: "Veber xonim grammatikani juda yaxshi tushuntiradi."}
   - {id: u21-c27, de: "wissen", pos: verb, forms: "weiß, hat gewusst", uz: "bilmoq", ex_de: "Ich weiß, dass du recht hast.", ex_uz: "Haq ekaningni bilaman.", note: "ich weiß, du weißt, er weiß – kennen esa: odam yoki joyni tanimoq."}
   - {id: u21-c28, de: "denken", pos: verb, forms: "denkt, hat gedacht", uz: "oʻylamoq", ex_de: "Ich denke, dass Deutsch nicht so schwer ist.", ex_uz: "Menimcha, nemis tili unchalik qiyin emas."}
   - {id: u21-c29, de: "glauben", pos: verb, forms: "glaubt, hat geglaubt", uz: "ishonmoq; deb oʻylamoq", ex_de: "Ich glaube, er kommt heute nicht.", ex_uz: "Menimcha, u bugun kelmaydi."}

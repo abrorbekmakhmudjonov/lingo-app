@@ -80,7 +80,7 @@ texts:
   - id: u28-t4
     section: extra
     type: reading
-    title_de: Tipps von Dilnoza, die Dolmetscherin ist
+    title_de: Tipps von Dilnoza, die als Dolmetscherin arbeitet
     title_uz: Tarjimon Dilnozadan maslahatlar
     situation_uz: Qoʻshimcha matn mustaqil oʻqish uchun. Dilnoza idoralarda tarjimonlik qiladi.
     body:
@@ -147,7 +147,7 @@ exercises:
     type: choice
     instruction_uz: "Toʻgʻri javobni tanlang."
     items:
-      - {de: "Wer ist die Empfängerin?", options: [Azizs Mutter, Azizs Oma, Malika], answer: Azizs Mutter}
+      - {de: "Wer ist die Empfängerin?", options: [Aziz' Mutter, Aziz' Oma, Malika], answer: Aziz' Mutter}
       - {de: "Was ist im Päckchen?", options: [ein Schal, ein Buch, Briefmarken], answer: ein Schal}
       - {de: "Was braucht Aziz für das Päckchen?", options: [eine Zollerklärung, eine Briefmarke, einen Pass], answer: eine Zollerklärung}
 

@@ -25,7 +25,7 @@ core:
   - {id: u22-c23, de: "sich bewerben", pos: verb, forms: "bewirbt sich, hat sich beworben", uz: "(ishga) ariza bermoq", ex_de: "Malika bewirbt sich als Ärztin.", ex_uz: "Malika shifokorlik lavozimiga ariza beryapti.", note: "sich bewerben um eine Stelle / als Ärztin / bei einer Firma."}
   - {id: u22-c24, de: "informieren", pos: verb, forms: "informiert, hat informiert", uz: "xabardor qilmoq", ex_de: "Bitte informieren Sie das Team.", ex_uz: "Iltimos, jamoani xabardor qiling."}
   - {id: u22-c25, de: "teilnehmen", pos: verb, forms: "nimmt teil, hat teilgenommen", uz: "qatnashmoq", ex_de: "Ich nehme an der Besprechung teil.", ex_uz: "Majlisda qatnashaman.", note: "teilnehmen an + Dativ."}
-  - {id: u22-c26, de: "leiten", pos: verb, forms: "leitet, hat geleitet", uz: "boshqarmoq, rahbarlik qilmoq", ex_de: "Frau Hoffmann leitet die Abteilung.", ex_uz: "Frau Hoffmann boʻlimga rahbarlik qiladi."}
+  - {id: u22-c26, de: "leiten", pos: verb, forms: "leitet, hat geleitet", uz: "boshqarmoq, rahbarlik qilmoq", ex_de: "Frau Hoffmann leitet die Abteilung.", ex_uz: "Xoffman xonim boʻlimga rahbarlik qiladi."}
   - {id: u22-c27, de: "kontrollieren", pos: verb, forms: "kontrolliert, hat kontrolliert", uz: "tekshirmoq", ex_de: "Ich kontrolliere die Unterlagen.", ex_uz: "Hujjatlarni tekshiraman."}
   - {id: u22-c28, de: "vorschlagen", pos: verb, forms: "schlägt vor, hat vorgeschlagen", uz: "taklif qilmoq", ex_de: "Ich schlage Montag vor.", ex_uz: "Dushanbani taklif qilaman."}
   - {id: u22-c29, de: "Vorschlag", pos: noun, article: der, plural: Vorschläge, uz: "taklif", ex_de: "Der Vorschlag ist gut!", ex_uz: "Taklif yaxshi!"}
@@ -47,7 +47,7 @@ extra:
   - {id: u22-e05, de: "unbefristet", pos: adj, uz: "muddatsiz, doimiy", ex_de: "Jetzt ist mein Vertrag unbefristet.", ex_uz: "Endi shartnomam muddatsiz."}
   - {id: u22-e06, de: "Gehaltserhöhung", pos: noun, article: die, plural: Gehaltserhöhungen, uz: "maoshni oshirish", ex_de: "Ich möchte eine Gehaltserhöhung.", ex_uz: "Maoshimni oshirishlarini istayman."}
   - {id: u22-e07, de: "Kündigungsfrist", pos: noun, article: die, plural: Kündigungsfristen, uz: "ishdan boʻshash uchun ogohlantirish muddati", ex_de: "Die Kündigungsfrist ist vier Wochen.", ex_uz: "Ogohlantirish muddati toʻrt hafta."}
-  - {id: u22-e08, de: "Teamleiter", pos: noun, article: der, plural: Teamleiter, female: Teamleiterin, female_plural: Teamleiterinnen, uz: "jamoa rahbari", ex_de: "Frau Hoffmann ist meine Teamleiterin.", ex_uz: "Frau Hoffmann – jamoa rahbarim."}
+  - {id: u22-e08, de: "Teamleiter", pos: noun, article: der, plural: Teamleiter, female: Teamleiterin, female_plural: Teamleiterinnen, uz: "jamoa rahbari", ex_de: "Frau Hoffmann ist meine Teamleiterin.", ex_uz: "Xoffman xonim – jamoa rahbarim."}
   - {id: u22-e09, de: "Azubi", pos: noun, article: der, plural: Azubis, female: Azubi, female_plural: Azubis, uz: "kasb oʻrganuvchi (shogird)", ex_de: "Wir haben zwei Azubis.", ex_uz: "Bizda ikkita shogird bor.", note: "Auszubildende(r) soʻzining qisqasi."}
   - {id: u22-e10, de: "Schichtarbeit", pos: noun, article: die, plural: null, uz: "smenali ish", ex_de: "Schichtarbeit ist anstrengend.", ex_uz: "Smenali ish charchatadi."}
   - {id: u22-e11, de: "Urlaubsantrag", pos: noun, article: der, plural: Urlaubsanträge, uz: "taʼtil arizasi", ex_de: "Mein Urlaubsantrag ist noch nicht unterschrieben.", ex_uz: "Taʼtil arizam hali imzolanmagan."}

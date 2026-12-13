@@ -104,7 +104,7 @@ texts:
     lines:
       - {speaker: Malika, de: "Aziz, Neuigkeiten! Mein Bruder Jasur hat sich verlobt!", uz: "Aziz, yangilik bor! Akam Jasur unashtirildi!"}
       - {speaker: Aziz, de: "Herzlichen Glückwunsch! Schick ihm meine Grüße im Chat! Wann war die Verlobung?", uz: "Tabriklayman! Unga chatda mendan salom yubor! Unashtiruv qachon boʻldi?"}
-      - {speaker: Malika, de: "Letzte Woche. Und die Hochzeit ist im Sommer!", uz: "Oʻtgan hafta. Toʻy esa yozda!"}
+      - {speaker: Malika, de: "Letzte Woche. Und die Hochzeit ist im Herbst!", uz: "Oʻtgan hafta. Toʻy esa kuzda!"}
       - {speaker: Aziz, de: "Toll! Und Sardor? Ist er immer noch Single?", uz: "Zoʻr! Sardor-chi? Haliyam yolgʻizmi?"}
       - {speaker: Malika, de: "Ja. Und seine Cousine hat sich von ihrem Freund getrennt. Aber pssst – das ist ein Geheimnis!", uz: "Ha. Uning amakivachchasi esa yigiti bilan ajrashibdi. Lekin jim – bu sir!"}
     glossary:

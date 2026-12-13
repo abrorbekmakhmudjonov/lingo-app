@@ -154,6 +154,29 @@ class TextsFile(BaseModel):
     exercises: list[Exercise]
 
 
+def is_extra_exercise(x: Exercise) -> bool:
+    return x.section == "extra" or (x.text or "").endswith(("t4", "t5"))
+
+
+def book_order(texts: TextsFile) -> dict[str, int]:
+    """Exercise id -> the number printed in the book ("7-mashq").
+
+    The book shows exercises in this order: after each main text, then grammar,
+    then telc, then the extra section. Audio files of listening tasks use the same
+    number (uNN-xMM), so the book, the file name and the spoken intro all agree.
+    """
+    xs = texts.exercises
+    order = []
+    for t in texts.texts:
+        if t.section == "texts":
+            order += [x for x in xs if x.text == t.id and x.section != "telc" and not is_extra_exercise(x)]
+    order += [x for x in xs if not x.text and x.section == "texts"]
+    order += [x for x in xs if x.section == "telc"]
+    order += [x for x in xs if is_extra_exercise(x) and x.section != "telc"]
+    order += [x for x in xs if x not in order]  # never drop one
+    return {x.id: i for i, x in enumerate(order, 1)}
+
+
 def load() -> tuple[Syllabus, list[Unit]]:
     syllabus = Syllabus.model_validate(load_yaml(COURSE / "syllabus.yaml"))
     paths = sorted((COURSE / "units").glob("u[0-9][0-9].yaml"))
