@@ -13,6 +13,9 @@ import shutil
 import sys
 from pathlib import Path
 
+import yaml
+from PIL import Image
+
 sys.path.insert(0, str(Path(__file__).parent))
 from course import COURSE, book_order, headword, load, load_texts  # noqa: E402
 
@@ -20,6 +23,7 @@ MOBILE = COURSE.parent / "mobile"
 DATA = MOBILE / "assets" / "course"
 AUDIO_SRC = COURSE / "build" / "audio"
 AUDIO = MOBILE / "assets" / "audio"
+ART = MOBILE / "assets" / "art"
 
 
 def main() -> int:
@@ -65,6 +69,23 @@ def main() -> int:
         index.append({"unit": n, "level": m.level, "title_de": m.title_de, "title_uz": m.title_uz,
                       "words": len(unit.core), "texts": len(texts.texts)})
         audio_ids += [t["audio"] for t in tx if "audio" in t] + [x["audio"] for x in exercises if "audio" in x]
+    # Opener pictures chosen for the book (course/book.yaml), as phone-sized JPEGs.
+    openers = (yaml.safe_load((COURSE / "book.yaml").read_text(encoding="utf-8")).get("openers") or {})
+    ART.mkdir(parents=True, exist_ok=True)
+    for u in index:
+        name = openers.get(u["unit"])
+        if not name:
+            continue
+        src = COURSE / "art" / "openers" / "print" / name
+        if not src.exists():
+            src = COURSE / "art" / "openers" / name
+        dst = ART / f"u{u['unit']:02d}.jpg"
+        if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+            img = Image.open(src).convert("RGB")
+            img.thumbnail((1200, 1200), Image.LANCZOS)
+            img.save(dst, quality=82, optimize=True)
+        u["art"] = True
+
     (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
 
     for a in audio_ids:
@@ -77,6 +98,8 @@ def main() -> int:
     lines += [f"  {u['unit']}: () => require('../../assets/course/u{u['unit']:02d}.json')," for u in index]
     lines += ["};", "", "export const AUDIO: Record<string, number> = {"]
     lines += [f"  '{a}': require('../../assets/audio/{a}.mp3')," for a in audio_ids]
+    lines += ["};", "", "export const ART: Record<number, number> = {"]
+    lines += [f"  {u['unit']}: require('../../assets/art/u{u['unit']:02d}.jpg')," for u in index if u.get("art")]
     lines += ["};", ""]
     out = MOBILE / "src" / "course" / "files.ts"
     out.parent.mkdir(parents=True, exist_ok=True)

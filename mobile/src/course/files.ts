@@ -187,3 +187,21 @@ export const AUDIO: Record<string, number> = {
   'u30-t4': require('../../assets/audio/u30-t4.mp3'),
   'u30-t5': require('../../assets/audio/u30-t5.mp3'),
 };
+
+export const ART: Record<number, number> = {
+  1: require('../../assets/art/u01.jpg'),
+  2: require('../../assets/art/u02.jpg'),
+  3: require('../../assets/art/u03.jpg'),
+  4: require('../../assets/art/u04.jpg'),
+  5: require('../../assets/art/u05.jpg'),
+  6: require('../../assets/art/u06.jpg'),
+  7: require('../../assets/art/u07.jpg'),
+  8: require('../../assets/art/u08.jpg'),
+  9: require('../../assets/art/u09.jpg'),
+  10: require('../../assets/art/u10.jpg'),
+  11: require('../../assets/art/u11.jpg'),
+  12: require('../../assets/art/u12.jpg'),
+  13: require('../../assets/art/u13.jpg'),
+  14: require('../../assets/art/u14.jpg'),
+  15: require('../../assets/art/u15.jpg'),
+};

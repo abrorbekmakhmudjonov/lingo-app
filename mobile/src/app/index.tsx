@@ -1,8 +1,9 @@
+import { Image } from 'expo-image';
 import { Link } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
 import { C, Card, H, Screen, s } from '@/components/ui';
-import { UNITS, getUnit } from '@/course/data';
+import { ART, UNITS, getUnit } from '@/course/data';
 import { useProgress } from '@/course/progress';
 
 export default function Units() {
@@ -20,8 +21,15 @@ export default function Units() {
               <Link key={u.unit} href={`/unit/${u.unit}`} asChild>
                 <Pressable>
                   <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-                    <View style={{ width: 40, height: 40, borderRadius: 8, backgroundColor: C.teal, alignItems: 'center', justifyContent: 'center' }}>
-                      <Text style={{ color: '#fff', fontWeight: '800', fontSize: 16 }}>{u.unit}</Text>
+                    <View>
+                      {ART[u.unit] ? (
+                        <Image source={ART[u.unit]} style={{ width: 72, height: 48, borderRadius: 8 }} contentFit="cover" accessible={false} />
+                      ) : (
+                        <View style={{ width: 72, height: 48, borderRadius: 8, backgroundColor: C.tealSoft }} />
+                      )}
+                      <View style={{ position: 'absolute', left: -6, top: -6, minWidth: 24, height: 24, borderRadius: 12, backgroundColor: C.teal, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}>
+                        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{u.unit}</Text>
+                      </View>
                     </View>
                     <View style={{ flex: 1 }}>
                       <Text style={{ color: C.ink, fontSize: 17, fontWeight: '800' }}>{u.title_de}</Text>

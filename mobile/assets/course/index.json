@@ -5,7 +5,8 @@
   "title_de": "Hallo!",
   "title_uz": "Salomlashish va tanishuv",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 2,
@@ -13,7 +14,8 @@
   "title_de": "Woher kommen Sie?",
   "title_uz": "Mamlakatlar va tillar",
   "words": 38,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 3,
@@ -21,7 +23,8 @@
   "title_de": "Zahlen und Kontakte",
   "title_uz": "Raqamlar va aloqa maʼlumotlari",
   "words": 41,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 4,
@@ -29,7 +32,8 @@
   "title_de": "Meine Familie",
   "title_uz": "Oila",
   "words": 36,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 5,
@@ -37,7 +41,8 @@
   "title_de": "Wohnen",
   "title_uz": "Uy va jihozlar",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 6,
@@ -45,7 +50,8 @@
   "title_de": "Essen und Trinken",
   "title_uz": "Ovqat va ichimliklar",
   "words": 41,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 7,
@@ -53,7 +59,8 @@
   "title_de": "Einkaufen",
   "title_uz": "Xarid qilish",
   "words": 39,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 8,
@@ -61,7 +68,8 @@
   "title_de": "Mein Tag",
   "title_uz": "Kun tartibi",
   "words": 40,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 9,
@@ -69,7 +77,8 @@
   "title_de": "Freizeit",
   "title_uz": "Boʻsh vaqt va qiziqishlar",
   "words": 36,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 10,
@@ -77,7 +86,8 @@
   "title_de": "Termine",
   "title_uz": "Uchrashuvlar va rejalar",
   "words": 36,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 11,
@@ -85,7 +95,8 @@
   "title_de": "In der Stadt",
   "title_uz": "Shaharda",
   "words": 38,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 12,
@@ -93,7 +104,8 @@
   "title_de": "Unterwegs",
   "title_uz": "Transport va yoʻl",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 13,
@@ -101,7 +113,8 @@
   "title_de": "Arbeit und Beruf",
   "title_uz": "Ish va kasblar",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 14,
@@ -109,7 +122,8 @@
   "title_de": "Gesundheit",
   "title_uz": "Tana va salomatlik",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 15,
@@ -117,7 +131,8 @@
   "title_de": "Mein Wochenende",
   "title_uz": "Hafta oxiri",
   "words": 37,
-  "texts": 5
+  "texts": 5,
+  "art": true
  },
  {
   "unit": 16,

@@ -1,9 +1,10 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
+import { Image } from 'expo-image';
 import { Link, Stack, useLocalSearchParams, type Href } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
 import { C, Card, H, Screen, s, type IconName } from '@/components/ui';
-import { getUnit } from '@/course/data';
+import { ART, getUnit } from '@/course/data';
 import { useProgress } from '@/course/progress';
 
 function Row({ href, icon, title, sub, done }: { href: Href; icon: IconName; title: string; sub?: string; done?: boolean }) {
@@ -37,6 +38,9 @@ export default function UnitScreen() {
   return (
     <Screen>
       <Stack.Screen options={{ title: `${n}-dars` }} />
+      {ART[n] ? (
+        <Image source={ART[n]} style={{ width: '100%', aspectRatio: 3 / 2, borderRadius: 12, marginBottom: 14 }} contentFit="cover" accessible={false} />
+      ) : null}
       <Text style={s.kicker}>
         {n}-dars · {u.level}
       </Text>
