@@ -340,6 +340,11 @@ function ScoreCard({ score }: { score: Score }) {
       <Text style={s.uz}>
         {pct}% · eng yaxshisi: {score.best} / {score.total} · urinishlar: {score.tries}
       </Text>
+      <Text style={[s.uz, { marginTop: 6, color: score.correct === score.total ? C.good : C.muted, fontWeight: '700' }]}>
+        {score.correct === score.total
+          ? 'Hammasi toʻgʻri — mashq bajarildi ✓'
+          : 'Hammasi toʻgʻri boʻlganda mashq bajarilgan deb belgilanadi'}
+      </Text>
     </Card>
   );
 }

@@ -5,7 +5,7 @@ import { Pressable, Text, View } from 'react-native';
 
 import { C, Card, H, Screen, s, type IconName } from '@/components/ui';
 import { ART, getUnit } from '@/course/data';
-import { useProgress, type Score } from '@/course/progress';
+import { isComplete, isOpenExercise, useProgress, type Score } from '@/course/progress';
 
 function Row({
   href,
@@ -19,6 +19,7 @@ function Row({
   icon: IconName;
   title: string;
   sub?: string;
+  /** Tick: only when fully correct (or a speaking/writing task was done). */
   done?: boolean;
   score?: Score;
 }) {
@@ -32,11 +33,14 @@ function Row({
             {sub ? <Text style={s.uz}>{sub}</Text> : null}
           </View>
           {score ? (
-            <View style={{ alignItems: 'flex-end' }}>
-              <Text style={{ color: scoreColor(score), fontSize: 16, fontWeight: '800' }}>
-                {score.correct}/{score.total}
-              </Text>
-              {score.best > score.correct ? <Text style={{ color: C.muted, fontSize: 11 }}>eng yaxshisi {score.best}</Text> : null}
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+              <View style={{ alignItems: 'flex-end' }}>
+                <Text style={{ color: scoreColor(score), fontSize: 16, fontWeight: '800' }}>
+                  {score.correct}/{score.total}
+                </Text>
+                {score.best > score.correct ? <Text style={{ color: C.muted, fontSize: 11 }}>eng yaxshisi {score.best}</Text> : null}
+              </View>
+              {done ? <Ionicons name="checkmark-circle" size={22} color={C.good} /> : null}
             </View>
           ) : done ? (
             <Ionicons name="checkmark-circle" size={22} color={C.good} />
@@ -57,7 +61,8 @@ const scoreColor = (sc: Score) => {
 export default function UnitScreen() {
   const n = Number(useLocalSearchParams<{ n: string }>().n);
   const u = getUnit(n);
-  const { done, known, scores } = useProgress();
+  const progress = useProgress();
+  const { known, scores } = progress;
   const scored = u.exercises.map((x) => scores[x.id]).filter((sc): sc is Score => !!sc);
   const points = scored.reduce((a, sc) => a + sc.correct, 0);
   const maxPoints = scored.reduce((a, sc) => a + sc.total, 0);
@@ -121,8 +126,8 @@ export default function UnitScreen() {
                 icon={x.audio ? 'headset' : 'create'}
                 title={`Mashq ${x.number}`}
                 sub={x.instruction_uz}
-                done={!!done[x.id]}
-                score={scores[x.id]}
+                done={isComplete(x, progress)}
+                score={isOpenExercise(x) ? undefined : scores[x.id]}
               />
             ))}
           </View>

@@ -4,10 +4,10 @@ import { Pressable, Text, View } from 'react-native';
 
 import { C, Card, H, Screen, s } from '@/components/ui';
 import { ART, UNITS, getUnit } from '@/course/data';
-import { useProgress } from '@/course/progress';
+import { isComplete, useProgress } from '@/course/progress';
 
 export default function Units() {
-  const { done } = useProgress();
+  const progress = useProgress();
   return (
     <Screen>
       <Text style={[s.p, { color: C.muted }]}>30 dars · A1 dan A2 gacha · audio va mashqlar bilan</Text>
@@ -16,7 +16,7 @@ export default function Units() {
           <H kicker={level === 'A1' ? 'Boshlangʻich' : 'Davomi'}>{level}</H>
           {UNITS.filter((u) => u.level === level).map((u) => {
             const ex = getUnit(u.unit).exercises;
-            const finished = ex.filter((x) => done[x.id]).length;
+            const finished = ex.filter((x) => isComplete(x, progress)).length;
             return (
               <Link key={u.unit} href={`/unit/${u.unit}`} asChild>
                 <Pressable>

@@ -1,5 +1,6 @@
 // Learner progress on the device: finished exercises, exercise scores and learned words.
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import type { Exercise } from './types';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 /** Result of a checked exercise: last attempt, best attempt, number of attempts. */
@@ -54,6 +55,19 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     [state, update],
   );
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
+}
+
+/** Speaking and writing tasks have no right answer: they are complete once the model was shown. */
+export const isOpenExercise = (x: Exercise) => x.type === 'speak' || x.type === 'write';
+
+/**
+ * An exercise counts as finished (tick, home-screen bar) only when the last check had every
+ * answer right; speaking/writing tasks once they were done.
+ */
+export function isComplete(x: Exercise, p: Pick<Progress, 'done' | 'scores'>): boolean {
+  if (isOpenExercise(x)) return !!p.done[x.id];
+  const sc = p.scores[x.id];
+  return !!sc && sc.total > 0 && sc.correct === sc.total;
 }
 
 export function useProgress(): Ctx {
