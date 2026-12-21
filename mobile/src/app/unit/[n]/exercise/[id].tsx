@@ -31,6 +31,10 @@ function shuffled<T>(list: T[], seed: string): T[] {
 }
 
 const norm = (t: string) => t.trim().replace(/\s+/g, ' ').replace(/[.!?]$/, '').toLowerCase();
+/** For built sentences: the word chips carry no punctuation, so commas, dots etc. do not count. */
+const normWords = (t: string) => norm(t.replace(/[.,!?;:]/g, ' '));
+/** A gap answer for several blanks is written "stehe … auf": one part per blank. */
+const gapParts = (answer: string) => answer.split('…').map((p) => p.trim());
 
 function Chip({ label, on, state, onPress }: { label: string; on?: boolean; state?: 'good' | 'bad'; onPress?: () => void }) {
   const bg = state === 'good' ? C.goodSoft : state === 'bad' ? C.badSoft : on ? C.tealSoft : '#fff';
@@ -95,32 +99,52 @@ function Choice({ x, checked, report }: Props<'choice'>) {
   ));
 }
 
+/**
+ * Gap sentences may have one or more blanks ("Ich ___ um sechs Uhr ___."): one box per blank.
+ * The item counts as right only when every box is right.
+ */
 function Gap({ x, checked, report }: Props<'gap'>) {
-  const [a, setA] = useState<Record<number, string>>({});
-  useReport(report, x.items.filter((it, i) => norm(a[i] ?? '') === norm(it.answer)).length, x.items.length);
-  return x.items.map((it, i) => {
-    const ok = norm(a[i] ?? '') === norm(it.answer);
-    const [before, after] = it.de.split('___');
+  const [a, setA] = useState<Record<string, string>>({});
+  const items = useMemo(
+    () =>
+      x.items.map((it) => {
+        const pieces = it.de.split('___');
+        const blanks = pieces.length - 1;
+        const parts = blanks > 1 ? gapParts(it.answer) : [it.answer];
+        return { it, pieces, parts };
+      }),
+    [x],
+  );
+  const boxOk = (i: number, b: number) => norm(a[`${i}-${b}`] ?? '') === norm(items[i].parts[b] ?? '');
+  const itemOk = (i: number) => items[i].parts.every((_, b) => boxOk(i, b));
+  useReport(report, items.filter((_, i) => itemOk(i)).length, items.length);
+  return items.map(({ it, pieces }, i) => {
+    const ok = itemOk(i);
     return (
       <Item key={i} n={i + 1}>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 6 }}>
-          {before ? <Text style={s.de}>{before}</Text> : null}
-          <TextInput
-            value={a[i] ?? ''}
-            onChangeText={(v) => setA({ ...a, [i]: v })}
-            editable={!checked}
-            autoCapitalize="none"
-            autoCorrect={false}
-            style={{
-              minWidth: 110,
-              borderBottomWidth: 2,
-              borderColor: checked ? (ok ? C.good : C.bad) : C.teal,
-              fontSize: 17,
-              paddingVertical: 2,
-              color: C.ink,
-            }}
-          />
-          {after ? <Text style={s.de}>{after}</Text> : null}
+          {pieces.map((piece, b) => (
+            <View key={b} style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+              {piece ? <Text style={s.de}>{piece.trim()}</Text> : null}
+              {b < pieces.length - 1 ? (
+                <TextInput
+                  value={a[`${i}-${b}`] ?? ''}
+                  onChangeText={(v) => setA({ ...a, [`${i}-${b}`]: v })}
+                  editable={!checked}
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  style={{
+                    minWidth: pieces.length > 2 ? 80 : 110,
+                    borderBottomWidth: 2,
+                    borderColor: checked ? (boxOk(i, b) ? C.good : C.bad) : C.teal,
+                    fontSize: 17,
+                    paddingVertical: 2,
+                    color: C.ink,
+                  }}
+                />
+              ) : null}
+            </View>
+          ))}
         </View>
         {checked && !ok ? <Text style={{ color: C.good, marginTop: 6, fontWeight: '700' }}>{it.answer}</Text> : null}
       </Item>
@@ -146,7 +170,7 @@ function OrderItem({
   const pool = useMemo(() => shuffled(words.map((w, k) => ({ w, k })), seed), [words, seed]);
   const [picked, setPicked] = useState<number[]>([]);
   const built = picked.map((k) => words[k]).join(' ');
-  const ok = norm(built) === norm(answer);
+  const ok = normWords(built) === normWords(answer);
   useEffect(() => onOk(n, ok), [onOk, n, ok]);
   return (
     <Item n={n}>
