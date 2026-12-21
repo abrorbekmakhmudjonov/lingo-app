@@ -1,10 +1,15 @@
-// Learner progress on the device: finished exercises and learned words.
+// Learner progress on the device: finished exercises, exercise scores and learned words.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
-type Progress = { done: Record<string, true>; known: Record<string, true> };
+/** Result of a checked exercise: last attempt, best attempt, number of attempts. */
+export type Score = { correct: number; total: number; best: number; tries: number };
+
+type Progress = { done: Record<string, true>; known: Record<string, true>; scores: Record<string, Score> };
 type Ctx = Progress & {
   markDone: (exerciseId: string) => void;
+  /** Saves one checked attempt (replaces the last result, keeps the best). */
+  saveScore: (exerciseId: string, correct: number, total: number) => void;
   setKnown: (wordId: string, known: boolean) => void;
 };
 
@@ -12,11 +17,11 @@ const KEY = 'progress.v1';
 const ProgressContext = createContext<Ctx | null>(null);
 
 export function ProgressProvider({ children }: { children: ReactNode }) {
-  const [state, setState] = useState<Progress>({ done: {}, known: {} });
+  const [state, setState] = useState<Progress>({ done: {}, known: {}, scores: {} });
 
   useEffect(() => {
     AsyncStorage.getItem(KEY)
-      .then((raw) => raw && setState({ done: {}, known: {}, ...JSON.parse(raw) }))
+      .then((raw) => raw && setState({ done: {}, known: {}, scores: {}, ...JSON.parse(raw) }))
       .catch(() => {});
   }, []);
 
@@ -32,6 +37,12 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
     () => ({
       ...state,
       markDone: (id) => update((p) => ({ ...p, done: { ...p.done, [id]: true } })),
+      saveScore: (id, correct, total) =>
+        update((p) => {
+          const old = p.scores[id];
+          const score: Score = { correct, total, best: Math.max(old?.best ?? 0, correct), tries: (old?.tries ?? 0) + 1 };
+          return { ...p, done: { ...p.done, [id]: true }, scores: { ...p.scores, [id]: score } };
+        }),
       setKnown: (id, known) =>
         update((p) => {
           const k = { ...p.known };

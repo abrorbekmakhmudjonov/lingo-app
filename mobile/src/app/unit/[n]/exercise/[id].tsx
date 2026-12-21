@@ -1,15 +1,21 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link, Stack, router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Pressable, Text, TextInput, View } from 'react-native';
 
 import { AudioBar, Btn, C, Card, Screen, s } from '@/components/ui';
 import { getUnit } from '@/course/data';
-import { useProgress } from '@/course/progress';
+import { useProgress, type Score } from '@/course/progress';
 import type { Exercise } from '@/course/types';
 
 type Of<T extends Exercise['type']> = Extract<Exercise, { type: T }>;
-type Props<T extends Exercise['type']> = { x: Of<T>; checked: boolean };
+/** Each exercise tells the screen how many answers are right right now (out of how many). */
+type Report = (correct: number, total: number) => void;
+type Props<T extends Exercise['type']> = { x: Of<T>; checked: boolean; report: Report };
+
+function useReport(report: Report, correct: number, total: number) {
+  useEffect(() => report(correct, total), [report, correct, total]);
+}
 
 /** Same order every time for the same exercise (a shuffle that does not jump on re-render). */
 function shuffled<T>(list: T[], seed: string): T[] {
@@ -47,8 +53,9 @@ function Item({ children, n }: { children: ReactNode; n: number }) {
 
 const Row = ({ children }: { children: ReactNode }) => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 8 }}>{children}</View>;
 
-function TrueFalse({ x, checked }: Props<'true_false'>) {
+function TrueFalse({ x, checked, report }: Props<'true_false'>) {
   const [a, setA] = useState<Record<number, boolean>>({});
+  useReport(report, x.items.filter((it, i) => a[i] === it.answer).length, x.items.length);
   return x.items.map((it, i) => (
     <Item key={i} n={i + 1}>
       <Text style={s.de}>{it.de}</Text>
@@ -67,8 +74,9 @@ function TrueFalse({ x, checked }: Props<'true_false'>) {
   ));
 }
 
-function Choice({ x, checked }: Props<'choice'>) {
+function Choice({ x, checked, report }: Props<'choice'>) {
   const [a, setA] = useState<Record<number, string>>({});
+  useReport(report, x.items.filter((it, i) => a[i] === it.answer).length, x.items.length);
   return x.items.map((it, i) => (
     <Item key={i} n={i + 1}>
       <Text style={s.de}>{it.de.replace('___', a[i] ? `[${a[i]}]` : '___')}</Text>
@@ -87,8 +95,9 @@ function Choice({ x, checked }: Props<'choice'>) {
   ));
 }
 
-function Gap({ x, checked }: Props<'gap'>) {
+function Gap({ x, checked, report }: Props<'gap'>) {
   const [a, setA] = useState<Record<number, string>>({});
+  useReport(report, x.items.filter((it, i) => norm(a[i] ?? '') === norm(it.answer)).length, x.items.length);
   return x.items.map((it, i) => {
     const ok = norm(a[i] ?? '') === norm(it.answer);
     const [before, after] = it.de.split('___');
@@ -119,11 +128,26 @@ function Gap({ x, checked }: Props<'gap'>) {
   });
 }
 
-function OrderItem({ words, answer, n, checked, seed }: { words: string[]; answer: string; n: number; checked: boolean; seed: string }) {
+function OrderItem({
+  words,
+  answer,
+  n,
+  checked,
+  seed,
+  onOk,
+}: {
+  words: string[];
+  answer: string;
+  n: number;
+  checked: boolean;
+  seed: string;
+  onOk: (n: number, ok: boolean) => void;
+}) {
   const pool = useMemo(() => shuffled(words.map((w, k) => ({ w, k })), seed), [words, seed]);
   const [picked, setPicked] = useState<number[]>([]);
   const built = picked.map((k) => words[k]).join(' ');
   const ok = norm(built) === norm(answer);
+  useEffect(() => onOk(n, ok), [onOk, n, ok]);
   return (
     <Item n={n}>
       <View style={{ minHeight: 30, borderBottomWidth: 2, borderColor: checked ? (ok ? C.good : C.bad) : C.line, paddingBottom: 4 }}>
@@ -144,13 +168,19 @@ function OrderItem({ words, answer, n, checked, seed }: { words: string[]; answe
   );
 }
 
-function Order({ x, checked }: Props<'order'>) {
-  return x.items.map((it, i) => <OrderItem key={i} n={i + 1} words={it.words} answer={it.answer} checked={checked} seed={`${x.id}-${i}`} />);
+function Order({ x, checked, report }: Props<'order'>) {
+  const [oks, setOks] = useState<Record<number, boolean>>({});
+  const onOk = useCallback((n: number, ok: boolean) => setOks((o) => (o[n] === ok ? o : { ...o, [n]: ok })), []);
+  useReport(report, Object.values(oks).filter(Boolean).length, x.items.length);
+  return x.items.map((it, i) => (
+    <OrderItem key={i} n={i + 1} words={it.words} answer={it.answer} checked={checked} seed={`${x.id}-${i}`} onOk={onOk} />
+  ));
 }
 
-function Match({ x, checked }: Props<'match'>) {
+function Match({ x, checked, report }: Props<'match'>) {
   const rights = useMemo(() => shuffled(x.pairs.map((p) => p.right), x.id), [x]);
   const [a, setA] = useState<Record<number, string>>({});
+  useReport(report, x.pairs.filter((p, i) => a[i] === p.right).length, x.pairs.length);
   return x.pairs.map((p, i) => (
     <Item key={i} n={i + 1}>
       <Text style={[s.de, { fontWeight: '700' }]}>{p.left}</Text>
@@ -169,10 +199,11 @@ function Match({ x, checked }: Props<'match'>) {
   ));
 }
 
-function Sort({ x, checked }: Props<'sort'>) {
+function Sort({ x, checked, report }: Props<'sort'>) {
   const groups = Object.keys(x.groups);
   const items = useMemo(() => shuffled(groups.flatMap((g) => x.groups[g].map((t) => ({ t, g }))), x.id), [x]);
   const [a, setA] = useState<Record<string, string>>({});
+  useReport(report, items.filter(({ t, g }) => a[t] === g).length, items.length);
   return items.map(({ t, g }, i) => (
     <Item key={t} n={i + 1}>
       <Text style={s.de}>{t}</Text>
@@ -192,7 +223,7 @@ function Sort({ x, checked }: Props<'sort'>) {
 }
 
 /** Speaking and writing tasks: cues, a place to write, then the model answer. */
-function Open({ x, checked }: Props<'speak' | 'write'>) {
+function Open({ x, checked }: Omit<Props<'speak' | 'write'>, 'report'>) {
   const [text, setText] = useState('');
   return (
     <>
@@ -231,8 +262,10 @@ function Open({ x, checked }: Props<'speak' | 'write'>) {
   );
 }
 
-function Form({ x, checked }: Props<'form'>) {
+function Form({ x, checked, report }: Props<'form'>) {
   const [a, setA] = useState<Record<string, string>>({});
+  const asked = x.fields.filter((f) => !f.given);
+  useReport(report, asked.filter((f) => norm(a[f.label] ?? '') === norm(f.value)).length, asked.length);
   return (
     <>
       {x.source_de ? (
@@ -272,37 +305,61 @@ function Form({ x, checked }: Props<'form'>) {
   );
 }
 
-function Body({ x, checked }: { x: Exercise; checked: boolean }) {
+function Body({ x, checked, report }: { x: Exercise; checked: boolean; report: Report }) {
   switch (x.type) {
     case 'true_false':
-      return <TrueFalse x={x} checked={checked} />;
+      return <TrueFalse x={x} checked={checked} report={report} />;
     case 'choice':
-      return <Choice x={x} checked={checked} />;
+      return <Choice x={x} checked={checked} report={report} />;
     case 'gap':
-      return <Gap x={x} checked={checked} />;
+      return <Gap x={x} checked={checked} report={report} />;
     case 'order':
-      return <Order x={x} checked={checked} />;
+      return <Order x={x} checked={checked} report={report} />;
     case 'match':
-      return <Match x={x} checked={checked} />;
+      return <Match x={x} checked={checked} report={report} />;
     case 'sort':
-      return <Sort x={x} checked={checked} />;
+      return <Sort x={x} checked={checked} report={report} />;
     case 'speak':
     case 'write':
       return <Open x={x} checked={checked} />;
     case 'form':
-      return <Form x={x} checked={checked} />;
+      return <Form x={x} checked={checked} report={report} />;
   }
 }
 
+/** Result shown after "Tekshirish": this attempt, the best attempt, and how many attempts. */
+function ScoreCard({ score }: { score: Score }) {
+  const pct = score.total ? Math.round((score.correct / score.total) * 100) : 0;
+  const color = pct >= 80 ? C.good : pct >= 50 ? C.coral : C.bad;
+  return (
+    <Card style={{ borderColor: color, borderWidth: 1.5, alignItems: 'center' }}>
+      <Text style={[s.kicker, { color }]}>Natija</Text>
+      <Text style={{ color, fontSize: 34, fontWeight: '800', marginVertical: 2 }}>
+        {score.correct} / {score.total}
+      </Text>
+      <Text style={s.uz}>
+        {pct}% · eng yaxshisi: {score.best} / {score.total} · urinishlar: {score.tries}
+      </Text>
+    </Card>
+  );
+}
+
 export default function ExerciseScreen() {
-  const { n, id } = useLocalSearchParams<{ n: string; id: string }>();
+  const { n, id, r } = useLocalSearchParams<{ n: string; id: string; r?: string }>();
   const u = getUnit(Number(n));
   const k = u.exercises.findIndex((e) => e.id === id);
   const x = u.exercises[k];
   const nextEx = u.exercises[k + 1];
-  const { markDone } = useProgress();
+  const { markDone, saveScore, scores } = useProgress();
   const [checked, setChecked] = useState(false);
+  // A new exercise or "Qaytadan" (new r) always starts unchecked and empty.
+  useEffect(() => setChecked(false), [id, r]);
+  const current = useRef({ correct: 0, total: 0 });
+  const report = useCallback<Report>((correct, total) => {
+    current.current = { correct, total };
+  }, []);
   if (!x) return null;
+  const saved = scores[x.id];
   const text = x.text ? u.texts.find((t) => t.id === x.text) : undefined;
   const open = x.type === 'speak' || x.type === 'write';
   return (
@@ -316,8 +373,14 @@ export default function ExerciseScreen() {
           Matnni ochish: {text.title_de}
         </Link>
       ) : null}
-      {/* key: a fresh exercise starts empty when "Next" reuses this screen */}
-      <Body key={x.id} x={x} checked={checked} />
+      {!checked && saved && !open ? (
+        <Text style={[s.uz, { marginBottom: 10 }]}>
+          Oldingi natija: {saved.correct} / {saved.total} · eng yaxshisi: {saved.best} / {saved.total} · urinishlar: {saved.tries}
+        </Text>
+      ) : null}
+      {/* key: a fresh exercise starts empty when "Next" or "Qaytadan" reuses this screen */}
+      <Body key={`${x.id}-${r ?? ''}`} x={x} checked={checked} report={report} />
+      {checked && saved && !open ? <ScoreCard score={saved} /> : null}
       <View style={{ gap: 10, marginTop: 8 }}>
         {!checked ? (
           <Btn
@@ -325,7 +388,8 @@ export default function ExerciseScreen() {
             title={open ? 'Namunani koʻrish' : 'Tekshirish'}
             onPress={() => {
               setChecked(true);
-              markDone(x.id);
+              if (open) markDone(x.id);
+              else saveScore(x.id, current.current.correct, current.current.total);
             }}
           />
         ) : (

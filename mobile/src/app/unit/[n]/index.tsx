@@ -5,9 +5,23 @@ import { Pressable, Text, View } from 'react-native';
 
 import { C, Card, H, Screen, s, type IconName } from '@/components/ui';
 import { ART, getUnit } from '@/course/data';
-import { useProgress } from '@/course/progress';
+import { useProgress, type Score } from '@/course/progress';
 
-function Row({ href, icon, title, sub, done }: { href: Href; icon: IconName; title: string; sub?: string; done?: boolean }) {
+function Row({
+  href,
+  icon,
+  title,
+  sub,
+  done,
+  score,
+}: {
+  href: Href;
+  icon: IconName;
+  title: string;
+  sub?: string;
+  done?: boolean;
+  score?: Score;
+}) {
   return (
     <Link href={href} asChild>
       <Pressable>
@@ -17,17 +31,36 @@ function Row({ href, icon, title, sub, done }: { href: Href; icon: IconName; tit
             <Text style={{ color: C.ink, fontSize: 16, fontWeight: '700' }}>{title}</Text>
             {sub ? <Text style={s.uz}>{sub}</Text> : null}
           </View>
-          {done ? <Ionicons name="checkmark-circle" size={22} color={C.good} /> : <Ionicons name="chevron-forward" size={20} color={C.muted} />}
+          {score ? (
+            <View style={{ alignItems: 'flex-end' }}>
+              <Text style={{ color: scoreColor(score), fontSize: 16, fontWeight: '800' }}>
+                {score.correct}/{score.total}
+              </Text>
+              {score.best > score.correct ? <Text style={{ color: C.muted, fontSize: 11 }}>eng yaxshisi {score.best}</Text> : null}
+            </View>
+          ) : done ? (
+            <Ionicons name="checkmark-circle" size={22} color={C.good} />
+          ) : (
+            <Ionicons name="chevron-forward" size={20} color={C.muted} />
+          )}
         </Card>
       </Pressable>
     </Link>
   );
 }
 
+const scoreColor = (sc: Score) => {
+  const pct = sc.total ? sc.correct / sc.total : 0;
+  return pct >= 0.8 ? C.good : pct >= 0.5 ? C.coral : C.bad;
+};
+
 export default function UnitScreen() {
   const n = Number(useLocalSearchParams<{ n: string }>().n);
   const u = getUnit(n);
-  const { done, known } = useProgress();
+  const { done, known, scores } = useProgress();
+  const scored = u.exercises.map((x) => scores[x.id]).filter((sc): sc is Score => !!sc);
+  const points = scored.reduce((a, sc) => a + sc.correct, 0);
+  const maxPoints = scored.reduce((a, sc) => a + sc.total, 0);
   const learned = u.words.filter((w) => w.core && known[w.id]).length;
   const core = u.words.filter((w) => w.core).length;
   const sections: [string, typeof u.exercises][] = [
@@ -72,6 +105,11 @@ export default function UnitScreen() {
       <Row href={`/unit/${n}/grammar`} icon="git-branch" title="Grammatika" sub={u.grammar_uz} />
 
       <H kicker="C">Mashqlar</H>
+      {scored.length ? (
+        <Text style={[s.uz, { marginBottom: 8 }]}>
+          Natija: {points} / {maxPoints} toʻgʻri javob · {scored.length} ta mashq tekshirildi
+        </Text>
+      ) : null}
       {sections.map(([label, list]) =>
         list.length ? (
           <View key={label}>
@@ -84,6 +122,7 @@ export default function UnitScreen() {
                 title={`Mashq ${x.number}`}
                 sub={x.instruction_uz}
                 done={!!done[x.id]}
+                score={scores[x.id]}
               />
             ))}
           </View>

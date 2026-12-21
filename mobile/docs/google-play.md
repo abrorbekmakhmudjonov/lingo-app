@@ -9,7 +9,7 @@
 | Play icon 512 px, feature graphic 1024×500 | `assets/store/` |
 | Build profiles: `preview` = test APK, `production` = Play bundle (AAB) | `eas.json` |
 | Microphone permission removed (the app does not record) | `app.json` → `blockedPermissions` |
-| Works offline; no account, no ads, no data collected | see the privacy policy below |
+| Recordings download on demand from Cloudflare R2 (`src/course/audio.ts`), then work offline; no account, no ads, no data collected | see the privacy policy below |
 
 ## Steps
 
@@ -26,7 +26,7 @@
 
 **Title (max 30):** Nemis tili — A1–A2
 
-**Short description (max 80):** Nemis tilini noldan A2 gacha: audio, mashqlar, soʻz kartochkalari. Internetsiz.
+**Short description (max 80):** Nemis tilini noldan A2 gacha: audio, mashqlar, soʻz kartochkalari.
 
 **Full description:**
 
@@ -38,8 +38,8 @@ Nemis tilini oʻzbek tilida oʻrganing — boshlangʻich (A1) darajadan A2 gacha
 • Mashqlar: toʻgʻri/notoʻgʻri, boʻsh joyni toʻldirish, soʻz tartibi, moslashtirish va boshqalar — javoblar darhol tekshiriladi
 • telc imtihoniga tayyorlov mashqlari (Sprechen, Schreiben, Hören, Lesen)
 • Soʻz kartochkalari: har bir darsning asosiy soʻzlari misollar bilan
-• Audioni sekinlashtirish (0.75×)
-• Internetsiz ishlaydi, roʻyxatdan oʻtish shart emas
+• Audio tezligi: 1× dan 2× gacha, istalgan joyiga barmoq bilan oʻtish
+• Audio bir marta yuklab olinadi, keyin internetsiz ishlaydi; roʻyxatdan oʻtish shart emas
 
 Kitob bilan birga yoki alohida foydalanish mumkin.
 
@@ -49,11 +49,11 @@ Kitob bilan birga yoki alohida foydalanish mumkin.
 
 > **Nemis tili — Maxfiylik siyosati**
 >
-> Ilova hech qanday shaxsiy maʼlumot toʻplamaydi va hech kimga yubormaydi. Roʻyxatdan oʻtish yoʻq, reklama yoʻq,
-> internet kerak emas. Oʻquv natijalaringiz (bajarilgan mashqlar, oʻrganilgan soʻzlar) faqat telefoningizda saqlanadi
+> Ilova hech qanday shaxsiy maʼlumot toʻplamaydi va hech kimga yubormaydi. Roʻyxatdan oʻtish yoʻq, reklama yoʻq.
+> Internet faqat audio fayllarni yuklab olish uchun ishlatiladi; bunda hech qanday shaxsiy maʼlumot yuborilmaydi. Oʻquv natijalaringiz (bajarilgan mashqlar, oʻrganilgan soʻzlar) faqat telefoningizda saqlanadi
 > va ilovani oʻchirsangiz oʻchib ketadi. Savollar uchun: (email).
 >
-> *The app collects no personal data and sends nothing anywhere. There is no sign-up, no ads, and no internet use.
+> *The app collects no personal data and sends nothing anywhere. There is no sign-up and no ads. The internet is used only to download the course recordings; no personal data is sent.
 > Learning progress is stored only on the device and is deleted with the app.*
 
 When AI features (the backend) are added later, this policy and the data-safety form must be updated.
