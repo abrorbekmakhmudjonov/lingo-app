@@ -15,22 +15,63 @@ import {
 
 import { audioSizeLabel, downloadAudio, isDownloaded, localAudioUri } from '@/course/audio';
 
-// The book's palette: cream page, teal, coral.
+// App palette (purple design): lavender page, white cards, violet primary, amber accent.
+// `teal` / `tealSoft` / `coral` are the historic key names: primary, primary tint, accent.
 export const C = {
-  page: '#F6F0E3',
-  card: '#FFFAF0',
-  line: '#E4DCCB',
-  ink: '#1F2A2B',
-  muted: '#6B6F6A',
-  teal: '#116468',
-  tealSoft: '#D7E8E6',
-  coral: '#DF6A4F',
-  coralSoft: '#F8DDD5',
-  good: '#2E7D4F',
-  goodSoft: '#DCEFE2',
-  bad: '#B3261E',
-  badSoft: '#F6DAD7',
+  page: '#F4F3FF',
+  card: '#FFFFFF',
+  line: '#E7E5F7',
+  ink: '#1B1A3A',
+  muted: '#6E6C8C',
+  teal: '#5B4BE0',
+  tealSoft: '#ECEAFE',
+  coral: '#F59E0B',
+  coralSoft: '#FDF0D5',
+  good: '#22A45D',
+  goodSoft: '#DDF3E6',
+  bad: '#E5484D',
+  badSoft: '#FCE1E2',
 };
+
+/** The violet gradient of the big header cards. */
+export const GRAD = ['#7B6CF6', '#5443D6'] as const;
+
+/** One colour per level badge (A1 … C2). */
+export const LEVEL_COLOR: Record<string, string> = {
+  A1: '#6366F1',
+  A2: '#3B82F6',
+  B1: '#8B5CF6',
+  B2: '#F59E0B',
+  C1: '#1E1B6B',
+  C2: '#0F766E',
+};
+
+/** A round level badge like "A1". */
+export function LevelBadge({ level, size = 46, muted }: { level: string; size?: number; muted?: boolean }) {
+  return (
+    <View
+      style={{
+        width: size,
+        height: size,
+        borderRadius: size / 2,
+        backgroundColor: muted ? C.line : LEVEL_COLOR[level] ?? C.teal,
+        alignItems: 'center',
+        justifyContent: 'center',
+      }}
+    >
+      <Text style={{ color: muted ? C.muted : '#fff', fontWeight: '800', fontSize: size * 0.36 }}>{level}</Text>
+    </View>
+  );
+}
+
+/** Thin progress bar. */
+export function Bar({ value, color = C.teal, height = 5, track = C.line }: { value: number; color?: string; height?: number; track?: string }) {
+  return (
+    <View style={{ height, backgroundColor: track, borderRadius: height / 2, overflow: 'hidden' }}>
+      <View style={{ height, borderRadius: height / 2, backgroundColor: color, width: `${Math.max(0, Math.min(1, value)) * 100}%` }} />
+    </View>
+  );
+}
 
 export type IconName = React.ComponentProps<typeof Ionicons>['name'];
 
@@ -225,13 +266,13 @@ function PlayerBar({ uri, autoPlay }: { uri: string; autoPlay: boolean }) {
 
 export const s = StyleSheet.create({
   screen: { padding: 16, paddingBottom: 48, maxWidth: 720, width: '100%', alignSelf: 'center' },
-  card: { backgroundColor: C.card, borderColor: C.line, borderWidth: 1, borderRadius: 12, padding: 14, marginBottom: 10 },
+  card: { backgroundColor: C.card, borderColor: C.line, borderWidth: 1, borderRadius: 16, padding: 14, marginBottom: 10, shadowColor: '#3B2FA0', shadowOpacity: 0.06, shadowRadius: 10, shadowOffset: { width: 0, height: 3 }, elevation: 1 },
   kicker: { color: C.coral, fontSize: 12, fontWeight: '700', letterSpacing: 1.2, textTransform: 'uppercase' },
   h: { color: C.ink, fontSize: 20, fontWeight: '800' },
   de: { color: C.ink, fontSize: 17, lineHeight: 24 },
   uz: { color: C.muted, fontSize: 14, lineHeight: 20 },
   p: { color: C.ink, fontSize: 15, lineHeight: 22 },
-  btn: { flexDirection: 'row', gap: 8, alignItems: 'center', justifyContent: 'center', borderRadius: 10, paddingVertical: 12, paddingHorizontal: 16 },
+  btn: { flexDirection: 'row', gap: 8, alignItems: 'center', justifyContent: 'center', borderRadius: 14, paddingVertical: 12, paddingHorizontal: 16 },
   btnPrimary: { backgroundColor: C.teal },
   btnGhost: { backgroundColor: 'transparent', borderWidth: 1.5, borderColor: C.teal },
   btnText: { fontSize: 15, fontWeight: '700' },

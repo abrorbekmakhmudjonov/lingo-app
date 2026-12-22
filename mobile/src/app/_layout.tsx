@@ -17,9 +17,13 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: C.page },
         }}
       >
-        <Stack.Screen name="index" options={{ title: 'Nemis tili' }} />
-        <Stack.Screen name="vocabulary" options={{ title: 'Lugʻat' }} />
-        <Stack.Screen name="education" options={{ title: 'Taʼlim' }} />
+        {/* The four tab screens draw their own title and bottom bar; switching tabs has no slide. */}
+        {['index', 'vocabulary', 'learn', 'profile'].map((name) => (
+          <Stack.Screen key={name} name={name} options={{ headerShown: false, animation: 'none', title: 'Nemis tili' }} />
+        ))}
+        {['vocab/[level]', 'learn/[level]', 'stats'].map((name) => (
+          <Stack.Screen key={name} name={name} options={{ headerShown: false }} />
+        ))}
       </Stack>
     </ProgressProvider>
   );
