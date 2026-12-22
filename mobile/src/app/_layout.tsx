@@ -18,6 +18,8 @@ export default function RootLayout() {
         }}
       >
         <Stack.Screen name="index" options={{ title: 'Nemis tili' }} />
+        <Stack.Screen name="vocabulary" options={{ title: 'Lugʻat' }} />
+        <Stack.Screen name="education" options={{ title: 'Taʼlim' }} />
       </Stack>
     </ProgressProvider>
   );

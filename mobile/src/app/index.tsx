@@ -1,53 +1,72 @@
-import { Image } from 'expo-image';
-import { Link } from 'expo-router';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import { Link, type Href } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 
-import { C, Card, H, Screen, s } from '@/components/ui';
-import { ART, UNITS, getUnit } from '@/course/data';
-import { isComplete, useProgress } from '@/course/progress';
+import { C, Card, s, type IconName } from '@/components/ui';
+import { exerciseCount, wordCount } from '@/course/counts';
+import { UNITS } from '@/course/data';
+import { useProgress } from '@/course/progress';
 
-export default function Units() {
+/** Home: two sections in one column, Vocabulary first, then Education. Each opens the A1 and A2 units. */
+export default function Home() {
   const progress = useProgress();
+  const sum = (f: (n: number) => { done: number; total: number }) =>
+    UNITS.reduce(
+      (a, u) => {
+        const c = f(u.unit);
+        return { done: a.done + c.done, total: a.total + c.total };
+      },
+      { done: 0, total: 0 },
+    );
+  const words = sum((n) => wordCount(n, progress));
+  const lessons = sum((n) => exerciseCount(n, progress));
+
   return (
-    <Screen>
+    <View style={{ flex: 1, backgroundColor: C.page, padding: 16, gap: 14 }}>
       <Text style={[s.p, { color: C.muted }]}>30 dars · A1 dan A2 gacha · audio va mashqlar bilan</Text>
-      {(['A1', 'A2'] as const).map((level) => (
-        <View key={level}>
-          <H kicker={level === 'A1' ? 'Boshlangʻich' : 'Davomi'}>{level}</H>
-          {UNITS.filter((u) => u.level === level).map((u) => {
-            const ex = getUnit(u.unit).exercises;
-            const finished = ex.filter((x) => isComplete(x, progress)).length;
-            return (
-              <Link key={u.unit} href={`/unit/${u.unit}`} asChild>
-                <Pressable>
-                  <Card style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-                    <View>
-                      {ART[u.unit] ? (
-                        <Image source={ART[u.unit]} style={{ width: 72, height: 48, borderRadius: 8 }} contentFit="cover" accessible={false} />
-                      ) : (
-                        <View style={{ width: 72, height: 48, borderRadius: 8, backgroundColor: C.tealSoft }} />
-                      )}
-                      <View style={{ position: 'absolute', left: -6, top: -6, minWidth: 24, height: 24, borderRadius: 12, backgroundColor: C.teal, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 }}>
-                        <Text style={{ color: '#fff', fontWeight: '800', fontSize: 12 }}>{u.unit}</Text>
-                      </View>
-                    </View>
-                    <View style={{ flex: 1 }}>
-                      <Text style={{ color: C.ink, fontSize: 17, fontWeight: '800' }}>{u.title_de}</Text>
-                      <Text style={s.uz}>{u.title_uz}</Text>
-                      <View style={{ height: 4, backgroundColor: C.line, borderRadius: 2, marginTop: 8 }}>
-                        <View style={{ height: 4, borderRadius: 2, backgroundColor: C.coral, width: `${(finished / ex.length) * 100}%` }} />
-                      </View>
-                    </View>
-                    <Text style={{ color: C.muted, fontSize: 12 }}>
-                      {finished}/{ex.length}
-                    </Text>
-                  </Card>
-                </Pressable>
-              </Link>
-            );
-          })}
-        </View>
-      ))}
-    </Screen>
+      <Section
+        href="/vocabulary"
+        icon="albums-outline"
+        title="Lugʻat"
+        sub="Soʻz kartochkalari · A1, A2"
+        line={`Oʻrganildi: ${words.done} / ${words.total} soʻz`}
+        {...words}
+      />
+      <Section
+        href="/education"
+        icon="school-outline"
+        title="Taʼlim"
+        sub="Matnlar, grammatika, mashqlar · A1, A2"
+        line={`Bajarildi: ${lessons.done} / ${lessons.total} mashq`}
+        {...lessons}
+      />
+    </View>
+  );
+}
+
+function Section({ href, icon, title, sub, line, done, total }: {
+  href: Href; icon: IconName; title: string; sub: string; line: string; done: number; total: number;
+}) {
+  return (
+    <Link href={href} asChild>
+      <Pressable accessibilityRole="button">
+        <Card style={{ padding: 20, gap: 12 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+            <View style={{ width: 52, height: 52, borderRadius: 14, backgroundColor: C.tealSoft, alignItems: 'center', justifyContent: 'center' }}>
+              <Ionicons name={icon} size={28} color={C.teal} />
+            </View>
+            <View style={{ flex: 1 }}>
+              <Text style={{ color: C.ink, fontSize: 22, fontWeight: '800' }}>{title}</Text>
+              <Text style={s.uz}>{sub}</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={22} color={C.muted} />
+          </View>
+          <View style={{ height: 6, backgroundColor: C.line, borderRadius: 3 }}>
+            <View style={{ height: 6, borderRadius: 3, backgroundColor: C.coral, width: `${total ? (done / total) * 100 : 0}%` }} />
+          </View>
+          <Text style={{ color: C.muted, fontSize: 13 }}>{line}</Text>
+        </Card>
+      </Pressable>
+    </Link>
   );
 }

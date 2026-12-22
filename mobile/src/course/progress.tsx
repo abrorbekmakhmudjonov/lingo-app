@@ -6,7 +6,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 /** Result of a checked exercise: last attempt, best attempt, number of attempts. */
 export type Score = { correct: number; total: number; best: number; tries: number };
 
-type Progress = { done: Record<string, true>; known: Record<string, true>; scores: Record<string, Score> };
+export type Progress = { done: Record<string, true>; known: Record<string, true>; scores: Record<string, Score> };
 type Ctx = Progress & {
   markDone: (exerciseId: string) => void;
   /** Saves one checked attempt (replaces the last result, keeps the best). */
