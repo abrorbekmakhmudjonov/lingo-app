@@ -16,7 +16,7 @@ Until then the app runs in guest mode ("Mehmon").
    paste the Callback URL from Supabase.
 4. Google shows a **Client ID** and a **Client secret**. Paste both into the Supabase Google page,
    turn Google on and save. Do not put the secret anywhere else (not in the app, chat or GitHub).
-5. While the app is in "Testing", only the test users you add can sign in. Press **Publish app** before launch.
+5. In "Testing", only the test users you add can sign in. **Audience > Publish app** opens it to everyone (done 29 Dec 2026).
 
 ## 3. Where Supabase may send people back
 **Authentication > URL Configuration > Redirect URLs**, add:

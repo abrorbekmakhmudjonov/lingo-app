@@ -47,8 +47,10 @@ Kitob bilan birga yoki alohida foydalanish mumkin.
 
 ## Privacy policy
 
-The text is `docs/web/privacy.html` (Uzbek and English). It must be online at a public URL before the release,
-and that URL goes into the Play Console and into Google Cloud (Branding page).
+The text is `docs/web/privacy.html` (Uzbek and English). Online since 29 Dec 2026 at
+https://pub-15012c599e97425986596848624bceb9.r2.dev/privacy.html (already entered in Google Cloud > Branding; the Play Console
+needs it too). After changing the file, upload it again:
+`npx wrangler r2 object put nemis-tili-audio/privacy.html --file docs/web/privacy.html --content-type "text/html; charset=utf-8" --remote`
 
 ## Data-safety form
 
