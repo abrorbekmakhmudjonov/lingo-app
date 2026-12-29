@@ -3,6 +3,7 @@ import { router } from 'expo-router';
 import { Pressable, Text, View } from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
 
+import { useAuth } from '@/auth/AuthProvider';
 import { GradCard, TabScreen } from '@/components/Shell';
 import { Bar, C } from '@/components/ui';
 import { currentLevel, exerciseCount, levelUnits, sumCounts, todayWords, wordCount } from '@/course/counts';
@@ -14,6 +15,7 @@ const DAILY_GOAL = 20;
 /** Home: greeting, level card, daily goal, encouragement. */
 export default function Home() {
   const p = useProgress();
+  const { account } = useAuth();
   const level = currentLevel(p);
   const lv = sumCounts(levelUnits(level), (n) => exerciseCount(n, p));
   const today = todayWords(p);
@@ -30,7 +32,7 @@ export default function Home() {
     >
       <Flag />
       <View style={{ gap: 4, marginBottom: 4 }}>
-        <Text style={{ color: C.ink, fontSize: 30, fontWeight: '800' }}>Salom!</Text>
+        <Text style={{ color: C.ink, fontSize: 30, fontWeight: '800' }}>{account ? `Salom, ${account.firstName}!` : 'Salom!'}</Text>
         <Text style={{ color: C.muted, fontSize: 15, lineHeight: 21 }}>Davom eting — nemis tili sizni kuchliroq qiladi! 💪</Text>
       </View>
 
