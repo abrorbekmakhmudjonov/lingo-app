@@ -1,6 +1,7 @@
 // Google sign-in: opens Google's page, comes back to /auth with a one-time code, swaps it for a session.
 import * as Linking from 'expo-linking';
 import * as WebBrowser from 'expo-web-browser';
+import { getBundleOrigin } from 'expo/internal/bundle-origin';
 import { Platform } from 'react-native';
 
 import { supabase } from './supabase';
@@ -21,11 +22,26 @@ export function finishSignIn(code: string): Promise<void> {
   return p;
 }
 
+/**
+ * Where Google sends the learner back to, set by EXPO_PUBLIC_AUTH_RETURN_URL (.env, or eas.json for builds):
+ * - "expo": testing in Expo Go. Its address changes at every start, so it is taken from the server the app came from.
+ * - any full address, e.g. nemistili://auth: used as it is. It must also be allowed in Supabase (URL Configuration).
+ * - empty: the address Expo works out itself. The web version always returns to its own site.
+ */
+function returnAddress(): string {
+  const setting = process.env.EXPO_PUBLIC_AUTH_RETURN_URL?.trim();
+  if (Platform.OS === 'web' || !setting) return Linking.createURL('auth');
+  if (setting !== 'expo') return setting;
+  const origin = getBundleOrigin();
+  return origin ? `${origin.replace(/^http/, 'exp')}/--/auth` : Linking.createURL('auth');
+}
+
 /** Resolves true when signed in, false when the learner closed the Google page. */
 export async function signInWithGoogle(): Promise<boolean> {
   if (!supabase) throw new Error('Supabase is not configured');
   const web = Platform.OS === 'web';
-  const redirectTo = Linking.createURL('auth');
+  const redirectTo = returnAddress();
+  if (__DEV__) console.log('Sign-in returns to', redirectTo);
   const { data, error } = await supabase.auth.signInWithOAuth({
     provider: 'google',
     options: { redirectTo, skipBrowserRedirect: !web, queryParams: { prompt: 'select_account' } },

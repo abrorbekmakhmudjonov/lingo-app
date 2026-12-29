@@ -39,3 +39,17 @@ Users then appear in Supabase under **Authentication > Users**.
 - Privacy policy and data form: the app now collects name, email and photo.
 - Account deletion: Profil > Akkauntni oʻchirish calls `supabase/delete_account.sql` (already installed in Supabase).
 - Free Supabase projects are paused after a week without use.
+
+## Changing the return address
+
+After Google, the learner is sent back to the address in `EXPO_PUBLIC_AUTH_RETURN_URL`:
+
+| Where | Value |
+| --- | --- |
+| Testing in Expo Go (`mobile/.env`) | `expo` |
+| Real app (`mobile/eas.json`) | `nemistili://auth` |
+
+To use another address, change the value there and allow the same address in Supabase
+(Authentication > URL Configuration). Restart the app server after changing `.env`; a real app needs a new build.
+
+Everything else that changes between testing and the real app: `environments.md`.
