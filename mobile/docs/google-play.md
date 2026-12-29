@@ -9,7 +9,7 @@
 | Play icon 512 px, feature graphic 1024×500 | `assets/store/` |
 | Build profiles: `preview` = test APK, `production` = Play bundle (AAB) | `eas.json` |
 | Microphone permission removed (the app does not record) | `app.json` → `blockedPermissions` |
-| Recordings download on demand from Cloudflare R2 (`src/course/audio.ts`), then work offline; no account, no ads, no data collected | see the privacy policy below |
+| Recordings download on demand from Cloudflare R2 (`src/course/audio.ts`), then work offline; no ads; Google sign-in is optional | see the privacy policy below |
 
 ## Steps
 
@@ -19,7 +19,7 @@
    new personal accounts must run a closed test with at least 12 testers for 14 days before production.
 3. **Store bundle:** `npx eas-cli@latest build -p android --profile production` → `.aab`.
 4. **Play Console:** create the app, upload the `.aab` to the internal test track (or `npx eas-cli@latest submit -p android`),
-   fill in the listing below, the content rating questionnaire, the data-safety form ("no data collected") and the privacy policy URL.
+   fill in the listing below, the content rating questionnaire, the data-safety form (answers below) and the privacy policy URL.
 5. Screenshots: at least 2 phone screenshots (take them from the test APK).
 
 ## Store listing (Uzbek)
@@ -45,15 +45,21 @@ Kitob bilan birga yoki alohida foydalanish mumkin.
 
 **Category:** Education · **Contact email:** (owner's) · **Tags:** til oʻrganish, nemis tili, Deutsch
 
-## Privacy policy (publish at a public URL, e.g. a GitHub Pages or Netlify page)
+## Privacy policy
 
-> **Nemis tili — Maxfiylik siyosati**
->
-> Ilova hech qanday shaxsiy maʼlumot toʻplamaydi va hech kimga yubormaydi. Roʻyxatdan oʻtish yoʻq, reklama yoʻq.
-> Internet faqat audio fayllarni yuklab olish uchun ishlatiladi; bunda hech qanday shaxsiy maʼlumot yuborilmaydi. Oʻquv natijalaringiz (bajarilgan mashqlar, oʻrganilgan soʻzlar) faqat telefoningizda saqlanadi
-> va ilovani oʻchirsangiz oʻchib ketadi. Savollar uchun: (email).
->
-> *The app collects no personal data and sends nothing anywhere. There is no sign-up and no ads. The internet is used only to download the course recordings; no personal data is sent.
-> Learning progress is stored only on the device and is deleted with the app.*
+The text is `docs/web/privacy.html` (Uzbek and English). It must be online at a public URL before the release,
+and that URL goes into the Play Console and into Google Cloud (Branding page).
 
-When AI features (the backend) are added later, this policy and the data-safety form must be updated.
+## Data-safety form
+
+| Question | Answer |
+|---|---|
+| Does the app collect user data? | Yes, only if the learner signs in with Google |
+| Data types | Name, email address, user IDs, photos (profile photo) |
+| Shared with other companies? | No (Supabase, Google and Cloudflare only work for us as service providers) |
+| Encrypted in transit? | Yes |
+| Can users ask for deletion? | Yes: Profil > Hisobni oʻchirish in the app, or by email (see the privacy policy page) |
+| Is the data required? | No, sign-in is optional |
+| Purpose | App functionality, account management |
+
+Learning progress stays on the phone. When progress sync or AI features are added, update the policy and this form.

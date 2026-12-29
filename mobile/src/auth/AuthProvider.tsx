@@ -15,6 +15,8 @@ type Ctx = {
   error: boolean;
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
+  /** Deletes the account on the server for good; true when it worked. */
+  deleteAccount: () => Promise<boolean>;
 };
 
 const AuthContext = createContext<Ctx | null>(null);
@@ -58,9 +60,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await supabase?.auth.signOut({ scope: 'local' });
   }, []);
 
+  const deleteAccount = useCallback(async () => {
+    if (!supabase) return false;
+    const { error: failed } = await supabase.rpc('delete_account'); // supabase/delete_account.sql
+    if (failed) {
+      console.warn('Account deletion failed', failed);
+      return false;
+    }
+    await supabase.auth.signOut({ scope: 'local' });
+    return true;
+  }, []);
+
   const value = useMemo(
-    () => ({ account, available: !!supabase, busy, error, signIn, signOut }),
-    [account, busy, error, signIn, signOut],
+    () => ({ account, available: !!supabase, busy, error, signIn, signOut, deleteAccount }),
+    [account, busy, error, signIn, signOut, deleteAccount],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

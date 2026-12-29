@@ -1,11 +1,16 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Image } from 'expo-image';
+import { useState } from 'react';
 import { ActivityIndicator, Pressable, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 
 import { useAuth } from '@/auth/AuthProvider';
 import { ListRow, TabScreen } from '@/components/Shell';
 import { C } from '@/components/ui';
+import { AUDIO_BASE_URL } from '@/course/audio';
+
+/** docs/web/privacy.html, hosted next to the recordings. */
+const PRIVACY_URL = `${AUDIO_BASE_URL}/privacy.html` as const;
 
 const soon = <Text style={{ color: C.muted, fontSize: 12 }}>Tez kunda</Text>;
 
@@ -35,13 +40,58 @@ export default function Profile() {
       <ListRow icon="contrast-outline" title="Dizayn" sub="Yorugʻ / qorongʻi rejim" right={soon} />
       <ListRow icon="globe-outline" title="Ilova tili" sub="Oʻzbekcha" />
       <ListRow icon="help-circle-outline" title="Yordam" right={soon} />
+      <ListRow icon="shield-checkmark-outline" href={PRIVACY_URL} title="Maxfiylik siyosati" />
       <ListRow icon="information-circle-outline" title="Ilova haqida" sub="Nemis tili · 0.1.0" />
       {account ? (
-        <Pressable accessibilityRole="button" onPress={signOut}>
-          <ListRow icon="log-out-outline" title="Chiqish" sub="Natijalaringiz telefonda qoladi" />
-        </Pressable>
+        <>
+          <Pressable accessibilityRole="button" onPress={signOut}>
+            <ListRow icon="log-out-outline" title="Chiqish" sub="Natijalaringiz telefonda qoladi" />
+          </Pressable>
+          <DeleteAccount />
+        </>
       ) : null}
     </TabScreen>
+  );
+}
+
+/** Two steps on purpose: deleting cannot be undone. */
+function DeleteAccount() {
+  const { deleteAccount } = useAuth();
+  const [step, setStep] = useState<'closed' | 'ask' | 'busy' | 'failed'>('closed');
+
+  if (step === 'closed') {
+    return (
+      <Pressable accessibilityRole="button" onPress={() => setStep('ask')}>
+        <ListRow icon="trash-outline" title="Hisobni oʻchirish" sub="Ism, email va rasm serverdan oʻchiriladi" />
+      </Pressable>
+    );
+  }
+  const busy = step === 'busy';
+  const button = { flex: 1, minHeight: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', opacity: busy ? 0.6 : 1 } as const;
+  return (
+    <View style={{ backgroundColor: C.card, borderRadius: 18, borderWidth: 1, borderColor: C.bad, padding: 16, gap: 12 }}>
+      <Text style={{ color: C.ink, fontSize: 16, fontWeight: '800' }}>Hisobingiz oʻchirilsinmi?</Text>
+      <Text style={{ color: C.muted, fontSize: 14, lineHeight: 20 }}>
+        Ismingiz, emailingiz va rasmingiz serverdan butunlay oʻchiriladi. Buni qaytarib boʻlmaydi. Oʻquv natijalaringiz shu telefonda qoladi.
+      </Text>
+      {step === 'failed' ? <Text style={{ color: C.bad, fontSize: 13 }}>Oʻchirib boʻlmadi. Internetni tekshirib, qayta urinib koʻring.</Text> : null}
+      <View style={{ flexDirection: 'row', gap: 10 }}>
+        <Pressable accessibilityRole="button" disabled={busy} onPress={() => setStep('closed')} style={[button, { backgroundColor: C.tealSoft }]}>
+          <Text style={{ color: C.teal, fontWeight: '800', fontSize: 15 }}>Bekor qilish</Text>
+        </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          disabled={busy}
+          onPress={async () => {
+            setStep('busy');
+            if (!(await deleteAccount())) setStep('failed');
+          }}
+          style={[button, { backgroundColor: C.bad }]}
+        >
+          {busy ? <ActivityIndicator color="#fff" /> : <Text style={{ color: '#fff', fontWeight: '800', fontSize: 15 }}>Oʻchirish</Text>}
+        </Pressable>
+      </View>
+    </View>
   );
 }
 
