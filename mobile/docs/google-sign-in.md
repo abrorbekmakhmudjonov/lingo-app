@@ -37,5 +37,5 @@ Users then appear in Supabase under **Authentication > Users**.
 
 ## Before the Google Play launch
 - Privacy policy and data form: the app now collects name, email and photo.
-- Account deletion: Profil > Hisobni oʻchirish calls `supabase/delete_account.sql` (already installed in Supabase).
+- Account deletion: Profil > Akkauntni oʻchirish calls `supabase/delete_account.sql` (already installed in Supabase).
 - Free Supabase projects are paused after a week without use.

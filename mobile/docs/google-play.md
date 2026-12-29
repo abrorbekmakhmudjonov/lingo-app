@@ -60,7 +60,7 @@ needs it too). After changing the file, upload it again:
 | Data types | Name, email address, user IDs, photos (profile photo) |
 | Shared with other companies? | No (Supabase, Google and Cloudflare only work for us as service providers) |
 | Encrypted in transit? | Yes |
-| Can users ask for deletion? | Yes: Profil > Hisobni oʻchirish in the app, or by email (see the privacy policy page) |
+| Can users ask for deletion? | Yes: Profil > Akkauntni oʻchirish in the app, or by email (see the privacy policy page) |
 | Is the data required? | No, sign-in is optional |
 | Purpose | App functionality, account management |
 

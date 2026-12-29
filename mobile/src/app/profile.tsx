@@ -62,7 +62,7 @@ function DeleteAccount() {
   if (step === 'closed') {
     return (
       <Pressable accessibilityRole="button" onPress={() => setStep('ask')}>
-        <ListRow icon="trash-outline" title="Hisobni oʻchirish" sub="Ism, email va rasm serverdan oʻchiriladi" />
+        <ListRow icon="trash-outline" title="Akkauntni oʻchirish" sub="Ism, email va rasm serverdan oʻchiriladi" />
       </Pressable>
     );
   }
@@ -70,7 +70,7 @@ function DeleteAccount() {
   const button = { flex: 1, minHeight: 46, borderRadius: 14, alignItems: 'center', justifyContent: 'center', opacity: busy ? 0.6 : 1 } as const;
   return (
     <View style={{ backgroundColor: C.card, borderRadius: 18, borderWidth: 1, borderColor: C.bad, padding: 16, gap: 12 }}>
-      <Text style={{ color: C.ink, fontSize: 16, fontWeight: '800' }}>Hisobingiz oʻchirilsinmi?</Text>
+      <Text style={{ color: C.ink, fontSize: 16, fontWeight: '800' }}>Akkauntingiz oʻchirilsinmi?</Text>
       <Text style={{ color: C.muted, fontSize: 14, lineHeight: 20 }}>
         Ismingiz, emailingiz va rasmingiz serverdan butunlay oʻchiriladi. Buni qaytarib boʻlmaydi. Oʻquv natijalaringiz shu telefonda qoladi.
       </Text>
