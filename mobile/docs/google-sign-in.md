@@ -24,7 +24,7 @@ Until then the app runs in guest mode ("Mehmon").
 | Address | For |
 |---|---|
 | `nemistili://**` | the real app |
-| `exp://**` and `exps://**` | testing in Expo Go. **Remove before launch** |
+| `exps://c-shoxboz34-*.on.expo.app/**` | testing in Expo Go (this Expo account's tunnel only). **Remove before launch** |
 | `http://localhost:8081/**` | testing in the browser. **Remove before launch** |
 
 ## 4. Connect the app
